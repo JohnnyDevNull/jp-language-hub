@@ -3,6 +3,7 @@ title: "Infinitive with zu"
 description: "Use zu-infinitives after many verbs, adjectives, nouns, and purpose phrases."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,62 +18,60 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Many German infinitive clauses need <span lang="de">zu</span>.
-- Use zu after verbs such as versuchen, after adjectives such as wichtig, and in purpose clauses with um ... zu.
-- Use <span lang="de">zu</span> after selected governors and inside separable infinitives.
+Learn which expressions take <em lang="de">zu</em>. In separable verbs such as <em lang="de">anrufen</em>, place <em lang="de">zu</em> after the prefix.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use zu-infinitives after many verbs, adjectives, nouns, and purpose phrases.
+<span lang="de">Ich versuche, dich anzurufen</span> means “I’m trying to call you.” The ordinary infinitive is <span lang="de">anrufen</span>. With <span lang="de">zu</span> it becomes <span lang="de">anzurufen</span>, written as one word.
 
-## Use this now
+## Learn whole patterns
 
-Use <span lang="de">zu</span> after verbs such as <span lang="de">versuchen</span>, after adjectives such as <span lang="de">wichtig</span>, and in purpose clauses with <span lang="de">um ... zu</span>.
+| What comes before the infinitive | Example |
+| --- | --- |
+| A verb such as <span lang="de">versuchen</span> | <span lang="de">Ich versuche, leise zu sein.</span> |
+| An adjective such as <span lang="de">wichtig</span> | <span lang="de">Es ist wichtig, pünktlich zu sein.</span> |
+| A noun such as <span lang="de">Zeit</span> | <span lang="de">Ich habe Zeit, das Buch zu lesen.</span> |
+| <span lang="de">um</span> to show a purpose | <span lang="de">Ich rufe an, um einen Termin zu vereinbaren.</span> |
 
-## Core rule
+A [zu-infinitive](../../../glossary/#zu-infinitiv) may have its own words, such as <span lang="de">das Buch zu lesen</span>. See [infinitive clauses](../../sentence-structure/infinitive-clauses/) for comma placement.
 
-The governor determines whether <span lang="de">zu</span> is needed. Common
-patterns are <span lang="de">versuchen zu kommen</span>,
-<span lang="de">wichtig zu sein</span>, and purpose
-<span lang="de">um zu lernen</span>. With separable verbs,
-<span lang="de">zu</span> goes inside the verb:
-<span lang="de">anzurufen</span>.
+## Put zu into a separable verb
 
+Compare <span lang="de">anrufen → anzurufen</span> and <span lang="de">aufstehen → aufzustehen</span>. In <span lang="de">vergessen → zu vergessen</span>, the beginning of the verb does not separate and <span lang="de">zu</span> stays a separate word.
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="Ich versuche kommen."
-	correct="Ich versuche zu kommen."
-	lang="de"
->
-	<span lang="de">versuchen</span> takes a zu-infinitive.
-</MistakeBox>
+<LanguageComparison title="Trying to make a call">
+	<p slot="de">Ich versuche, dich anzurufen.</p>
+	<p slot="en">I’m trying to call you.</p>
+	<p slot="sv">Jag försöker ringa dig.</p>
+</LanguageComparison>
 
-<MemoryTip>
-Zu is the hinge before many dependent infinitives.
-</MemoryTip>
+<LanguageComparison title="Giving the reason">
+	<p slot="de">Ich rufe an, um einen Termin zu vereinbaren.</p>
+	<p slot="en">I’m calling to make an appointment.</p>
+	<p slot="sv">Jag ringer för att boka en tid.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Complete: Ich versuche ___ (kommen).', answer: 'zu kommen' },
-		{ prompt: 'Purpose: in order to learn.', answer: 'um zu lernen' },
-		{ prompt: 'Separable infinitive: to call up.', answer: 'anzurufen' },
+		{ prompt: "Complete with aufstehen: Ich versuche, früh ___.", answer: "Ich versuche, früh aufzustehen." },
+		{ prompt: "Complete the purpose: Ich rufe an, ___ einen Termin ___ vereinbaren.", answer: "Ich rufe an, um einen Termin zu vereinbaren." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../infinitive-without-zu/', label: 'Infinitive Without Zu' },
-		{ href: '../modal-verbs/', label: 'Modal Verbs' },
-		{ href: '../../sentence-structure/infinitive-clauses/', label: 'Infinitive Clauses' },
+		{ href: '../infinitive-without-zu/', label: "Infinitive without zu" },
+		{ href: '../modal-verbs/', label: "Modal verbs" },
+		{ href: '../../sentence-structure/infinitive-clauses/', label: "Infinitive clauses" },
 	]}
 />

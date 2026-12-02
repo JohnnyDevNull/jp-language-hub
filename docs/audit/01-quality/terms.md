@@ -86,6 +86,15 @@ belongs in; a term used in several trees is listed once per tree.
 | Futur I | de | werden plus infinitive for prediction, promise or assumption | G3 werden-future, all three German glossary locales |
 | Futur II | de | future perfect, also for a guess about a past event | G3 future-perfect, all three German glossary locales |
 | Partizip II | de | past participle | G3 perfect-tense, all three German glossary locales |
+| Aktiv | de | active voice | G4 active-vs-passive, all three German glossary locales |
+| Passiv | de | passive voice | G4 passive, all three German glossary locales |
+| Vorgangspassiv | de | action passive with werden | G4 passive, all three German glossary locales |
+| Zustandspassiv | de | state passive with sein | G4 passive, all three German glossary locales |
+| Imperativ | de | command form | G4 imperative, all three German glossary locales |
+| Infinitiv | de | basic verb form | G4 infinitive-without-zu, all three German glossary locales |
+| zu-Infinitiv | de | infinitive with zu | G4 infinitive-with-zu, all three German glossary locales |
+| Modalverb | de | modal verb | G4 modal-verbs, all three German glossary locales |
+| Ersatzinfinitiv | de | infinitive in place of a participle | G4 modal-verbs, all three German glossary locales |
 
 
 ## School terms per meta language (R-13)

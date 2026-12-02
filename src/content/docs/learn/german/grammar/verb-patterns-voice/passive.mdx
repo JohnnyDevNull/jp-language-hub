@@ -3,6 +3,7 @@ title: "Passive"
 description: "Use German passive with werden plus participle when the affected object is foregrounded."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -16,74 +17,70 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Passive foregrounds what happens to the affected thing.
-- Use process passive with werden plus past participle: Das Haus wird gebaut.
-- Process passive formation is <span lang="de">werden</span> plus a past participle; the passive page owns that form.
+Use <em lang="de">werden</em> and a past participle for an action in the passive. Use <em lang="de">sein</em> and a participle to describe a resulting state.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German passive with werden plus participle when the affected object is foregrounded.
+<span lang="de">Die Tür wird geöffnet</span> describes the action. <span lang="de">Die Tür ist geöffnet</span> describes its current state.
 
-## Use this now
+## Form the action passive
 
-Use process passive with <span lang="de">werden</span> plus past participle when the event matters more than the actor: <span lang="de">Das Haus wird gebaut</span>. Add the actor only when the reader needs it: <span lang="de">Das Haus wird von der Firma gebaut</span>.
-
-## Core rule
-
-German process passive uses a finite form of <span lang="de">werden</span> plus a past participle in the <span lang="de">rechte Satzklammer</span>.
+The German [Vorgangspassiv](../../../glossary/#vorgangspassiv) uses <span lang="de">werden</span> and a [past participle](../../../glossary/#partizip-ii). The [Zustandspassiv](../../../glossary/#zustandspassiv) describes a resulting state with <span lang="de">sein</span>.
 
 <SentenceSchema
-	caption="German process passive in the verb bracket"
-	columns={["Vorfeld", "linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
-	rows={[
-		{ label: "Present", lang: "de", cells: ["Das Haus", "wird", "von der Firma", "gebaut"] },
-		{ label: "Past", lang: "de", cells: ["Das Haus", "wurde", "gestern", "gebaut"] },
-		{ label: "Modal", lang: "de", cells: ["Das Haus", "muss", "schnell", "gebaut werden"] },
-	]}
+ caption="Action passive in the verb bracket"
+ lang="de"
+ columns={["Vorfeld", "linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
+ rows={[
+  { label: "Present", cells: ["Die Tür", "wird", "gerade", "geöffnet"] },
+  { label: "Preterite", cells: ["Die Tür", "wurde", "gestern", "geöffnet"] },
+  { label: "Modal", cells: ["Die Tür", "muss", "jetzt", "geöffnet werden"] },
+ ]}
 />
 
-Do not confuse process passive with state passive. <span lang="de">Das Haus wird gebaut</span> describes the building process, while grammatical <span lang="de">Das Haus ist gebaut</span> describes the resulting state. Choose <span lang="de">werden</span> when the event/process is in focus and <span lang="de">sein</span> when the completed result is in focus.
+In the perfect, use <span lang="de">sein</span> with the participle and <span lang="de">worden</span>, as in <span lang="de">Die Tür ist geöffnet worden.</span> Compare this with the resulting state <span lang="de">Die Tür ist geöffnet.</span>
 
-## Actor phrases
+## Add the actor if it matters
 
-Use <span lang="de">von</span> for an actor or cause that behaves like an agent: <span lang="de">von der Firma</span>, <span lang="de">vom Lehrer</span>. Use <span lang="de">durch</span> more often for means, cause, or route: <span lang="de">durch einen Fehler</span>. If the actor is obvious or irrelevant, leave it out.
+<span lang="de">Die Tür wurde vom Hausmeister geöffnet</span> names the person. <span lang="de">Die Tür wurde durch einen Windstoß geöffnet</span> gives the cause. <span lang="de">Von</span> often introduces an actor, and <span lang="de">durch</span> often introduces a means or cause.
 
+The passive can also describe an activity without a subject. <span lang="de">Hier wird getanzt</span> means that people are dancing here.
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="Das Haus wird von der Firma bauen."
-	correct="Das Haus wird von der Firma gebaut."
-	lang="de"
->
-	For process passive, use <span lang="de">werden</span> plus the past participle, not an infinitive.
-</MistakeBox>
+<LanguageComparison title="An action">
+	<p slot="de">Die Tür wird gerade geöffnet.</p>
+	<p slot="en">The door is being opened.</p>
+	<p slot="sv">Dörren öppnas just nu.</p>
+</LanguageComparison>
 
-<MemoryTip>
-Passive answers “what happens to it?” first.
-</MemoryTip>
+<LanguageComparison title="The state">
+	<p slot="de">Die Tür ist geöffnet.</p>
+	<p slot="en">The door is open.</p>
+	<p slot="sv">Dörren är öppen.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'The door is opened.', answer: 'Die Tür wird geöffnet.' },
-		{ prompt: 'The email is written.', answer: 'Die E-Mail wird geschrieben.' },
-		{ prompt: 'It was repaired.', answer: 'Es wurde repariert.' },
+		{ prompt: "Put Die Tür wird geöffnet in the preterite.", answer: "Die Tür wurde geöffnet." },
+		{ prompt: "Put Die Tür wird geöffnet in the perfect.", answer: "Die Tür ist geöffnet worden." },
+		{ prompt: "Where are people dancing in Hier wird getanzt?", answer: "hier" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../active-vs-passive/', label: 'Active vs Passive' },
-		{ href: '../../verbs-time-forms/werden-future/', label: 'Werden Future' },
-		{ href: '../../sentence-structure/verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../active-vs-passive/', label: "Active vs passive" },
+		{ href: '../../verbs-time-forms/werden-future/', label: "Future with werden" },
+		{ href: '../../sentence-structure/verb-bracket/', label: "Verb bracket" },
 	]}
 />

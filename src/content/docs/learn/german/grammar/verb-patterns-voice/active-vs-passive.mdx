@@ -10,9 +10,7 @@ tags:
   - grammar
   - verbs
   - important
-comparisonLanguages:
-  - de
-  - en
+comparisonLanguages: [de, en, sv]
 related:
   - /learn/german/grammar/verb-patterns-voice/passive/
   - /learn/german/grammar/verbs-time-forms/werden-future/
@@ -21,88 +19,54 @@ related:
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import LanguageComparison from '~/components/LanguageComparison.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Active foregrounds the actor; passive foregrounds the affected object or process.
-- Use active for responsibility and agency. Use passive when the actor is unknown, obvious, irrelevant, or deliberately backgrounded.
-- Active and passive are information-structure choices; only the passive page owns formation.
+Use the active to make clear who acts. Use the passive to give the action or what it affects more attention.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose active or passive from what the sentence should foreground.
+<span lang="de">Die Werkstatt repariert das Auto</span> tells you who repairs the car. <span lang="de">Das Auto wird repariert</span> tells you what is happening to it.
 
-## Use this now
+## Choose what matters
 
-Use active for responsibility and agency. Use passive when the actor is unknown, obvious, irrelevant, or deliberately backgrounded.
+In the [active](../../../glossary/#aktiv), the shop is the subject. In the [passive](../../../glossary/#passiv), the car becomes the subject. You can leave out the shop if it is already clear or unimportant. If you want to name it, say <span lang="de">Das Auto wird von der Werkstatt repariert.</span>
 
-## Core rule
+Both sentences can start with a time expression. Compare <span lang="de">Heute repariert die Werkstatt das Auto</span> and <span lang="de">Heute wird das Auto repariert.</span> To identify the voice, look at the verb forms and who or what is the subject.
 
-German passive is a focus choice, not a politeness decoration.
+## Another way to leave the actor general
 
-| If the sentence should foreground... | Choose | Example |
-| --- | --- | --- |
-| the actor or responsibility | active | <span lang="de">Die Firma baut das Haus.</span> |
-| the affected thing | passive | <span lang="de">Das Haus wird gebaut.</span> |
-| the process without naming the actor | passive | <span lang="de">Hier wird gearbeitet.</span> |
-| a general rule or instruction | often active or impersonal | <span lang="de">Man bezahlt an der Kasse.</span> |
+<span lang="de">Man bezahlt an der Kasse</span> is an ordinary active instruction. An event passive can also leave the doer out, as in <span lang="de">Hier wird gearbeitet.</span>
 
-## When active is right
+## Direct comparison
 
-Use active when the actor is known, important, or responsible. The subject
-performs the action and the object remains visible:
-<span lang="de">Die Firma baut das Haus.</span> This is the natural choice when
-the sentence answers “who does it?” or assigns responsibility.
-
-For a general instruction, an active construction with
-<span lang="de">man</span> can keep the actor deliberately broad:
-<span lang="de">Man bezahlt an der Kasse.</span>
-
-## Spot <span lang="de">werden</span>
-
-<LanguageComparison title="Werden future vs werden passive" languages={["de","en"]}>
-	<p slot="de"><span lang="de">Er wird das Haus bauen.</span> = <span lang="de">werden</span> + infinitive.</p>
-	<p slot="en">He will build the house.</p>
+<LanguageComparison title="The shop is the subject">
+	<p slot="de">Die Werkstatt repariert das Auto.</p>
+	<p slot="en">The garage is repairing the car.</p>
+	<p slot="sv">Verkstaden reparerar bilen.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Process passive" languages={["de","en"]}>
-	<p slot="de"><span lang="de">Das Haus wird gebaut.</span> = <span lang="de">werden</span> + past participle.</p>
-	<p slot="en">The house is being built / is built.</p>
+<LanguageComparison title="The car is the subject">
+	<p slot="de">Heute wird das Auto repariert.</p>
+	<p slot="en">The car is being repaired today.</p>
+	<p slot="sv">Bilen repareras i dag.</p>
 </LanguageComparison>
-
-The word after <span lang="de">werden</span> tells you the job it is doing. An infinitive points to future meaning; a past participle points to passive voice.
-
-
-<MistakeBox
-	incorrect="Der Brief schreibt."
-	correct="Der Brief wird geschrieben."
-	lang="de"
->
-	If the letter is affected rather than acting, use passive.
-</MistakeBox>
-
-<MemoryTip>
-Active starts with the doer; passive starts with the affected thing.
-</MemoryTip>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Active: The mechanic repairs the car.', answer: 'Der Mechaniker repariert das Auto.' },
-		{ prompt: 'Passive: The car is repaired.', answer: 'Das Auto wird repariert.' },
-		{ prompt: 'Actor added', answer: 'Das Auto wird vom Mechaniker repariert.' },
+		{ prompt: "Make this passive and leave the actor out: Heute repariert die Werkstatt das Auto.", answer: "Heute wird das Auto repariert." },
+		{ prompt: "Which words name the actor in Das Auto wird von der Werkstatt repariert?", answer: "von der Werkstatt" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../passive/', label: 'Passive' },
-		{ href: '../../verbs-time-forms/werden-future/', label: 'Werden Future' },
-		{ href: '../../sentence-structure/verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../passive/', label: "Passive" },
+		{ href: '../../verbs-time-forms/werden-future/', label: "Future with werden" },
+		{ href: '../../sentence-structure/verb-bracket/', label: "Verb bracket" },
 	]}
 />

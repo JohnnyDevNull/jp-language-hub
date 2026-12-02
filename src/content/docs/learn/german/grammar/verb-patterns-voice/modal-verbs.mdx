@@ -3,6 +3,7 @@ title: "Modal verbs"
 description: "Use German modal verbs with an infinitive at the rechte Satzklammer."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,70 +18,72 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Modal verbs change the sentence meaning and send the lexical verb to the end.
-- Use können, müssen, wollen, sollen, dürfen, mögen with a bare infinitive.
-- The modal is finite in the <span lang="de">linke Satzklammer</span>; the lexical infinitive closes the <span lang="de">rechte Satzklammer</span>.
+A modal such as <em lang="de">kann</em> takes the conjugated verb position. The second verb stays in the infinitive, usually at the end of the main clause.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German modal verbs with an infinitive at the right bracket.
+<span lang="de">Ich kann heute schwimmen</span> says that I can swim today. <span lang="de">Kann</span> shows the ability. <span lang="de">Schwimmen</span> names the action.
 
-## Use this now
+## Place the two verbs
 
-Use <span lang="de">können, müssen, wollen, sollen, dürfen, mögen</span> with a bare infinitive.
-
-## Core rule
-
-The modal is finite in the <span lang="de">linke Satzklammer</span>; the lexical infinitive waits at the end.
+A [Modalverb](../../../glossary/#modalverb) changes how you understand the action. In a main clause it occupies the [left verb bracket](../../sentence-structure/verb-bracket/) (<span lang="de">linke Satzklammer</span>). Put the infinitive without <span lang="de">zu</span> in the right verb bracket.
 
 <SentenceSchema
-	caption="Modal verb bracket"
-	rowHeader="Pattern"
-	lang="de"
-	columns={["Vorfeld", "linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
-	rows={[
-		{ label: "Ability", cells: ["Ich", "kann", "heute", "schwimmen"] },
-		{ label: "Necessity", cells: ["Wir", "müssen", "morgen", "arbeiten"] },
-		{ label: "Question", cells: ["", "Darf", "ich hier", "parken"] },
-	]}
+ caption="Modal verb bracket"
+ rowHeader="Pattern"
+ lang="de"
+ columns={["Vorfeld", "linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
+ rows={[
+  { label: "Ability", cells: ["Ich", "kann", "heute", "schwimmen"] },
+  { label: "Necessity", cells: ["Wir", "müssen", "morgen", "arbeiten"] },
+  { label: "Question", cells: ["", "Darf", "ich hier", "parken"] },
+ ]}
 />
 
+## Learn the singular forms
 
+In the present, both <span lang="de">ich</span> and <span lang="de">er/sie/es</span> use the same forms, such as <span lang="de">kann, muss, will, soll, darf, mag</span>. With <span lang="de">du</span>, say <span lang="de">kannst, musst, willst, sollst, darfst, magst</span>. For <span lang="de">können</span>, the plural forms are <span lang="de">wir können, ihr könnt, sie können</span>.
 
-<MistakeBox
-	incorrect="Ich muss gehen nach Hause."
-	correct="Ich muss nach Hause gehen."
-	lang="de"
->
-	The infinitive belongs in the <span lang="de">rechte Satzklammer</span>.
-</MistakeBox>
+Some forms appear without a second verb in everyday sentences, as in <span lang="de">Ich mag Tee.</span>
 
-<MemoryTip>
-Modal verb left, main verb right.
-</MemoryTip>
+## Two infinitives in the perfect
+
+When a modal has its own infinitive in the German perfect, the modal usually takes the form of an infinitive too. In <span lang="de">Ich habe gestern arbeiten müssen</span>, <span lang="de">müssen</span> is the [replacement infinitive](../../../glossary/#ersatzinfinitiv).
+
+## Direct comparison
+
+<LanguageComparison title="Ability">
+	<p slot="de">Ich kann heute schwimmen.</p>
+	<p slot="en">I can swim today.</p>
+	<p slot="sv">Jag kan simma i dag.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Necessity yesterday">
+	<p slot="de">Ich habe gestern arbeiten müssen.</p>
+	<p slot="en">I had to work yesterday.</p>
+	<p slot="sv">Jag var tvungen att jobba i går.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'I can swim.', answer: 'Ich kann schwimmen.' },
-		{ prompt: 'We must work.', answer: 'Wir müssen arbeiten.' },
-		{ prompt: 'May I come in?', answer: 'Darf ich reinkommen?' },
+		{ prompt: "Complete with können: Du ___ heute schwimmen.", answer: "Du kannst heute schwimmen." },
+		{ prompt: "Make a sentence in the perfect with habe, gestern, arbeiten, müssen.", answer: "Ich habe gestern arbeiten müssen." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../modal-verbs-meaning/', label: 'Modal Verb Meanings' },
-		{ href: '../infinitive-without-zu/', label: 'Infinitive Without Zu' },
-		{ href: '../../sentence-structure/verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../modal-verbs-meaning/', label: "Modal verb meanings" },
+		{ href: '../infinitive-without-zu/', label: "Infinitive without zu" },
+		{ href: '../../sentence-structure/verb-bracket/', label: "Verb bracket" },
 	]}
 />

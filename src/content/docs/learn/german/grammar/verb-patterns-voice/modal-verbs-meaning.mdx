@@ -3,6 +3,7 @@ title: "Modal verb meanings"
 description: "Choose the German modal from ability, necessity, wish, advice, permission, or preference."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,73 +18,60 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Each modal carries a different speaker attitude.
-- Choose können for ability, müssen for necessity, wollen for intention, sollen for advice/obligation, and dürfen for permission.
-- Choose the modal by speaker meaning—ability, necessity, permission, intention, advice, or preference—not by translation alone.
+Choose a modal by the job it does, such as expressing ability, permission or a requirement.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose the German modal from ability, necessity, wish, advice, permission, or preference.
+<span lang="de">Du musst nicht kommen</span> means that coming is optional. <span lang="de">Du darfst nicht kommen</span> means that you are forbidden to come.
 
-## Use this now
+## Choose by meaning
 
-Choose <span lang="de">können</span> for ability, <span lang="de">müssen</span> for necessity, <span lang="de">wollen</span> for intention, <span lang="de">sollen</span> for advice/obligation, and <span lang="de">dürfen</span> for permission.
+| What you want to express | Example |
+| --- | --- |
+| Ability | <span lang="de">Ich kann schwimmen.</span> |
+| Necessity | <span lang="de">Du musst gehen.</span> |
+| Intention | <span lang="de">Wir wollen reisen.</span> |
+| An instruction passed on | <span lang="de">Du sollst den Arzt anrufen.</span> |
+| Advice | <span lang="de">Du solltest den Arzt anrufen.</span> |
+| Permission | <span lang="de">Darf ich reinkommen?</span> |
+| Liking | <span lang="de">Ich mag Tee.</span> |
+| A polite wish | <span lang="de">Ich möchte einen Tee.</span> |
 
-## Core rule
+<span lang="de">Sollen</span> in the doctor example can pass along someone’s instruction. <span lang="de">Solltest</span> makes a good starting point when you want to give advice of your own. <span lang="de">Möchte</span> is a useful form to learn for requests and orders.
 
-Do not translate English “must”, “should”, and “may” one-to-one without
-checking meaning:
+## Direct comparison
 
-| Meaning | Modal | Example |
-| --- | --- | --- |
-| ability | <span lang="de">können</span> | <span lang="de">Ich kann schwimmen.</span> |
-| necessity | <span lang="de">müssen</span> | <span lang="de">Du musst gehen.</span> |
-| intention/wish | <span lang="de">wollen</span> | <span lang="de">Wir wollen reisen.</span> |
-| advice/indirect instruction | <span lang="de">sollen</span> | <span lang="de">Du sollst anrufen.</span> |
-| permission | <span lang="de">dürfen</span> | <span lang="de">Darf ich eintreten?</span> |
-| liking/preference | <span lang="de">mögen</span> | <span lang="de">Ich mag Tee.</span> |
-| polite wish/offer | <span lang="de">möchten</span> | <span lang="de">Ich möchte Tee.</span> |
+<LanguageComparison title="No need">
+	<p slot="de">Du musst nicht kommen.</p>
+	<p slot="en">You don’t have to come.</p>
+	<p slot="sv">Du behöver inte komma.</p>
+</LanguageComparison>
 
-<span lang="de">Mögen</span> expresses liking or preference. Its polite wish
-counterpart <span lang="de">möchten</span> is the form to use when ordering,
-requesting, or stating what one would like.
-
-
-
-<MistakeBox
-	incorrect="Ich muss vielleicht kommen."
-	correct="Ich sollte vielleicht kommen."
-	lang="de"
->
-	For mild advice or recommendation, <span lang="de">sollte</span> is often better than <span lang="de">muss</span>.
-</MistakeBox>
-
-<MemoryTip>
-Modals are meanings, not just verb forms.
-</MemoryTip>
+<LanguageComparison title="A prohibition">
+	<p slot="de">Du darfst nicht kommen.</p>
+	<p slot="en">You mustn’t come.</p>
+	<p slot="sv">Du får inte komma.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Ability: I can come.', answer: 'Ich kann kommen.' },
-		{ prompt: 'Necessity: I must go.', answer: 'Ich muss gehen.' },
-		{ prompt: 'Permission: May I enter?', answer: 'Darf ich eintreten?' },
-		{ prompt: 'Polite wish: I would like a coffee.', answer: 'Ich möchte einen Kaffee.' },
+		{ prompt: "Attendance is optional. Complete: Du ___ nicht kommen. (musst or darfst)", answer: "Du musst nicht kommen." },
+		{ prompt: "Give your own advice to call the doctor using solltest.", answer: "Du solltest den Arzt anrufen." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../modal-verbs/', label: 'Modal Verbs' },
-		{ href: '../../mood-politeness-reports/polite-requests/', label: 'Polite Requests' },
-		{ href: '../../mood-politeness-reports/konjunktiv-ii/', label: 'Konjunktiv II' },
+		{ href: '../modal-verbs/', label: "Modal verbs" },
+		{ href: '../../mood-politeness-reports/polite-requests/', label: "Polite requests" },
+		{ href: '../../mood-politeness-reports/konjunktiv-ii/', label: "Konjunktiv II" },
 	]}
 />

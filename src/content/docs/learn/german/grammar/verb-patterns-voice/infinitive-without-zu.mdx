@@ -3,6 +3,7 @@ title: "Infinitive without zu"
 description: "Use bare infinitives after modal verbs, lassen, gehen, bleiben, sehen, and hören patterns."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,61 +18,57 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Some German verbs take a bare infinitive.
-- Modal verbs and several perception or movement patterns do not use zu.
-- Modal, perception, and movement patterns can license a bare infinitive without <span lang="de">zu</span>.
+Use the plain infinitive after modal verbs and in common patterns such as <em lang="de">einkaufen gehen</em>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use bare infinitives after modal verbs, lassen, gehen, bleiben, sehen, and hören patterns.
+In <span lang="de">Ich kann morgen kommen</span>, <span lang="de">kann</span> tells you who can do it. The [infinitive](../../../glossary/#infinitiv) <span lang="de">kommen</span> simply names the action.
 
-## Use this now
+## Learn these combinations
 
-Modal verbs and several perception or movement patterns do not use <span lang="de">zu</span>.
+| Pattern | Example |
+| --- | --- |
+| Modal plus action | <span lang="de">Ich will schlafen.</span> |
+| <span lang="de">gehen</span> plus an activity | <span lang="de">Ich gehe einkaufen.</span> |
+| <span lang="de">bleiben</span> plus a position | <span lang="de">Sie bleibt sitzen.</span> |
+| See or hear someone do something | <span lang="de">Ich höre sie singen.</span> |
+| Let someone do something | <span lang="de">Ich lasse ihn arbeiten.</span> |
 
-## Core rule
+Learn <span lang="de">gehen</span> with activities such as <span lang="de">einkaufen</span> or <span lang="de">schwimmen</span>. To explain why you go somewhere, you can use <span lang="de">um … zu</span>, as in <span lang="de">Ich gehe nach Hause, um zu arbeiten.</span>
 
-Use a bare infinitive after modal verbs (<span lang="de">Ich kann kommen</span>),
-after movement verbs for an activity (<span lang="de">Ich gehe einkaufen</span>),
-and after perception verbs with an object (<span lang="de">Ich sehe ihn kommen</span>).
-<span lang="de">Lassen</span> also takes a bare infinitive:
-<span lang="de">Ich lasse ihn arbeiten</span>.
+## Direct comparison
 
+<LanguageComparison title="An ability">
+	<p slot="de">Ich kann schwimmen.</p>
+	<p slot="en">I can swim.</p>
+	<p slot="sv">Jag kan simma.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Ich kann zu kommen."
-	correct="Ich kann kommen."
-	lang="de"
->
-	Modal verbs take a bare infinitive.
-</MistakeBox>
-
-<MemoryTip>
-Modal plus infinitive needs no zu.
-</MemoryTip>
+<LanguageComparison title="Hearing someone sing">
+	<p slot="de">Ich höre sie singen.</p>
+	<p slot="en">I hear her singing.</p>
+	<p slot="sv">Jag hör henne sjunga.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Modal: I want to sleep.', answer: 'Ich will schlafen.' },
-		{ prompt: 'Movement activity: I go shopping.', answer: 'Ich gehe einkaufen.' },
-		{ prompt: 'Causative lassen: I let him work.', answer: 'Ich lasse ihn arbeiten.' },
+		{ prompt: "Complete with sitzen: Sie bleibt ___.", answer: "Sie bleibt sitzen." },
+		{ prompt: "Complete with singen: Ich höre sie ___.", answer: "Ich höre sie singen." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../infinitive-with-zu/', label: 'Infinitive With Zu' },
-		{ href: '../modal-verbs/', label: 'Modal Verbs' },
-		{ href: '../../sentence-structure/infinitive-clauses/', label: 'Infinitive Clauses' },
+		{ href: '../infinitive-with-zu/', label: "Infinitive with zu" },
+		{ href: '../modal-verbs/', label: "Modal verbs" },
+		{ href: '../../sentence-structure/infinitive-clauses/', label: "Infinitive clauses" },
 	]}
 />

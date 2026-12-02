@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — G4: audited eight German verb-pattern pages, corrected voice, imperatives and modal contrast, and added nine glossary headwords.
+  Quality, build and length checks passed. Next: G5.
+
 - 2026-12-02 — G3: audited 11 German time-form pages, rebuilt ten comparisons and synchronized seven glossary terms.
   Quality, build and length checks passed. Next: G4.
 

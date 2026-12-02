@@ -3,6 +3,7 @@ title: "Imperative"
 description: "Give German commands with du, ihr, Sie, and wir forms."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,64 +18,54 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Imperatives depend on who you address.
-- Use the verb stem for many du commands, the normal ihr form for plural informal commands, and verb-first with Sie for polite commands.
-- Choose the imperative form from the addressee: <span lang="de">du</span>, <span lang="de">ihr</span>, <span lang="de">Sie</span>, or <span lang="de">wir</span>.
+Choose the command form for the person or people you are addressing.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Give German commands with du, ihr, Sie, and wir forms.
+<span lang="de">Komm bitte mit!</span> invites one person you address as <span lang="de">du</span>. For several people you address as <span lang="de">ihr</span>, say <span lang="de">Kommt bitte mit!</span>
 
-## Use this now
+## Choose a form of address
 
-Use the verb stem for many <span lang="de">du</span> commands, the normal <span lang="de">ihr</span> form for plural informal commands, and verb-first with <span lang="de">Sie</span> for polite commands.
+The [imperative](../../../glossary/#imperativ) usually starts with the verb when you give a direct instruction. The sequence <span lang="de">Gehen wir!</span> is a suggestion that includes the speaker.
 
-## Core rule
-
-Command forms often drop the subject except for <span lang="de">Sie</span> and
-<span lang="de">wir</span>:
-
-| Addressee | Pattern | Example |
+| Who you address | Pattern | Example |
 | --- | --- | --- |
-| <span lang="de">du</span> | stem, often without ending | <span lang="de">Komm her!</span> |
-| <span lang="de">ihr</span> | present <span lang="de">ihr</span> form | <span lang="de">Kommt her!</span> |
-| <span lang="de">Sie</span> | infinitive + <span lang="de">Sie</span> | <span lang="de">Kommen Sie her!</span> |
-| <span lang="de">wir</span> | infinitive + <span lang="de">wir</span> | <span lang="de">Gehen wir!</span> |
+| <span lang="de">du</span> | Stem, sometimes with <span lang="de">-e</span> | <span lang="de">Komm bitte her!</span> |
+| <span lang="de">ihr</span> | Present form without <span lang="de">ihr</span> | <span lang="de">Kommt bitte her!</span> |
+| <span lang="de">Sie</span> | Verb followed by <span lang="de">Sie</span> | <span lang="de">Kommen Sie bitte her!</span> |
+| <span lang="de">wir</span> | Verb followed by <span lang="de">wir</span> | <span lang="de">Gehen wir!</span> |
 
+## Learn common forms by example
 
+Some singular verbs change their vowel, as in <span lang="de">geben → Gib mir bitte den Schlüssel!</span> and <span lang="de">nehmen → Nimm bitte Platz!</span> With <span lang="de">sein</span>, use forms such as <span lang="de">Sei vorsichtig!</span> and <span lang="de">Seien Sie vorsichtig!</span>
 
-<MistakeBox
-	incorrect="Du komm hier."
-	correct="Komm hier."
-	lang="de"
->
-	A normal <span lang="de">du</span> imperative drops the subject.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Commands are verb-first and audience-sensitive.
-</MemoryTip>
+<LanguageComparison title="A request to wait">
+	<p slot="de">Warte bitte! / Wartet bitte! / Warten Sie bitte!</p>
+	<p slot="en">Please wait!</p>
+	<p slot="sv">Vänta, är du snäll! / Vänta, är ni snälla!</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Informal singular: Come here!', answer: 'Komm her!' },
-		{ prompt: 'Polite: Wait, please.', answer: 'Warten Sie bitte.' },
-		{ prompt: 'Suggestion with wir: Let us go.', answer: 'Gehen wir.' },
+		{ prompt: "Tell two friends to come along, using mitkommen.", answer: "Kommt bitte mit!" },
+		{ prompt: "Ask someone you address as Sie to be careful.", answer: "Seien Sie bitte vorsichtig!" },
+		{ prompt: "How can you say Let’s go?", answer: "Gehen wir!" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../modal-verbs/', label: 'Modal Verbs' },
-		{ href: '../../sentence-structure/verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../../mood-politeness-reports/polite-requests/', label: "Polite requests" },
+		{ href: '../../sentence-structure/verb-bracket/', label: "Verb bracket" },
 	]}
 />
