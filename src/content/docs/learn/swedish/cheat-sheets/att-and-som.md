@@ -33,10 +33,10 @@ What does the clause do?
 
 - Describes the word in front of it → <span lang="sv">som</span>
 - Says what someone thinks, says, or knows → <span lang="sv">att</span>
-- Supplies a verb with no new subject → <span lang="sv">att</span> + infinitive
+- Introduces a verb in its basic form → <span lang="sv">att</span> + infinitive
 
-English test: if *which* or *who* fits, Swedish takes
-<span lang="sv">som</span>.
+Compare <span lang="sv">nyheten som jag hörde</span> (the news I heard)
+with <span lang="sv">nyheten att laget vann</span> (the news that the team won).
 
 ## Inside the clause
 
@@ -47,14 +47,15 @@ English test: if *which* or *who* fits, Swedish takes
 | Relative, object | <span lang="sv">som</span> | <span lang="sv">jag</span> | <span lang="sv">läste</span> |
 
 <span lang="sv">Som</span> is itself the subject in row two, so that field stays
-empty. <span lang="sv">Att</span> never fills a role, so a subject always follows it.
+empty. In the first row <span lang="sv">att</span> introduces the clause, and
+<span lang="sv">han</span> is its own subject.
 
 ## No att after a modal
 
 | Bare infinitive | With <span lang="sv">att</span> |
 | --- | --- |
 | <span lang="sv">Jag kan simma.</span> | <span lang="sv">Jag lär mig att simma.</span> |
-| <span lang="sv">Vi ska åka.</span> | <span lang="sv">Vi kommer att åka.</span> |
+| <span lang="sv">Vi ska åka.</span> | <span lang="sv">Vi kommer (att) åka.</span> |
 | <span lang="sv">Du måste läsa.</span> | <span lang="sv">Du glömde att läsa.</span> |
 
 ## When it can disappear
@@ -62,8 +63,8 @@ empty. <span lang="sv">Att</span> never fills a role, so a subject always follow
 | Word | Droppable? |
 | --- | --- |
 | <span lang="sv">att</span> + clause | Often in speech: <span lang="sv">Jag tror (att) han kommer.</span> |
-| <span lang="sv">att</span> + infinitive | No, except after a few verbs: <span lang="sv">Hon började (att) läsa.</span> |
-| <span lang="sv">som</span> | Object only, never subject |
+| <span lang="sv">att</span> + infinitive | It depends on the verb. Both work in <span lang="sv">Hon började (att) läsa.</span> |
+| <span lang="sv">som</span> | Can be omitted when the clause identifies a noun and already has its own subject: <span lang="sv">boken (som) jag läste</span>. |
 
 :::tip[Fast recall]
 <span lang="sv">Något som min man vill göra.</span> — it describes

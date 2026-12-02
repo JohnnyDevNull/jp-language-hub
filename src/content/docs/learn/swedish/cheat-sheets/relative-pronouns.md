@@ -24,7 +24,7 @@ related:
 | Function | Example |
 | --- | --- |
 | Subject — must stay | <span lang="sv">Mannen som bor här heter Erik.</span> |
-| Object — may be dropped | <span lang="sv">Boken (som) jag läste var bra.</span> |
+| Object — may be dropped when the clause identifies the noun | <span lang="sv">Boken (som) jag läste var bra.</span> |
 | Not after a simple preposition in everyday speech | <span lang="sv">huset som jag bor i</span> |
 
 <span lang="sv">Som</span> is invariable: no gender, no number, no case, no
@@ -41,7 +41,7 @@ In the everyday pattern, the preposition stays at the **end** of the relative
 clause. Formal writing may choose a heavier construction with preposition +
 <span lang="sv">vilken</span>/<span lang="sv">vilket</span>.
 
-## The other relatives
+## Other words for relatives and places
 
 | Meaning | Word | Example |
 | --- | --- | --- |
@@ -50,9 +50,10 @@ clause. Formal writing may choose a heavier construction with preposition +
 | where (place) | <span lang="sv">där</span> | <span lang="sv">staden där jag bor</span> |
 | where to | <span lang="sv">dit</span> | <span lang="sv">staden dit jag flyttade</span> |
 
-<span lang="sv">Vars</span> and preposition + <span lang="sv">vilken</span>/
-<span lang="sv">vilket</span> belong to formal writing. In speech, rebuild the
-sentence instead.
+Use <span lang="sv">vars</span> with one person or several:
+<span lang="sv">de författare vars böcker jag älskar</span>. The pattern
+with preposition + <span lang="sv">vilken</span>/<span lang="sv">vilket</span>
+is most common in formal writing.
 
 ## Word order inside the clause
 

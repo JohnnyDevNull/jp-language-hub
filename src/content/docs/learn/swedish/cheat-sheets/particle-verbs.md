@@ -22,13 +22,16 @@ related:
 
 | Rule | Example |
 | --- | --- |
-| Particle stands before the object | <span lang="sv">Han slog på radion.</span> |
-| Also before a pronoun object | <span lang="sv">Han slog på den.</span> |
-| <span lang="sv">inte</span> goes between verb and particle | <span lang="sv">Jag tycker inte om henne.</span> |
-| Particle follows the supine | <span lang="sv">Jag har tagit med boken.</span> |
+| Particle usually stands before the object | <span lang="sv">Han slog på radion.</span> |
+| Also before an ordinary pronoun object | <span lang="sv">Han slog på den.</span> |
+| With one verb in a main clause, <span lang="sv">inte</span> can intervene | <span lang="sv">Jag tycker inte om henne.</span> |
+| With two verbs, the particle follows the second verb | <span lang="sv">Jag har tagit med boken.</span> |
 
-The particle never moves to the end of the clause the way a German separable
-prefix does: <span lang="de">Ich rufe ihn an</span> →
+Some expressions place a pronoun referring back to the subject before the
+particle, as in <span lang="sv">ta sig fram</span> (get through).
+
+In the German example, the separable prefix <span lang="de">an</span> comes
+at the end. In Swedish the particle stands before the object here: <span lang="de">Ich rufe ihn an</span> →
 <span lang="sv">Jag ringer upp honom.</span>
 
 ## Particle or preposition?
@@ -36,7 +39,12 @@ prefix does: <span lang="de">Ich rufe ihn an</span> →
 | Test | Particle | Preposition |
 | --- | --- | --- |
 | Stress | on the particle: <span lang="sv">tycka **om**</span> | on the verb: <span lang="sv">**tit**ta på</span> |
-| With <span lang="sv">inte</span> | <span lang="sv">tycker inte om</span> | <span lang="sv">tittar inte på</span> |
+| What the words do | <span lang="sv">tycka om</span> means “like” | <span lang="sv">på henne</span> means “at her” |
+
+Stress is a clue. A preposition may get the main stress when the speaker
+emphasizes it. Both patterns allow <span lang="sv">inte</span> before the
+short word: <span lang="sv">tycker inte om</span> and
+<span lang="sv">tittar inte på</span>.
 
 ## Frequent particle verbs
 

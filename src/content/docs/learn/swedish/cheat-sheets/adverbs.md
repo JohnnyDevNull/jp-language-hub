@@ -20,9 +20,10 @@ related:
   - /learn/swedish/grammar/prepositions-function-words/dar-har-adverbs/
 ---
 
-## Formation
+## Adverbs that describe how
 
-Many manner adverbs use the adjective's ett-form:
+To say how someone does something, you can often use the same form that an
+adjective has before an <span lang="sv">ett</span>-word.
 
 | Adjective | Adverb | Example |
 | --- | --- | --- |
@@ -34,7 +35,7 @@ Many manner adverbs use the adjective's ett-form:
 
 | Adverb | Comparative | Superlative |
 | --- | --- | --- |
-| <span lang="sv">bra / väl</span> | <span lang="sv">bättre</span> | <span lang="sv">bäst</span> |
+| <span lang="sv">bra</span> | <span lang="sv">bättre</span> | <span lang="sv">bäst</span> |
 | <span lang="sv">gärna</span> | <span lang="sv">hellre</span> | <span lang="sv">helst</span> |
 | <span lang="sv">illa</span> | <span lang="sv">värre</span> | <span lang="sv">värst</span> |
 
@@ -59,21 +60,28 @@ Same split as the question words <span lang="sv">vart</span> and
 ## Sentence adverbs
 
 Many sentence adverbs, including <span lang="sv">alltid</span>,
-<span lang="sv">aldrig</span>, and <span lang="sv">ofta</span>, share the
-<span lang="sv">inte</span> placement pattern:
+<span lang="sv">aldrig</span>, and <span lang="sv">ofta</span>, normally go after the conjugated verb in a statement with the subject
+first, and before it in a subordinate clause:
 
 | Clause | Example |
 | --- | --- |
 | Main | <span lang="sv">Hon kommer **alltid** sent.</span> |
 | Subordinate | <span lang="sv">…eftersom hon **alltid** kommer sent.</span> |
 
-## Attitude words
+## What the speaker expects or assumes
 
-<span lang="sv">ju</span> (as we both know), <span lang="sv">nog</span>
-(I expect), <span lang="sv">väl</span> (right?),
-<span lang="sv">visst</span> — like German
-<span lang="de">ja</span>, <span lang="de">wohl</span>,
-<span lang="de">doch</span>. Pick them up from context.
+These words change how a statement sounds. The examples below show
+common uses of the words.
+
+| Example | What the speaker suggests |
+| --- | --- |
+| <span lang="sv">Du vet ju det.</span> | assumes you already know |
+| <span lang="sv">Hon kommer nog.</span> | expects her to come |
+| <span lang="sv">Du kommer väl?</span> | asks you to confirm you are coming |
+| <span lang="sv">Visst är det fint?</span> | expects you to agree it is nice |
+
+In the last table, <span lang="sv">väl</span> asks for agreement.
+In <span lang="sv">Han talar väl om henne</span> it means “well”.
 
 :::tip[Fast recall]
 <span lang="sv">ett snabbt tåg</span> → <span lang="sv">han springer snabbt</span>.

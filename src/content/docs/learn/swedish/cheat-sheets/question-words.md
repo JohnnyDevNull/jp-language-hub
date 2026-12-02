@@ -51,14 +51,15 @@ also use <span lang="sv">var</span> for direction.
 
 | Type | Pattern | Example |
 | --- | --- | --- |
-| With a question word | <span lang="sv">fundament + finit verb</span> | <span lang="sv">Var bor du?</span> |
-| Yes/no question | verb first, no <span lang="sv">do</span> | <span lang="sv">Bor du här?</span> |
+| Direct question about a place | question word, verb, then subject | <span lang="sv">Var bor du?</span> |
+| Yes/no question | verb first, without English *do* | <span lang="sv">Bor du här?</span> |
 | Indirect | no inversion | <span lang="sv">Jag vet inte var hon bor.</span> |
 | Indirect yes/no | <span lang="sv">om</span> | <span lang="sv">Jag vet inte om hon kommer.</span> |
 
-## som marks the subject
+## When a question word is the subject
 
-Only in indirect questions:
+Use <span lang="sv">som</span> after an indirect question word when the
+question word itself is the subject:
 
 | Role | Example |
 | --- | --- |
@@ -70,8 +71,8 @@ Direct questions need no <span lang="sv">som</span>:
 
 :::tip[Fast recall]
 <span lang="sv">vem som ringde</span> — the caller.
-<span lang="sv">vem hon ringde</span> — the person called. The extra
-<span lang="sv">som</span> marks the subject.
+<span lang="sv">vem hon ringde</span> — the person called. In the first, <span lang="sv">vem</span> is the subject, so the indirect
+question adds <span lang="sv">som</span>.
 :::
 
 ## Avoid these mistakes

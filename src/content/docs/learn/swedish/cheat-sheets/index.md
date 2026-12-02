@@ -7,13 +7,13 @@ tags:
   - cheat-sheet
 ---
 
-Cheat sheets provide a fast reminder after a topic has been learned. They stay
-compact, link back to complete explanations, and remain usable on small screens.
+Use these short references to find a form or remind yourself where a word
+goes in a sentence. Each reference links to the full explanation.
 
-## Essentials
+## Find a reference
 
 - [*en*/*ett* and adjective endings](./en-ett-adjectives/)
-- [V2 and BIFF](./v2-biff/)
+- [Verb position and negation (V2 and BIFF)](./v2-biff/)
 - [Noun forms](./noun-forms/)
 - [Verb forms](./verb-forms/)
 - [Particle verbs](./particle-verbs/)
@@ -22,6 +22,3 @@ compact, link back to complete explanations, and remain usable on small screens.
 - [att and som](./att-and-som/)
 - [Question words](./question-words/)
 - [Adverbs](./adverbs/)
-
-Detailed grammar pages remain the canonical source when a short overview is not
-enough.

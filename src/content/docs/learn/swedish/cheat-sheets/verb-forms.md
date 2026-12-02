@@ -36,10 +36,11 @@ The form is the same for every person:
 
 | Meaning | Pattern | Example |
 | --- | --- | --- |
-| Present, habit, contextual future | present | <span lang="sv">Jag köper en bok.</span> |
-| Completed past frame | preterite | <span lang="sv">Jag köpte boken i går.</span> |
+| Present or habit | present | <span lang="sv">Jag köper ofta böcker.</span> |
+| Future plan with a time expression | present | <span lang="sv">Imorgon köper jag en bok.</span> |
+| Completed past frame | preterite | <span lang="sv">Jag köpte boken igår.</span> |
 | Past connected to now | <span lang="sv">har</span> + supine | <span lang="sv">Jag har köpt boken.</span> |
-| Earlier than another past event | <span lang="sv">hade</span> + supine | <span lang="sv">Jag hade köpt boken.</span> |
+| Earlier than another past event | <span lang="sv">hade</span> + supine | <span lang="sv">Jag hade köpt boken innan kursen började.</span> |
 
 ## Basic group patterns
 
@@ -54,9 +55,9 @@ The form is the same for every person:
 
 | Passive | Pattern | Example |
 | --- | --- | --- |
-| s-passive, present | present ending → <span lang="sv">-s</span> | <span lang="sv">Rummet städas varje dag.</span> |
-| s-passive, preterite | preterite + <span lang="sv">-s</span> | <span lang="sv">Cykeln stals i går.</span> |
-| s-passive, supine | supine + <span lang="sv">-s</span> | <span lang="sv">Dörren har öppnats.</span> |
+| s-passive, present | <span lang="sv">städar → städas</span> | <span lang="sv">Rummet städas varje dag.</span> |
+| s-passive, preterite | <span lang="sv">stal → stals</span> | <span lang="sv">Cykeln stals igår.</span> |
+| s-passive, supine | <span lang="sv">öppnat → öppnats</span> | <span lang="sv">Dörren har öppnats.</span> |
 | bli-passive | <span lang="sv">bli</span> + agreeing participle | <span lang="sv">Huset blev sålt.</span> |
 
 Routine or general rule often → s-passive. <span lang="sv">bli</span> +

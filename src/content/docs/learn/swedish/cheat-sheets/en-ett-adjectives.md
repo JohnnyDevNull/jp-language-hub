@@ -20,7 +20,7 @@ related:
   - /learn/swedish/grammar/adjectives-adverbs/agreement/
 ---
 
-## Gender shortcuts
+## Clues for en and ett
 
 | Clue | Gender | Example |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ are strong tendencies: watch out for <span lang="sv">ett öga</span>,
 
 | Stem | ett-form | plural / definite |
 | --- | --- | --- |
-| stressed vowel: <span lang="sv">ny, blå</span> | <span lang="sv">nytt, blått</span> | <span lang="sv">nya, blåa</span> |
+| stressed vowel: <span lang="sv">ny, blå</span> | <span lang="sv">nytt, blått</span> | <span lang="sv">nya, blå(a)</span> |
 | vowel + <span lang="sv">d/t</span>: <span lang="sv">röd, vit</span> | <span lang="sv">rött, vitt</span> | <span lang="sv">röda, vita</span> |
 | <span lang="sv">-en</span>: <span lang="sv">öppen, mogen</span> | <span lang="sv">öppet, moget</span> | <span lang="sv">öppna, mogna</span> |
 | <span lang="sv">-er, -el</span>: <span lang="sv">vacker, enkel</span> | <span lang="sv">vackert, enkelt</span> | <span lang="sv">vackra, enkla</span> |
@@ -63,8 +63,10 @@ Irregular: <span lang="sv">gammal → gammalt → gamla</span>,
 <span lang="sv">liten → litet → små</span> (definite singular
 <span lang="sv">lilla</span>).
 
-Never inflected: <span lang="sv">bra, kul, äkta, rosa, lila, beige</span> —
-<span lang="sv">ett bra hus</span>.
+Keep <span lang="sv">bra, kul, äkta, rosa, lila</span> the same in these forms:
+<span lang="sv">ett bra hus</span> and <span lang="sv">bra hus</span>. In writing,
+use <span lang="sv">beige</span> throughout. In speech, an <span lang="sv">-a</span>
+may appear: <span lang="sv">den beiga jackan</span>.
 
 :::tip[Fast recall]
 <span lang="sv">en stor — ett stort — flera stora</span>

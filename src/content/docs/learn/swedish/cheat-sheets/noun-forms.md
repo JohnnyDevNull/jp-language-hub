@@ -19,7 +19,7 @@ related:
   - /learn/swedish/grammar/nouns-articles/plural-overview/
 ---
 
-Learn a Swedish noun as a four-form chain.
+Learn the forms for “a car”, “the car”, “cars” and “the cars” together.
 
 | Meaning | Indefinite singular | Definite singular | Indefinite plural | Definite plural |
 | --- | --- | --- | --- | --- |
@@ -47,7 +47,9 @@ Swedish normally uses both a separate article and the definite noun ending:
 - <span lang="sv">det stora huset</span>
 - <span lang="sv">de stora bilarna</span>
 
-This pattern is often called double definiteness.
+In <span lang="sv">den stora bilen</span>, both <span lang="sv">den</span> and the
+ending <span lang="sv">-en</span> show which car we mean. The adjective takes
+<span lang="sv">-a</span>. See [double definiteness](../../glossary/#dubbel-bestämdhet).
 
 :::tip[Fast recall]
 Record nouns as <span lang="sv">en bil — bilen — bilar — bilarna</span>, not as
