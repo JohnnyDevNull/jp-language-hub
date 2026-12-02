@@ -1,5 +1,5 @@
 ---
-title: Adjektivkongruens
+title: Adjektivformer
 description: Välj rätt svensk adjektivform för en-ord, ett-ord, pluralformer och bestämda nominalfraser.
 metaLanguage: sv
 grammarLanguage: sv
@@ -43,19 +43,20 @@ export const glad = (await getEntry('adjectives', 'sv-glad'))?.data ?? (() => {
 })();
 
 <KeyTakeaway>
-- Det obestämda mönstret är grundform, <span lang="sv">-t</span>, <span lang="sv">-a</span>:
-  <span lang="sv">en stor bil</span>, <span lang="sv">ett stort hus</span>, <span lang="sv">stora bilar</span>.
-- Pluralformen är samma för en-ord och ett-ord.
-- En bestämd nominalfras markerar bestämdhet två gånger: artikel plus
-  bestämt adjektiv plus bestämt substantiv — <span lang="sv">den stora bilen</span>.
+- Säg <span lang="sv">en stor bil</span> och
+  <span lang="sv">ett stort hus</span>.
+- Använd <span lang="sv">stora bilar</span> och
+  <span lang="sv">stora hus</span> när det är flera.
+- <span lang="sv">**Den** stora bil**en**</span> pekar ut en viss bil
+  med både <span lang="sv">den</span> och ändelsen <span lang="sv">-en</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenska adjektiv kongruerar med genus och numerus hos substantivet de
-beskriver. Attributiva adjektiv i nominalfraser visar också om frasen är
-obestämd eller bestämd. Grundmönstret för nybörjare är **grundform**, **-t**
-och **-a**.
+Adjektivets form beror på vad det beskriver. Till
+<span lang="sv">en bil</span> hör <span lang="sv">stor</span>.
+Till <span lang="sv">ett hus</span> hör <span lang="sv">stort</span>.
+Se tabellen för att välja rätt form före substantivet.
 
 ## Använd detta nu
 
@@ -139,7 +140,7 @@ ofta när de läggs till. Dessa mönster täcker de flesta adjektiv:
 
 | Stammönster | en-form | ett-form | plural/bestämd form |
 | --- | --- | --- | --- |
-| betonad vokal | <span lang="sv">ny</span>, <span lang="sv">blå</span> | <span lang="sv">nytt</span>, <span lang="sv">blått</span> | <span lang="sv">nya</span>, <span lang="sv">blåa</span> |
+| betonad vokal | <span lang="sv">ny</span>, <span lang="sv">blå</span> | <span lang="sv">nytt</span>, <span lang="sv">blått</span> | <span lang="sv">nya</span>, <span lang="sv">blåa</span> eller <span lang="sv">blå</span> |
 | vokal + <span lang="sv">-d</span> | <span lang="sv">röd</span>, <span lang="sv">god</span> | <span lang="sv">rött</span>, <span lang="sv">gott</span> | <span lang="sv">röda</span>, <span lang="sv">goda</span> |
 | konsonant + <span lang="sv">-d</span> | <span lang="sv">hård</span> | <span lang="sv">hårt</span> | <span lang="sv">hårda</span> |
 | vokal + <span lang="sv">-t</span> | <span lang="sv">vit</span>, <span lang="sv">söt</span> | <span lang="sv">vitt</span>, <span lang="sv">sött</span> | <span lang="sv">vita</span>, <span lang="sv">söta</span> |
@@ -161,16 +162,18 @@ Mönstret som är viktigast att lära sig först är
 <span lang="sv">ett öppet fönster</span> men
 <span lang="sv">öppna fönster</span>.
 
-## Adjektiv som aldrig böjs
+## Adjektiv med samma form för alla substantiv
 
 En liten grupp tar inga ändelser alls. De är lätta att använda så snart du
 vet vilka de är:
 
 <span lang="sv">bra</span>, <span lang="sv">kul</span>,
-<span lang="sv">äkta</span>, <span lang="sv">sakta</span>,
+<span lang="sv">äkta</span>, <span lang="sv">lagom</span>,
 <span lang="sv">främmande</span>, samt färgord som
 <span lang="sv">rosa</span>, <span lang="sv">lila</span>,
-<span lang="sv">beige</span>.
+<span lang="sv">beige</span>. I skrift brukar
+<span lang="sv">beige</span> inte böjas, men i tal kan du höra
+former med ändelse.
 
 - <span lang="sv">ett bra hus</span>, <span lang="sv">bra bilar</span>
 - <span lang="sv">ett rosa hus</span>, <span lang="sv">rosa bilar</span>
@@ -201,32 +204,21 @@ Presensparticip på <span lang="sv">-ande</span> och
 Perfektparticip ligger också till grund för bli-passivet. Se
 [passiv](../../verb-patterns-voice/passive/).
 
-## Det valfria maskulina -e
+## Formen på -e
 
-När man syftar på en man kan den bestämda formen ta
-<span lang="sv">-e</span> i stället för <span lang="sv">-a</span>:
-
-- <span lang="sv">den gamle mannen</span> vid sidan av
-  <span lang="sv">den gamla mannen</span>
-- <span lang="sv">min gode vän</span>
-
-Detta är valfritt och hör till ett något formellt eller traditionellt
-register; det lever också kvar i fasta namn som
-<span lang="sv">Karl den store</span>. <span lang="sv">-a</span>-formen är
-alltid godtagbar, så behandla <span lang="sv">-e</span> som något att känna igen snarare
-än en regel att tillämpa.
+När adjektivet beskriver en man kan den bestämda formen sluta
+på <span lang="sv">-e</span>: <span lang="sv">den gamle mannen</span>
+eller <span lang="sv">min gode vän</span>. I vanliga uttryck går
+även <span lang="sv">-a</span> bra. <span lang="sv">-e</span> kan
+låta mer formellt eller traditionellt och finns kvar i fasta namn
+som <span lang="sv">Karl den store</span>.
 
 ## Bestämda nominalfraser och dubbel bestämdhet
 
-Ett substantiv utan attributivt adjektiv markerar normalt bestämdhet bara med
-sin ändelse:
-
-<p lang="sv">bilen · huset · bilarna</p>
-
-När ett attributivt adjektiv läggs till markerar standardsvenskan normalt
-bestämdhet två gånger: med en separat bestämd artikel framför adjektivet och
-med den bestämda ändelsen på substantivet. Denna konstruktion kallas
-**dubbel bestämdhet**.
+I <span lang="sv">bilen</span> visar ändelsen att en viss bil är
+känd. Om ett adjektiv står före substantivet tillkommer en artikel.
+Det kallas [dubbel bestämdhet](../../../glossary/#dubbel-bestämdhet):
+<span lang="sv">**den** stora bil**en**</span>.
 
 | Numerus och genus | Bestämd artikel | Adjektiv | Bestämt substantiv | Hel fras |
 | --- | --- | --- | --- | --- |
@@ -319,15 +311,15 @@ I en bestämd fras, använd den välbekanta <span lang="sv">-a</span>-formen:
 			answer: 'en gul bil, ett gult hus, gula bilar',
 		},
 		{
-			prompt: 'Ange ett-formen och pluralformen av öppen.',
+			prompt: 'Skriv ett-formen och pluralformen av öppen.',
 			answer: 'öppet, öppna',
 		},
 		{
-			prompt: 'Böj den … bilen bestämt med liten.',
+			prompt: 'Fyll i rätt form av liten: den … bilen.',
 			answer: 'den lilla bilen',
 		},
 		{
-			prompt: 'Rätta denna fras: det stora hus.',
+			prompt: 'Rätta frasen: det stora hus.',
 			answer: 'det stora huset',
 		},
 	]}

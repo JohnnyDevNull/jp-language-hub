@@ -1,6 +1,6 @@
 ---
 title: Ägande
-description: Bilda svenska nominala ägarkonstruktioner med s-genitiv och välj en naturlig konstruktion för ägaren.
+description: Så visar du vems något är, som i Annas bok eller hundens namn.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -28,14 +28,19 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Lägg till <span lang="sv">-s</span> till ett substantiv eller namn för att göra det till ägare: <span lang="sv">Annas bok</span>, <span lang="sv">hundens namn</span>.
-- Det ägda substantivet står vanligen utan artikel eller bestämd ändelse efter en ägare: <span lang="sv">Annas nya bil</span>, inte <span lang="sv">den Annas bilen</span>.
-- Använd ett possessivt pronomen när ägaren uttrycks med *min, din, hans, hennes, vår* eller *deras*.
+- Ändelsen <span lang="sv">-s</span> kan visa vems något är:
+  <span lang="sv">Annas bok</span>.
+- Efter <span lang="sv">Annas</span> står substantivet i grundform
+  och adjektivet i bestämd form: <span lang="sv">Annas nya bil</span>.
+- Om du själv har boken kan du säga <span lang="sv">min bok</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenskt nominalt ägande sätter ägaren först och markerar den med <span lang="sv">-s</span>. Den här sidan behandlar ägande med substantiv och namn; pronomen som ägare har en egen översikt.
+I <span lang="sv">Annas bok</span> talar
+<span lang="sv">-s</span> om vems boken är. Det kallas
+[genitiv](../../../glossary/#genitiv). Namn och andra substantiv
+kan få samma ändelse, till exempel <span lang="sv">hundens namn</span>.
 
 ## Använd detta nu
 
@@ -60,19 +65,19 @@ Svenskt nominalt ägande sätter ägaren först och markerar den med <span lang=
 
 Namn som redan slutar på <span lang="sv">-s</span>, <span lang="sv">-x</span> eller <span lang="sv">-z</span> får vanligen inte ett till skrivet <span lang="sv">s</span>: <span lang="sv">Lars bok</span>, <span lang="sv">Max cykel</span>.
 
-## Det ägda substantivet har obestämd form
+Om namnet redan slutar på <span lang="sv">-s</span>,
+<span lang="sv">-x</span> eller <span lang="sv">-z</span> behövs inget
+extra <span lang="sv">s</span>. Om ordet efter namnet är utelämnat
+kan en apostrof förtydliga: <span lang="sv">Min hund är äldre än Max’</span>
+betyder att min hund är äldre än Max hund.
 
-Efter en ägare står substantivet vanligen utan artikel och utan enkel bestämd ändelse:
+## Substantivets form efter ägarens namn
 
-- <span lang="sv">Annas bil</span>
-- <span lang="sv">Annas nya bil</span>
-- <span lang="sv">hundens namn</span>
+Efter namnet står substantivet i grundform, som i
+<span lang="sv">Annas bil</span>. Ett adjektiv har den bestämda formen,
+oftast på <span lang="sv">-a</span>: <span lang="sv">Annas nya bil</span>.
 
-Ett adjektiv får sin bestämt liknande form på <span lang="sv">-a</span>, men svenskan lägger ändå inte till <span lang="sv">den</span> eller gör det ägda substantivet bestämt: <span lang="sv">Annas nya bil</span>.
-
-## Andra naturliga sätt att uttrycka ägande
-
-s-genitiven bildar en nominalfras. När poängen är att säga vem som äger något är en hel sats ofta tydligare:
+## Andra sätt att säga vems något är
 
 - <span lang="sv">Boken tillhör Anna.</span>
 - <span lang="sv">Det är Annas bok.</span>
@@ -99,9 +104,9 @@ Sätt ägaren först, lägg till <span lang="sv">-s</span> och låt det ägda su
 </MemoryTip>
 
 <QuickCheck items={[
-	{ prompt: 'Fyll i genitivformen: hund + namn → ___', answer: 'hundens namn' },
+	{ prompt: 'Skriv hunden i genitiv före ordet namn: ___ namn.', answer: 'hundens namn' },
 	{ prompt: 'Rätta: Eriks bilen.', answer: 'Eriks bil.' },
-	{ prompt: 'Lägg till ny: Annas bil.', answer: 'Annas nya bil.' },
+	{ prompt: 'Lägg till rätt form av ny: Annas bil.', answer: 'Annas nya bil.' },
 ]} />
 
 <RelatedTopics topics={[

@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — V6 aligned Swedish noun and adjective terminology with
+  the revised examples, matched the adverb position tables, and explained
+  the three new terms in the Swedish glossary. Quality, build and length
+  checks passed. Native Swedish verification remains unconfirmed. Next: S7.
+
 - 2026-12-02 — D6 brought the German explanations of nouns, adjectives
   and adverbs in line with S6. Quality, build and length checks passed.
   The examples, self-check answers and adverb tables match the source.

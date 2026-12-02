@@ -1,6 +1,6 @@
 ---
-title: Adjektivets komparation
-description: Bilda svenska komparativer och superlativer med regelbundna ändelser, oregelbundna former samt mer eller mest.
+title: Jämförelser med adjektiv
+description: Så jämför du med former som snabbare och snabbast eller med mer och mest.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -34,18 +34,20 @@ export const snabb = (await getEntry('adjectives', 'sv-snabb'))?.data ?? (() => 
 })();
 
 <KeyTakeaway>
-- Den regelbundna komparationen lägger till <span lang="sv">-are</span> och <span lang="sv">-ast</span>:
-  <span lang="sv">{snabb.morphology.en} → {snabb.comparison?.comparative} → {snabb.comparison?.superlative}</span>.
-- <span lang="sv">än</span> motsvarar engelska ”than”.
-- Långa och participiella adjektiv använder ofta <span lang="sv">mer</span> och <span lang="sv">mest</span>
-  i stället för ändelser; använd aldrig båda strategierna samtidigt.
+- <span lang="sv">Snabbare</span> jämför två saker och
+  <span lang="sv">snabbast</span> säger vilken som har högst fart.
+- Använd <span lang="sv">än</span> för att säga vad du jämför med:
+  <span lang="sv">snabbare än bussen</span>.
+- Med vissa adjektiv använder du <span lang="sv">mer</span> och
+  <span lang="sv">mest</span> i stället för en annan ändelse.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenska adjektiv kan uttrycka tre grader: positiv, komparativ och superlativ.
-Många korta adjektiv använder ändelserna <span lang="sv">-are</span> och <span lang="sv">-ast</span>;
-andra har oregelbundna former eller använder <span lang="sv">mer</span> och <span lang="sv">mest</span>.
+Du kan jämföra saker med <span lang="sv">större</span> och
+<span lang="sv">störst</span>. Många andra adjektiv får en ändelse
+som i <span lang="sv">snabbare</span> och <span lang="sv">snabbast</span>.
+Exemplen visar när du använder de olika formerna.
 
 ## Regelbunden komparation
 
@@ -96,7 +98,7 @@ Användningen kan variera för vissa adjektiv. När både en form med suffix och
 en konstruktion med <span lang="sv">mer</span> förekommer, följ etablerat bruk i stället för
 att mekaniskt använda samma regel för varje ord.
 
-## Attributiva superlativer
+## Formen före ett substantiv
 
 Före ett bestämt substantiv använder du adjektivets bestämda superlativform.
 Dess ändelse beror på komparationsmönstret:
@@ -119,16 +121,15 @@ exempel <span lang="sv">den bästa spelaren</span>, används också mycket.
 	<p slot="sv">stor → större → störst</p>
 </LanguageComparison>
 
-<LanguageComparison title="Analytisk stegring">
+<LanguageComparison title="Mer komplicerad">
 	<p slot="de">kompliziert → komplizierter → am kompliziertesten</p>
 	<p slot="en">complicated → more complicated → most complicated</p>
 	<p slot="sv">komplicerad → mer komplicerad → mest komplicerad</p>
 </LanguageComparison>
 
-Alla tre språken har regelbundna och oregelbundna mönster. Engelska
-<span lang="en">more / most</span> kan vara en användbar brygga till svenska
-<span lang="sv">mer / mest</span>, men språken väljer inte det analytiska mönstret för exakt
-samma uppsättning adjektiv.
+I det här exemplet ändras ändelsen på tyska. På engelska används
+<span lang="en">more</span> och <span lang="en">most</span>, och
+på svenska <span lang="sv">mer</span> och <span lang="sv">mest</span>.
 
 <MistakeBox title="Vanliga misstag">
 Kombinera inte båda komparationsstrategierna:
@@ -152,19 +153,19 @@ stället för att anta att det alltid får ändelser.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fyll i stegen: gammal → ___ → ___.',
+			prompt: 'Skriv de två former du jämför med: gammal → ___ → ___.',
 			answer: 'äldre, äldst',
 		},
 		{
-			prompt: 'Fyll i den rätta komparativformen: Tåget är ___ än bussen. (snabb)',
+			prompt: 'Fyll i rätt form av snabb: Tåget är ___ än bussen.',
 			answer: 'Tåget är snabbare än bussen.',
 		},
 		{
-			prompt: 'Komparera komplicerad.',
+			prompt: 'Använd mer och mest för att jämföra med komplicerad.',
 			answer: 'mer komplicerad, mest komplicerad',
 		},
 		{
-			prompt: 'Rätta den här frasen: det störst huset.',
+			prompt: 'Rätta frasen: det störst huset.',
 			answer: 'det största huset',
 		},
 	]}
