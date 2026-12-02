@@ -1,8 +1,8 @@
 # Audit State
 
 **Phase:** 2 — canonical audit (find only)
-**Next:** native `de` review of F0 (pages listed in `ledgers/F0.md`,
-"Native review"); meanwhile audit U1, then S1.
+**Next:** audit S1, then fix S1 and audit D1 and V1. Native `de` review of F0 remains
+open (see `ledgers/F0.md`, "Native review").
 **Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
 `rule-proposals.md` as `proposed` and wait for Phase 5.
 
@@ -28,7 +28,7 @@ relative to the repository root.
 
 | Batch | Scope | Audit | Fix |
 | --- | --- | --- | --- |
-| U1 | `src/lib/ui-labels.ts` (component labels, all locales); `src/data/{verbs,adjectives,vocabulary}.json` (forms rendered into page tables) | open | open |
+| U1 | `src/lib/ui-labels.ts` (component labels, all locales); `src/data/{verbs,adjectives,vocabulary}.json` (forms rendered into page tables) | done@469929e | done |
 
 Sidebar labels are not in U1; they are backlog B-05 with their own task.
 

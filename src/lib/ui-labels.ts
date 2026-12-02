@@ -106,8 +106,8 @@ const UI_LABELS: Record<UiLabelKey, Record<MetaLocale, string>> = {
 	},
 	'Learning language': {
 		en: 'Learning language',
-		de: 'Lernsprache',
-		sv: 'Lärspråk',
+		de: 'Sprache, die du lernst',
+		sv: 'Språket du lär dig',
 	},
 	'Learning path': {
 		en: 'Learning path',
@@ -115,9 +115,9 @@ const UI_LABELS: Record<UiLabelKey, Record<MetaLocale, string>> = {
 		sv: 'Lärväg',
 	},
 	'Level and tags': {
-		en: 'Level and tags',
-		de: 'Niveau und Tags',
-		sv: 'Nivå och taggar',
+		en: 'Language level and topics',
+		de: 'Sprachniveau und Themen',
+		sv: 'Språknivå och ämnen',
 	},
 	'Memory tip': {
 		en: 'Memory tip',

@@ -98,6 +98,10 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — U1 audited and fixed: checked all 31 Swedish data entries
+  and clarified the learning-language and language-level labels. Quality,
+  build and length report passed with four documented length exceptions.
+  Next: S1. Native review of F0 and provisional Swedish labels is open.
 - 2026-10-11 — F0 fixed: five canonical pages rewritten in plain language,
   BIFF schema error fixed, quick start removed (D-04), Swedish glossary
   created (10 terms, all locales), `de` and `sv` re-translated from briefs.
