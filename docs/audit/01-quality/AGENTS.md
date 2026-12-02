@@ -98,6 +98,10 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — The independent GPT-6.2 Sol reviewer approved the content at
+  `6cd831f` after checking the final fixes in the production build. The
+  state board now lists the remaining external German and Swedish reviews.
+
 - 2026-12-02 — Incorporated independent-review findings in the follow-up
   ledger. Verified 382 rendered summaries, clarified exercises across
   the reviewed lessons and mirrors, aligned three comparison captions,

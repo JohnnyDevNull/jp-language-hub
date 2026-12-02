@@ -1,13 +1,19 @@
 # Audit State
 
-**Phase:** 5 — independent review follow-up checked
-**Next:** independent re-review of the follow-up in
-[`post-review.md`](ledgers/post-review.md). Native German review is
-pending for F0, D1–D9 and the German mirrors of the English and German
-glossaries. Native Swedish review remains unconfirmed for F0, V1–V9,
-the Swedish mirrors of the English and German glossaries, and the U1
-Swedish component labels. See the respective ledgers for the reader
-prompts.
+**Phase:** 5 — internal audit and independent review complete.
+
+**Reviewed content:** `6cd831f`. A separate GPT-6.2 Sol reviewer signed off
+after checking the final corrections in the generated site. All 442 authored
+pages are accounted for. Quality and build passed (95 sentence schemas,
+745 built routes). Only the three documented learning-path length exceptions
+remain. See [coverage](ledgers/closing.md) and [review findings](ledgers/post-review.md).
+
+**Next:** collect external reader feedback and record it as human findings.
+
+- German: [front-door sample](ledgers/F0.md#native-review), D1–D9 samples,
+  and the German glossary mirrors in [E1](ledgers/E1.md) and [G1](ledgers/G1.md).
+- Swedish: [front-door questions](ledgers/F0.md#native-review), V1–V9 samples,
+  the Swedish glossary mirrors in E1 and G1, and [component labels](ledgers/U1.md#swedish-native-review).
 
 **Rules frozen:** Phase 5 checked the rule register. All fifteen proposals
 were already applied. Closing removed the obsolete particle-verb length

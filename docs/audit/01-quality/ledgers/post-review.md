@@ -38,7 +38,7 @@ follow-up. Human native-reader checks remain pending.
   remains 442 authored pages and 745 built routes, with only the three
   documented learning-path length exceptions.
 
-Human native-reader checks and independent re-review are pending.
+Native-reader checks remain pending.
 
 ## Independent re-review corrections
 
@@ -49,3 +49,12 @@ and the revised summaries either explain the relevant sentence role or link
 its name and show the form. Both Konjunktiv II lesson links identify the
 headword as German. The quality, build, rendered-list and exercise checks
 were repeated after the corrections.
+
+## Final independent decision
+
+The reviewer signed off on `6cd831f` after inspecting the final six pages
+in the production build. The first explanatory use of *case* on the five
+affected pages links to the German glossary; the relative-clause summary
+shows the verb position in a complete example. A fresh quality check, build
+and length report passed. No finding from the independent review remains
+open. External native-reader checks are listed in [state](../state.md).
