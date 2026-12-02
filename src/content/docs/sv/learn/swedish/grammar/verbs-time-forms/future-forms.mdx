@@ -1,6 +1,6 @@
 ---
 title: Futurumformer
-description: Välj mellan svenskans presens, ska, tänker och kommer att för framtid.
+description: Så talar du om planer, löften och sådant du tror kommer att hända.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -30,53 +30,53 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Använd presens när ett tidsuttryck eller situationen redan gör framtiden
-  tydlig.
-- Använd <span lang="sv">ska</span> för beslut, löften, överenskommelser eller förväntade
-  händelser; använd <span lang="sv">tänker</span> för en personlig avsikt.
-- Använd <span lang="sv">kommer att</span> framför allt för en förutsägelse eller
-  utveckling som inte presenteras som någons plan.
+- En tidsangivelse kan visa att något händer senare:
+  <span lang="sv">Tåget går klockan åtta</span>.
+- Använd <span lang="sv">ska</span> för en plan eller ett löfte och
+  <span lang="sv">tänker</span> för något du har för avsikt att göra.
+- <span lang="sv">Kommer (att)</span> är vanligt när du förutspår något:
+  <span lang="sv">Det kommer att regna</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenskan uttrycker framtid med flera vanliga konstruktioner. Välj efter
-betydelse i stället för att mekaniskt översätta engelskans *will* eller
-tyskans *werden*.
+Du kan säga både <span lang="sv">Jag ringer imorgon</span> och
+<span lang="sv">Jag ska ringa imorgon</span>. I det första exemplet
+räcker tidsordet. I det andra visar <span lang="sv">ska</span> att du
+har tänkt ringa.
 
 ## Använd detta nu
 
 | Betydelse | Lämpligt val | Exempel |
 | --- | --- | --- |
 | planerat eller tydligt av sammanhanget | presens | <span lang="sv">Tåget går klockan åtta.</span> |
-| beslut, löfte, överenskommelse, förväntning | <span lang="sv">ska</span> + infinitiv | <span lang="sv">Jag ska ringa i kväll.</span> |
-| personlig avsikt | <span lang="sv">tänker</span> + infinitiv | <span lang="sv">Jag tänker söka jobbet.</span> |
-| förutsägelse eller utveckling | <span lang="sv">kommer att</span> + infinitiv | <span lang="sv">Det kommer att regna.</span> |
+| beslut, löfte, överenskommelse, förväntning | <span lang="sv">ska</span> + grundform | <span lang="sv">Jag ska ringa ikväll.</span> |
+| personlig avsikt | <span lang="sv">tänker</span> + grundform | <span lang="sv">Jag tänker söka jobbet.</span> |
+| förutsägelse eller utveckling | <span lang="sv">kommer (att)</span> + grundform | <span lang="sv">Det kommer att regna.</span> |
 
 Det här är tendenser, inte fyra vattentäta fack. Sammanhang och talarens
 perspektiv kan göra mer än ett val naturligt.
 
-## Kärnregel
+## Verbet efter ska, tänker och kommer
 
-Det kontextuella presens behöver ett tydligt framtidsankare som
-<span lang="sv">i morgon</span>, <span lang="sv">nästa vecka</span> eller en planerad händelse.
-<span lang="sv">Ska</span> och avsikts-<span lang="sv">tänker</span> tar en ren infinitiv, medan
-<span lang="sv">kommer att</span> innehåller infinitivmarkören <span lang="sv">att</span>:
+Efter <span lang="sv">ska</span> och <span lang="sv">tänker</span> för en avsikt
+står verbet i grundform utan <span lang="sv">att</span>:
 
 - <span lang="sv">Jag ska resa.</span>
 - <span lang="sv">Jag tänker resa.</span>
-- <span lang="sv">Det kommer att regna.</span>
 
-Ordet <span lang="sv">att</span> i <span lang="sv">kommer att</span> hör till just den konstruktionen; det är
-inte en del av mönstret med ren infinitiv som används efter <span lang="sv">ska</span> och
-avsikts-<span lang="sv">tänker</span>.
+Efter <span lang="sv">kommer</span> är
+[infinitivmärket](../../../glossary/#infinitivmärke)
+<span lang="sv">att</span> vanligt i skrift. Både
+<span lang="sv">Det kommer att regna</span> och
+<span lang="sv">Det kommer regna</span> fungerar.
 
 ## Direkt jämförelse
 
 <LanguageComparison title="En personlig plan">
 	<p slot="de">Ich werde morgen anrufen.</p>
 	<p slot="en">I am going to call tomorrow.</p>
-	<p slot="sv">Jag ska ringa i morgon.</p>
+	<p slot="sv">Jag ska ringa imorgon.</p>
 </LanguageComparison>
 
 <LanguageComparison title="En förutsägelse">
@@ -91,7 +91,7 @@ avsikts-<span lang="sv">tänker</span>.
 	- ❌ <span lang="sv">Jag ska att ringa.</span>
 	  ✅ <span lang="sv">Jag ska ringa.</span>
 	- En presensform kan syfta på framtiden när tiden redan är tydlig:
-	  <span lang="sv">Vi ses i morgon.</span>
+	  <span lang="sv">Vi ses imorgon.</span>
 </MistakeBox>
 
 <MemoryTip>
@@ -101,9 +101,9 @@ eller en förutsägelse. Välj sedan konstruktionen.
 
 <QuickCheck
 	items={[
-		{ prompt: 'Använd presens för en tidtabell: Tåget går klockan åtta.', answer: 'Tåget går klockan åtta.' },
-		{ prompt: 'Uttryck en personlig avsikt med tänker: Jag tänker studera i kväll.', answer: 'Jag tänker studera i kväll.' },
-		{ prompt: 'Rätta: Jag ska att ringa i morgon.', answer: 'Jag ska ringa i morgon.' },
+		{ prompt: 'Skriv gå i presens enligt tidtabellen: Tåget ___ klockan åtta.', answer: 'Tåget går klockan åtta.' },
+		{ prompt: 'Använd tänka för att visa att du har för avsikt att studera: Jag ___ studera ikväll.', answer: 'Jag tänker studera ikväll.' },
+		{ prompt: 'Rätta: Jag ska att ringa imorgon.', answer: 'Jag ska ringa imorgon.' },
 	]}
 />
 

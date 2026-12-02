@@ -1,6 +1,6 @@
 ---
-title: Preteritum
-description: Hur svenskan bildar och använder preteritum.
+title: Dåtid (preteritum)
+description: Så använder du former som köpte och bodde för att berätta om dåtiden.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -42,19 +42,21 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- Preteritum är den normala tempusformen för en avslutad händelse, en
-  händelsekedja och ett tillstånd i det förflutna.
-- Det är identiskt för alla subjekt: <span lang="sv">jag arbetade</span>,
-  <span lang="sv">de arbetade</span>.
-- Använd det så snart händelsen ligger i en avslutad tidsram i det förflutna;
-  använd perfekt när det aktuella resultatet är det viktiga.
+- För det som hände igår eller förra veckan använder du dåtidsformen:
+  <span lang="sv">Jag köpte boken igår</span>.
+- Formen är densamma oavsett vem som gjorde något:
+  <span lang="sv">jag arbetade</span>, <span lang="sv">de arbetade</span>.
+- När det som har hänt är viktigt just nu kan du använda
+  <span lang="sv">har</span> och en andra verbform:
+  <span lang="sv">Jag har köpt boken</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Det svenska preteritum placerar en händelse eller ett tillstånd i en tidsram
-i det förflutna. Det är den normala tempusformen för avslutade händelser,
-berättelser och beskrivningar av vad som hände då.
+[Preteritum](../../../glossary/#preteritum) är den enkla dåtidsformen,
+som <span lang="sv">köpte</span> i
+<span lang="sv">Jag köpte boken igår</span>. Du använder också den formen
+när du berättar en historia eller beskriver hur det var förr.
 
 ## Kärnregel
 
@@ -86,7 +88,7 @@ gränser.
 
 ### En avslutad händelse i det förflutna
 
-<span lang="sv">Jag köpte boken i går.</span> — Boken köpte jag i går.
+<span lang="sv">Jag köpte boken igår.</span> — Boken köpte jag igår.
 
 ### En händelsekedja i det förflutna
 
@@ -122,9 +124,9 @@ tidsord. En pågående tidsperiod kan ändå tillåta perfekt:
 ## Direkt jämförelse
 
 <LanguageComparison title="Avslutad händelse i det förflutna">
-	<p slot="de">Ich kaufte gestern das Buch.</p>
+	<p slot="de">Ich habe das Buch gestern gekauft.</p>
 	<p slot="en">I bought the book yesterday.</p>
-	<p slot="sv">Jag köpte boken i går.</p>
+	<p slot="sv">Jag köpte boken igår.</p>
 </LanguageComparison>
 
 <LanguageComparison title="Tillstånd i det förflutna">
@@ -137,11 +139,9 @@ Tyskan föredrar ofta det talade perfektet i sammanhang där svenskan naturligt
 använder preteritum. Välj den svenska tempusformen efter dess funktion, inte
 genom att matcha den tyska ytformen.
 
-## Vanliga misstag
-
 <MistakeBox title="Vanliga misstag">
-	- ❌ <span lang="sv">Jag har köpt boken i går.</span>
-	  ✅ <span lang="sv">Jag köpte boken i går.</span>
+	- ❌ <span lang="sv">Jag har köpt boken igår.</span>
+	  ✅ <span lang="sv">Jag köpte boken igår.</span>
 	- ❌ <span lang="sv">Hon köpade en bil.</span>
 	  ✅ <span lang="sv">Hon köpte en bil.</span>
 	- Bilda inte oregelbundna verb genom att lägga till en regelbunden
@@ -155,12 +155,12 @@ genom att matcha den tyska ytformen.
 			answer: 'talade, köpte, bodde',
 		},
 		{
-			prompt: 'Rätta den här meningen: Hon köpade en bil.',
+			prompt: 'Rätta meningen: Hon köpade en bil.',
 			answer: 'Hon köpte en bil.',
 		},
 		{
-			prompt: 'Preteritum eller perfekt? Jag … filmen i lördags.',
-			answer: 'Preteritum: Jag såg filmen i lördags.',
+			prompt: 'Fyll i formen av se som passar med i lördags: Jag … filmen i lördags.',
+			answer: 'Jag såg filmen i lördags.',
 		},
 	]}
 />

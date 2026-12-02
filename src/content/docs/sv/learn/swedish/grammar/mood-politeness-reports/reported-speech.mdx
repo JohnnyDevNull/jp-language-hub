@@ -1,6 +1,6 @@
 ---
 title: Indirekt tal
-description: Återge svenska påståenden och frågor och justera perspektiv, referensord och tempus med omsorg.
+description: Så berättar du vad någon har sagt eller frågat och väljer rätt tempus och pronomen.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -30,19 +30,20 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Återge ett påstående med <span lang="sv">att</span>, en ja/nej-fråga med <span lang="sv">om</span> och
-  en frågeordsfråga med sitt frågeord.
-- Indirekta frågor har bisatsordföljd, inte den inversion som direkta frågor
-  har.
-- Byt pronomen samt tids- eller platsord när perspektivet i återgivningen
-  ändras; svenskt tempus kräver inte automatisk bakåtförskjutning enligt
-  engelskt mönster.
+- Använd <span lang="sv">att</span> när du återger ett påstående:
+  <span lang="sv">Hon säger att hon kommer</span>.
+- Använd <span lang="sv">om</span> för en ja/nej-fråga. Finns det
+  redan ett frågeord som <span lang="sv">när</span>, behåller du det.
+- I den indirekta frågan står subjektet före verbet:
+  <span lang="sv">Hon frågar när tåget går</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Indirekt tal återger innehållet i någons ord utan att upprepa den
-ursprungliga meningen som citat.
+Med indirekt tal berättar du vad någon har sagt eller frågat.
+Om Lisa säger <span lang="sv">Jag är trött</span> kan du berätta för någon
+annan: <span lang="sv">Lisa säger att hon är trött</span>.
+Då står <span lang="sv">hon</span> för Lisa.
 
 ## Använd detta nu
 
@@ -80,30 +81,24 @@ frågeord. Båda har bisatsordföljd:
 Behåll inte den direkta frågans inversion: <span lang="sv">varför hon gick</span>, inte
 <span lang="sv">varför gick hon</span> inuti återgivningen.
 
-## Perspektivbyten
+Om frågeordet står för subjektet använder du <span lang="sv">som</span>:
+<span lang="sv">Hon frågar vem som ringde</span>.
 
-Ändra former endast när återgivningssituationen kräver det:
+## Ord som ändras när du berättar vidare
 
-- person: <span lang="sv">jag</span> kan bli <span lang="sv">hon</span> eller <span lang="sv">han</span>
-- ägande: <span lang="sv">min</span> kan bli <span lang="sv">hennes</span>, <span lang="sv">hans</span> eller ett
-  reflexivt possessivt pronomen i den aktuella satsen
-- tid: <span lang="sv">i dag</span> kan bli <span lang="sv">den dagen</span>
-- plats: <span lang="sv">här</span> kan bli <span lang="sv">där</span>
+Om Nora säger <span lang="sv">Jag läser min bok</span> kan du berätta
+<span lang="sv">Nora säger att hon läser sin bok</span>.
+Boken är fortfarande Noras. Om du berättar en annan dag eller från en
+annan plats kan <span lang="sv">idag</span> bli
+<span lang="sv">den dagen</span> och <span lang="sv">här</span> bli
+<span lang="sv">där</span>.
 
-Om det ursprungliga perspektivet fortfarande delas kan en ändring vara
-onödig.
+## Presens eller dåtid när du berättar?
 
-## Tempus i återgivningen
-
-Svenskan behåller ofta ett tempus som fortfarande är sant eller relevant:
-<span lang="sv">Hon sa att hon bor i Malmö.</span> kan återge ett fortfarande gällande
-faktum. En dåtidsform är också naturlig när återgivningen hör hemma i en
-förfluten ram eller situationen inte längre gäller:
-<span lang="sv">Hon sa att hon bodde i Malmö.</span>
-
-Använd inte en mekanisk bakåtförskjutningsregel enligt engelskt mönster.
-Välj tempus utifrån talarens nuvarande tidsperspektiv och den avsedda
-betydelsen.
+<span lang="sv">Hon sa att hon bor i Malmö</span> låter som något som
+fortfarande gäller. Med <span lang="sv">Hon sa att hon bodde i Malmö</span>
+beskriver du vad hon berättade då. Det framgår inte av dåtidsformen
+om hon fortfarande bor där.
 
 ## Direkt jämförelse
 
@@ -129,8 +124,8 @@ frågeordsfråga det ursprungliga frågeordet. Byt sedan till bisatsordföljd.
 
 <QuickCheck
 	items={[
-		{ prompt: 'Återge: Hon säger: “Jag är trött.”', answer: 'Hon säger att hon är trött.' },
-		{ prompt: 'Återge: Han frågar mig: “Kommer du?”', answer: 'Han frågar om jag kommer.' },
+		{ prompt: 'Återge: Hon säger: ”Jag är trött.”', answer: 'Hon säger att hon är trött.' },
+		{ prompt: 'Han frågar dig: Kommer du? Återge frågan med Han frågar …', answer: 'Han frågar om jag kommer.' },
 		{ prompt: 'Rätta: Hon frågar var bor du.', answer: 'Hon frågar var du bor.' },
 	]}
 />

@@ -1,6 +1,6 @@
 ---
-title: Tidsperspektiv
-description: Se svenskans presens, preteritum, perfekt, pluskvamperfekt, futurum och futurum preteriti som en enkel tidskarta.
+title: Verbformer för nu och då
+description: Så berättar du på svenska vad som hände före, vid eller efter en viss tidpunkt.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -29,46 +29,47 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Välj tempus genom att fråga var handlingen ligger i förhållande till
-  **nu** eller till en **referenspunkt i det förflutna**, inte genom att
-  översätta den tyska tempusbenämningen.
-- Nu-perspektivet är perfekt — presens — framtid, med flera möjliga
-  framtidskonstruktioner.
-- Dåtidsperspektivet är pluskvamperfekt — preteritum —
-  <span lang="sv">skulle</span> + infinitiv.
+- Med <span lang="sv">har</span> kan du se tillbaka från nuet:
+  <span lang="sv">Jag har skrivit mejlet</span>.
+- Med <span lang="sv">hade</span> ser du tillbaka från en tidpunkt i dåtiden:
+  <span lang="sv">Jag hade packat väskan</span>.
+- Med <span lang="sv">skulle</span> kan du säga vad som skulle hända
+  därefter: <span lang="sv">Tåget skulle gå tio minuter senare</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Valet av svenskt tempus blir enklare om man ser det ur två perspektiv: det
-som är förankrat kring **nu** och det som är förankrat kring en punkt i det
-**förflutna**.
+Utgå från tidpunkten du berättar om. Tänk dig att du kom till
+stationen. Väskan hade du packat redan innan du kom dit. Tåget skulle gå
+senare. Verbens former visar vad som hände före, då och efter.
 
-## Nu-perspektivet
+## Före, nu och senare
 
-| Position | Svenskt tempus | Exempel | Betydelse |
-| --- | --- | --- | --- |
-| före nu | perfekt | <span lang="sv">Jag har skrivit mejlet.</span> | Mejlet är skrivet nu. |
-| nu | presens | <span lang="sv">Jag läser svaret.</span> | Läsandet pågår just nu. |
-| efter nu | framtid | <span lang="sv">Jag ringer / ska ringa Anna.</span> | Samtalet till Anna ligger framöver. |
+| När? | Form | Exempel |
+| --- | --- | --- |
+| före nu | perfekt | <span lang="sv">Jag har skrivit mejlet.</span> |
+| nu | presens | <span lang="sv">Jag läser svaret.</span> |
+| senare | här presens med tidsord | <span lang="sv">Jag ringer Anna imorgon.</span> |
 
-Presens är den grundläggande finita formen för utsagor i nutid. Perfekt
-använder <span lang="sv">har</span> + supinum för att knyta en tidigare handling till nuet.
-Framtid kan uttryckas med det kontextuella presens, <span lang="sv">ska</span>,
-<span lang="sv">tänker</span> eller <span lang="sv">kommer att</span>; sidan
-[Futurumformer](../future-forms/) äger det valet.
+Perfekt knyter det som hände tidigare till nuet. Formen efter
+<span lang="sv">har</span>, här <span lang="sv">skrivit</span>,
+heter [supinum](../../../glossary/#supinum). På sidan
+[Futurumformer](../future-forms/) finns fler sätt att tala om framtiden.
 
-## Dåtidsperspektivet
+## Före, då och därefter
 
-| Position | Svenskt tempus | Exempel | Betydelse |
-| --- | --- | --- | --- |
-| före då | pluskvamperfekt | <span lang="sv">Jag hade packat väskan.</span> | Väskan var redan packad vid den tidpunkten. |
-| då | preteritum | <span lang="sv">Resan började.</span> | Det är själva huvudhändelsen i berättelsen. |
-| efter då | framtid i det förflutna | <span lang="sv">Jag skulle köpa biljetten.</span> | Planen låg framför den tidpunkten, sedd bakåt. |
+| När? | Form | Exempel |
+| --- | --- | --- |
+| före | dåtid med hade | <span lang="sv">Jag hade packat väskan.</span> |
+| då | preteritum | <span lang="sv">Jag kom till stationen.</span> |
+| senare | framtid från den tidpunkten | <span lang="sv">Tåget skulle gå tio minuter senare.</span> |
 
-Dåtidsperspektivet är användbart när man berättar en historia. Etablera
-först en referenspunkt i det förflutna, och välj sedan om en annan handling
-inträffade före, vid eller efter den punkten.
+Tillsammans bildar meningarna en kort berättelse. Du packade väskan innan
+du kom till stationen. Därför använder du
+[pluskvamperfekt](../../../glossary/#pluskvamperfekt), alltså
+<span lang="sv">hade</span> och samma form som efter
+<span lang="sv">har</span>. Tåget skulle gå senare, så där använder du
+<span lang="sv">skulle</span> och verbets grundform.
 
 ## Direkt jämförelse
 
@@ -97,32 +98,26 @@ inträffade före, vid eller efter den punkten.
 </LanguageComparison>
 
 <LanguageComparison title="Då">
-	<p slot="de">Die Reise begann.</p>
-	<p slot="en">The trip began.</p>
-	<p slot="sv">Resan började.</p>
+	<p slot="de">Ich kam am Bahnhof an.</p>
+	<p slot="en">I got to the station.</p>
+	<p slot="sv">Jag kom till stationen.</p>
 </LanguageComparison>
 
 <LanguageComparison title="Efter då">
-	<p slot="de">Ich wollte kaufen.</p>
-	<p slot="en">I was going to buy.</p>
-	<p slot="sv">Jag skulle köpa.</p>
+	<p slot="de">Der Zug sollte zehn Minuten später abfahren.</p>
+	<p slot="en">The train was due to leave ten minutes later.</p>
+	<p slot="sv">Tåget skulle gå tio minuter senare.</p>
 </LanguageComparison>
 
-Formerna känns bekanta om man kan tyska eller engelska, men
-användningsgränserna stämmer inte exakt överens. Se den här sidan som en
-karta; använd de enskilda tempussidorna för detaljerna.
+## Verbet som visar tempus
 
-## Vad är finit?
-
-För ordföljden, identifiera det finita verbet:
-
-- <span lang="sv">Jag skriver mejlet.</span> — <span lang="sv">skriver</span> är finit.
-- <span lang="sv">Jag har skrivit mejlet.</span> — <span lang="sv">har</span> är finit.
-- <span lang="sv">Jag hade skrivit mejlet.</span> — <span lang="sv">hade</span> är finit.
-- <span lang="sv">Jag ska skriva mejlet.</span> — <span lang="sv">ska</span> är finit.
-
-Det spelar roll för [V2](../../sentence-structure/v2/) och för placeringen
-av <span lang="sv">inte</span>.
+[Det böjda verbet](../../../glossary/#finit-verb) visar tempus.
+Jämför <span lang="sv">Jag **skriver** mejlet</span>,
+<span lang="sv">Jag **har** skrivit mejlet</span> och
+<span lang="sv">Jag **hade** skrivit mejlet</span>.
+När ett tidsord som <span lang="sv">igår</span> står först kommer det
+verbet sedan: <span lang="sv">Igår **hade** jag redan skrivit mejlet</span>.
+Läs mer om [verbet på andra plats (V2)](../../sentence-structure/v2/).
 
 <MistakeBox title="Vanliga misstag">
 	- Använd inte infinitiv efter <span lang="sv">har</span> eller <span lang="sv">hade</span>; använd
@@ -143,16 +138,16 @@ skiljer tempus från översättningsnamn.
 	items={[
 			{
 				prompt:
-					'Placera skriva före en referenspunkt i det förflutna: Jag ... mejlet.',
+					'Mejlet var redan skrivet när du kom dit. Använd skriva: Jag … mejlet.',
 				answer: 'Jag hade skrivit mejlet.',
 			},
 		{
-			prompt: 'Lägg till en tydlig framtidsangivelse och behåll presens: Jag ringer Anna.',
-			answer: 'Jag ringer Anna i morgon.',
+			prompt: 'Lägg till ett ord som visar att du tänker ringa nästa dag: Jag ringer Anna.',
+			answer: 'Jag ringer Anna imorgon.',
 		},
 		{
-			prompt: 'Vilket verb är finit i ”Jag hade skrivit mejlet”?',
-			answer: 'hade',
+			prompt: 'Skriv meningen med igår först: Jag hade redan skrivit mejlet.',
+			answer: 'Igår hade jag redan skrivit mejlet.',
 		},
 	]}
 />

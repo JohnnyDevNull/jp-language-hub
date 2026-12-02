@@ -1,6 +1,6 @@
 ---
-title: Villkorssatser
-description: Bygg upp verkliga, hypotetiska och overkliga svenska villkorssatser upp till B2.
+title: Villkor med om
+description: Så berättar du vad som kan hända, vad du skulle göra eller vad som kunde ha blivit annorlunda.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,28 +31,29 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Använd <span lang="sv">om</span> + presens för ett verkligt eller öppet villkor;
-  konsekvensen kan använda presens, en imperativ eller ett lämpligt
-  futurumuttryck.
-- Använd preteritum med <span lang="sv">skulle</span> för en hypotetisk nutid eller
-  framtid.
-- Använd pluskvamperfekt med <span lang="sv">skulle ha</span> + supinum för en situation i
-  det förflutna som inte inträffade.
+- Använd presens för något som faktiskt kan hända:
+  <span lang="sv">Om det regnar, stannar vi hemma</span>.
+- När du tänker dig en situation använder du dåtidsformen efter
+  <span lang="sv">om</span> och <span lang="sv">skulle</span> för följden.
+- När du tänker dig att något i dåtiden kunde ha blivit annorlunda
+  använder du <span lang="sv">om … hade</span> och
+  <span lang="sv">skulle ha</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-En villkorssats förbinder ett villkor med dess konsekvens. Verbformerna visar
-om talaren behandlar villkoret som öppet, hypotetiskt eller som en
-motsägelse till en känd dåtid.
+Ett villkor säger vad som behöver hända för att något annat ska följa.
+<span lang="sv">Om det regnar, stannar vi hemma</span> säger vad ni gör
+om det faktiskt regnar. Med <span lang="sv">om</span> kan du också
+berätta vad du skulle göra eller vad du skulle ha gjort.
 
-## Använd detta nu
+## Tre typer av villkor
 
 | Betydelse | Villkor | Konsekvens |
 | --- | --- | --- |
 | verkligt eller öppet | <span lang="sv">om</span> + presens | presens, imperativ eller futurumuttryck |
 | hypotetisk nutid/framtid | <span lang="sv">om</span> + preteritum | <span lang="sv">skulle</span> + infinitiv |
-| overklig dåtid | <span lang="sv">om</span> + pluskvamperfekt | <span lang="sv">skulle ha</span> + supinum |
+| overklig dåtid | <span lang="sv">om</span> + <span lang="sv">hade vetat</span> | <span lang="sv">skulle ha</span> <span lang="sv">ringt</span> |
 
 ## Verkliga och öppna villkor
 
@@ -63,6 +64,9 @@ Använd presens efter <span lang="sv">om</span> när villkoret verkligen är mö
 - <span lang="sv">Om tåget är sent, kommer jag att skriva.</span>
 
 Lägg inte automatiskt till ett futurumhjälpverb i <span lang="sv">om</span>-satsen.
+
+Om hela delen med <span lang="sv">om</span> står först i ett påstående
+kommer det böjda verbet i huvudsatsen direkt efter den.
 
 <SentenceSchema
 	caption="Möjliga villkor och följder"
@@ -83,15 +87,17 @@ konsekvensen när du föreställer dig en mindre verklig nutid eller framtid:
 
 Preteritumet markerar här avstånd från verkligheten, inte bara dåtid.
 
-## Overklig dåtid
+## När något kunde ha hänt annorlunda
 
-För ett villkor i det förflutna som inte inträffade används pluskvamperfekt i
-villkoret och <span lang="sv">skulle ha</span> + supinum i konsekvensen:
+Använd <span lang="sv">hade</span> i delen med
+<span lang="sv">om</span> och <span lang="sv">skulle ha</span>
+för det som skulle ha hänt då. Efter båda kommer
+[supinum](../../../glossary/#supinum), samma form som efter
+<span lang="sv">har</span>.
 
 <span lang="sv">Om jag hade vetat det, skulle jag ha ringt.</span>
 
-Det här praktiska B2-mönstret räcker för de flesta vardagliga overkliga
-situationer i det förflutna.
+Den som talar visste det inte då och ringde därför inte.
 
 ## Alternativ till <span lang="sv">om</span>
 
@@ -127,9 +133,9 @@ Overklig dåtid: pluskvamperfekt + <span lang="sv">skulle ha</span>.
 
 <QuickCheck
 	items={[
-		{ prompt: 'Komplettera ett öppet villkor: Om det regnar, …', answer: 'Om det regnar, stannar vi hemma.' },
-		{ prompt: 'Fyll i den hypotetiska formen: Jag skulle resa om jag ___ tid. (ha)', answer: 'Jag skulle resa om jag hade tid.' },
-		{ prompt: 'Fyll i den overkliga dåtidsformen: Om jag ___ vetat, skulle jag ha ringt. (ha)', answer: 'Om jag hade vetat, skulle jag ha ringt.' },
+		{ prompt: 'Du och dina vänner blir hemma om det regnar. Fyll i med stanna: Om det regnar, …', answer: 'Om det regnar, stannar vi hemma.' },
+		{ prompt: 'Fyll i: Jag skulle resa om jag ___ tid. (ha)', answer: 'Jag skulle resa om jag hade tid.' },
+		{ prompt: 'Fyll i för att säga vad som kunde ha hänt: Om jag ___ vetat, skulle jag ha ringt. (ha)', answer: 'Om jag hade vetat, skulle jag ha ringt.' },
 	]}
 />
 

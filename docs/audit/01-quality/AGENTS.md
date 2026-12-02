@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — V4 brought the Swedish explanations of verb forms,
+  conditions and reported speech in line with S4 and added five
+  glossary entries. Quality, build and length checks passed. Three
+  sample tasks await native Swedish review. Next: S5.
+
 - 2026-12-02 — D4 brought the German explanations of verb forms,
   conditions and reported speech in line with S4 and added five
   glossary entries. Quality, build and length checks passed. Three

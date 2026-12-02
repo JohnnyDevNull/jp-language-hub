@@ -1,6 +1,6 @@
 ---
 title: Perfekt
-description: Hur svenskan bildar och använder perfekt med har och supinum.
+description: Med har och en form som köpt kan du säga vad som har hänt eller vad du har gjort hittills.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -43,19 +43,21 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- Perfekt är <span lang="sv">har</span> + supinum, och <span lang="sv">har</span> är samma för alla
-  subjekt.
-- Använd det när det aktuella resultatet, erfarenheten eller en oavslutad
-  tidsperiod är det viktiga.
-- Supinum är en egen form: <span lang="sv">har köpt</span>, aldrig
-  <span lang="sv">har köpa</span> eller <span lang="sv">har köpte</span>.
+- I <span lang="sv">Jag har köpt</span> har
+  <span lang="sv">har</span> samma form för alla subjekt.
+- Använd perfekt när något som hände tidigare fortfarande spelar roll:
+  <span lang="sv">Jag har tappat nyckeln</span>.
+- Använd dåtidsformen när du säger att det hände till exempel i lördags:
+  <span lang="sv">Jag såg filmen i lördags</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Det svenska perfektet knyter en förfluten händelse eller ett förflutet
-tillstånd till nuet. Det bildas med presens av <span lang="sv">har</span> plus verbets
-supinum.
+Perfekt knyter ihop något som har hänt med nuet.
+I <span lang="sv">Jag har köpt en bok</span> är
+<span lang="sv">har</span> hjälpverbet.
+[Supinum](../../../glossary/#supinum) är formen efter
+<span lang="sv">har</span>, här <span lang="sv">köpt</span>.
 
 ## Kärnregel
 
@@ -76,12 +78,7 @@ verbform:
 	}))}
 />
 
-<MistakeBox title="Supinum, inte infinitiv">
-Efter <span lang="sv">har</span> används <span lang="sv">köpt</span>, inte
-<span lang="sv">köpa</span> eller <span lang="sv">köpte</span>.
-</MistakeBox>
-
-## Huvudsakliga användningar
+## När du använder perfekt
 
 ### Aktuellt resultat
 
@@ -106,7 +103,7 @@ Utan vidare sammanhang betyder det här normalt att vi fortfarande bor här.
 <span lang="sv">Jag har läst två kapitel idag.</span>
 
 Idag räknas som fortfarande pågående. Berättar talaren i stället om ett
-avslutat tillfälle i det förflutna, är preteritum det lämpliga perspektivet.
+avslutat tillfälle i det förflutna, passar dåtidsformen bättre.
 
 ## Perfekt eller preteritum?
 
@@ -149,8 +146,6 @@ I en bisats står det normalt före det finita hjälpverbet:
 Bara <span lang="sv">har</span> är finit; <span lang="sv">läst</span> är supinum. Den här skillnaden är
 till hjälp när man tillämpar V2 och BIFF.
 
-## Vanliga misstag
-
 <MistakeBox title="Vanliga misstag">
 	- ❌ <span lang="sv">Jag har köpa boken.</span>
 	  ✅ <span lang="sv">Jag har köpt boken.</span>
@@ -167,11 +162,11 @@ till hjälp när man tillämpar V2 och BIFF.
 			answer: 'Jag har skrivit ett mejl.',
 		},
 		{
-			prompt: 'Rätta den här meningen: Jag har köpte boken.',
+			prompt: 'Rätta meningen: Jag har köpte boken.',
 			answer: 'Jag har köpt boken.',
 		},
 		{
-			prompt: 'Var står inte i ”Jag har läst boken”?',
+			prompt: 'Lägg till inte: Jag har läst boken.',
 			answer: 'Jag har inte läst boken.',
 		},
 	]}

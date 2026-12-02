@@ -41,26 +41,33 @@ export const buy = verbs.find(({ id }) => id === 'sv-kopa')?.data ?? (() => {
 })();
 
 <KeyTakeaway>
-- Ett svenskt verb har en finit form per tempus: samma form för <span lang="sv">jag</span>,
-  <span lang="sv">du</span>, <span lang="sv">hon</span> och <span lang="sv">de</span>.
-- Fem grundformer bygger upp den aktiva formkedjan: infinitiv, imperativ,
-  presens, preteritum och supinum. Particip och passiva former lägger till
-  fler mönster vid behov.
-- Supinum är formen efter <span lang="sv">har</span> eller <span lang="sv">hade</span>; det är aldrig
-  infinitiv och aldrig preteritum.
+- Verbet har samma form i <span lang="sv">jag köper</span> och
+  <span lang="sv">hon köper</span>.
+- Berätta vad du gjorde med <span lang="sv">Jag köpte</span> och vad du
+  har gjort med <span lang="sv">Jag har köpt</span>.
+- Lär dig grundformen <span lang="sv">köpa</span> och
+  uppmaningsformen <span lang="sv">köp!</span> samtidigt.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenska verb böjs inte efter person eller numerus. Den centrala läruppgiften
-är därför att känna igen formen och välja rätt tempus.
+Verbet <span lang="sv">köpa</span> har flera former. När du till
+exempel berättar vad du köpte igår använder du
+<span lang="sv">köpte</span>. Tabellen visar vilken form som passar
+det du vill säga.
 
-## Kärnregel
+## De vanligaste formerna
 
-Lär dig varje nytt verb med kärnkedjan **infinitiv — imperativ — presens —
-preteritum — supinum**. Det är ett praktiskt inlärningsramverk, inte ett
-påstående att detta är de enda former svenska verb kan ha. Med <span lang="sv">köpa</span>
-som exempel:
+- [Infinitiv](../../../glossary/#infinitiv) är grundformen,
+  <span lang="sv">köpa</span>.
+- [Imperativ](../../../glossary/#imperativ) är uppmaningsformen,
+  <span lang="sv">köp!</span>.
+- I presens heter det <span lang="sv">köper</span>.
+- I [preteritum](../../../glossary/#preteritum), den enkla dåtidsformen,
+  heter det <span lang="sv">köpte</span>.
+- [Supinum](../../../glossary/#supinum) är formen efter
+  <span lang="sv">har</span> eller <span lang="sv">hade</span>, här
+  <span lang="sv">köpt</span>.
 
 <VerbTable
 	caption="köpa — grundformer"
@@ -87,7 +94,7 @@ Varje form har en uppgift:
 samma presensform.
 :::
 
-## Formkedjan
+## Verbformerna bredvid varandra
 
 Att lära sig ett verb som en kort formkedja är mer användbart än att bara
 lära sig infinitiv:
@@ -125,18 +132,18 @@ in.
 För valet mellan presens, preteritum, perfekt, pluskvamperfekt och
 futurumkonstruktioner, se [tidsperspektiv](../tense-perspectives/).
 
-## Bygga sammansatta tempus
+## Formerna med har och hade
 
-Supinum kombineras med en finit form av <span lang="sv">ha</span>:
+Använd <span lang="sv">har</span> för [perfekt](../perfect/) och
+<span lang="sv">hade</span> för [pluskvamperfekt](../../../glossary/#pluskvamperfekt).
 
-- Perfekt: <span lang="sv">Jag har köpt en bok.</span> — Jag äger nu en bok jag nyss köpte.
-- Pluskvamperfekt: <span lang="sv">Jag hade köpt boken.</span> — Jag ägde redan boken vid
-  den tidpunkten.
+- <span lang="sv">Jag har köpt en bok.</span> — Köpet är relevant nu.
+- <span lang="sv">Jag hade köpt boken.</span> — Köpet skedde före den tidpunkt i dåtiden som jag berättar om.
 
 Supinum är inte samma sak som infinitiv eller preteritum:
 
 - <span lang="sv">Jag vill köpa boken.</span> — infinitiv efter ett modalt verb
-- <span lang="sv">Jag köpte boken i går.</span> — preteritum
+- <span lang="sv">Jag köpte boken igår.</span> — preteritum
 - <span lang="sv">Jag har köpt boken.</span> — supinum efter <span lang="sv">har</span>
 
 ## Direkt jämförelse
@@ -191,15 +198,15 @@ till infinitiv när den inte redan är given.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Ge formkedjan för köpa: presens, preteritum, supinum.',
+			prompt: 'Skriv köpa i presens, i enkel dåtid och i formen efter har.',
 			answer: 'köper — köpte — köpt',
 		},
 		{
-			prompt: 'Rätta den här meningen: Jag har köpa en bok.',
+			prompt: 'Rätta meningen: Jag har köpa en bok.',
 			answer: 'Jag har köpt en bok.',
 			},
 			{
-				prompt: 'Vilken form kommer efter hade i ”Jag hade … boken”?',
+				prompt: 'Fyll i rätt form av köpa: Jag hade … boken.',
 				answer: 'Jag hade köpt boken.',
 			},
 	]}

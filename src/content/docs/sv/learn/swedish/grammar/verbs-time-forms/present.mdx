@@ -42,20 +42,22 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- Presensformen är densamma för alla subjekt: <span lang="sv">jag arbetar</span>,
-  <span lang="sv">hon arbetar</span>, <span lang="sv">de arbetar</span>.
-- Ändelsen följer verbgruppen: <span lang="sv">-ar</span>, <span lang="sv">-er</span> eller enkelt
-  <span lang="sv">-r</span>.
-- Svenskan saknar en progressiv form; det vanliga presens täcker även
-  <span lang="en">I am working</span> och, i tydligt sammanhang, en planerad
-  framtid.
+- Presensformen är densamma oavsett vem som gör något:
+  <span lang="sv">jag arbetar</span>, <span lang="sv">hon arbetar</span>,
+  <span lang="sv">de arbetar</span>.
+- Vanliga ändelser är <span lang="sv">-ar</span>,
+  <span lang="sv">-er</span> och <span lang="sv">-r</span>.
+  En del verb har egna former, som <span lang="sv">är</span>.
+- Du kan använda presens både om det som händer just nu och om sådant
+  som brukar hända. Ett tidsord kan också visa att något händer senare.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Det svenska presens beskriver vad som händer nu, vad som händer regelbundet
-och – i tydligt sammanhang – vad som är planerat eller väntat att hända
-senare.
+Jämför <span lang="sv">Jag arbetar just nu</span> och
+<span lang="sv">Jag arbetar imorgon</span>. Verbet
+<span lang="sv">arbetar</span> har samma form. Det är de andra orden
+som visar när arbetet sker.
 
 ## Kärnregel
 
@@ -81,14 +83,14 @@ Presensformen är identisk för alla subjekt:
 Några vanliga verb är oregelbundna, till exempel <span lang="sv">vara → är</span> och
 <span lang="sv">göra → gör</span>. Se [verbgrupper](../../verb-patterns-voice/verb-groups/) för de fullständiga mönstren.
 
-## Huvudsakliga användningar
+## När du använder presens
 
 ### Det som händer just nu
 
-<span lang="sv">Jag läser just nu.</span> — Jag håller på och läser.
+<span lang="sv">Jag läser just nu.</span>
 
-Svenskan använder normalt det vanliga presens här. Det krävs ingen form efter
-engelskt mönster med <span lang="en">am/is/are + -ing</span>.
+Presens räcker här. Om du vill betona att du är mitt uppe i läsningen
+kan du säga <span lang="sv">Jag håller på att läsa</span>.
 
 ### Vanor och återkommande händelser
 
@@ -98,9 +100,9 @@ engelskt mönster med <span lang="en">am/is/are + -ing</span>.
 
 <span lang="sv">Stockholm ligger i Sverige.</span> — Stockholm är en stad i Sverige.
 
-### Framtidsbetydelse utifrån sammanhanget
+### Något som händer senare
 
-<span lang="sv">Jag åker till Malmö i morgon.</span> — Jag reser till Malmö i morgon.
+<span lang="sv">Jag åker till Malmö imorgon.</span> — Jag reser till Malmö imorgon.
 
 Tidsuttrycket gör framtidsbetydelsen tydlig. Andra futurumkonstruktioner
 används när sammanhanget kräver det.
@@ -122,7 +124,7 @@ används när sammanhanget kräver det.
 <LanguageComparison title="Planerad framtid">
 	<p slot="de">Ich fahre morgen.</p>
 	<p slot="en">I am leaving tomorrow.</p>
-	<p slot="sv">Jag åker i morgon.</p>
+	<p slot="sv">Jag åker imorgon.</p>
 </LanguageComparison>
 
 ## Negation och ordföljd
@@ -139,8 +141,6 @@ Det här är en ordföljdsregel, inte en annan presensform. Se sidorna om
 [V2](../../sentence-structure/v2/) och
 [BIFF](../../sentence-structure/biff/).
 
-## Vanliga misstag
-
 <MistakeBox title="Vanliga misstag">
 	- Lägg inte till en personändelse efter engelskt eller tyskt mönster:
 	  Svenskan använder <span lang="sv">jag kommer</span> och <span lang="sv">hon kommer</span>.
@@ -156,15 +156,15 @@ Det här är en ordföljdsregel, inte en annan presensform. Se sidorna om
 			answer: 'köper, bor, talar',
 		},
 		{
-			prompt: 'Rätta den här meningen: Hon arbetars på måndagar.',
+			prompt: 'Rätta meningen: Hon arbetars på måndagar.',
 			answer: 'Hon arbetar på måndagar.',
 		},
 		{
-			prompt: 'Fyll i presensformen: Jag ___ till Malmö i morgon. (åka)',
-			answer: 'Jag åker till Malmö i morgon.',
+			prompt: 'Fyll i presens av åka: Jag ___ till Malmö imorgon.',
+			answer: 'Jag åker till Malmö imorgon.',
 		},
 		{
-			prompt: 'Var står inte i ”Jag arbetar idag”?',
+			prompt: 'Lägg till inte: Jag arbetar idag.',
 			answer: 'Jag arbetar inte idag.',
 		},
 	]}
