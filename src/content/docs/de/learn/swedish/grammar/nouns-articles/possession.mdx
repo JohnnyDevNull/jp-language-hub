@@ -1,6 +1,6 @@
 ---
 title: Besitz
-description: Bilde schwedische Besitz-Nominalgruppen mit dem s-Genitiv und wähle eine natürliche Besitzerkonstruktion.
+description: So sagst du auf Schwedisch, wem etwas gehört, etwa in „Annas Buch“.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -28,14 +28,22 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Hänge <span lang="sv">-s</span> an ein Substantiv oder einen Namen, damit es zum Besitzer wird: <span lang="sv">Annas bok</span>, <span lang="sv">hundens namn</span>.
-- Nach einem Besitzer steht das Besessene normalerweise ohne Artikel und bestimmte Endung: <span lang="sv">Annas nya bil</span>, nicht <span lang="sv">den Annas bilen</span>.
-- Nutze ein Possessivpronomen, wenn der Besitzer mit *mein, dein, sein, ihr, unser* oder *ihr* ausgedrückt wird.
+- Mit <span lang="sv">-s</span> sagst du, wem etwas gehört:
+  <span lang="sv">Annas bok</span> heißt „Annas Buch“.
+- Nach <span lang="sv">Annas</span> bleibt „Auto“ in der Form
+  <span lang="sv">bil</span>. Das Adjektiv steht in der bestimmten Form:
+  <span lang="sv">Annas nya bil</span>.
+- „Mein Buch“ heißt <span lang="sv">min bok</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Im schwedischen nominalen Besitz steht der Besitzer zuerst und trägt <span lang="sv">-s</span>. Diese Seite behandelt Besitz mit Substantiven und Namen; für Besitzerpronomen gibt es eine eigene Übersicht.
+Im Schwedischen steht zuerst, wem etwas gehört.
+Bei <span lang="sv">Annas bok</span> zeigt die Endung
+<span lang="sv">-s</span>, dass es Annas Buch ist.
+Diesen Fall nennt man [Genitiv](../../../glossary/#genitiv).
+Die Endung kommt auch bei Nomen vor, zum Beispiel
+<span lang="sv">hundens namn</span> (der Name des Hundes).
 
 ## Jetzt anwenden
 
@@ -56,23 +64,27 @@ Der Besitzer steht vor dem besessenen Substantiv:
 | <span lang="sv">hunden</span> | <span lang="sv">hundens namn</span> |
 | <span lang="sv">mina vänner</span> | <span lang="sv">mina vänners hus</span> |
 
-Das <span lang="sv">-s</span> gehört zur ganzen Besitzergruppe. Im Schwedischen schreibt man es ohne Apostroph: <span lang="sv">Eriks rum</span>, nicht <span lang="sv">Erik's rum</span>.
+Die Endung <span lang="sv">-s</span> kommt an das Ende der ganzen
+Gruppe, etwa in <span lang="sv">mina vänners hus</span> (das Haus
+meiner Freunde). In solchen Ausdrücken ist kein Apostroph nötig:
+<span lang="sv">Eriks rum</span> (Eriks Zimmer).
 
-Namen, die bereits auf <span lang="sv">-s</span>, <span lang="sv">-x</span> oder <span lang="sv">-z</span> enden, bekommen normalerweise kein weiteres geschriebenes <span lang="sv">s</span>: <span lang="sv">Lars bok</span>, <span lang="sv">Max cykel</span>.
+Namen auf <span lang="sv">-s</span>, <span lang="sv">-x</span> oder
+<span lang="sv">-z</span> bekommen kein zusätzliches
+<span lang="sv">s</span>: <span lang="sv">Lars bok</span> und
+<span lang="sv">Max cykel</span>. Fehlt das Nomen danach, kann ein
+Apostroph helfen: <span lang="sv">Min hund är äldre än Max’</span>
+heißt „Mein Hund ist älter als der von Max“.
 
-## Das besessene Substantiv bleibt formal unbestimmt
+## Das Nomen nach dem Namen
 
-Nach einem Besitzer steht das Substantiv normalerweise ohne Artikel und ohne einfache bestimmte Endung:
-
-- <span lang="sv">Annas bil</span> — Annas Auto
-- <span lang="sv">Annas nya bil</span> — Annas neues Auto
-- <span lang="sv">hundens namn</span> — der Name des Hundes
-
-Ein Adjektiv erhält seine bestimmt wirkende Form auf <span lang="sv">-a</span>, aber Schwedisch ergänzt trotzdem weder <span lang="sv">den</span> noch eine bestimmte Form beim besessenen Substantiv: <span lang="sv">Annas nya bil</span>.
+Nach dem Namen bleibt das Nomen in der Grundform, etwa
+<span lang="sv">Annas bil</span>. Das Adjektiv hat die bestimmte Form,
+meist mit <span lang="sv">-a</span>: <span lang="sv">Annas nya bil</span>.
 
 ## Andere natürliche Aussagen über Besitz
 
-Der s-Genitiv bildet eine Nominalgruppe. Wenn es darum geht, auszudrücken, wem etwas gehört, ist ein ganzer Satz oft klarer:
+Du kannst auch in einem ganzen Satz sagen, wem etwas gehört:
 
 - <span lang="sv">Boken tillhör Anna.</span> — Das Buch gehört Anna.
 - <span lang="sv">Det är Annas bok.</span> — Es ist Annas Buch.
@@ -86,7 +98,10 @@ Der s-Genitiv bildet eine Nominalgruppe. Wenn es darum geht, auszudrücken, wem 
 	<p slot="sv">Annas nya bil</p>
 </LanguageComparison>
 
-Englisch verwendet hier einen Apostroph; Schwedisch und Deutsch nicht. Schwedisch lässt das besessene Substantiv außerdem ohne eigenen Artikel.
+In diesem Beispiel hat das englische „Anna’s“ einen Apostroph. Im
+Schwedischen und Deutschen steht hier <span lang="sv">Annas</span>.
+Das schwedische Adjektiv hat dieselbe Form wie in
+<span lang="sv">den nya bilen</span>.
 
 <MistakeBox title="Typische Fehler">
 - <span lang="sv">❌ Anna's bok</span> → <span lang="sv">✅ Annas bok</span>
@@ -101,7 +116,7 @@ Stelle den Besitzer voran, füge <span lang="sv">-s</span> an und lasse das Bese
 <QuickCheck items={[
 	{ prompt: 'Sage auf Schwedisch: „der Name des Hundes“.', answer: 'hundens namn' },
 	{ prompt: 'Korrigiere: Eriks bilen.', answer: 'Eriks bil.' },
-	{ prompt: 'Ergänze ny: Annas bil.', answer: 'Annas nya bil.' },
+	{ prompt: 'Ergänze die passende Form von ny: Annas bil.', answer: 'Annas nya bil.' },
 ]} />
 
 <RelatedTopics topics={[

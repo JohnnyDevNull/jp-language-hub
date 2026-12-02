@@ -1,6 +1,6 @@
 ---
 title: Adjektivsteigerung
-description: Bilde schwedische Komparative und Superlative mit regelmäßigen Endungen, unregelmäßigen Formen sowie mer oder mest.
+description: So sagst du auf Schwedisch „schneller“, „am schnellsten“ oder „schneller als“.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -34,19 +34,21 @@ export const snabb = (await getEntry('adjectives', 'sv-snabb'))?.data ?? (() => 
 })();
 
 <KeyTakeaway>
-- Die regelmäßige Reihe ergänzt <span lang="sv">-are</span> und <span lang="sv">-ast</span>:
-  <span lang="sv">{snabb.morphology.en} → {snabb.comparison?.comparative} → {snabb.comparison?.superlative}</span>.
-- <span lang="sv">än</span> bedeutet „als“.
-- Lange und partizipiale Adjektive verwenden oft <span lang="sv">mer</span> und <span lang="sv">mest</span>
-  statt Endungen; nutze nie beide Strategien zugleich.
+- <span lang="sv">Snabb</span> heißt „schnell“,
+  <span lang="sv">snabbare</span> „schneller“ und
+  <span lang="sv">snabbast</span> „am schnellsten“.
+- <span lang="sv">Än</span> heißt „als“:
+  <span lang="sv">snabbare än bussen</span> (schneller als der Bus).
+- Manche Adjektive steigerst du mit <span lang="sv">mer</span> oder
+  <span lang="sv">mest</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedische Adjektive können drei Grade ausdrücken: Positiv, Komparativ und
-Superlativ. Viele kurze Adjektive verwenden die Endungen <span lang="sv">-are</span> und
-<span lang="sv">-ast</span>; andere ändern sich unregelmäßig oder verwenden <span lang="sv">mer</span> und
-<span lang="sv">mest</span>.
+Vergleiche Dinge mit Formen wie <span lang="sv">större</span>
+(größer) und <span lang="sv">störst</span> (am größten).
+Viele Adjektive bekommen eine neue Endung:
+<span lang="sv">snabbare</span> heißt „schneller“.
 
 ## Regelmäßige Steigerung
 
@@ -97,7 +99,7 @@ Bei manchen Adjektiven variiert der Gebrauch. Wenn sowohl eine Form mit Endung
 als auch eine Konstruktion mit <span lang="sv">mer</span> vorkommt, orientiere dich am
 üblichen Gebrauch, statt dieselbe Regel mechanisch auf jedes Wort anzuwenden.
 
-## Attributive Superlative
+## „Am schnellsten“ vor einem Nomen
 
 Vor einem bestimmten Substantiv steht die bestimmte Superlativform des
 Adjektivs. Ihre Endung hängt vom Steigerungsmuster ab:
@@ -121,16 +123,15 @@ ist ebenfalls weit verbreitet.
 	<p slot="sv">stor → större → störst</p>
 </LanguageComparison>
 
-<LanguageComparison title="Analytische Steigerung">
+<LanguageComparison title="Komplizierter">
 	<p slot="de">kompliziert → komplizierter → am kompliziertesten</p>
 	<p slot="en">complicated → more complicated → most complicated</p>
 	<p slot="sv">komplicerad → mer komplicerad → mest komplicerad</p>
 </LanguageComparison>
 
-Alle drei Sprachen haben regelmäßige und unregelmäßige Muster. Englisch
-<span lang="en">more / most</span> kann eine nützliche Brücke zu schwedisch
-<span lang="sv">mer / mest</span> sein, aber die Sprachen wählen das analytische Muster nicht
-bei genau denselben Adjektiven.
+In diesem Beispiel ändert Deutsch die Endung. Englisch benutzt
+<span lang="en">more</span> und <span lang="en">most</span>, Schwedisch
+<span lang="sv">mer</span> und <span lang="sv">mest</span>.
 
 <MistakeBox title="Häufige Fehler">
 Kombiniere nicht beide Steigerungsstrategien:
@@ -154,7 +155,7 @@ anzunehmen, dass es immer Endungen erhält.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Vervollständige die Reihe: gammal → ___ → ___.',
+			prompt: 'Schreibe „älter“ und „am ältesten“: gammal → ___ → ___.',
 			answer: 'äldre, äldst',
 		},
 		{
@@ -162,11 +163,11 @@ anzunehmen, dass es immer Endungen erhält.
 			answer: 'Tåget är snabbare än bussen.',
 		},
 		{
-			prompt: 'Steigere komplicerad.',
+			prompt: 'Schreibe die Formen für „komplizierter“ und „am kompliziertesten“.',
 			answer: 'mer komplicerad, mest komplicerad',
 		},
 		{
-			prompt: 'Korrigiere diese Wortgruppe: det störst huset.',
+			prompt: 'Korrigiere: det störst huset.',
 			answer: 'det största huset',
 		},
 	]}

@@ -28,6 +28,7 @@ import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RuleBox from '~/components/RuleBox.astro';
+import SentenceSchema from '~/components/SentenceSchema.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
@@ -36,22 +37,22 @@ export const snabb = (await getEntry('adjectives', 'sv-snabb'))?.data ?? (() => 
 })();
 
 <KeyTakeaway>
-- Viele Adverbien der Art und Weise verwenden die <span lang="sv">-t</span>-Form des
-  Adjektivs, dieselbe Form, die du bei einem Ett-Wort benutzt:
-  <span lang="sv">{snabb.morphology.ett}</span>.
-- Zwei Gruppen lassen sich nicht ableiten und müssen auswendig gelernt werden:
-  <span lang="sv">gärna — hellre — helst</span> und die Richtungs-/Lage-Paare wie
-  <span lang="sv">hem / hemma</span>.
-- Viele Satzadverbiale folgen demselben Stellungsmuster wie <span lang="sv">inte</span>;
-  nutze die eigene Wortstellungs-Seite, wenn es um die Position geht.
+- In <span lang="sv">Han springer snabbt</span> (Er läuft schnell)
+  sagt <span lang="sv">snabbt</span>, wie er läuft. Viele Adverbien
+  verwenden die Form für ett-Wörter.
+- <span lang="sv">Hem</span> bedeutet „nach Hause“,
+  <span lang="sv">hemma</span> bedeutet „zu Hause“.
+- Vergleiche <span lang="sv">Hon kommer alltid sent</span> mit
+  <span lang="sv">eftersom hon alltid kommer sent</span>.
+  <span lang="sv">Alltid</span> und das Verb wechseln ihren Platz.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Viele schwedische Adverbien der Art und Weise sind einfach die Ett-Form eines
-Adjektivs. Das macht die häufigste Bildung einfach – schwieriger sind die
-unabhängigen Adverbien, die Stellung der Satzadverbiale und die Paare, die Ort
-von Richtung unterscheiden.
+Ein Adverb kann sagen, wie, wo oder wann etwas geschieht.
+In <span lang="sv">Hon talar tydligt</span> (Sie spricht deutlich) sagt
+<span lang="sv">tydligt</span>, wie sie spricht. Andere Adverbien sagen,
+wie oft oder wie sicher etwas geschieht.
 
 ## Adverbien aus Adjektiven
 
@@ -85,7 +86,7 @@ erwarteten Form ab:
 | --- | --- | --- |
 | <span lang="sv">bra</span> | gut | auch das Adjektiv gut; <span lang="sv">Han sjunger bra.</span> |
 | <span lang="sv">väl</span> | gut | enger als <span lang="sv">bra</span>: <span lang="sv">väl gjort</span> |
-| <span lang="sv">illa</span> | schlecht | <span lang="sv">Han mår illa.</span> |
+| <span lang="sv">illa</span> | schlecht | <span lang="sv">Han sjunger illa.</span> |
 | <span lang="sv">gärna</span> | gern, bereitwillig | kein Adjektiv dahinter |
 | <span lang="sv">mycket</span> | sehr, viel | mit Adjektiven: <span lang="sv">mycket bra</span> |
 
@@ -120,7 +121,7 @@ größeren Schweregrad zielt. Die Grenze ist nicht scharf, lerne sie daher in
 Phrasen. Siehe
 [Adjektivsteigerung](../adjective-comparison/).
 
-## Orts- und Richtungspaare
+## Wörter für Ort und Richtung
 
 Das Schwedische hält Lage und Richtung mit zwei getrennten Wörtern
 auseinander. Deutsch und Englisch nutzen nicht genau diese schwedische
@@ -131,8 +132,8 @@ Aufteilung, daher müssen die Paare als Paare gelernt werden:
 | <span lang="sv">hem</span> | <span lang="sv">hemma</span> | <span lang="sv">Jag går hem.</span> · <span lang="sv">Jag är hemma.</span> |
 | <span lang="sv">ut</span> | <span lang="sv">ute</span> | <span lang="sv">Vi går ut.</span> · <span lang="sv">Vi är ute.</span> |
 | <span lang="sv">in</span> | <span lang="sv">inne</span> | <span lang="sv">Kom in!</span> · <span lang="sv">Hon är inne.</span> |
-| <span lang="sv">upp</span> | <span lang="sv">uppe</span> | <span lang="sv">Han går upp.</span> · <span lang="sv">Han är uppe.</span> |
-| <span lang="sv">ner</span> | <span lang="sv">nere</span> | <span lang="sv">Gå ner!</span> · <span lang="sv">Hon är nere.</span> |
+| <span lang="sv">upp</span> | <span lang="sv">uppe</span> | <span lang="sv">Han går upp till sovrummet.</span> · <span lang="sv">Han är uppe i sovrummet.</span> |
+| <span lang="sv">ner</span> | <span lang="sv">nere</span> | <span lang="sv">Gå ner till källaren!</span> · <span lang="sv">Hon är nere i källaren.</span> |
 | <span lang="sv">bort</span> | <span lang="sv">borta</span> | <span lang="sv">Han reste bort.</span> · <span lang="sv">Han är borta.</span> |
 | <span lang="sv">dit</span> | <span lang="sv">där</span> | <span lang="sv">Vi åker dit.</span> · <span lang="sv">Vi är där.</span> |
 
@@ -140,20 +141,31 @@ Dieselbe Aufteilung zieht sich durch die Fragewörter <span lang="sv">vart</span
 <span lang="sv">var</span>. Siehe
 [Fragewörter](../../questions-negation/question-words/).
 
-## Wo Satzadverbiale stehen
+## Wo Satzadverbien stehen
 
-Viele Satzadverbiale, darunter <span lang="sv">alltid</span>, <span lang="sv">aldrig</span> und
-<span lang="sv">ofta</span>, folgen demselben Stellungsmuster wie <span lang="sv">inte</span>: nach dem
-<span lang="sv">finit verb</span> im Hauptsatz, davor im Nebensatz. Manche Adverbien verhalten
-sich enger, nutze daher die Wortstellungs-Seite, wenn die Position die
-Hauptfrage ist.
+Ein [Satzadverb](../../../glossary/#satsadverbial) bezieht sich auf den
+ganzen Satz. <span lang="sv">Alltid</span> (immer) steht in diesem
+Aussagesatz hinter dem konjugierten Verb. Im Nebensatz mit
+<span lang="sv">eftersom</span> (weil) steht es davor.
 
-- <span lang="sv">Hon kommer alltid sent.</span>
-- <span lang="sv">…eftersom hon alltid kommer sent.</span>
+<SentenceSchema
+	caption="Alltid im Aussagesatz"
+	rowHeader="Satzteil"
+	columns={['1 fundament', '2 finit verb', 'satsadverbial', 'adverbial']}
+	rows={[{ label: 'Aussage', cells: ['Hon', 'kommer', 'alltid', 'sent.'] }]}
+/>
 
-Siehe [Stellung von *inte*](../../sentence-structure/inte-placement/).
+<SentenceSchema
+	caption="Alltid nach eftersom"
+	rowHeader="Satzteil"
+	columns={['bisatsinledare', 'subjekt', 'satsadverbial', 'finit verb', 'adverbial']}
+	rows={[{ label: 'Grund', cells: ['eftersom', 'hon', 'alltid', 'kommer', 'sent'] }]}
+/>
 
-## Die kleinen Einstellungswörter
+Weitere Beispiele findest du unter
+[Stellung von inte](../../sentence-structure/inte-placement/).
+
+## Kleine Wörter für Erwartungen und Vermutungen
 
 <span lang="sv">Ju</span>, <span lang="sv">nog</span>, <span lang="sv">väl</span> und <span lang="sv">visst</span> fügen eher Haltung
 als Information hinzu, ganz ähnlich wie im Deutschen
@@ -181,7 +193,7 @@ Mechanismus vertraut ist.
 	  ✅ <span lang="sv">Han springer snabbt.</span>
 	- ❌ <span lang="sv">Jag är hem.</span>
 	  ✅ <span lang="sv">Jag är hemma.</span>
-	- ❌ <span lang="sv">Jag går hemma.</span>
+	- ❌ <span lang="sv">Jag går hemma.</span> für „Ich gehe nach Hause“
 	  ✅ <span lang="sv">Jag går hem.</span>
 	- ❌ <span lang="sv">Jag vill mer gärna stanna.</span>
 	  ✅ <span lang="sv">Jag vill hellre stanna.</span>
@@ -201,19 +213,19 @@ Gruppen, die sich nicht ableiten lassen:
 <QuickCheck
 	items={[
 		{
-			prompt: 'Bilde aus tydlig ein Adverb und benutze es: „Sie spricht klar.“',
+			prompt: 'Bilde das Adverb zu tydlig: „Sie spricht deutlich.“',
 			answer: 'Hon talar tydligt.',
 		},
 		{
-			prompt: 'hem oder hemma? Jag är ___. · Jag går ___.',
+			prompt: 'Ergänze hem oder hemma: Jag är ___. · Jag går ___.',
 			answer: 'Jag är hemma. · Jag går hem.',
 		},
 		{
-			prompt: 'Vervollständige die Reihe: gärna → ___ → ___.',
+			prompt: 'Ergänze: gärna → ___ → ___.',
 			answer: 'hellre, helst',
 		},
 		{
-			prompt: 'Korrigiere diesen Satz: …eftersom hon kommer alltid sent.',
+			prompt: 'Korrigiere die Wortstellung: …eftersom hon kommer alltid sent.',
 			answer: '…eftersom hon alltid kommer sent.',
 		},
 	]}

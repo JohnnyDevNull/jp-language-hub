@@ -1,5 +1,5 @@
 ---
-title: Pluralübersicht
+title: Pluralformen
 description: Erkenne die wichtigsten schwedischen Pluralmuster und verstehe, warum du jedes Substantiv mit seinen Pluralformen lernen solltest.
 metaLanguage: de
 grammarLanguage: sv
@@ -28,14 +28,21 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Der unbestimmte Plural folgt einem von fünf Mustern: <span lang="sv">-or</span>, <span lang="sv">-ar</span>, <span lang="sv">-er</span>, <span lang="sv">-n</span> oder keiner Endung.
-- Genus und Wortende grenzen die Vermutung nur ein; den Plural musst du mit dem Substantiv lernen.
-- Keine Endung bedeutet nicht Singular: <span lang="sv">tre hus</span> ist Plural.
+- Es gibt verschiedene Endungen für die Mehrzahl, etwa
+  <span lang="sv">en flicka → flickor</span> und
+  <span lang="sv">en sko → skor</span>.
+- Lerne die Mehrzahl mit dem Nomen. Bei en-Wörtern gibt es zum Beispiel
+  <span lang="sv">bilar</span> und <span lang="sv">telefoner</span>.
+- Auch ohne Endung kann die Form im Plural stehen:
+  <span lang="sv">tre hus</span> (drei Häuser).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedische Substantive bilden den unbestimmten Plural auf verschiedene Arten. Genus und Wortende geben hilfreiche Hinweise, sagen aber nicht jedes Wort voraus. Lerne ein Substantiv für sicheren Gebrauch mit Genus und Plural.
+Schau dir an, wie sich das Nomen verändert, wenn mehrere gemeint sind.
+<span lang="sv">Flickor</span> heißt „Mädchen“,
+<span lang="sv">flickorna</span> heißt „die Mädchen“.
+Die Tabelle zeigt häufige Formen in der Mehrzahl.
 
 ## Die wichtigsten Pluralmuster
 
@@ -46,6 +53,7 @@ Traditionelle Beschreibungen ordnen schwedische Substantive nach ihren Pluralend
 | <span lang="sv">-or</span> | <span lang="sv">en flicka</span> | <span lang="sv">flickor</span> | <span lang="sv">flickorna</span> |
 | <span lang="sv">-ar</span> | <span lang="sv">en bil</span> | <span lang="sv">bilar</span> | <span lang="sv">bilarna</span> |
 | <span lang="sv">-er</span> | <span lang="sv">en telefon</span> | <span lang="sv">telefoner</span> | <span lang="sv">telefonerna</span> |
+| <span lang="sv">-r</span> | <span lang="sv">en sko</span> | <span lang="sv">skor</span> | <span lang="sv">skorna</span> |
 | <span lang="sv">-n</span> | <span lang="sv">ett äpple</span> | <span lang="sv">äpplen</span> | <span lang="sv">äpplena</span> |
 | keine Endung | <span lang="sv">ett hus</span> | <span lang="sv">hus</span> | <span lang="sv">husen</span> |
 
@@ -86,17 +94,22 @@ Zwei häufige Wörter verhalten sich anders:
 - <span lang="sv">ett faktum → fakta</span> — der Plural lautet <span lang="sv">fakta</span> und wird auch oft als Massensubstantiv behandelt.
 - <span lang="sv">ett datum → datum</span> — im Plural unverändert.
 
-Übertrage das nicht auf jedes Wort auf <span lang="sv">-um</span>: Das alltägliche <span lang="sv">ett centrum</span> heißt im Plural meist <span lang="sv">centrum</span>; das lateinische <span lang="sv">centra</span> ist auf formelle Texte beschränkt.
+Für <span lang="sv">centrum</span> sind die üblichen Formen
+<span lang="sv">ett centrum, centrumet, flera centrum, centrumen</span>.
+Andere Formen wie <span lang="sv">centra</span> kommen in manchen Texten vor.
 
-## Zahl nach Numeralen
+## Mehrzahl nach einer Zahl
 
-Nach Zahlen größer als eins steht der unbestimmte Plural:
+Wenn du einfach zählst, verwende den
+[unbestimmten Plural](../../../glossary/#obestämd-form):
 
 - <span lang="sv">en bil</span>
 - <span lang="sv">två bilar</span>
 - <span lang="sv">tre hus</span>
 
-Die fehlende sichtbare Endung in <span lang="sv">tre hus</span> macht das Substantiv nicht zum Singular; Zahl und Kontext zeigen den Plural.
+In <span lang="sv">tre hus</span> zeigt die Zahl den Plural. Meinst du zwei
+bestimmte Autos, verwendest du die bestimmte Form:
+<span lang="sv">de två bilarna</span> (die zwei Autos).
 
 ## Direkter Vergleich
 
@@ -126,9 +139,9 @@ Lerne die vier Formen, nicht eine erratene Gruppennummer: <span lang="sv"><stron
 </MemoryTip>
 
 <QuickCheck items={[
-	{ prompt: 'Nenne den unbestimmten Plural von en vecka, en telefon und ett barn.', answer: 'veckor, telefoner, barn' },
-	{ prompt: 'Wie lauten die zwei Pluralformen von en bok?', answer: 'böcker, böckerna' },
-	{ prompt: 'Ergänze: ett museum → ___ → ___.', answer: 'museer, museerna' },
+	{ prompt: 'Schreibe den unbestimmten Plural von en vecka, en telefon und ett barn.', answer: 'veckor, telefoner, barn' },
+	{ prompt: 'Schreibe „Bücher“ und „die Bücher“, ausgehend von en bok.', answer: 'böcker, böckerna' },
+	{ prompt: 'Schreibe „Museen“ und „die Museen“, ausgehend von ett museum.', answer: 'museer, museerna' },
 ]} />
 
 <RelatedTopics topics={[

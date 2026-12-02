@@ -1,6 +1,6 @@
 ---
 title: Substantivformen
-description: Lies und bilde die vier zentralen schwedischen Substantivformen für Singular, Plural, unbestimmten und bestimmten Bezug.
+description: Die schwedischen Formen für „ein Auto“, „das Auto“, „Autos“ und „die Autos“.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -30,14 +30,23 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Jedes Substantiv hat vier zentrale Formen: unbestimmt und bestimmt, Singular und Plural — <span lang="sv">en bil — bilen — bilar — bilarna</span>.
-- Die einfache Bestimmtheit ist eine **Endung** am Substantiv, kein eigener Artikel.
-- Der bestimmte Plural baut auf dem unbestimmten Plural auf; diese Form musst du daher zuerst kennen.
+- <span lang="sv">En bil</span> heißt „ein Auto“,
+  <span lang="sv">bilen</span> heißt „das Auto“.
+- <span lang="sv">Bilar</span> heißt „Autos“,
+  <span lang="sv">bilarna</span> heißt „die Autos“.
+- Lerne den Plural gleich mit dem Singular. Beide Formen können gleich
+  aussehen, wie bei <span lang="sv">hus</span> (Haus oder Häuser).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Ein schwedisches Substantiv lernt man üblicherweise mit vier Formen: unbestimmter Singular, bestimmter Singular, unbestimmter Plural und bestimmter Plural. Zusammen zeigen sie Bedeutung und Formbildung leichter.
+Viele zählbare Nomen haben vier häufige Formen. Die
+[unbestimmte Form](../../../glossary/#obestämd-form) bedeutet „ein Auto“
+oder „Autos“, ohne zu sagen, welche gemeint sind. Die
+[bestimmte Form](../../../glossary/#bestämd-form) bedeutet „das Auto“ oder
+„die Autos“, von denen die Rede ist. Bei Wörtern wie
+<span lang="sv">socker</span> (Zucker) und <span lang="sv">kläder</span>
+(Kleidung) verwendet man normalerweise weniger Formen.
 
 ## Das Muster mit vier Formen
 
@@ -53,7 +62,7 @@ Bei einem ett-Wort ohne eigene unbestimmte Pluralendung:
 | Singular | <span lang="sv">ett hus</span> | <span lang="sv">huset</span> |
 | Plural | <span lang="sv">hus</span> | <span lang="sv">husen</span> |
 
-## Bestimmtheit im Singular
+## Die Form für „das Auto“
 
 Der unbestimmte Singular verwendet <span lang="sv">en</span> oder <span lang="sv">ett</span>. Der einfache bestimmte Singular erhält normalerweise eine Endung:
 
@@ -64,7 +73,7 @@ Der unbestimmte Singular verwendet <span lang="sv">en</span> oder <span lang="sv
 
 Die kürzere Endung erscheint oft, wenn das Substantiv bereits auf einen Vokal endet.
 
-## Bestimmtheit im Plural
+## Die Form für „die Autos“
 
 Der unbestimmte Plural ist je nach Substantiv verschieden. Der bestimmte Plural fügt dann eine bestimmte Endung an diese Pluralform an:
 
@@ -75,19 +84,22 @@ Der unbestimmte Plural ist je nach Substantiv verschieden. Der bestimmte Plural 
 
 Die [Pluralübersicht](../plural-overview/) ordnet die wichtigsten Muster und Ausnahmen.
 
-## Bestimmte Substantive mit Adjektiven
+## Ein Adjektiv vor dem Nomen
 
-Ein einfaches Substantiv braucht nur seine Endung:
+In <span lang="sv">Bilen är ny</span> (Das Auto ist neu) zeigt nur die
+Endung <span lang="sv">-en</span>, dass „das Auto“ gemeint ist.
+Steht das Adjektiv vor dem Nomen, kommt auch ein Artikel davor:
 
-<p lang="sv">Bilen är ny.</p>
+<p lang="sv"><strong>Den</strong> nya bil<strong>en</strong> är dyr.</p>
 
-Mit einem attributiven Adjektiv verwendet Standardschwedisch normalerweise zusätzlich einen bestimmten Artikel, während die bestimmte Endung am Substantiv bleibt. Das heißt **doppelte Bestimmtheit**:
+Das Auto wird zweimal bestimmt. Deshalb heißt das Muster
+[doppelte Bestimmtheit](../../../glossary/#dubbel-bestämdhet).
+Mehr Beispiele stehen unter [Adjektivformen](../../adjectives-adverbs/agreement/#bestimmte-nominalphrasen-und-doppelte-bestimmtheit).
 
-<p lang="sv">Den nya bilen är dyr.</p>
-
-Unter [Adjektivkongruenz](../../adjectives-adverbs/agreement/#bestimmte-nominalphrasen-und-doppelte-bestimmtheit) findest du das vollständige Muster, die Formen für Genus und Zahl sowie die Besitz-Ausnahme.
-
-Demonstrativa wie <span lang="sv">den här</span> und <span lang="sv">det där</span> stehen ebenfalls normalerweise mit einem bestimmten Substantiv: <span lang="sv">den här bilen</span>, <span lang="sv">det där huset</span>. Siehe [Demonstrativa mit här und där](../../pronouns-roles/demonstratives-har-dar/).
+Auch nach <span lang="sv">den här</span> und
+<span lang="sv">det där</span> steht meist die bestimmte Form:
+<span lang="sv">den här bilen</span> und <span lang="sv">det där huset</span>.
+Siehe [Zeigewörter mit här und där](../../pronouns-roles/demonstratives-har-dar/).
 
 ## Direkter Vergleich
 
@@ -129,8 +141,8 @@ Speichere Substantive als vierteiligen Rhythmus: <span lang="sv"><strong>en bil 
 
 <QuickCheck items={[
 	{ prompt: 'Nenne die vier Formen von ett hus.', answer: 'ett hus — huset — hus — husen' },
-	{ prompt: 'Wie lautet der bestimmte Plural von flickor?', answer: 'flickorna' },
-	{ prompt: 'Korrigiere diese Gruppe: den stora bil.', answer: 'den stora bilen' },
+	{ prompt: 'Schreibe „die Mädchen“. Verwende als Ausgangsform flickor.', answer: 'flickorna' },
+	{ prompt: 'Korrigiere: den stora bil.', answer: 'den stora bilen' },
 ]} />
 
 <RelatedTopics topics={[

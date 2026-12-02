@@ -1,5 +1,5 @@
 ---
-title: Adjektivkongruenz
+title: Adjektivformen
 description: Wähle die richtige schwedische Adjektivform für en-Wörter, ett-Wörter, Pluralformen und bestimmte Nominalphrasen.
 metaLanguage: de
 grammarLanguage: sv
@@ -43,19 +43,21 @@ export const glad = (await getEntry('adjectives', 'sv-glad'))?.data ?? (() => {
 })();
 
 <KeyTakeaway>
-- Das indefinite Muster ist Grundform, <span lang="sv">-t</span>, <span lang="sv">-a</span>:
-  <span lang="sv">en stor bil</span>, <span lang="sv">ett stort hus</span>, <span lang="sv">stora bilar</span>.
-- Die Pluralform ist bei en-Wörtern und ett-Wörtern identisch.
-- Eine bestimmte Nominalphrase markiert Bestimmtheit zweimal: Artikel plus
-  bestimmtes Adjektiv plus bestimmtes Substantiv — <span lang="sv">den stora bilen</span>.
+- <span lang="sv">En stor bil</span> heißt „ein großes Auto“,
+  <span lang="sv">ett stort hus</span> heißt „ein großes Haus“.
+- In der Mehrzahl sagst du <span lang="sv">stora bilar</span> oder
+  <span lang="sv">stora hus</span>.
+- In <span lang="sv">**den** stora bil**en**</span> (das große Auto)
+  zeigen zwei Stellen, dass „das“ gemeint ist.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedische Adjektive richten sich nach Genus und Numerus des Substantivs, das
-sie beschreiben. Attributive Adjektive innerhalb von Nominalphrasen spiegeln
-außerdem wider, ob die Phrase indefinit oder definit ist. Das zentrale Muster
-für Anfänger ist **Grundform**, **-t** und **-a**.
+Die Form des Adjektivs richtet sich danach, wen oder was es beschreibt.
+Bei <span lang="sv">en bil</span> (ein Auto) steht
+<span lang="sv">stor</span>, bei <span lang="sv">ett hus</span> (ein Haus)
+steht <span lang="sv">stort</span>. In der Tabelle siehst du die Form,
+die vor dem Nomen steht.
 
 ## Jetzt anwenden
 
@@ -141,7 +143,7 @@ decken die meisten Adjektive ab:
 
 | Stammmuster | en-Form | ett-Form | Plural / definit |
 | --- | --- | --- | --- |
-| betonter Vokal | <span lang="sv">ny</span>, <span lang="sv">blå</span> | <span lang="sv">nytt</span>, <span lang="sv">blått</span> | <span lang="sv">nya</span>, <span lang="sv">blåa</span> |
+| betonter Vokal | <span lang="sv">ny</span>, <span lang="sv">blå</span> | <span lang="sv">nytt</span>, <span lang="sv">blått</span> | <span lang="sv">nya</span>, <span lang="sv">blåa</span> oder <span lang="sv">blå</span> |
 | Vokal + <span lang="sv">-d</span> | <span lang="sv">röd</span>, <span lang="sv">god</span> | <span lang="sv">rött</span>, <span lang="sv">gott</span> | <span lang="sv">röda</span>, <span lang="sv">goda</span> |
 | Konsonant + <span lang="sv">-d</span> | <span lang="sv">hård</span> | <span lang="sv">hårt</span> | <span lang="sv">hårda</span> |
 | Vokal + <span lang="sv">-t</span> | <span lang="sv">vit</span>, <span lang="sv">söt</span> | <span lang="sv">vitt</span>, <span lang="sv">sött</span> | <span lang="sv">vita</span>, <span lang="sv">söta</span> |
@@ -163,16 +165,18 @@ Das Muster, das du dir zuerst einprägen solltest, ist die
 <span lang="sv">ett öppet fönster</span>, aber
 <span lang="sv">öppna fönster</span>.
 
-## Adjektive, die sich nie ändern
+## Adjektive mit derselben Form für alle Nomen
 
 Eine kleine Gruppe nimmt überhaupt keine Endungen an. Sie zu verwenden ist
 einfach, sobald du weißt, welche das sind:
 
 <span lang="sv">bra</span>, <span lang="sv">kul</span>,
-<span lang="sv">äkta</span>, <span lang="sv">sakta</span>,
+<span lang="sv">äkta</span>, <span lang="sv">lagom</span>,
 <span lang="sv">främmande</span> sowie Farbwörter wie
 <span lang="sv">rosa</span>, <span lang="sv">lila</span>,
-<span lang="sv">beige</span>.
+<span lang="sv">beige</span>. In geschriebenen Texten bleibt
+<span lang="sv">beige</span> gewöhnlich gleich, gesprochen kommen auch
+Formen mit Endung vor.
 
 - <span lang="sv">ett bra hus</span>, <span lang="sv">bra bilar</span>
 - <span lang="sv">ett rosa hus</span>, <span lang="sv">rosa bilar</span>
@@ -203,33 +207,23 @@ Partizip-Präsens-Formen auf <span lang="sv">-ande</span> und
 Partizip-Perfekt-Formen sind auch die Grundlage des bli-Passivs. Siehe
 [Passiv](../../verb-patterns-voice/passive/).
 
-## Das optionale maskuline -e
+## Die Form auf -e
 
-Bei Bezug auf eine männliche Person kann die bestimmte Form
-<span lang="sv">-e</span> statt <span lang="sv">-a</span> annehmen:
-
-- <span lang="sv">den gamle mannen</span> neben
-  <span lang="sv">den gamla mannen</span>
-- <span lang="sv">min gode vän</span>
-
-Das ist optional und gehört einem leicht formellen oder traditionellen
-Register an; es überlebt auch in festen Namen wie
-<span lang="sv">Karl den store</span>. Die
-<span lang="sv">-a</span>-Form ist immer akzeptabel — behandle
-<span lang="sv">-e</span> also eher als etwas zum Wiedererkennen denn als
-anzuwendende Regel.
+Bei einem Mann kann die bestimmte Form mit
+<span lang="sv">-e</span> enden:
+<span lang="sv">den gamle mannen</span> oder <span lang="sv">min gode vän</span>.
+In solchen Ausdrücken ist <span lang="sv">-a</span> ebenfalls möglich.
+<span lang="sv">-e</span> kann förmlich oder traditionell klingen.
+In festen Namen bleibt es erhalten, etwa in
+<span lang="sv">Karl den store</span> (Karl der Große).
 
 ## Bestimmte Nominalphrasen und doppelte Bestimmtheit
 
-Ein Substantiv ohne attributives Adjektiv markiert Bestimmtheit normalerweise
-nur mit seiner Endung:
-
-<p lang="sv">bilen · huset · bilarna</p>
-
-Wird ein attributives Adjektiv hinzugefügt, markiert das Standardschwedische
-Bestimmtheit normalerweise zweimal: mit einem eigenen bestimmten Artikel vor
-dem Adjektiv und mit der bestimmten Endung am Substantiv. Diese Konstruktion
-heißt **doppelte Bestimmtheit**.
+In <span lang="sv">bilen</span> (das Auto) zeigt die Endung, dass „das“
+gemeint ist. Steht ein Adjektiv davor, kommt auch ein Artikel hinzu.
+Das nennt man
+[doppelte Bestimmtheit](../../../glossary/#dubbel-bestämdhet):
+<span lang="sv">**den** stora bil**en**</span> (das große Auto).
 
 | Numerus und Genus | Bestimmter Artikel | Adjektiv | Bestimmtes Substantiv | Vollständige Phrase |
 | --- | --- | --- | --- | --- |
@@ -326,11 +320,11 @@ Für eine bestimmte Phrase verwende die vertraute <span lang="sv">-a</span>-Form
 			answer: 'öppet, öppna',
 		},
 		{
-			prompt: 'Bilde den … bilen mit liten in der bestimmten Form.',
+			prompt: 'Ergänze die passende Form von liten: den … bilen.',
 			answer: 'den lilla bilen',
 		},
 		{
-			prompt: 'Korrigiere diese Phrase: det stora hus.',
+			prompt: 'Korrigiere: det stora hus.',
 			answer: 'det stora huset',
 		},
 	]}

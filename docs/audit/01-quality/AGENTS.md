@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — D6 brought the German explanations of nouns, adjectives
+  and adverbs in line with S6. Quality, build and length checks passed.
+  The examples, self-check answers and adverb tables match the source.
+  Three sample tasks await native German review. Next: V6.
+
 - 2026-12-02 — S6 audited and fixed eight Swedish noun, adjective and
   adverb pages. It qualified the four-form noun rule, added the
   plural of `sko` and explained the two adjective spellings and adverb
