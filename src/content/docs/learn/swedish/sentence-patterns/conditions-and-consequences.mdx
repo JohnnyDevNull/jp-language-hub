@@ -30,8 +30,8 @@ import TagList from '~/components/TagList.astro';
 - Start with <span lang="sv">om</span> for an everyday “if,” and use <span lang="sv">om … inte</span> for
   the most direct “if not” or many everyday “unless” messages.
 - Use <span lang="sv">i så fall</span> for “in that case” and <span lang="sv">annars</span> for “otherwise.”
-- This page gives production frames; Conditionals owns the form-and-meaning
-  system, and the word-order pages own clause position.
+- An opening condition goes in front of the main verb and its subject:
+  <span lang="sv">Om det regnar stannar jag hemma.</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -64,11 +64,15 @@ counterfactual forms, use [Conditionals](../../grammar/mood-politeness-reports/c
 | <span lang="sv">Det innebär att …</span> | that means, that entails | formal |
 | <span lang="sv">vilket betyder att …</span> | which means that | neutral |
 | <span lang="sv">Det leder till att …</span> | that leads to | neutral to formal |
-| <span lang="sv">… så att …</span> | so that, marking the result | neutral |
+| <span lang="sv">… så att …</span> | so that, showing a result or purpose | neutral |
 
 When <span lang="sv">därför</span> or <span lang="sv">annars</span> fills position one, Swedish uses the V2
 pattern: <span lang="sv">annars kommer vi för sent</span>. See
 [Inversion](../../grammar/sentence-structure/inversion/) for the position rule.
+
+Compare the result <span lang="sv">Det regnade hela dagen så att marken blev
+genomblöt</span> (it rained all day, leaving the ground soaked) with the purpose
+<span lang="sv">Tala högre så att alla hör</span> (speak up so everyone can hear).
 
 ## Direct comparison
 
@@ -78,8 +82,9 @@ pattern: <span lang="sv">annars kommer vi för sent</span>. See
 	<p slot="sv">Om det regnar stannar jag hemma.</p>
 </LanguageComparison>
 
-German behaves the same way — the fronted clause forces the verb into second
-position — so German is the right model here and English the misleading one.
+When the condition comes first, Swedish has <span lang="sv">stannar jag</span>
+and German has <span lang="de">bleibe ich</span>. In English the subject stays
+first in the main clause, as in *I’ll stay*.
 
 <LanguageComparison title="Unless">
 	<p slot="de">Wir gehen raus, wenn es nicht regnet.</p>

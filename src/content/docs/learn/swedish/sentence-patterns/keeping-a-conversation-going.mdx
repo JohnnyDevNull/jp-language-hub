@@ -29,17 +29,16 @@ import TagList from '~/components/TagList.astro';
 <KeyTakeaway>
 - Swedish keeps a conversation alive with very short questions:
   <span lang="sv">Hur så?</span>, <span lang="sv">Och sen då?</span>, <span lang="sv">Hur menar du?</span>
-- <span lang="sv">Förresten</span> and <span lang="sv">apropå</span> are the two standard topic-shift
-  openers; <span lang="sv">apropå</span> links to what was just said, <span lang="sv">förresten</span> does
-  not have to.
+- <span lang="sv">Förresten</span> and <span lang="sv">apropå</span> can both introduce a new topic. Say <span lang="sv">apropå det</span> when the
+  new topic brings to mind something the other person just said.
 - An interruption is prefaced, not just started:
   <span lang="sv">Förlåt att jag avbryter, men …</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-These are the phrases that make a conversation feel two-sided. None of them
-carries content, which is exactly why they can be learned as fixed units.
+After someone tells you a story, you can ask <span lang="sv">Vad hände sen?</span>
+to hear what happened next. When a point is unclear, try <span lang="sv">Hur menar du?</span>.
 
 ## Asking a follow-up question
 
@@ -96,9 +95,8 @@ carries content, which is exactly why they can be learned as fixed units.
 	<p slot="sv">Förlåt att jag avbryter, men …</p>
 </LanguageComparison>
 
-<span lang="sv">Förlåt</span> apologizes for something you are doing; <span lang="sv">ursäkta</span> asks
-for attention. Both work here, and the <span lang="sv">att</span>-clause is obligatory in the
-first pattern.
+<span lang="sv">Förlåt</span> introduces an apology in <span lang="sv">Förlåt att jag avbryter</span>.
+<span lang="sv">Ursäkta, men …</span> is a shorter way to ask for a turn.
 
 <LanguageComparison title="Playing a point back">
 	<p slot="de">Du sagst also, dass es zu teuer ist.</p>
@@ -109,7 +107,7 @@ first pattern.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Ask what someone means, in two words.',
+			prompt: 'Ask what someone means.',
 			answer: 'Hur menar du?',
 		},
 		{

@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — S7 revised model phrases, dialogues and self-checks
+  for 14 Swedish sentence-pattern pages, including negative questions,
+  expressing opinions and numbered train tracks. Quality, build and
+  length checks passed. Next: D7.
+
 - 2026-12-02 — V6 aligned Swedish noun and adjective terminology with
   the revised examples, matched the adverb position tables, and explained
   the three new terms in the Swedish glossary. Quality, build and length
