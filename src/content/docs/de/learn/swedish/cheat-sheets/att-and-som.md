@@ -27,16 +27,17 @@ related:
 | <span lang="sv">bisatsinledare</span> — ein Gedanke oder eine Aussage folgt | <span lang="sv">att</span> | <span lang="sv">Jag tycker att huset är dyrt.</span> |
 | <span lang="sv">relativpronomen</span> — es beschreibt das Substantiv davor | <span lang="sv">som</span> | <span lang="sv">en kompis som bor i Malmö</span> |
 
-## Die Entscheidung in einer Frage
+## Welches Wort passt?
 
 Was tut der Nebensatz?
 
 - Beschreibt das Wort davor → <span lang="sv">som</span>
 - Sagt, was jemand denkt, sagt oder weiß → <span lang="sv">att</span>
-- Liefert ein Verb ohne neues Subjekt → <span lang="sv">att</span> + Infinitiv
+- Leitet ein Verb in der Grundform ein → <span lang="sv">att</span> + Infinitiv
 
-Deutscher Test: Passt <span lang="de">der</span>, <span lang="de">die</span> oder
-<span lang="de">das</span>, nimmt Schwedisch <span lang="sv">som</span>.
+<span lang="sv">Nyheten som jag hörde</span> heißt „die Nachricht, die
+ich gehört habe“. <span lang="sv">Nyheten att laget vann</span> heißt „die
+Nachricht, dass die Mannschaft gewonnen hat“.
 
 ## Innerhalb des Nebensatzes
 
@@ -46,16 +47,16 @@ Deutscher Test: Passt <span lang="de">der</span>, <span lang="de">die</span> ode
 | Relativ, Subjekt | <span lang="sv">som</span> | — | <span lang="sv">bor</span> |
 | Relativ, Objekt | <span lang="sv">som</span> | <span lang="sv">jag</span> | <span lang="sv">läste</span> |
 
-<span lang="sv">Som</span> ist selbst das Subjekt in Zeile zwei, deshalb bleibt
-dieses Feld leer. <span lang="sv">Att</span> übernimmt nie eine Rolle, deshalb
-folgt immer ein Subjekt danach.
+In Zeile zwei steht <span lang="sv">som</span> für die Person, die dort wohnt.
+In der ersten Zeile leitet <span lang="sv">att</span> den Nebensatz ein.
+<span lang="sv">Han</span> ist das Subjekt in diesem Nebensatz.
 
 ## Kein att nach einem Modalverb
 
 | Bloßer Infinitiv | Mit <span lang="sv">att</span> |
 | --- | --- |
 | <span lang="sv">Jag kan simma.</span> | <span lang="sv">Jag lär mig att simma.</span> |
-| <span lang="sv">Vi ska åka.</span> | <span lang="sv">Vi kommer att åka.</span> |
+| <span lang="sv">Vi ska åka.</span> | <span lang="sv">Vi kommer (att) åka.</span> |
 | <span lang="sv">Du måste läsa.</span> | <span lang="sv">Du glömde att läsa.</span> |
 
 ## Wann es wegfallen kann
@@ -63,8 +64,8 @@ folgt immer ein Subjekt danach.
 | Wort | Weglassbar? |
 | --- | --- |
 | <span lang="sv">att</span> + Satz | Oft in der Alltagssprache: <span lang="sv">Jag tror (att) han kommer.</span> |
-| <span lang="sv">att</span> + Infinitiv | Nein, außer bei einigen Verben: <span lang="sv">Hon började (att) läsa.</span> |
-| <span lang="sv">som</span> | Nur als Objekt, nie als Subjekt |
+| <span lang="sv">att</span> + Infinitiv | Das hängt vom Verb ab. Hier geht beides: <span lang="sv">Hon började (att) läsa.</span> |
+| <span lang="sv">som</span> | Wenn der Satz das Substantiv genauer bestimmt und ein eigenes Subjekt hat: <span lang="sv">boken (som) jag läste</span>. |
 
 :::tip[Merktipp]
 <span lang="sv">Något som min man vill göra.</span> — es beschreibt

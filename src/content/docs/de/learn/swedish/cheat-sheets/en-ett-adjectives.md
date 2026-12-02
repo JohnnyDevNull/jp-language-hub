@@ -20,7 +20,7 @@ related:
   - /learn/swedish/grammar/adjectives-adverbs/agreement/
 ---
 
-## Genus-Faustregeln
+## Hinweise auf en und ett
 
 | Hinweis | Genus | Beispiel |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ gespaltene <span lang="sv">-skap</span>.
 
 | Stamm | ett-form | Plural / bestimmt |
 | --- | --- | --- |
-| betonter Vokal: <span lang="sv">ny, blå</span> | <span lang="sv">nytt, blått</span> | <span lang="sv">nya, blåa</span> |
+| betonter Vokal: <span lang="sv">ny, blå</span> | <span lang="sv">nytt, blått</span> | <span lang="sv">nya, blå(a)</span> |
 | Vokal + <span lang="sv">d/t</span>: <span lang="sv">röd, vit</span> | <span lang="sv">rött, vitt</span> | <span lang="sv">röda, vita</span> |
 | <span lang="sv">-en</span>: <span lang="sv">öppen, mogen</span> | <span lang="sv">öppet, moget</span> | <span lang="sv">öppna, mogna</span> |
 | <span lang="sv">-er, -el</span>: <span lang="sv">vacker, enkel</span> | <span lang="sv">vackert, enkelt</span> | <span lang="sv">vackra, enkla</span> |
@@ -63,8 +63,11 @@ Unregelmäßig: <span lang="sv">gammal → gammalt → gamla</span>,
 <span lang="sv">liten → litet → små</span> (bestimmter Singular
 <span lang="sv">lilla</span>).
 
-Nie flektiert: <span lang="sv">bra, kul, äkta, rosa, lila, beige</span> —
-<span lang="sv">ett bra hus</span>.
+<span lang="sv">Bra, kul, äkta, rosa, lila</span> bleiben gleich:
+<span lang="sv">ett bra hus</span> und <span lang="sv">bra hus</span>.
+Beim Schreiben bleibt auch <span lang="sv">beige</span> gleich. Im Gespräch
+kannst du ein <span lang="sv">-a</span> hören, etwa in
+<span lang="sv">den beiga jackan</span>.
 
 :::tip[Merktipp]
 <span lang="sv">en stor — ett stort — flera stora</span>

@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — D9 updated the German quick references and verified the Swedish sentence table in Markdown.
+  Quality, build and length checks passed. Next: V9.
+
 - 2026-12-02 — S9 aligned the short Swedish references with the full lessons, especially pronoun subjects, particles, adjective forms and dates.
   Quality, build and length checks passed. Next: D9.
 

@@ -34,7 +34,7 @@ related:
 | Alleinstehende 1 richtet sich nach dem Substantiv | <span lang="sv">en bil</span>, <span lang="sv">ett hus</span> |
 | Die End-1 nach Zehnerzahlen ist normalerweise <span lang="sv">-en</span> | <span lang="sv">tjugoen kronor</span>, <span lang="sv">trettioen fartyg</span> |
 | Die End-<span lang="sv">-ett</span> bleibt in festen Kontexten erhalten | <span lang="sv">tjugoett år</span>, <span lang="sv">nummer tjugoett</span>, <span lang="sv">tjugoett öre</span> |
-| Jede andere Zahl bleibt unverändert | <span lang="sv">två bilar</span>, <span lang="sv">två hus</span> |
+| Einfache Zahlwörter bleiben gleich | <span lang="sv">två bilar</span>, <span lang="sv">två hus</span> |
 
 ## Ordnungszahlen
 
@@ -45,10 +45,11 @@ related:
 | 13.–19. | meist Grundzahl + <span lang="sv">-de</span>: <span lang="sv">trettonde, fjortonde, nittonde</span> |
 | Volle Zehner | Zehnerform: <span lang="sv">tjugo → tjugonde</span>, <span lang="sv">trettio → trettionde</span> |
 | Zusammengesetzt | nur das letzte Element: <span lang="sv">tjugoförsta, fyrtioandra</span> |
-| Als Ziffern | <span lang="sv">1:a, 2:a</span> — aber <span lang="sv">3:e, 4:e, 24:e</span> |
+| Als Ziffern | Doppelpunkt und letzter Buchstabe: <span lang="sv">1:a, 3:e, 42:a</span> |
 
-Ordnungszahlen folgen normalerweise auf <span lang="sv">den</span>:
-<span lang="sv">den första maj</span>.
+<span lang="sv">Den 3 maj</span> liest du <span lang="sv">den tredje maj</span>.
+Beim Datum ist klar, dass es eine Ordnungszahl ist. Deshalb kannst du die
+Endung weglassen.
 
 ## Große Zahlen und Dezimalzahlen
 
@@ -73,7 +74,7 @@ Zehner steht zuerst, genau wie im Englischen.
 - ❌ <span lang="sv">tjugoett kronor</span> → ✅ <span lang="sv">tjugoen kronor</span>
 - ❌ <span lang="sv">trettioett fartyg</span> → ✅ <span lang="sv">trettioen fartyg</span>
 - ❌ <span lang="sv">fyrtiondeandra</span> → ✅ <span lang="sv">fyrtioandra</span>
-- ❌ <span lang="sv">den 3:a maj</span> → ✅ <span lang="sv">den 3:e maj</span>
+- ❌ <span lang="sv">den 3:a maj</span> → ✅ <span lang="sv">den 3 maj</span>
 
 ## Vollständige Referenzen
 

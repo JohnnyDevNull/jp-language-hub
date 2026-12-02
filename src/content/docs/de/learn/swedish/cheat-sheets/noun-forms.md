@@ -19,7 +19,7 @@ related:
   - /learn/swedish/grammar/nouns-articles/plural-overview/
 ---
 
-Lerne ein schwedisches Substantiv als Kette aus vier Formen.
+Lerne die Formen für „ein Auto“, „das Auto“, „Autos“ und „die Autos“ zusammen.
 
 | Bedeutung | Unbestimmter Singular | Bestimmter Singular | Unbestimmter Plural | Bestimmter Plural |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Lerne ein schwedisches Substantiv als Kette aus vier Formen.
 - Der bestimmte Plural fügt der Pluralform eine bestimmte Endung hinzu:
   <span lang="sv">bilarna</span>, <span lang="sv">husen</span>.
 
-## Mit einem bestimmten Adjektiv
+## Wenn du ein bekanntes Auto beschreibst
 
 Schwedisch verwendet normalerweise sowohl einen eigenen Artikel als auch die
 bestimmte Substantivendung:
@@ -48,7 +48,10 @@ bestimmte Substantivendung:
 - <span lang="sv">det stora huset</span>
 - <span lang="sv">de stora bilarna</span>
 
-Dieses Muster wird oft doppelte Bestimmtheit genannt.
+In <span lang="sv">den stora bilen</span> zeigen <span lang="sv">den</span>
+und die Endung <span lang="sv">-en</span>, welches Auto gemeint ist. Das
+Adjektiv endet auf <span lang="sv">-a</span>. Siehe
+[doppelte Bestimmtheit](../../glossary/#dubbel-bestämdhet).
 
 :::tip[Merktipp]
 Notiere Substantive als <span lang="sv">en bil — bilen — bilar — bilarna</span>, nicht

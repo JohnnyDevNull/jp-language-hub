@@ -22,13 +22,15 @@ related:
 
 | Regel | Beispiel |
 | --- | --- |
-| Die Partikel steht vor dem Objekt | <span lang="sv">Han slog på radion.</span> |
-| Auch vor einem Pronomenobjekt | <span lang="sv">Han slog på den.</span> |
-| <span lang="sv">inte</span> steht zwischen Verb und Partikel | <span lang="sv">Jag tycker inte om henne.</span> |
+| Die Partikel steht meist vor dem Objekt | <span lang="sv">Han slog på radion.</span> |
+| Auch vor einem Objekt wie den | <span lang="sv">Han slog på den.</span> |
+| Bei einem Verb im Hauptsatz kann <span lang="sv">inte</span> dazwischenstehen | <span lang="sv">Jag tycker inte om henne.</span> |
 | Die Partikel folgt dem Supinum | <span lang="sv">Jag har tagit med boken.</span> |
 
-Die Partikel wandert nie ans Satzende, wie es ein deutsches trennbares
-Präfix tut: <span lang="de">Ich rufe ihn an</span> →
+In Ausdrücken wie <span lang="sv">ta sig fram</span> (vorankommen) steht
+das rückbezügliche Pronomen <span lang="sv">sig</span> vor der Partikel.
+Im deutschen Beispiel steht die Vorsilbe am Ende. Auf Schwedisch steht
+die Partikel hier vor dem Objekt: <span lang="de">Ich rufe ihn an</span> →
 <span lang="sv">Jag ringer upp honom.</span>
 
 ## Partikel oder Präposition?
@@ -36,7 +38,12 @@ Präfix tut: <span lang="de">Ich rufe ihn an</span> →
 | Test | Partikel | Präposition |
 | --- | --- | --- |
 | Betonung | auf der Partikel: <span lang="sv">tycka **om**</span> | auf dem Verb: <span lang="sv">**tit**ta på</span> |
-| Mit <span lang="sv">inte</span> | <span lang="sv">tycker inte om</span> | <span lang="sv">tittar inte på</span> |
+| Was der Ausdruck heißt | <span lang="sv">tycka om</span> heißt „mögen“ | <span lang="sv">på henne</span> heißt hier „sie“ in „sie ansehen“ |
+
+Die Betonung gibt einen Hinweis. Beim Hervorheben kann auch die Präposition
+betont sein. <span lang="sv">Inte</span> kann in beiden Mustern vor dem
+kurzen Wort stehen: <span lang="sv">tycker inte om</span> und
+<span lang="sv">tittar inte på</span>.
 
 ## Häufige Partikelverben
 

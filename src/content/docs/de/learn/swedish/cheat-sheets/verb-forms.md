@@ -36,10 +36,11 @@ Die Form ist für jede Person gleich:
 
 | Bedeutung | Muster | Beispiel |
 | --- | --- | --- |
-| Präsens, Gewohnheit, kontextuelles Futur | Präsens | <span lang="sv">Jag köper en bok.</span> |
-| Abgeschlossener Vergangenheitsrahmen | Präteritum | <span lang="sv">Jag köpte boken i går.</span> |
+| Gegenwart oder Gewohnheit | Präsens | <span lang="sv">Jag köper ofta böcker.</span> |
+| Plan mit Zeitangabe | Präsens | <span lang="sv">Imorgon köper jag en bok.</span> |
+| Abgeschlossener Vergangenheitsrahmen | Präteritum | <span lang="sv">Jag köpte boken igår.</span> |
 | Vergangenheit mit Bezug zur Gegenwart | <span lang="sv">har</span> + Supinum | <span lang="sv">Jag har köpt boken.</span> |
-| Früher als ein anderes Vergangenheitsereignis | <span lang="sv">hade</span> + Supinum | <span lang="sv">Jag hade köpt boken.</span> |
+| Früher als ein anderes Vergangenheitsereignis | <span lang="sv">hade</span> + Supinum | <span lang="sv">Jag hade köpt boken innan kursen började.</span> |
 
 ## Grundmuster der Verbgruppen
 
@@ -54,9 +55,9 @@ Die Form ist für jede Person gleich:
 
 | Passiv | Muster | Beispiel |
 | --- | --- | --- |
-| s-Passiv, Präsens | Präsensendung → <span lang="sv">-s</span> | <span lang="sv">Rummet städas varje dag.</span> |
-| s-Passiv, Präteritum | Präteritum + <span lang="sv">-s</span> | <span lang="sv">Cykeln stals i går.</span> |
-| s-Passiv, Supinum | Supinum + <span lang="sv">-s</span> | <span lang="sv">Dörren har öppnats.</span> |
+| s-Passiv, Präsens | <span lang="sv">städar → städas</span> | <span lang="sv">Rummet städas varje dag.</span> |
+| s-Passiv, Präteritum | <span lang="sv">stal → stals</span> | <span lang="sv">Cykeln stals igår.</span> |
+| s-Passiv, Supinum | <span lang="sv">öppnat → öppnats</span> | <span lang="sv">Dörren har öppnats.</span> |
 | bli-Passiv | <span lang="sv">bli</span> + kongruierendes Partizip | <span lang="sv">Huset blev sålt.</span> |
 
 Routine oder eine allgemeine Regel führt oft zum s-Passiv.

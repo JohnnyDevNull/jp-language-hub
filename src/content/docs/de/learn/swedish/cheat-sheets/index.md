@@ -7,22 +7,18 @@ tags:
   - cheat-sheet
 ---
 
-Spickzettel bieten eine schnelle Erinnerung, nachdem ein Thema gelernt wurde.
-Sie bleiben kompakt, verlinken zurück zu vollständigen Erklärungen und bleiben
-auf kleinen Bildschirmen nutzbar.
+Hier kannst du eine Form oder Wortstellung schnell nachschlagen. Jeder
+Spickzettel verlinkt auf die ausführliche Erklärung.
 
-## Das Wichtigste
+## Ein Thema nachschlagen
 
 - [Spickzettel: en, ett und Adjektivendungen](./en-ett-adjectives/)
-- [Spickzettel: V2 und BIFF](./v2-biff/)
-- [Substantivformen-Spickzettel](./noun-forms/)
-- [Verbformen-Spickzettel](./verb-forms/)
-- [Partikelverben-Spickzettel](./particle-verbs/)
-- [Zahlen-Spickzettel](./numbers/)
-- [Relativpronomen-Spickzettel](./relative-pronouns/)
+- [Verbposition und Verneinung (V2 und BIFF)](./v2-biff/)
+- [Substantivformen](./noun-forms/)
+- [Verbformen](./verb-forms/)
+- [Partikelverben](./particle-verbs/)
+- [Zahlen](./numbers/)
+- [Relativpronomen](./relative-pronouns/)
 - [att und som](./att-and-som/)
-- [Fragewörter-Spickzettel](./question-words/)
-- [Adverbien-Spickzettel](./adverbs/)
-
-Ausführliche Grammatikseiten bleiben die maßgebliche Quelle, wenn ein kurzer
-Überblick nicht ausreicht.
+- [Fragewörter](./question-words/)
+- [Adverbien](./adverbs/)

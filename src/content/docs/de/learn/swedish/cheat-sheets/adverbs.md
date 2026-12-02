@@ -22,7 +22,8 @@ related:
 
 ## Bildung
 
-Viele Artadverbien nutzen die ett-Form des Adjektivs:
+Um zu sagen, wie jemand etwas tut, kannst du oft die Form des Adjektivs
+vor einem ett-Wort verwenden:
 
 | Adjektiv | Adverb | Beispiel |
 | --- | --- | --- |
@@ -34,7 +35,7 @@ Viele Artadverbien nutzen die ett-Form des Adjektivs:
 
 | Adverb | Komparativ | Superlativ |
 | --- | --- | --- |
-| <span lang="sv">bra / väl</span> | <span lang="sv">bättre</span> | <span lang="sv">bäst</span> |
+| <span lang="sv">bra</span> | <span lang="sv">bättre</span> | <span lang="sv">bäst</span> |
 | <span lang="sv">gärna</span> | <span lang="sv">hellre</span> | <span lang="sv">helst</span> |
 | <span lang="sv">illa</span> | <span lang="sv">värre</span> | <span lang="sv">värst</span> |
 
@@ -58,22 +59,26 @@ Dieselbe Aufteilung wie bei den Fragewörtern <span lang="sv">vart</span> und
 
 ## Satzadverbiale
 
-Viele Satzadverbiale, darunter <span lang="sv">alltid</span>,
-<span lang="sv">aldrig</span> und <span lang="sv">ofta</span>, teilen sich das
-Platzierungsmuster von <span lang="sv">inte</span>:
+Satzadverbien wie <span lang="sv">alltid</span> oder <span lang="sv">aldrig</span>
+stehen in einem Aussagesatz hinter dem Verb, wenn das Subjekt vorn steht.
+Im Nebensatz stehen sie vor dem Verb.
 
 | Satztyp | Beispiel |
 | --- | --- |
 | Hauptsatz | <span lang="sv">Hon kommer **alltid** sent.</span> |
 | Nebensatz | <span lang="sv">…eftersom hon **alltid** kommer sent.</span> |
 
-## Einstellungswörter
+## Was du erwartest oder voraussetzt
 
-<span lang="sv">ju</span> (wie wir beide wissen), <span lang="sv">nog</span>
-(nehme ich an), <span lang="sv">väl</span> (oder?),
-<span lang="sv">visst</span> — wie deutsches
-<span lang="de">ja</span>, <span lang="de">wohl</span>,
-<span lang="de">doch</span>. Am besten aus dem Kontext erschließen.
+| Beispiel | Was du damit ausdrückst |
+| --- | --- |
+| <span lang="sv">Du vet ju det.</span> | Du gehst davon aus, dass dein Gegenüber das weiß. |
+| <span lang="sv">Hon kommer nog.</span> | Du erwartest, dass sie kommt. |
+| <span lang="sv">Du kommer väl?</span> | Du bittest um Bestätigung, dass die Person kommt. |
+| <span lang="sv">Visst är det fint?</span> | Du rechnest damit, dass die andere Person dir zustimmt. |
+
+Hier bittet <span lang="sv">väl</span> um Bestätigung. In
+<span lang="sv">Han talar väl om henne</span> bedeutet es „gut“.
 
 :::tip[Schnelle Merkhilfe]
 <span lang="sv">ett snabbt tåg</span> → <span lang="sv">han springer snabbt</span>.

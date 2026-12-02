@@ -30,10 +30,10 @@ related:
 | <span lang="sv">vilken/vilket/vilka</span> | welche(r/s) | <span lang="sv">hur</span> | wie |
 | <span lang="sv">hur mycket / många</span> | wie viel / wie viele | <span lang="sv">varför</span> | warum |
 
-<span lang="sv">Vem</span> hat keine eigene Objektform. Unter diesen Kernformen
-ist die <span lang="sv">vilken</span>-Reihe diejenige, die sich nach Genus und
-Numerus richtet: <span lang="sv">vilken bok</span>,
-<span lang="sv">vilket hus</span>, <span lang="sv">vilka böcker</span>.
+<span lang="sv">Vem</span> bleibt als Subjekt und als Objekt gleich.
+<span lang="sv">Vilken</span> passt du an das Substantiv an:
+<span lang="sv">vilken bok</span>, <span lang="sv">vilket hus</span>,
+<span lang="sv">vilka böcker</span>.
 
 ## var oder vart
 
@@ -52,14 +52,15 @@ für die Richtung verwendet.
 
 | Typ | Muster | Beispiel |
 | --- | --- | --- |
-| Mit Fragewort | <span lang="sv">fundament + finit verb</span> | <span lang="sv">Var bor du?</span> |
-| Ja/Nein-Frage | Verb zuerst, kein <span lang="sv">do</span> | <span lang="sv">Bor du här?</span> |
+| Direkte Frage nach einem Ort | Fragewort, Verb, dann Subjekt | <span lang="sv">Var bor du?</span> |
+| Ja/Nein-Frage | Verb zuerst, ohne englisches *do* | <span lang="sv">Bor du här?</span> |
 | Indirekt | keine Inversion | <span lang="sv">Jag vet inte var hon bor.</span> |
 | Indirekt Ja/Nein | <span lang="sv">om</span> | <span lang="sv">Jag vet inte om hon kommer.</span> |
 
-## som markiert das Subjekt
+## Wenn das Fragewort das Subjekt ist
 
-Nur in indirekten Fragen:
+Wenn das Fragewort in einer indirekten Frage selbst das Subjekt ist, folgt
+<span lang="sv">som</span>:
 
 | Rolle | Beispiel |
 | --- | --- |

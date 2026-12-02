@@ -23,10 +23,10 @@ related:
 
 Das <span lang="sv">finit verb</span> steht normalerweise an zweiter Satzposition.
 
-| <span lang="sv">1 fundament</span> | <span lang="sv">2 finit verb</span> | <span lang="sv">3 subjekt</span> | <span lang="sv">objekt / predikativ</span> | <span lang="sv">adverbial</span> |
-| --- | --- | --- | --- | --- |
-| <span lang="sv">Jag</span> | <span lang="sv">köper</span> | — | <span lang="sv">en bok</span> | <span lang="sv">idag.</span> |
-| <span lang="sv">Idag</span> | <span lang="sv">köper</span> | <span lang="sv">jag</span> | <span lang="sv">en bok.</span> | — |
+| <span lang="sv">1 fundament</span> | <span lang="sv">2 finit verb</span> | <span lang="sv">3 subjekt</span> | <span lang="sv">satsadverbial</span> | <span lang="sv">objekt / predikativ</span> | <span lang="sv">adverbial</span> |
+| --- | --- | --- | --- | --- | --- |
+| <span lang="sv">Jag</span> | <span lang="sv">köper</span> | — | — | <span lang="sv">en bok</span> | <span lang="sv">idag.</span> |
+| <span lang="sv">Idag</span> | <span lang="sv">köper</span> | <span lang="sv">jag</span> | <span lang="sv">inte</span> | <span lang="sv">boken.</span> | — |
 
 ✅ <span lang="sv">Idag köper jag en bok.</span>  
 ❌ <span lang="sv">Idag jag köper en bok.</span>
@@ -40,11 +40,15 @@ kann die gesamte erste Position ausfüllen.
 
 <span lang="sv">Jag kommer inte idag.</span>
 
-Steht eine andere Konstituente an erster Stelle, löst V2 die Inversion aus:
+Wenn etwas anderes den Satz einleitet, folgt ein kurzes Subjektpronomen
+wie <span lang="sv">jag</span> direkt auf das Verb. Danach steht
+<span lang="sv">inte</span>:
 
 > <span lang="sv">fundament + finit verb + subjekt + inte</span> + …
 
-<span lang="sv">Idag kommer jag inte.</span>
+<span lang="sv">Idag kommer jag inte.</span> Mit einem Substantiv als
+Subjekt kann <span lang="sv">inte</span> davor oder danach stehen. Mehr dazu
+unter [Stellung von inte](../../grammar/sentence-structure/inte-placement/).
 
 ## Nebensatz: BIFF
 
