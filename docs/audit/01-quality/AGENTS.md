@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — E2 aligned the English time-form lessons with their stated contexts, added trilingual examples and expanded the glossary.
+  Quality, build and length checks passed. Next: E3.
+
 - 2026-12-02 — E1 corrected English sentence-order lessons, added three-language comparisons and opened the English glossary in en, de and sv. This follows the glossary exception to the root-only lesson scope.
   Quality, build and length checks passed. Next: E2.
 

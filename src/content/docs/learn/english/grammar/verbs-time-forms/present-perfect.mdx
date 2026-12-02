@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -27,10 +28,10 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Form the present perfect with **have** or **has** plus the **past participle**:
+- Form the present perfect with **have** or **has** plus the [past participle](../../../glossary/#past-participle), a form such as “seen” or “finished”:
   *I have seen it*, *she has finished*.
-- Use it when a past action clearly reaches into now: experience, unfinished
-  time, duration up to now, or a result you want to foreground.
+- Use it for experience, a result that matters now, or events and situations
+  counted up to the present.
 - Do not use it with finished-time expressions such as *yesterday*, *last
   year*, or *in 2020*.
 </KeyTakeaway>
@@ -50,7 +51,7 @@ Choose the present perfect when the sentence answers one of these questions:
 | --- | --- |
 | Life experience? | <span lang="en">I have visited London.</span> |
 | Result visible now? | <span lang="en">She has lost her keys.</span> |
-| Still inside the time period? | <span lang="en">We have had three meetings this week.</span> |
+| Counting events from then up to now? | <span lang="en">We have had three meetings this week.</span> |
 | Situation continuing until now? | <span lang="en">He has worked here since 2021.</span> |
 
 Choose the simple past when the time is finished: <span lang="en">I visited
@@ -91,7 +92,7 @@ to the simple past: <span lang="en">I tried sushi last week.</span>
 
 Use the present perfect when you want the past action to explain the present
 situation. In American English, the simple past is also common with recent
-results, especially with words like *already* and *just*.
+results, especially with words like *already* and *yet*: “Did you finish yet?”
 
 - <span lang="en">I have lost my phone.</span> The phone is missing now.
 - <span lang="en">The train has arrived.</span> The train is here now.
@@ -103,11 +104,12 @@ as a claim that the simple past is impossible in every English variety.
 
 ## Unfinished time
 
-Use the present perfect when the time period is still open.
+Use the present perfect to count events from the start of a period up to
+now. A word like “today” also fits the simple past if you are talking
+about one completed event: “I called her at nine today”.
 
 - <span lang="en">I have had two coffees today.</span> Today is not over.
-- <span lang="en">We have met three times this week.</span> This week is still
-  happening.
+- <span lang="en">We have met three times this week.</span> The count covers the week up to now.
 - <span lang="en">She has called me twice this morning.</span> The morning is
   still open.
 
@@ -126,20 +128,22 @@ true now.
 
 Do not copy German *seit* with an English present tense.
 
-<LanguageComparison title="Duration up to now" languages={['de', 'en']}>
+<LanguageComparison title="Duration up to now" >
 	<p slot="de">Ich wohne seit drei Jahren hier.</p>
 	<p slot="en">I have lived here for three years.</p>
+	<p slot="sv">Jag har bott här i tre år.</p>
 </LanguageComparison>
 
 ## Direct comparison
 
-<LanguageComparison title="Finished time blocks the present perfect" languages={['de', 'en']}>
+<LanguageComparison title="Finished time blocks the present perfect" >
 	<p slot="de">Ich habe ihn gestern gesehen.</p>
 	<p slot="en">I saw him yesterday.</p>
+	<p slot="sv">Jag såg honom igår.</p>
 </LanguageComparison>
 
-German can use *Perfekt* with <span lang="de">gestern</span>. English cannot:
-*yesterday* names a finished time, so the present perfect no longer fits.
+German can use <span lang="de">Perfekt</span> with “yesterday”. English and
+Swedish use the simple past for that event.
 
 <MistakeBox
 	incorrect="I have seen him yesterday."

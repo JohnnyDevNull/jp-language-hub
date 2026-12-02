@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
 tags:
@@ -35,9 +36,9 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The will future is not the one default future form for every situation. It is
-one future tool: useful when the speaker decides, promises, offers or predicts
-from the present moment.
+“The phone’s ringing. I’ll answer it” is a decision made as you speak.
+“I’ll call you tomorrow” can be a promise, or a decision you are telling
+someone about now.
 
 ## Use this now
 
@@ -50,7 +51,7 @@ Choose <span lang="en">will</span> when the sentence feels like one of these:
 | offer | <span lang="en">I will open the window.</span> |
 | prediction | <span lang="en">It will rain later.</span> |
 
-For an existing plan, prefer [going to future](../going-to-future/). For an
+To highlight an existing intention, try [going to future](../going-to-future/). For an
 arranged meeting, English often uses the present progressive:
 <span lang="en">I am meeting Anna tomorrow.</span> For timetables, it often
 uses the simple present: <span lang="en">The train leaves at eight.</span>
@@ -72,18 +73,21 @@ The verb after <span lang="en">will</span> stays in the base form:
 
 ## Direct comparison
 
-<LanguageComparison title="Decision made now" languages={['de', 'en']}>
+<LanguageComparison title="Decision made now" >
 	<p slot="de">Ich rufe sie jetzt an.</p>
 	<p slot="en">I will call her now.</p>
+	<p slot="sv">Jag ringer henne nu.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Existing plan" languages={['de', 'en']}>
+<LanguageComparison title="Existing plan" >
 	<p slot="de">Ich werde sie morgen anrufen.</p>
 	<p slot="en">I am going to call her tomorrow.</p>
+	<p slot="sv">Jag tänker ringa henne imorgon.</p>
 </LanguageComparison>
 
-German <span lang="de">werden</span> can cover many future meanings. English
-usually asks what kind of future meaning you need before choosing the form.
+German and Swedish can use the present tense for the immediate call.
+In the second comparison, English “going to” and Swedish
+<span lang="sv">tänker</span> highlight the existing intention.
 
 ## Better default
 
@@ -112,7 +116,7 @@ prediction.
 			answer: 'Will you call me?',
 		},
 		{
-			prompt: 'Choose a better form: We arranged it yesterday. I will meet Max at 7.',
+			prompt: 'Use the present progressive to emphasize the arrangement: I / meet Max / at 7.',
 			answer: 'I am meeting Max at 7.',
 		},
 	]}

@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -29,14 +30,14 @@ import TagList from '~/components/TagList.astro';
 <KeyTakeaway>
 - Use the simple past when the action, event, or state belongs to a finished past time.
 - Finished-time signals like *yesterday*, *last week*, *in 2019*, and *when I was a child* usually point to the simple past.
-- Questions and negatives use *did* plus the base verb: *Did you call?* / *I did not call.*
+- Most questions and negatives with an ordinary main verb use *did* plus the base verb: *Did you call?* / *I did not call.*
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The simple past is the normal English form for a finished story point. German
-often uses the spoken <span lang="de">Perfekt</span> for the same meaning, so
-German speakers must watch the time frame, not the German verb form.
+“I saw her yesterday” gives a past event and names when it happened.
+Use the same form to tell a story, describe a past state or say what
+you used to do.
 
 ## Use this now
 
@@ -63,9 +64,10 @@ The simple past places an action, event, or state completely in the past.
 | past state | I knew the answer then. |
 | repeated past habit | We visited my grandparents every summer. |
 
-<LanguageComparison title="Finished action, finished time" languages={['de', 'en']}>
+<LanguageComparison title="Finished action, finished time" >
 	<p slot="de">Ich habe ihn gestern gesehen.</p>
 	<p slot="en">I saw him yesterday.</p>
+	<p slot="sv">Jag såg honom igår.</p>
 </LanguageComparison>
 
 ## Form
@@ -97,6 +99,15 @@ the base form.
 Do not put past marking on both verbs: write *Did you see it?*, not *Did you
 saw it?*
 
+### Questions and negatives with be
+
+If <span lang="en">was</span> or <span lang="en">were</span> is the main verb,
+move it before the subject to ask a yes-or-no question. In a negative, add
+<span lang="en">not</span> after it.
+
+- “She was at home.” → “Was she at home?”
+- “They were ready.” → “They were not ready.”
+
 ## Time expressions
 
 These expressions usually make the time frame finished:
@@ -122,7 +133,8 @@ did you start?* / *I started in 2020.*
 
 <MemoryTip>
 	If the sentence says **when in the finished past**, choose the simple past.
-	Use **did + base verb** for questions and negatives.
+	Use **did + base verb** with ordinary main verbs. Use **was/were**
+	themselves for the main verb *be*.
 </MemoryTip>
 
 <QuickCheck

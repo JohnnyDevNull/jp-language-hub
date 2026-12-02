@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - B1
   - B2
@@ -27,8 +28,9 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use the future perfect for something completed before a future point.
-- The form is <span lang="en">will have</span> + past participle:
+- Use the future perfect for something that will already be complete by a future point.
+- The form is <span lang="en">will have</span> + the [past participle](../../../glossary/#past-participle),
+  a form such as “finished” or “done”:
   <span lang="en">I will have finished by Friday.</span>
 - It looks forward from now, then back from that later point.
 </KeyTakeaway>
@@ -44,7 +46,7 @@ matters.
 
 Choose the future perfect when the sentence contains or implies a future limit:
 
-| Future limit | Completed before it |
+| Future limit | Complete by then |
 | --- | --- |
 | <span lang="en">by Friday</span> | <span lang="en">I will have finished the report.</span> |
 | <span lang="en">by the time you arrive</span> | <span lang="en">They will have left.</span> |
@@ -64,13 +66,13 @@ point of completion.
 | contraction | <span lang="en">I won't have finished.</span> |
 | question | <span lang="en">Will you have finished?</span> |
 
-The past participle is the third verb form:
+Common participle forms include
 <span lang="en">finished</span>, <span lang="en">done</span>,
 <span lang="en">seen</span>, <span lang="en">written</span>.
 
 ## Future perfect or future progressive?
 
-Use the future perfect for completion before a future point:
+Use the future perfect to say what will already be complete at a future point:
 <span lang="en">At eight, I will have finished dinner.</span>
 
 Use the [future progressive](../future-progressive/) for an action in progress
@@ -79,18 +81,20 @@ at a future point:
 
 ## Direct comparison
 
-<LanguageComparison title="Completed before then" languages={['de', 'en']}>
+<LanguageComparison title="Completed before then" >
 	<p slot="de">Bis Freitag werde ich den Bericht fertig haben.</p>
 	<p slot="en">By Friday, I will have finished the report.</p>
+	<p slot="sv">Jag kommer att ha skrivit klart rapporten senast på fredag.</p>
 </LanguageComparison>
 
-<LanguageComparison title="In progress then" languages={['de', 'en']}>
+<LanguageComparison title="In progress then" >
 	<p slot="de">Um acht werde ich arbeiten.</p>
 	<p slot="en">At eight, I will be working.</p>
+	<p slot="sv">Klockan åtta kommer jag att jobba.</p>
 </LanguageComparison>
 
-German often makes the completion point visible with
-<span lang="de">bis</span>. In English, <span lang="en">by</span> is the
+German uses <span lang="de">bis</span> and Swedish uses
+<span lang="sv">senast</span> for the deadline in these examples. In English, <span lang="en">by</span> is the
 important signal: <span lang="en">by Friday</span> means completed no later than
 Friday.
 

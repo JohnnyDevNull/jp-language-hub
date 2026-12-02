@@ -17,7 +17,9 @@ belongs in; a term used in several trees is listed once per tree.
 | relative clause | en | part of a sentence that identifies or adds information about someone or something | E1 relative-clauses |
 | subordinate clause | en | part of a sentence that depends on another part | E1 subordinate-clauses |
 | subordinator | en | word that starts a dependent part of a sentence | E1 subordinate-clauses |
-| past participle | en | form after `have`: `seen`, `worked` | P0 present-perfect |
+| past participle | en | form after `have`: `seen`, `worked` | P0 present-perfect, E2 present-perfect and past/future perfect |
+| progressive | en | `be` and an -ing verb for an ongoing action or a temporary situation | E2 present-progressive |
+| stative verb | en | a verb for a state, such as knowing or owning | E2 simple-present |
 | past participle (`perfekt particip`) | sv | verb form used like an adjective, changing to match the thing described | P0 verb-forms, S5 passive |
 | preterite (`preteritum`) | sv | simple past form: `köpte` | P0, S4 preterite, verb-forms |
 | imperative | sv | command form: `köp!` | P0 verb-forms |

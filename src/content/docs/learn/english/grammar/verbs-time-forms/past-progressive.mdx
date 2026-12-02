@@ -3,6 +3,7 @@ title: Past progressive
 description: Use was or were plus -ing for an action in progress at a past time.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A2, B1]
 tags: [grammar, verbs]
 related:
@@ -11,6 +12,7 @@ related:
   - /learn/english/grammar/verbs-time-forms/present-progressive/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -26,7 +28,9 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The past progressive shows a past scene from inside: it was ongoing rather than presented as one finished event.
+“I was walking home when it started to rain” says what was already
+happening. Use the past progressive for the activity in progress and
+the simple past for the event that occurred during it.
 
 ## Use this now
 
@@ -34,13 +38,24 @@ The past progressive shows a past scene from inside: it was ongoing rather than 
 | --- | --- | --- |
 | action in progress at a time | *was/were + -ing* | *At eight, I was working.* |
 | background + completed event | progressive + simple past | *I was working when she called.* |
-| two simultaneous actions | progressive + progressive | *They were talking while I was driving.* |
+| two actions both in progress | progressive + progressive | *They were talking while I was driving.* |
 
 ## Core rule
 
 Use *was* with *I/he/she/it* and *were* with *you/we/they*, followed by the **-ing** form. Negate with *wasn't/weren't*; ask by moving *was/were*: *Were you sleeping?*
 
-The progressive action is often the background. The simple past names the completed event: *We were eating when the lights went out.* This page does not replace [Simple past](../simple-past/), which owns finished past events and their time signals.
+The progressive can set the scene: “We were eating when the lights went
+out.” Two actions can also use different forms after “while”: “I watched
+the children while Ella was cooking.” See [simple past](../simple-past/)
+for individual events and completed activities.
+
+## Direct comparison
+
+<LanguageComparison title="A background activity and an event">
+	<p slot="de">Ich war auf dem Heimweg, als es anfing zu regnen.</p>
+	<p slot="en">I was walking home when it started to rain.</p>
+	<p slot="sv">Jag var på väg hem när det började regna.</p>
+</LanguageComparison>
 
 <MistakeBox incorrect="I was work when she called." correct="I was working when she called." lang="en">
 After *was/were*, use the **-ing** form, not the base verb.
@@ -50,7 +65,7 @@ After *was/were*, use the **-ing** form, not the base verb.
 
 <QuickCheck
 	items={[
-		{ prompt: 'Complete: At nine, we ___ dinner. (eat)', answer: 'At nine, we were eating dinner.' },
+		{ prompt: 'Say dinner was in progress: At nine, we ___ dinner. (eat)', answer: 'At nine, we were eating dinner.' },
 		{ prompt: 'Combine: I / walk home; it / start to rain.', answer: 'I was walking home when it started to rain.' },
 		{ prompt: 'Correct: They were wait for the bus.', answer: 'They were waiting for the bus.' },
 	]}

@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -38,8 +39,9 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-German often uses *Perfekt* for normal spoken past. English asks a different
-question first: is the past time finished, or is there a connection to now?
+Compare “We finished the report yesterday” with “We’ve finished the report”.
+The first tells you when it happened. The second can announce that the
+report is ready now.
 
 ## Use this now
 
@@ -48,7 +50,7 @@ question first: is the past time finished, or is there a connection to now?
 | a finished time: *yesterday*, *last week*, *in 2020*, *when I was a child* | simple past | <span lang="en">I met him yesterday.</span> |
 | experience before now, no finished time | present perfect | <span lang="en">I have met him before.</span> |
 | a result you want to connect to now | present perfect | <span lang="en">I have lost my passport.</span> |
-| an unfinished time period: *today*, *this week*, *so far* | present perfect | <span lang="en">I have sent three emails today.</span> |
+| a count up to now: *so far today* | present perfect | <span lang="en">I have sent three emails today.</span> |
 | duration up to now with *for* or *since* | present perfect | <span lang="en">I have lived here since 2021.</span> |
 
 ## Core rule
@@ -77,14 +79,18 @@ looks like a perfect form, but English needs *I saw the film yesterday*.
 
 Use the present perfect when the past is still connected to the present, or
 when you want to make that connection explicit. American English often allows
-the simple past for recent results where British English strongly prefers the
-present perfect.
+the simple past for recent results where British English usually uses the
+present perfect. For example, “Did you finish yet?” is common in
+American English, and “Have you finished yet?” is common in British English.
+
+A word such as “today” does not choose the form for you. Compare “I sent
+three emails at eight today” with “I’ve sent three emails so far today”.
 
 | Function | Example | Why present perfect? |
 | --- | --- | --- |
 | experience | <span lang="en">I have been to Scotland.</span> | The life experience matters, not the finished date. |
 | result now | <span lang="en">She has broken her arm.</span> | The result is visible or important now. |
-| unfinished time | <span lang="en">We have had three meetings this week.</span> | *This week* is still open. |
+| count up to now | <span lang="en">We have had three meetings this week.</span> | This counts meetings so far. |
 | duration up to now | <span lang="en">He has worked here for five years.</span> | The state reaches the present. |
 
 With duration, German uses present tense with *seit*: <span lang="de">Ich wohne
@@ -93,14 +99,16 @@ lived here since 2021.</span>
 
 ## Direct comparison
 
-<LanguageComparison title="Finished time blocks present perfect" languages={['de', 'en']}>
+<LanguageComparison title="Finished time blocks present perfect" >
 	<p slot="de">Ich habe sie gestern gesehen.</p>
 	<p slot="en">I saw her yesterday.</p>
+	<p slot="sv">Jag såg henne igår.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Duration up to now needs present perfect" languages={['de', 'en']}>
+<LanguageComparison title="Duration up to now needs present perfect" >
 	<p slot="de">Ich wohne seit drei Jahren hier.</p>
 	<p slot="en">I have lived here for three years.</p>
+	<p slot="sv">Jag har bott här i tre år.</p>
 </LanguageComparison>
 
 <MistakeBox
@@ -113,9 +121,8 @@ lived here since 2021.</span>
 </MistakeBox>
 
 <MemoryTip>
-Ask for the time anchor first: closed past time means simple past; open time
-means present perfect. For a present result, present perfect highlights the
-link to now, but the simple past may also be possible in American English.
+When you name the time of the completed event, use the simple past.
+When you count up to now, the present perfect is a useful choice.
 </MemoryTip>
 
 <QuickCheck
@@ -133,8 +140,8 @@ link to now, but the simple past may also be possible in American English.
 			answer: 'She lost her phone last night.',
 		},
 		{
-			prompt: 'Choose the form: We ___ three emails today. (send)',
-			answer: 'We have sent three emails today.',
+			prompt: 'Count up to now using the present perfect: We ___ three emails so far today. (send)',
+			answer: 'We have sent three emails so far today.',
 		},
 	]}
 	answerLang="en"

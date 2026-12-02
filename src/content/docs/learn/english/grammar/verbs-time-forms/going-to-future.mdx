@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
 tags:
@@ -28,17 +29,15 @@ import TagList from '~/components/TagList.astro';
 <KeyTakeaway>
 - Use <span lang="en">going to</span> for an intention or plan that already
   exists.
-- Use it for predictions based on visible evidence: something already points
+- Use it for predictions based on evidence you have now: something already points
   toward the result.
-- Do not use <span lang="en">going to</span> for every German
-  <span lang="de">werden</span> sentence.
+- A promise or decision made as you speak often uses “will”: “I’ll help you”.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The going to future looks long, but its job is simple: it says that the future
-comes from something already present now, such as an intention, a plan or
-evidence you can see.
+“I’m going to study tonight” announces an intention you already have.
+“It's going to rain” can be a prediction based on what you see or know now.
 
 ## Use this now
 
@@ -82,18 +81,21 @@ Only <span lang="en">be</span> changes position in a question. The words
 
 ## Direct comparison
 
-<LanguageComparison title="Plan already exists" languages={['de', 'en']}>
-	<p slot="de">Ich werde heute Abend lernen.</p>
+<LanguageComparison title="Plan already exists" >
+	<p slot="de">Ich habe vor, heute Abend zu lernen.</p>
 	<p slot="en">I am going to study tonight.</p>
+	<p slot="sv">Jag tänker plugga ikväll.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Prediction from evidence" languages={['de', 'en']}>
+<LanguageComparison title="Prediction from evidence" >
 	<p slot="de">Es wird gleich regnen.</p>
-	<p slot="en">It is going to rain.</p>
+	<p slot="en">It is going to rain soon.</p>
+	<p slot="sv">Det kommer att regna snart.</p>
 </LanguageComparison>
 
-German can use <span lang="de">werden</span> in both sentences. English uses
-<span lang="en">going to</span> because the plan or evidence is already there.
+German and Swedish can use a phrase for intention in the first example.
+For the prediction, German uses <span lang="de">wird</span> and Swedish
+uses <span lang="sv">kommer att</span>.
 
 <MistakeBox
 	incorrect="I going to study tonight."

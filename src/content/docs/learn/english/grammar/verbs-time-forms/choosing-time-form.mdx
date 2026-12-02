@@ -3,6 +3,7 @@ title: Choosing time form
 description: A quick decision guide for choosing English time forms.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -22,6 +23,7 @@ related:
   - /learn/english/grammar/verbs-time-forms/future-perfect/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -30,17 +32,17 @@ import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
 - Choose the time form from the situation first: routine, now, finished past,
-  past-to-now, or future.
+  time up to now, or future.
 - English often cares about whether a time is finished, temporary, arranged, or
   still connected to now.
-- This page is the map; the detail pages explain the forms.
+- Use a past form to set one event against another: “The film had started when we arrived”.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use this page when you know the meaning but are not sure which English time
-form carries it. Read the cue, check the example, then open the detail page if
-you need the form.
+Compare “I worked there in 2022”, which places a job in a past year,
+with “I’ve worked here since 2022”, which counts up to now. Use the table
+to choose the form that fits what you want to say.
 
 ## Use this now
 
@@ -49,6 +51,8 @@ you need the form.
 | Facts, routines, habits | [simple present](../simple-present/) | <span lang="en">I work from home.</span> |
 | Happening now or temporary | [present progressive](../present-progressive/) | <span lang="en">I am working from home this week.</span> |
 | Finished past time | [simple past](../simple-past/) | <span lang="en">I worked there in 2022.</span> |
+| In progress at a past time | [past progressive](../past-progressive/) | <span lang="en">I was working when you called.</span> |
+| Earlier than a past event | [past perfect](../past-perfect/) | <span lang="en">The film had started when we arrived.</span> |
 | Past connected to now | [present perfect](../present-perfect/) | <span lang="en">I have worked here for three years.</span> |
 | Decision, promise, prediction | [will future](../will-future/) | <span lang="en">I will call you later.</span> |
 | Plan or evidence | [going to future](../going-to-future/) | <span lang="en">I am going to call her.</span> |
@@ -66,8 +70,7 @@ They also show how the speaker sees the action:
   decision, prediction, or scheduled item
 - **progressive** forms show an action as ongoing, temporary, arranged, or in
   progress at a specific time
-- **perfect** forms connect one time to another: past to now, or earlier future
-  to later future
+- **perfect** forms connect one time to another: past to now, one past event to a later one, or an earlier event to a future point
 
 That is why a German present or perfect cannot be copied mechanically into
 English. Start with the question the listener needs answered.
@@ -98,8 +101,7 @@ Choose [simple past](../simple-past/) when the past time is finished:
 - <span lang="en">I saw him yesterday.</span>
 - <span lang="en">We launched the project in 2024.</span>
 
-Choose [present perfect](../present-perfect/) when the past is still connected
-to now: experience, present result, unfinished time, or duration up to now.
+Choose [present perfect](../present-perfect/) for experience, a present result, or a situation or count up to now.
 
 - <span lang="en">I have seen that film.</span>
 - <span lang="en">We have worked here since 2021.</span>
@@ -125,6 +127,14 @@ type of future meaning:
 - Use [future perfect](../future-perfect/) for something completed before a
   future deadline or reference point.
 
+## Direct comparison
+
+<LanguageComparison title="A definite time in the past">
+	<p slot="de">Ich habe ihn gestern gesehen.</p>
+	<p slot="en">I saw him yesterday.</p>
+	<p slot="sv">Jag såg honom igår.</p>
+</LanguageComparison>
+
 ## Common mistake
 
 <MistakeBox
@@ -140,20 +150,20 @@ type of future meaning:
 <QuickCheck
 	items={[
 		{
-			prompt: 'Choose the form: a weekly routine.',
-			answer: 'Simple present: I work from home on Fridays.',
+			prompt: 'Write a sentence about working from home every Friday.',
+			answer: 'I work from home on Fridays.',
 		},
 		{
-			prompt: 'Choose the form: something temporary this week.',
-			answer: 'Present progressive: I am working from home this week.',
+			prompt: 'Say you are working from home for this week only.',
+			answer: 'I am working from home this week.',
 		},
 		{
-			prompt: 'Choose the form: a finished action yesterday.',
-			answer: 'Simple past: I called her yesterday.',
+			prompt: 'Say you called her yesterday.',
+			answer: 'I called her yesterday.',
 		},
 		{
-			prompt: 'Choose the form: a situation from 2021 until now.',
-			answer: 'Present perfect: I have lived here since 2021.',
+			prompt: 'Say you still live here and started in 2021.',
+			answer: 'I have lived here since 2021.',
 		},
 	]}
 	answerLang="en"

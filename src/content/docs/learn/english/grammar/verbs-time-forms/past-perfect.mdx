@@ -3,7 +3,7 @@ title: Past perfect
 description: Use had plus a past participle for an earlier past event seen from a later past point.
 metaLanguage: en
 grammarLanguage: en
-comparisonLanguages: [de, en]
+comparisonLanguages: [de, en, sv]
 levels: [B1, B2]
 tags: [grammar, verbs]
 related:
@@ -20,14 +20,16 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Form the past perfect with *had + past participle*: *She had left; we had seen it.*
+- Form it with *had* plus a form such as “left” or “seen”: *She had left; we had seen it.*
 - Use it when you need to show that one past event happened before another past reference point.
 - Do not add it automatically to every sequence of past events; clear order often only needs the simple past.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The past perfect looks back from a past moment to something already completed before it.
+The film started at 7:00. We arrived at 7:15. Put both events in one
+sentence: “The film had started when we arrived.” The past perfect shows
+which action was already complete at the later time.
 
 ## Use this now
 
@@ -39,18 +41,19 @@ The past perfect looks back from a past moment to something already completed be
 
 ## Core rule
 
-Use **had** with every subject, then the past participle: *had gone, had finished, had written*. In negatives, use *had not/hadn't*; in questions, move *had*: *Had they booked the table?*
+Use **had** with every subject, then the [past participle](../../../glossary/#past-participle), such as “gone” or “seen”: *had gone, had finished, had written*. In negatives, use *had not/hadn't*; in questions, move *had*: *Had they booked the table?*
 
 The later past point may be stated (*when we arrived*) or understood from context. The past perfect makes the earlier relationship explicit; it is not simply a “more past” alternative to the simple past.
 
 ## Direct comparison
 
-<LanguageComparison title="Earlier than a past arrival" languages={['de', 'en']}>
+<LanguageComparison title="Earlier than a past arrival" >
 	<p slot="de">Als wir ankamen, hatte der Film schon begonnen.</p>
 	<p slot="en">When we arrived, the film had already started.</p>
+	<p slot="sv">När vi kom fram hade filmen redan börjat.</p>
 </LanguageComparison>
 
-German and English can both mark this earlier-past relationship. In English, choose the past perfect when the relationship needs to be clear to the reader or listener.
+The three languages use a past helping verb here to show what was already true at the time of arrival.
 
 <MistakeBox incorrect="When we arrived, the film had start." correct="When we arrived, the film had started." lang="en">
 *Had* needs a past participle, not the base form.
@@ -61,7 +64,7 @@ German and English can both mark this earlier-past relationship. In English, cho
 <QuickCheck
 	items={[
 		{ prompt: 'Complete: By the time I arrived, they ___. (leave)', answer: 'By the time I arrived, they had left.' },
-		{ prompt: 'Make a question: she / finish / before the meeting / start at noon', answer: 'Had she finished before the meeting started at noon?' },
+		{ prompt: 'Ask with the past perfect whether she finished before the meeting started at noon.', answer: 'Had she finished before the meeting started at noon?' },
 		{ prompt: 'Correct: She had went home.', answer: 'She had gone home.' },
 	]}
 	answerLang="en"

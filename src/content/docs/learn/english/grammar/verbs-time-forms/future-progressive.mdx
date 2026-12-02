@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - B1
 tags:
@@ -30,13 +31,13 @@ import TagList from '~/components/TagList.astro';
   point.
 - The form is <span lang="en">will be</span> + <span lang="en">-ing</span>:
   <span lang="en">I will be working at eight.</span>
-- It shows the middle of a future action, not the decision to do it.
+- Use it to ask what someone expects to be doing: “Will you be using the car tomorrow?”
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The future progressive is the future "middle camera." It places you inside an
-action at a future time instead of presenting the action as a whole event.
+“What will you be doing at nine?” asks what will already be happening
+then. “I will be driving to the airport” says the drive will be under way.
 
 ## Use this now
 
@@ -87,19 +88,20 @@ plan as background.
 
 ## Direct comparison
 
-<LanguageComparison title="Whole future event" languages={['de', 'en']}>
-	<p slot="de">Ich rufe dich um acht an.</p>
-	<p slot="en">I will call you at eight.</p>
+<LanguageComparison title="Whole future event" >
+	<p slot="de">Ich fahre um neun zum Flughafen.</p>
+	<p slot="en">I will drive to the airport at nine.</p>
+	<p slot="sv">Jag kör till flygplatsen klockan nio.</p>
 </LanguageComparison>
 
-<LanguageComparison title="In progress at a future point" languages={['de', 'en']}>
-	<p slot="de">Ich arbeite um acht.</p>
-	<p slot="en">I will be working at eight.</p>
+<LanguageComparison title="In progress at a future point" >
+	<p slot="de">Um neun bin ich auf dem Weg zum Flughafen.</p>
+	<p slot="en">I will be driving to the airport at nine.</p>
+	<p slot="sv">Klockan nio är jag på väg till flygplatsen.</p>
 </LanguageComparison>
 
-German often uses the present tense plus a future time expression where English
-may choose a specific future form. The future progressive is useful when the
-ongoing action itself matters.
+German and Swedish can use the present with a future time expression.
+The second example emphasizes being in the middle of the trip at nine.
 
 <MistakeBox
 	incorrect="At 8, I will be work."
