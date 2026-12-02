@@ -28,6 +28,7 @@ import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RuleBox from '~/components/RuleBox.astro';
+import SentenceSchema from '~/components/SentenceSchema.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
@@ -36,21 +37,21 @@ export const snabb = (await getEntry('adjectives', 'sv-snabb'))?.data ?? (() => 
 })();
 
 <KeyTakeaway>
-- Many manner adverbs use the adjective's <span lang="sv">-t</span> form, the same one you
-  use with an ett-word: <span lang="sv">{snabb.morphology.ett}</span>.
-- Two sets are not derivable and have to be memorized:
-  <span lang="sv">gärna — hellre — helst</span> and the direction/position pairs such as
-  <span lang="sv">hem / hemma</span>.
-- Many sentence adverbs follow the <span lang="sv">inte</span> placement pattern; use the
-  dedicated word-order page when position is the question.
+- <span lang="sv">Snabbt</span> in <span lang="sv">Han springer snabbt</span>
+  tells you how he runs. Many adverbs use the adjective's ett-form.
+- <span lang="sv">Hem</span> tells you where someone is going and
+  <span lang="sv">hemma</span> tells you where they are.
+- Compare <span lang="sv">Hon kommer alltid sent</span> with
+  <span lang="sv">eftersom hon alltid kommer sent</span>. The verb
+  and <span lang="sv">alltid</span> change places.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Many Swedish manner adverbs are simply the ett-form of an adjective. That
-makes the common formation easy — the harder parts are independent adverbs,
-the position of sentence adverbs, and the pairs that distinguish place from
-direction.
+An adverb can tell you how, where or when something happens.
+In <span lang="sv">Hon talar tydligt</span> (She speaks clearly),
+<span lang="sv">tydligt</span> tells you how she speaks.
+Other adverbs tell you how often or how certain something is.
 
 ## Adverbs from adjectives
 
@@ -83,7 +84,7 @@ form:
 | --- | --- | --- |
 | <span lang="sv">bra</span> | well | also the adjective *good*; <span lang="sv">Han sjunger bra.</span> |
 | <span lang="sv">väl</span> | well | narrower than <span lang="sv">bra</span>: <span lang="sv">väl gjort</span> |
-| <span lang="sv">illa</span> | badly | <span lang="sv">Han mår illa.</span> |
+| <span lang="sv">illa</span> | badly | <span lang="sv">Han sjunger illa.</span> |
 | <span lang="sv">gärna</span> | gladly, willingly | no adjective behind it |
 | <span lang="sv">mycket</span> | very, much | with adjectives: <span lang="sv">mycket bra</span> |
 
@@ -95,8 +96,7 @@ comparison is irregular and extremely frequent in polite speech:
 - <span lang="sv">Jag vill gärna komma.</span> — *I would like to come.*
 - <span lang="sv">Jag vill hellre stanna hemma.</span> — *I would rather stay
   home.*
-- <span lang="sv">Jag vill helst åka på fredag.</span> — *I would most prefer
-  to go on Friday.*
+- <span lang="sv">Jag vill helst åka på fredag.</span> — *I would prefer to go on Friday.*
 
 ## Comparison
 
@@ -129,8 +129,8 @@ pairs:
 | <span lang="sv">hem</span> | <span lang="sv">hemma</span> | <span lang="sv">Jag går hem.</span> · <span lang="sv">Jag är hemma.</span> |
 | <span lang="sv">ut</span> | <span lang="sv">ute</span> | <span lang="sv">Vi går ut.</span> · <span lang="sv">Vi är ute.</span> |
 | <span lang="sv">in</span> | <span lang="sv">inne</span> | <span lang="sv">Kom in!</span> · <span lang="sv">Hon är inne.</span> |
-| <span lang="sv">upp</span> | <span lang="sv">uppe</span> | <span lang="sv">Han går upp.</span> · <span lang="sv">Han är uppe.</span> |
-| <span lang="sv">ner</span> | <span lang="sv">nere</span> | <span lang="sv">Gå ner!</span> · <span lang="sv">Hon är nere.</span> |
+| <span lang="sv">upp</span> | <span lang="sv">uppe</span> | <span lang="sv">Han går upp till sovrummet.</span> · <span lang="sv">Han är uppe i sovrummet.</span> |
+| <span lang="sv">ner</span> | <span lang="sv">nere</span> | <span lang="sv">Gå ner till källaren!</span> · <span lang="sv">Hon är nere i källaren.</span> |
 | <span lang="sv">bort</span> | <span lang="sv">borta</span> | <span lang="sv">Han reste bort.</span> · <span lang="sv">Han är borta.</span> |
 | <span lang="sv">dit</span> | <span lang="sv">där</span> | <span lang="sv">Vi åker dit.</span> · <span lang="sv">Vi är där.</span> |
 
@@ -140,18 +140,30 @@ The same split runs through the question words
 
 ## Where sentence adverbs go
 
-Many sentence adverbs, including <span lang="sv">alltid</span>,
-<span lang="sv">aldrig</span>, and <span lang="sv">ofta</span>, follow the same placement
-pattern as <span lang="sv">inte</span>: after the <span lang="sv">finit verb</span> in a main clause,
-before it in a subordinate clause. Some adverbs have narrower behavior, so use
-the word-order page when position is the main question.
+A [sentence adverb](../../../glossary/#satsadverbial) comments on the
+whole sentence, for example by saying how often something happens.
+In these sentences, <span lang="sv">alltid</span> (always) follows the
+conjugated verb in a statement. In the part after “because” it comes
+before the verb.
 
-- <span lang="sv">Hon kommer alltid sent.</span>
-- <span lang="sv">…eftersom hon alltid kommer sent.</span>
+<SentenceSchema
+	caption="Alltid in a statement"
+	rowHeader="Clause"
+	columns={['1 fundament', '2 finit verb', 'satsadverbial', 'adverbial']}
+	rows={[{ label: 'Statement', cells: ['Hon', 'kommer', 'alltid', 'sent.'] }]}
+/>
 
-See [Placement of *inte*](../../sentence-structure/inte-placement/).
+<SentenceSchema
+	caption="Alltid after eftersom"
+	rowHeader="Clause"
+	columns={['bisatsinledare', 'subjekt', 'satsadverbial', 'finit verb', 'adverbial']}
+	rows={[{ label: 'Reason', cells: ['eftersom', 'hon', 'alltid', 'kommer', 'sent'] }]}
+/>
 
-## The small attitude words
+See [Placement of inte](../../sentence-structure/inte-placement/) for
+other sentence types.
+
+## Small words for certainty and expectations
 
 <span lang="sv">Ju</span>, <span lang="sv">nog</span>,
 <span lang="sv">väl</span>, and <span lang="sv">visst</span> add attitude
@@ -179,7 +191,7 @@ speakers have an advantage here, because the mechanism is familiar.
 	  ✅ <span lang="sv">Han springer snabbt.</span>
 	- ❌ <span lang="sv">Jag är hem.</span>
 	  ✅ <span lang="sv">Jag är hemma.</span>
-	- ❌ <span lang="sv">Jag går hemma.</span>
+	- ❌ <span lang="sv">Jag går hemma.</span> for “I’m going home”
 	  ✅ <span lang="sv">Jag går hem.</span>
 	- ❌ <span lang="sv">Jag vill mer gärna stanna.</span>
 	  ✅ <span lang="sv">Jag vill hellre stanna.</span>

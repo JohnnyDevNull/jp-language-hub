@@ -28,19 +28,21 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Add <span lang="sv">-s</span> to a noun or name to make it the possessor:
-  <span lang="sv">Annas bok</span>, <span lang="sv">hundens namn</span>.
-- The possessed noun normally has no article or definite suffix after a
-  possessor: <span lang="sv">Annas nya bil</span>, not <span lang="sv">den Annas bilen</span>.
-- Use a possessive pronoun when the owner is expressed as *my, your, his, her,
-  our,* or *their*.
+- Add <span lang="sv">-s</span> to show whose something is:
+  <span lang="sv">Annas bok</span> means “Anna's book”.
+- Use <span lang="sv">bil</span> after <span lang="sv">Annas</span>:
+  <span lang="sv">Annas bil</span>. An adjective takes its definite form:
+  <span lang="sv">Annas nya bil</span>.
+- If you mean “my book”, say <span lang="sv">min bok</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish nominal possession puts the owner first and marks it with
-<span lang="sv">-s</span>. This page covers possession built from nouns and names; pronoun
-possessors have their own lookup.
+Swedish puts the owner before the thing that belongs to them.
+In <span lang="sv">Annas bok</span>, the ending
+<span lang="sv">-s</span> makes <span lang="sv">Anna</span> into
+[the genitive](../../../glossary/#genitiv), the form that shows whose
+the book is. Names and nouns can both take that ending.
 
 ## Use this now
 
@@ -49,11 +51,11 @@ possessors have their own lookup.
 | a name | name + <span lang="sv">-s</span> | <span lang="sv">Annas bok</span> |
 | a noun phrase | noun phrase + <span lang="sv">-s</span> | <span lang="sv">min väns bil</span> |
 | *my, your, his, her, our, their* | a possessive pronoun | <span lang="sv">min bok</span> |
-| the third-person subject's own thing | <span lang="sv">sin / sitt / sina</span> | <span lang="sv">Anna tar sin bok.</span> |
+| something that belongs to the subject | <span lang="sv">sin / sitt / sina</span> | <span lang="sv">Anna tar sin bok.</span> |
 
 ## Core rule
 
-The possessor comes before the possessed noun:
+Put the owner before the thing or person you are describing:
 
 | Owner | Possessive phrase |
 | --- | --- |
@@ -61,29 +63,30 @@ The possessor comes before the possessed noun:
 | <span lang="sv">hunden</span> | <span lang="sv">hundens namn</span> |
 | <span lang="sv">mina vänner</span> | <span lang="sv">mina vänners hus</span> |
 
-The <span lang="sv">-s</span> belongs to the complete possessor expression. Swedish writes
-it without an apostrophe: <span lang="sv">Eriks rum</span>, not <span lang="sv">Erik's rum</span>.
+The <span lang="sv">-s</span> belongs to the complete possessor expression. In ordinary phrases, write it without an apostrophe, as in
+<span lang="sv">Eriks rum</span> (Erik’s room).
 
 Names already ending in <span lang="sv">-s</span>, <span lang="sv">-x</span>, or <span lang="sv">-z</span> normally do
 not take another written <span lang="sv">s</span>: <span lang="sv">Lars bok</span>, <span lang="sv">Max cykel</span>.
+If the noun is left out and the meaning is unclear, an apostrophe
+is possible after such names: <span lang="sv">Min hund är äldre än Max’</span>
+(My dog is older than Max’s dog).
 
-## The possessed noun stays indefinite in form
+## The noun after the owner
 
-After a possessor, the noun normally appears without an article and without
-the simple definite suffix:
+After a possessor, the noun normally appears without an article and without the ending that means “the”:
 
 - <span lang="sv">Annas bil</span> — Anna's car
 - <span lang="sv">Annas nya bil</span> — Anna's new car
 - <span lang="sv">hundens namn</span> — the dog's name
 
-An adjective takes its definite-looking <span lang="sv">-a</span> form, but Swedish still
-does not add <span lang="sv">den</span> or make the possessed noun definite:
+An adjective takes the definite form, usually ending in <span lang="sv">-a</span>.
+The noun stays in its basic form:
 <span lang="sv">Annas nya bil</span>.
 
 ## Other natural possession statements
 
-The s-genitive builds a noun phrase. When the point is to state who owns
-something, a full clause is often clearer:
+You can also say who owns something in a full sentence:
 
 - <span lang="sv">Boken tillhör Anna.</span> — The book belongs to Anna.
 - <span lang="sv">Det är Annas bok.</span> — It is Anna's book.
@@ -97,8 +100,10 @@ something, a full clause is often clearer:
 	<p slot="sv">Annas nya bil</p>
 </LanguageComparison>
 
-English uses an apostrophe in this construction; Swedish and German do not.
-Swedish also leaves the possessed noun without a separate article.
+In this example, English writes “Anna’s” with an apostrophe. Swedish
+and German write <span lang="sv">Annas</span> with no apostrophe.
+In Swedish the adjective is <span lang="sv">nya</span>,
+as in <span lang="sv">den nya bilen</span>.
 
 <MistakeBox title="Common mistakes">
 - <span lang="sv">❌ Anna's bok</span> → <span lang="sv">✅ Annas bok</span>

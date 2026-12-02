@@ -1,6 +1,6 @@
 ---
 title: Noun forms
-description: Read and build the four central Swedish noun forms for singular, plural, indefinite, and definite reference.
+description: See how Swedish says “a car”, “the car”, “cars” and “the cars”.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -30,18 +30,23 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Every noun has four central forms: indefinite and definite, singular and
-  plural — <span lang="sv">en bil — bilen — bilar — bilarna</span>.
-- Simple definiteness is a **suffix** on the noun, not a separate article.
-- The definite plural is built on the indefinite plural, so that form has to be
-  known first.
+- Compare <span lang="sv">en bil</span> (a car) and
+  <span lang="sv">bilen</span> (the car).
+- <span lang="sv">Bilar</span> means “cars” and
+  <span lang="sv">bilarna</span> means “the cars”.
+- Learn the plural along with the singular. A word like
+  <span lang="sv">hus</span> (house or houses) can look the same in both.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-A Swedish noun is commonly learned through four forms: indefinite singular,
-definite singular, indefinite plural, and definite plural. Seeing these forms
-together makes both meaning and morphology easier to recognize.
+Many nouns you can count have four common forms. The
+[indefinite form](../../../glossary/#obestämd-form) talks about
+“a car” or “cars” without saying which. The
+[definite form](../../../glossary/#bestämd-form) points to “the car” or
+“the cars” you have in mind. Words like <span lang="sv">socker</span>
+(sugar) in its usual meaning or <span lang="sv">kläder</span> (clothes)
+do not normally use all four.
 
 ## The four-form pattern
 
@@ -57,10 +62,10 @@ For an ett-word with no separate indefinite plural ending:
 | Singular | <span lang="sv">ett hus</span> | <span lang="sv">huset</span> |
 | Plural | <span lang="sv">hus</span> | <span lang="sv">husen</span> |
 
-## Singular definiteness
+## The form for “the car”
 
 The indefinite singular uses <span lang="sv">en</span> or
-<span lang="sv">ett</span>. The simple definite singular normally adds a suffix:
+<span lang="sv">ett</span>. To say “the” with a single noun, you normally add an ending to the noun:
 
 - en-word: often <span lang="sv">-en</span> or <span lang="sv">-n</span>  
   <span lang="sv">en bil → bilen</span>,
@@ -69,9 +74,9 @@ The indefinite singular uses <span lang="sv">en</span> or
   <span lang="sv">ett hus → huset</span>,
   <span lang="sv">ett äpple → äpplet</span>
 
-The shorter suffix often appears when the noun already ends in a vowel.
+The shorter ending often appears when the noun already ends in a vowel.
 
-## Plural definiteness
+## The form for “the cars”
 
 The indefinite plural varies by noun. The definite plural then adds a definite
 ending to that plural form:
@@ -90,11 +95,12 @@ A simple noun needs only its suffix:
 
 <p lang="sv">Bilen är ny.</p>
 
-With an attributive adjective, standard Swedish normally adds a separate
-definite article while keeping the noun's definite suffix. This is called
-**double definiteness**:
+When you put an adjective before the noun, Swedish normally adds an article
+at the front as well. This is called
+[double definiteness](../../../glossary/#dubbel-bestämdhet), because
+“the” is marked twice:
 
-<p lang="sv">Den nya bilen är dyr.</p>
+<p lang="sv"><strong>Den</strong> nya bil<strong>en</strong> är dyr.</p>
 
 See
 [adjective agreement](../../adjectives-adverbs/agreement/#definite-noun-phrases-and-double-definiteness)
@@ -154,7 +160,7 @@ This captures gender, plural, and definiteness at once.
 			answer: 'ett hus — huset — hus — husen',
 		},
 		{
-			prompt: 'What is the definite plural of flickor?',
+			prompt: 'Write the form that means “the girls”, starting from flickor.',
 			answer: 'flickorna',
 		},
 		{

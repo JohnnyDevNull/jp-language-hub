@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — S6 audited and fixed eight Swedish noun, adjective and
+  adverb pages. It qualified the four-form noun rule, added the
+  plural of `sko` and explained the two adjective spellings and adverb
+  positions. Quality, build and length checks passed. Next: D6.
+
 - 2026-12-02 — V5 aligned the Swedish explanations of verb patterns,
   passive forms and prepositions with S5. It replaced German prompts
   on the Swedish connectors page with Swedish production tasks. Quality,

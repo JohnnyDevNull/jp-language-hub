@@ -1,5 +1,5 @@
 ---
-title: Adjective agreement
+title: Adjective forms
 description: Choose the Swedish adjective form for en-words, ett-words, plurals, and definite noun phrases.
 metaLanguage: en
 grammarLanguage: sv
@@ -43,19 +43,21 @@ export const glad = (await getEntry('adjectives', 'sv-glad'))?.data ?? (() => {
 })();
 
 <KeyTakeaway>
-- The indefinite pattern is base form, <span lang="sv">-t</span>, <span lang="sv">-a</span>:
-  <span lang="sv">en stor bil</span>, <span lang="sv">ett stort hus</span>, <span lang="sv">stora bilar</span>.
-- The plural form is the same for en-words and ett-words.
-- A definite phrase marks definiteness twice: article plus definite adjective
-  plus definite noun — <span lang="sv">den stora bilen</span>.
+- Say <span lang="sv">en stor bil</span> (a big car) or
+  <span lang="sv">ett stort hus</span> (a big house).
+- For more than one, say <span lang="sv">stora bilar</span> or
+  <span lang="sv">stora hus</span>.
+- For “the big car”, Swedish marks “the” twice:
+  <span lang="sv">**den** stora bil**en**</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish adjectives agree with the gender and number of the noun they describe.
-Attributive adjectives inside noun phrases also reflect whether the phrase is
-indefinite or definite. The central beginner pattern is **base form**, **-t**,
-and **-a**.
+The form of an adjective changes with the person or thing it describes.
+For example, use <span lang="sv">stor</span> with
+<span lang="sv">en bil</span> (a car) and <span lang="sv">stort</span>
+with <span lang="sv">ett hus</span> (a house).
+Use the table to choose the form before a noun.
 
 ## Use this now
 
@@ -139,7 +141,7 @@ cover most adjectives:
 
 | Stem pattern | en-form | ett-form | plural / definite |
 | --- | --- | --- | --- |
-| stressed vowel | <span lang="sv">ny</span>, <span lang="sv">blå</span> | <span lang="sv">nytt</span>, <span lang="sv">blått</span> | <span lang="sv">nya</span>, <span lang="sv">blåa</span> |
+| stressed vowel | <span lang="sv">ny</span>, <span lang="sv">blå</span> | <span lang="sv">nytt</span>, <span lang="sv">blått</span> | <span lang="sv">nya</span>, <span lang="sv">blåa</span> or <span lang="sv">blå</span> |
 | vowel + <span lang="sv">-d</span> | <span lang="sv">röd</span>, <span lang="sv">god</span> | <span lang="sv">rött</span>, <span lang="sv">gott</span> | <span lang="sv">röda</span>, <span lang="sv">goda</span> |
 | consonant + <span lang="sv">-d</span> | <span lang="sv">hård</span> | <span lang="sv">hårt</span> | <span lang="sv">hårda</span> |
 | vowel + <span lang="sv">-t</span> | <span lang="sv">vit</span>, <span lang="sv">söt</span> | <span lang="sv">vitt</span>, <span lang="sv">sött</span> | <span lang="sv">vita</span>, <span lang="sv">söta</span> |
@@ -161,23 +163,26 @@ The pattern worth internalizing first is the
 <span lang="sv">ett öppet fönster</span> but
 <span lang="sv">öppna fönster</span>.
 
-## Adjectives that never change
+## Adjectives with one form for all nouns
 
 A small group takes no endings at all. Using them is easy once you know which
 ones they are:
 
 <span lang="sv">bra</span>, <span lang="sv">kul</span>,
-<span lang="sv">äkta</span>, <span lang="sv">sakta</span>,
+<span lang="sv">äkta</span>, <span lang="sv">lagom</span>,
 <span lang="sv">främmande</span>, and colour words such as
-<span lang="sv">rosa</span>, <span lang="sv">lila</span>,
-<span lang="sv">beige</span>.
+<span lang="sv">rosa</span> and <span lang="sv">lila</span>.
+In writing, leave <span lang="sv">beige</span> unchanged too. In speech,
+you may hear it with an ending.
 
 - <span lang="sv">ett bra hus</span>, <span lang="sv">bra bilar</span>
 - <span lang="sv">ett rosa hus</span>, <span lang="sv">rosa bilar</span>
 
 ## Participles as adjectives
 
-Past participles inflect like ordinary adjectives:
+A [past participle](../../../glossary/#perfekt-particip) is a verb form
+that can describe a thing, as in “a closed door”. Change its form just as
+you would for an adjective:
 
 | Noun phrase | Example |
 | --- | --- |
@@ -193,8 +198,9 @@ The same applies to participles from other verb groups:
 <span lang="sv">ett skrivet brev</span>,
 <span lang="sv">skrivna brev</span>.
 
-Present participles in <span lang="sv">-ande</span> and
-<span lang="sv">-ende</span> never inflect:
+Forms such as <span lang="sv">leende</span> (smiling) are called present
+participles. They end in <span lang="sv">-ande</span> or
+<span lang="sv">-ende</span> and keep the same form:
 
 <p lang="sv">ett leende barn · en leende flicka · leende barn</p>
 
@@ -210,12 +216,10 @@ Referring to a male person, the definite form may take
   <span lang="sv">den gamla mannen</span>
 - <span lang="sv">min gode vän</span>
 
-This is optional and belongs to a slightly formal or traditional register; it
-also survives in fixed names such as
-<span lang="sv">Karl den store</span>. The
-<span lang="sv">-a</span> form is always acceptable, so treat
-<span lang="sv">-e</span> as something to recognize rather than a rule to
-apply.
+In ordinary phrases, <span lang="sv">-a</span> also works.
+<span lang="sv">-e</span> can sound more formal or traditional. Some
+fixed names keep it, as in <span lang="sv">Karl den store</span>
+(Charlemagne).
 
 ## Definite noun phrases and double definiteness
 
@@ -224,10 +228,10 @@ its suffix:
 
 <p lang="sv">bilen · huset · bilarna</p>
 
-When an attributive adjective is added, standard Swedish normally marks
-definiteness twice: with a separate definite article before the adjective and
-with the definite suffix on the noun. This construction is called **double
-definiteness**.
+When an adjective comes before the noun, Swedish usually puts an
+article before it and keeps the noun ending that means “the”. This is
+[double definiteness](../../../glossary/#dubbel-bestämdhet):
+<span lang="sv">**den** stora bil**en**</span> (the big car).
 
 | Number and gender | Definite article | Adjective | Definite noun | Complete phrase |
 | --- | --- | --- | --- | --- |
@@ -237,7 +241,7 @@ definiteness**.
 
 The three-part pattern is therefore:
 
-<p lang="sv"><strong>den / det / de + definite adjective + definite noun</strong></p>
+**<span lang="sv">den / det / de</span> + adjective + noun with the “the” ending**
 
 The article marks gender or number, the adjective commonly uses its
 <span lang="sv">-a</span> form, and the noun keeps its definite suffix. English
@@ -261,8 +265,7 @@ noun suffixes themselves.
 
 ## After verbs such as *vara* and *bli*
 
-Predicative adjectives agree with the subject but do not use double
-definiteness:
+If the adjective comes after the verb, choose the form by the subject:
 
 - <span lang="sv">Bilen är stor.</span>
 - <span lang="sv">Huset är stort.</span>
@@ -322,7 +325,7 @@ For a definite phrase, use the familiar <span lang="sv">-a</span> form:
 			answer: 'öppet, öppna',
 		},
 		{
-			prompt: 'Make den … bilen definite with liten.',
+			prompt: 'Fill in the right form of liten: den … bilen.',
 			answer: 'den lilla bilen',
 		},
 		{

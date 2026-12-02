@@ -29,6 +29,9 @@ belongs in; a term used in several trees is listed once per tree.
 | verb particle (`partikel`) | sv | short word that belongs with a verb and can change what it means | S1 from-german |
 | pluperfect (`pluskvamperfekt`) | sv | `hade` and the form after `har`, as in “had packed” | S4 tense-perspectives, verb-forms |
 | relative clause (`relativsats`) | sv | part of a sentence that adds a detail about a person or thing | S2 relative-pronouns |
+| definite form (`bestämd form`) | sv | the form for “the car” or “the cars” already identifiable in context | S6 noun-forms |
+| genitive (`genitiv`) | sv | the form showing whose something is, such as `Annas` | S6 possession |
+| indefinite form (`obestämd form`) | sv | the form for “a car” or “cars” without identifying which | S6 noun-forms, plural-overview |
 | CEFR levels | all | language levels from A1 (beginner) to C1 | reader feedback, learning path |
 | case | de | form that shows a word's role | P0 dative |
 | dative | de | case for receivers and many prepositions | P0 dative |

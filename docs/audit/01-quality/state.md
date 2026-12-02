@@ -1,7 +1,7 @@
 # Audit State
 
-**Phase:** 2 — canonical audit (find only)
-**Next:** audit S6. Native German review is pending for F0, D1–D5. Native
+**Phase:** 4 — translation audit
+**Next:** audit D6. Native German review is pending for F0, D1–D5. Native
 Swedish review remains unconfirmed for F0, V1–V5.
 **Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
 `rule-proposals.md` as `proposed` and wait for Phase 5.
@@ -41,7 +41,7 @@ Sidebar labels are not in U1; they are backlog B-05 with their own task.
 | S3 | `learn/swedish/grammar/{sentence-structure,questions-negation}/` | 12 | done@33276c1 | done |
 | S4 | `learn/swedish/grammar/{verbs-time-forms,mood-politeness-reports}/` | 10 | done@6798358 | done |
 | S5 | `learn/swedish/grammar/{verb-patterns-voice,prepositions-function-words}/` | 11 | done@0f4b905 | done |
-| S6 | `learn/swedish/grammar/{nouns-articles,adjectives-adverbs}/` | 9 | open | open |
+| S6 | `learn/swedish/grammar/{nouns-articles,adjectives-adverbs}/` | 9 | done@1608547 | done |
 | S7 | `learn/swedish/sentence-patterns/` | 14 | open | open |
 | S8 | `learn/swedish/vocabulary/` | 9 | open | open |
 | S9 | `learn/swedish/cheat-sheets/` | 11 | open | open |

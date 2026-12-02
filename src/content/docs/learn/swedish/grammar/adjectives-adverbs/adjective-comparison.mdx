@@ -1,5 +1,5 @@
 ---
-title: Adjective comparison
+title: Comparing adjectives
 description: Form Swedish comparatives and superlatives with regular endings, irregular forms, and mer or mest.
 metaLanguage: en
 grammarLanguage: sv
@@ -34,25 +34,27 @@ export const snabb = (await getEntry('adjectives', 'sv-snabb'))?.data ?? (() => 
 })();
 
 <KeyTakeaway>
-- The regular ladder adds <span lang="sv">-are</span> and <span lang="sv">-ast</span>:
-  <span lang="sv">{snabb.morphology.en} → {snabb.comparison?.comparative} → {snabb.comparison?.superlative}</span>.
-- <span lang="sv">än</span> is the word for “than”.
-- Long and participial adjectives often use <span lang="sv">mer</span> and <span lang="sv">mest</span>
-  instead of endings; never use both strategies at once.
+- <span lang="sv">Snabb</span> means “fast”,
+  <span lang="sv">snabbare</span> means “faster”, and
+  <span lang="sv">snabbast</span> means “fastest”.
+- <span lang="sv">Än</span> means “than”, as in
+  <span lang="sv">snabbare än bussen</span> (faster than the bus).
+- With some words, use <span lang="sv">mer</span> or
+  <span lang="sv">mest</span> instead of changing the ending.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish adjectives can express three degrees: positive, comparative, and
-superlative. Many short adjectives use the endings
-<span lang="sv">-are</span> and <span lang="sv">-ast</span>; other adjectives
-change irregularly or use <span lang="sv">mer</span> and
-<span lang="sv">mest</span>.
+Compare things with forms such as <span lang="sv">större</span>
+(bigger) and <span lang="sv">störst</span> (biggest). Many adjectives
+add an ending instead, as in <span lang="sv">snabbare</span> (faster).
+The examples show when to use each pattern.
 
 ## Regular comparison
 
-The positive is the base form, the comparative normally adds
-<span lang="sv">-are</span>, and the superlative normally adds <span lang="sv">-ast</span>:
+The comparative means “more”. For many words, add
+<span lang="sv">-are</span>. The superlative means “most”. For many
+words, add <span lang="sv">-ast</span>.
 
 <AdjectiveForms
 	forms={[
@@ -69,7 +71,8 @@ In a comparison, <span lang="sv">än</span> means “than”:
 
 <p lang="sv">Tåget är snabbare än bussen.</p>
 
-The basic predicative superlative does not need an ending for gender or number:
+After <span lang="sv">är</span>, you can use the basic form for “fastest”
+without any extra ending:
 
 <p lang="sv">Det här tåget är snabbast.</p>
 
@@ -99,10 +102,10 @@ Usage can vary for some adjectives. When both a suffixed form and a
 <span lang="sv">mer</span> construction occur, follow established usage rather
 than mechanically applying one rule to every word.
 
-## Attributive superlatives
+## “Fastest” before a noun
 
-Before a definite noun, use the adjective's definite superlative form. Its
-ending depends on the comparison pattern:
+To say “the fastest car”, the adjective goes before the noun.
+Here are common endings for that position:
 
 - <span lang="sv">den snabbaste bilen</span>
 - <span lang="sv">det största huset</span>
@@ -123,16 +126,15 @@ person is explicitly meant. The non-masculine-specific form, for example
 	<p slot="sv">stor → större → störst</p>
 </LanguageComparison>
 
-<LanguageComparison title="Analytic degrees">
+<LanguageComparison title="More complicated">
 	<p slot="de">kompliziert → komplizierter → am kompliziertesten</p>
 	<p slot="en">complicated → more complicated → most complicated</p>
 	<p slot="sv">komplicerad → mer komplicerad → mest komplicerad</p>
 </LanguageComparison>
 
-All three languages have regular and irregular patterns. English
-<span lang="en">more / most</span> can be a useful bridge to Swedish
-<span lang="sv">mer / mest</span>, but the languages do not choose the analytic
-pattern for exactly the same set of adjectives.
+In this example, German changes the ending. English uses
+<span lang="en">more</span> and <span lang="en">most</span>, and Swedish
+uses <span lang="sv">mer</span> and <span lang="sv">mest</span>.
 
 <MistakeBox title="Common mistakes">
 Do not combine both comparison strategies:
@@ -156,7 +158,7 @@ assuming it always takes endings.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Complete the ladder: gammal → ___ → ___.',
+			prompt: 'Write the forms for “older” and “oldest”: gammal → ___ → ___.',
 			answer: 'äldre, äldst',
 		},
 		{
@@ -164,7 +166,7 @@ assuming it always takes endings.
 			answer: 'Tåget är snabbare än bussen.',
 		},
 		{
-			prompt: 'Compare komplicerad.',
+			prompt: 'Write the forms that mean “more complicated” and “most complicated”.',
 			answer: 'mer komplicerad, mest komplicerad',
 		},
 		{
