@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -26,17 +27,16 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Add <span lang="en">'s</span> to a singular possessor: <span lang="en">the manager's office</span>.
+- Add <span lang="en">'s</span> to a singular owner or name: <span lang="en">the manager's office</span>.
 - Add only an apostrophe after a regular plural ending in <span lang="en">-s</span>: <span lang="en">the customers' questions</span>.
-- Use an <span lang="en">of</span>-phrase naturally for things, measures, and longer possessors.
+- Use an <span lang="en">of</span>-phrase when it makes a relationship clearer: “the end of the film”.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-English possession can express ownership, relationships, parts, and time. The
-practical choice is between apostrophe-s and an <span lang="en">of</span>-phrase;
-possessive pronouns such as <span lang="en">my</span> and <span lang="en">their</span>
-belong to the Pronouns & Roles shelf.
+“Maya’s phone” shows who owns it. “The end of the film” shows how one
+thing relates to another. “Tomorrow’s meeting” connects a meeting to a
+time. These are all uses of the possessive patterns.
 
 ## Use this now
 
@@ -55,18 +55,20 @@ Use apostrophe-s readily with people, animals, organizations, and time:
 when it makes a thing relationship clearer: <span lang="en">the end of the
 film</span>, <span lang="en">the name of the street</span>.
 
-Both are sometimes possible. Prefer the shorter, natural phrase rather than
-building a long chain of apostrophes.
+The apostrophe goes at the end of the phrase that names the owner:
+“my older sister’s bike”. Time expressions can also use it: “a week’s
+notice” or “two weeks’ notice”.
 
 ## Direct comparison
 
-<LanguageComparison title="A singular possessor" languages={['de', 'en']}>
+<LanguageComparison title="A singular possessor" >
 	<p slot="de">Das Büro der Managerin ist oben.</p>
 	<p slot="en">The manager's office is upstairs.</p>
+	<p slot="sv">Chefens kontor ligger en trappa upp.</p>
 </LanguageComparison>
 
-German often uses a genitive phrase. English can express the same relationship
-compactly with <span lang="en">'s</span>.
+German uses a phrase after “office” in this example. English and Swedish
+place the owner before it. English spells the ending with an apostrophe.
 
 <MistakeBox incorrect="The childrens' room is bright." correct="The children's room is bright." lang="en">
 	<span lang="en">Children</span> is already plural but does not end in

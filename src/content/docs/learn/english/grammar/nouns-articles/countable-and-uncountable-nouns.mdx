@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -41,9 +42,10 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-German and English do not always count the same ideas. Before choosing
-**a/an**, **the**, plural **-s**, **much**, or **many**, decide whether English
-treats the noun as countable or uncountable.
+You can count “one chair” and “two chairs”. To count advice, use a
+phrase such as “two pieces of advice”. The forms tell you whether
+English treats the word as [countable](../../../glossary/#countable-noun)
+or [uncountable](../../../glossary/#uncountable-noun) in that meaning.
 
 ## Use this now
 
@@ -52,7 +54,7 @@ Ask whether the noun names separate items you can count directly.
 | Test | If yes | If no |
 | --- | --- | --- |
 | Can you say <span lang="en">one/two</span> before it? | countable: <span lang="en">one problem, two problems</span> | uncountable: <span lang="en">some information</span> |
-| Can it take plural <span lang="en">-s</span>? | countable: <span lang="en">three chairs</span> | uncountable: <span lang="en">furniture</span> |
+| Does it have a plural form? | countable: <span lang="en">three chairs</span> | uncountable: <span lang="en">furniture</span> |
 | Do you need one unit? | <span lang="en">a problem</span> | <span lang="en">a piece of advice</span> |
 | Do you ask quantity? | <span lang="en">many questions</span> | <span lang="en">much information</span> |
 
@@ -61,15 +63,15 @@ Once you know the noun type, choose the article on
 
 ## Core rule
 
-A **countable noun** names separate things: a person, an object, a task, an
-idea that English treats as one item.
+A **countable noun** names separate items, such as a person, a task or
+an idea. Some plurals change in other ways, as in “child” → “children”.
 
 - <span lang="en">one question</span>, <span lang="en">two questions</span>
 - <span lang="en">a chair</span>, <span lang="en">three chairs</span>
 - <span lang="en">an idea</span>, <span lang="en">many ideas</span>
 
-An **uncountable noun** names a mass, field, activity, quality, or abstract
-substance. It does not normally use **a/an** or a plural form.
+An **uncountable noun** treats something as a whole, such as a substance,
+an activity or a quality. It does not normally use **a/an** or a plural form.
 
 - <span lang="en">information</span>
 - <span lang="en">advice</span>
@@ -105,13 +107,13 @@ both: <span lang="en">a lot of information</span>,
 <span lang="en">a lot of questions</span>.
 
 **Few / a few** go with plural count nouns; **little / a little** go with
-uncountable nouns. Without <span lang="en">a</span>, the quantity feels
-insufficient. With <span lang="en">a</span>, it means a small but useful amount.
+uncountable nouns. Without “a”, the speaker emphasizes how small the number or amount is.
+With “a”, the speaker emphasizes that there is some.
 
 | Meaning | Countable | Uncountable |
 | --- | --- | --- |
-| not enough | <span lang="en">few opportunities</span> | <span lang="en">little time</span> |
-| some, enough to use | <span lang="en">a few opportunities</span> | <span lang="en">a little time</span> |
+| less than expected or wanted | <span lang="en">few opportunities</span> | <span lang="en">little time</span> |
+| some, a small quantity | <span lang="en">a few opportunities</span> | <span lang="en">a little time</span> |
 
 Use practical alternatives when they sound more natural: <span lang="en">some
 advice</span>, <span lang="en">enough time</span>, <span lang="en">plenty of
@@ -131,21 +133,24 @@ Some nouns can be countable or uncountable when the meaning changes.
 
 ## Direct comparison
 
-<LanguageComparison title="German plural, English uncountable" languages={['de', 'en']}>
+<LanguageComparison title="German plural, English uncountable" >
 	<p slot="de">Ich brauche mehr Informationen.</p>
 	<p slot="en">I need more information.</p>
+	<p slot="sv">Jag behöver mer information.</p>
 </LanguageComparison>
 
 German can make <span lang="de">Informationen</span> plural. English normally
 treats <span lang="en">information</span> as uncountable, so it stays singular
 in form.
 
-<LanguageComparison title="One unit" languages={['de', 'en']}>
+<LanguageComparison title="One unit" >
 	<p slot="de">Sie gab mir einen Ratschlag.</p>
 	<p slot="en">She gave me a piece of advice.</p>
+	<p slot="sv">Hon gav mig ett råd.</p>
 </LanguageComparison>
 
-English <span lang="en">advice</span> is uncountable. To count one item, add a
+German <span lang="de">ein Ratschlag</span> and Swedish <span lang="sv">ett råd</span>
+can count one item directly. English “advice” is uncountable. To count one item, add a
 unit phrase such as <span lang="en">a piece of</span>.
 
 <MistakeBox incorrect="Can you send me two informations?" correct="Can you send me two pieces of information?" lang="en">
@@ -178,8 +183,8 @@ Then choose the article, plural, and quantity word.
 			answer: 'We have a few chairs, so everyone can sit.',
 		},
 		{
-			prompt: 'Complete: We have ___ time to prepare. (little / a little)',
-			answer: 'a little time to prepare',
+			prompt: 'Emphasize that there is some time: We have ___ time to prepare. (little / a little)',
+			answer: 'We have a little time to prepare.',
 		},
 	]}
 	answerLang="en"

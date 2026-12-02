@@ -3,10 +3,12 @@ title: Adjective order
 description: Use a practical order when several English adjectives modify one noun.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [B1]
 tags: [grammar, adjectives]
 related: [/learn/english/grammar/adjectives-adverbs/adjectives/]
 ---
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -21,6 +23,10 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
+“A beautiful old house” gives an opinion before its age.
+“A small wooden box” gives the size before the material. The examples below
+show common orders when you need more than one description.
+
 ## Use this now
 | You have | Put it | Example |
 | --- | --- | --- |
@@ -28,7 +34,8 @@ import TagList from '~/components/TagList.astro';
 | size + material | size first | *a small wooden box* |
 | origin/material/purpose | toward noun | *an Italian leather driving glove* |
 ## Core rule
-Use the practical path **opinion → size → age → shape → colour → origin → material → purpose → noun**. It is a default, not a mnemonic lecture or a reason to include every category.
+Use the practical path **opinion → size → age → shape → colour → origin → material → purpose → noun**. This is a common order. The order can change if you want to stress or
+contrast a particular detail.
 
 - *a charming small blue house*
 - *two large old French windows*
@@ -36,6 +43,18 @@ Use the practical path **opinion → size → age → shape → colour → origi
 - *a useful new kitchen tool*
 
 Rewrite a heavy string when needed: *a table made of black metal* can be clearer.
-<MemoryTip>Move toward the noun: broad impression first; material and purpose last.</MemoryTip>
-<QuickCheck items={[{prompt:'Order: a / wooden / small / box',answer:'a small wooden box'},{prompt:'Order: an / old / beautiful / house',answer:'a beautiful old house'},{prompt:'Order: a / Italian / red / sports / car',answer:'a red Italian sports car'}]} answerLang="en" />
+## Direct comparison
+
+<LanguageComparison title="Size and material">
+	<p slot="de">eine kleine Holzkiste</p>
+	<p slot="en">a small wooden box</p>
+	<p slot="sv">en liten trälåda</p>
+</LanguageComparison>
+
+English uses “wooden” as a separate word here. German and Swedish often
+put the material into the noun itself, as in <span lang="de">Holzkiste</span>
+and <span lang="sv">trälåda</span>.
+
+<MemoryTip>Start with a broad impression. Put material or purpose closer to the noun.</MemoryTip>
+<QuickCheck items={[{prompt:'Order: a / wooden / small / box',answer:'a small wooden box'},{prompt:'Put the words in order and choose a or an: old / beautiful / house',answer:'a beautiful old house'},{prompt:'Order: a / Italian / red / sports / car',answer:'a red Italian sports car'}]} answerLang="en" />
 <RelatedTopics topics={[{href:'../adjectives/',label:'Adjectives'}]} />

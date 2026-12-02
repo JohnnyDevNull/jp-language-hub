@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — E5 improved the English noun, article, adjective and adverb explanations, added trilingual examples and expanded the glossary.
+  Quality, build and length checks passed. Next: E6.
+
 - 2026-12-02 — E4 aligned English pronoun, question and negative examples with their actual sentence roles, added Swedish comparisons and expanded the glossary.
   Quality, build and length checks passed. Next: E5.
 

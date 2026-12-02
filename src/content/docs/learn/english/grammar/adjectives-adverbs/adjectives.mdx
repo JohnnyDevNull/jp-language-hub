@@ -3,16 +3,36 @@ title: Adjectives
 description: Use English adjectives before nouns and after linking verbs.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2]
 tags: [grammar, adjectives]
 related: [/learn/english/grammar/adjectives-adverbs/adjective-order/]
 ---
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro'; import MistakeBox from '~/components/MistakeBox.astro'; import QuickCheck from '~/components/QuickCheck.astro'; import RelatedTopics from '~/components/RelatedTopics.astro'; import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>- Put an adjective before a noun or after a linking verb such as <span lang="en">be</span>, <span lang="en">seem</span>, or <span lang="en">feel</span>.</KeyTakeaway><TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
+“A useful guide” and “The guide is useful” give the same description.
+The first puts “useful” before the noun. The second uses it after
+“is” to describe the guide.
+
 ## Use this now
-<span lang="en">a useful guide</span>; <span lang="en">The guide is useful.</span> Do not put an ordinary adjective after the noun.
+<span lang="en">a useful guide</span>; <span lang="en">The guide is useful.</span> Many English adjectives come before a noun. An adjective usually
+follows “something” or “anyone”: “something useful”, “anyone new”.
 ## Core rule
-Attributive adjectives modify a noun; predicative adjectives complete a linking verb. Some adjectives mainly follow linking verbs: <span lang="en">The child is asleep.</span>
-<MistakeBox incorrect="The guide is usefully." correct="The guide is useful." lang="en">After a linking verb, choose an adjective.</MistakeBox><QuickCheck items={[{prompt:'Complete: a ___ idea (useful)',answer:'a useful idea'},{prompt:'Complete: The idea seems ___. (useful)',answer:'The idea seems useful.'}]} answerLang="en" /><RelatedTopics topics={[{href:'../adjective-order/',label:'Adjective order'},{href:'../adjectives-vs-adverbs/',label:'Adjectives vs adverbs'}]} />
+An [attributive adjective](../../../glossary/#attributive-adjective) is part
+of the noun phrase, as in “a useful guide”. A
+[predicative adjective](../../../glossary/#predicative-adjective) describes
+the subject after a verb such as “is” or “seems”, as in “The guide seems
+useful”. Some adjectives usually go after the verb, as in “The child is
+asleep”.
+## Direct comparison
+
+<LanguageComparison title="A description after be">
+	<p slot="de">Die Anleitung ist nützlich.</p>
+	<p slot="en">The guide is useful.</p>
+	<p slot="sv">Guiden är användbar.</p>
+</LanguageComparison>
+
+<MistakeBox incorrect="The guide is usefully." correct="The guide is useful." lang="en">After a linking verb, choose an adjective.</MistakeBox><QuickCheck items={[{prompt:'Add useful before the noun: a map.',answer:'a useful map'},{prompt:'Describe the idea with useful after seems: The idea ___.',answer:'The idea seems useful.'}]} answerLang="en" /><RelatedTopics topics={[{href:'../adjective-order/',label:'Adjective order'},{href:'../adjectives-vs-adverbs/',label:'Adjectives vs adverbs'}]} />

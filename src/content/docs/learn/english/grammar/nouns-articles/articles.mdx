@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A1
   - A2
@@ -32,7 +33,7 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use **a/an** for one non-specific countable thing: *a question*, *an idea*.
+- Use **a/an** for one countable thing that you are introducing or have not identified to the listener: *a question*, *an idea*.
 - Use **the** when the listener can identify the thing you mean: *the question
   from yesterday*.
 - Use no article for many general plural and uncountable meanings: *Dogs need
@@ -41,9 +42,9 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-English articles are small, but they carry two decisions at once: what kind of
-noun you have, and whether the listener can identify it. German articles are
-not a safe shortcut, especially for generic plurals and uncountable nouns.
+“I bought a book” introduces one book. You might know exactly which book
+you bought, but your listener has not identified it yet. In the next
+sentence, “The book is on my desk”, you can use “the” for the same book.
 
 ## Use this now
 
@@ -51,7 +52,7 @@ Ask these questions in order:
 
 | Question | Choose | Example |
 | --- | --- | --- |
-| Is it one non-specific countable thing? | **a/an** | <span lang="en">I bought a book.</span> |
+| Is it one thing the listener cannot identify yet? | **a/an** | <span lang="en">I bought a book.</span> |
 | Can the listener identify it? | **the** | <span lang="en">The book is on my desk.</span> |
 | Is it a general plural? | no article | <span lang="en">Books are useful.</span> |
 | Is it a general uncountable noun? | no article | <span lang="en">Information is useful.</span> |
@@ -62,7 +63,8 @@ If you are unsure whether the noun is countable, start with
 
 ## Core rule
 
-English singular count nouns normally need a determiner. **A/an**, **the**,
+English singular count nouns normally need a
+[determiner](../../../glossary/#determiner), a word that helps say which thing you mean. **A/an**, **the**,
 possessives, demonstratives, and quantifiers can all fill that slot.
 
 | Meaning | Natural English |
@@ -88,7 +90,7 @@ and uncountable nouns.
 | coffee in general | <span lang="en">Coffee helps me focus.</span> |
 | specific coffee | <span lang="en">The coffee in this cup is cold.</span> |
 
-Do not translate German **der**, **die**, **das** mechanically as **the**.
+Do not translate German <span lang="de">der, die, das</span> mechanically as **the**.
 First decide whether the English meaning is general or specific.
 
 ## Countability changes the article
@@ -105,14 +107,15 @@ For the noun-type decision, use
 
 ## Direct comparison
 
-<LanguageComparison title="Generic plural" languages={['de', 'en']}>
-	<p slot="de">Die Hunde brauchen Bewegung.</p>
-	<p slot="en">Dogs need exercise.</p>
+<LanguageComparison title="Naming a profession" >
+	<p slot="de">Ich bin Lehrerin.</p>
+	<p slot="en">I am a teacher.</p>
+	<p slot="sv">Jag är lärare.</p>
 </LanguageComparison>
 
-German often uses a definite article for a generic plural. English normally
-uses no article there, because the sentence talks about the class, not about a
-specific group of dogs.
+German and Swedish can name a profession without an article in these
+examples. English normally uses “a” or “an” for a person’s job: “a teacher”,
+“an engineer”.
 
 <MistakeBox incorrect="I am teacher." correct="I am a teacher." lang="en">
 	After <span lang="en">be</span>, an English singular count noun still needs
@@ -127,7 +130,8 @@ specific group of dogs.
 </MistakeBox>
 
 <MemoryTip>
-First ask: "Can the listener identify which one?" If not, use
+Ask whether the listener can identify it. For one countable thing you have
+just introduced, use
 <span lang="en">a/an</span> for one countable thing, or no article for a
 general plural or uncountable idea.
 </MemoryTip>

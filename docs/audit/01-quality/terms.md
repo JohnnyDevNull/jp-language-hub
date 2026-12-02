@@ -51,6 +51,13 @@ belongs in; a term used in several trees is listed once per tree.
 | do-support | en | adding `do`, `does` or `did` as a helping verb | E4 questions-and-do-support |
 | object | en | who or what a verb acts on, or who or what a preposition relates to | E4 sentence-roles-and-pronoun-case |
 | subject | en | who or what does, is or experiences what a clause says | E4 sentence-roles-and-pronoun-case |
+| attributive adjective | en | adjective that is part of a noun phrase, usually before the noun | E5 adjectives |
+| comparative | en | a form that compares, like `lighter` | E5 adjective-comparison |
+| countable noun | en | a noun you can count directly in that sense, as in `two chairs` | E5 countable-and-uncountable-nouns |
+| linking verb | en | a verb that connects the subject to a description or identity, like `seems` | E5 adjectives-vs-adverbs |
+| predicative adjective | en | adjective describing the subject after a verb such as `is` | E5 adjectives |
+| superlative | en | a form like `lightest` that shows the highest or lowest degree in a group | E5 adjective-comparison |
+| uncountable noun | en | a noun counted in units in that sense, as in `pieces of advice` | E5 countable-and-uncountable-nouns |
 | CEFR levels | all | language levels from A1 (beginner) to C1 | reader feedback, learning path |
 | case | de | form that shows a word's role | P0 dative |
 | dative | de | case for receivers and many prepositions | P0 dative |

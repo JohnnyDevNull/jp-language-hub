@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A1
   - A2
@@ -27,8 +28,8 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Most countable nouns add <span lang="en">-s</span>; nouns ending in <span lang="en">-s, -sh, -ch, -x</span>, or <span lang="en">-z</span> usually add <span lang="en">-es</span>.
-- A plural noun takes a plural determiner and verb: <span lang="en">these books are</span>.
+- Most countable nouns add <span lang="en">-s</span>; after sounds like those at the end of “bus” and “watch”, the plural often adds <span lang="en">-es</span>.
+- Check whether nearby words change with the plural: <span lang="en">these books are</span>.
 - Learn common irregular plurals as whole forms.
 </KeyTakeaway>
 
@@ -47,12 +48,18 @@ do not simply take a plural <span lang="en">-s</span>.
 | consonant + <span lang="en">-y</span> | <span lang="en">-ies</span> | <span lang="en">city → cities</span> |
 | vowel + <span lang="en">-y</span> | <span lang="en">-s</span> | <span lang="en">day → days</span> |
 
+The sound can matter. “Watch” becomes “watches”. In “stomach”, the
+final “ch” sounds like “k”, so the plural is “stomachs”.
+
 ## Core rule
 
 Use plural forms with <span lang="en">these</span>, <span lang="en">those</span>,
-<span lang="en">many</span>, and plural verbs: <span lang="en">These new
+<span lang="en">many</span>, and use a plural verb form where the verb changes: <span lang="en">These new
 reports are useful.</span> A singular count noun needs a determiner; a plural
 noun can be general with no article: <span lang="en">Reports are useful.</span>
+
+Some words stay the same with a singular or plural subject, as in
+“The dog can run” and “The dogs can run”.
 
 Common irregular forms are <span lang="en">man → men</span>, <span lang="en">woman
 → women</span>, <span lang="en">child → children</span>, <span lang="en">person
@@ -61,17 +68,19 @@ Common irregular forms are <span lang="en">man → men</span>, <span lang="en">w
 
 ## Direct comparison
 
-<LanguageComparison title="Plural agreement" languages={['de', 'en']}>
+<LanguageComparison title="Plural agreement" >
 	<p slot="de">Diese Bücher sind neu.</p>
 	<p slot="en">These books are new.</p>
+	<p slot="sv">De här böckerna är nya.</p>
 </LanguageComparison>
 
-Both languages mark the plural, but English also needs the matching plural
-verb <span lang="en">are</span>, not <span lang="en">is</span>.
+English and German change the form of “be” for plural subjects. In Swedish,
+<span lang="sv">är</span> stays the same and <span lang="sv">ny</span> changes
+to <span lang="sv">nya</span>.
 
 <MistakeBox incorrect="These book are useful." correct="These books are useful." lang="en">
 	A plural determiner such as <span lang="en">these</span> needs a plural noun
-	and a plural verb.
+	and affects the verb when it changes with number.
 </MistakeBox>
 
 <MemoryTip>
