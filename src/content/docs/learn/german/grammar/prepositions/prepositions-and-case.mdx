@@ -26,7 +26,8 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Learn how each preposition is used. It may take one case in a familiar pattern, vary with the meaning, or belong to a particular expression.
+- A word such as <span lang="de">mit</span> helps you choose the form of the article, as in <span lang="de">mit dem Bus</span>.
+- For words such as <span lang="de">in</span>, the meaning can also change the form: <span lang="de">in den Park</span> gives the destination and <span lang="de">im Park</span> gives the location.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -60,7 +61,7 @@ Once you have the case, choose the article. The masculine phrase <span lang="de"
 	answerLang="de"
 	items={[
 		{ prompt: "Choose the usual definite article in Ich fahre mit ___ Bus.", answer: "Ich fahre mit dem Bus." },
-		{ prompt: "Say you are riding into the park from outside. Complete: Ich fahre ___ Park. (in den or im)", answer: "Ich fahre in den Park." },
+		{ prompt: "You are outside the park and ride through the entrance. Fill in the article: Ich fahre in ___ Park. (der Park)", answer: "Ich fahre in den Park." },
 	]}
 />
 

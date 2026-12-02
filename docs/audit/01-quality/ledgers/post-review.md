@@ -2,8 +2,8 @@
 
 Audited against: f311564
 
-The independent desk review checked semantic comparisons on every canonical
-grammar lesson, read detailed samples from every audit packet and checked
+The independent desk review checked one comparison on each canonical
+grammar lesson, additional detailed samples from every audit packet, and
 all 12 German sentence schemas. The findings below track its requested
 follow-up. Human native-reader checks remain pending.
 
@@ -39,3 +39,13 @@ follow-up. Human native-reader checks remain pending.
   documented learning-path length exceptions.
 
 Human native-reader checks and independent re-review are pending.
+
+## Independent re-review corrections
+
+The re-review of 1fc7683 found residual issues in the two fill-in prompts,
+several summary terms, the link language, and the wording of the review scope.
+The prompts now ask for the direction word or article without supplying it,
+and the revised summaries either explain the relevant sentence role or link
+its name and show the form. Both Konjunktiv II lesson links identify the
+headword as German. The quality, build, rendered-list and exercise checks
+were repeated after the corrections.
