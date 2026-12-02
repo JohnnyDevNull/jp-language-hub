@@ -1,6 +1,6 @@
 ---
 title: Reflexiva pronomen
-description: Använd mig, dig, sig, oss och er när en svensk sats pekar tillbaka på sitt subjekt.
+description: Så använder du mig, dig, sig, oss och er i meningar som Hon tvättar sig.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -28,26 +28,27 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Använd <span lang="sv">mig, dig, sig, oss,</span> eller <span lang="sv">er</span> när objektet syftar
-  tillbaka på subjektet i samma sats.
-- Subjekt i tredje person använder <span lang="sv">sig</span>: <span lang="sv">hon tvättar sig</span>,
-  <span lang="sv">de skyndar sig</span>.
-- Reflexivt ägande hör till <span lang="sv">sin, sitt, sina</span>; ömsesidig betydelse hör
-  till <span lang="sv">varandra</span>.
+- Använd <span lang="sv">mig, dig, sig, oss</span> eller <span lang="sv">er</span>
+  när subjektet och objektet är samma person eller grupp.
+- I <span lang="sv">Hon tvättar sig</span> är det hon själv som blir tvättad.
+- <span lang="sv">Sin, sitt, sina</span> handlar om något som någon har själv.
+  <span lang="sv">Varandra</span> handlar om vad olika personer gör för eller mot varandra.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Ett reflexivt pronomen visar att subjekt och objekt syftar på samma person eller
-grupp. Svenskan använder också reflexiva former som del av flera vanliga verb.
+Ett reflexivt pronomen syftar på subjektet. I
+<span lang="sv">Hon tvättar sig</span> är det samma person som tvättar och
+blir tvättad. Du behöver också den här formen i uttryck som
+<span lang="sv">skynda sig</span>.
 
-## Använd detta nu
+## Former för mig, dig och sig
 
 | Subjekt | Reflexivt objekt | Exempel |
 | --- | --- | --- |
 | <span lang="sv">jag</span> | <span lang="sv">mig</span> | <span lang="sv">Jag tvättar mig.</span> |
 | <span lang="sv">du</span> | <span lang="sv">dig</span> | <span lang="sv">Du skyndar dig.</span> |
-| <span lang="sv">han, hon, den, det, man</span> | <span lang="sv">sig</span> | <span lang="sv">Hon sätter sig.</span> |
+| <span lang="sv">han, hon, hen, den, det, man</span> | <span lang="sv">sig</span> | <span lang="sv">Hon sätter sig.</span> |
 | <span lang="sv">vi</span> | <span lang="sv">oss</span> | <span lang="sv">Vi lär oss svenska.</span> |
 | <span lang="sv">ni</span> | <span lang="sv">er</span> | <span lang="sv">Ni måste skynda er.</span> |
 | <span lang="sv">de</span> | <span lang="sv">sig</span> | <span lang="sv">De känner sig trötta.</span> |
@@ -80,7 +81,7 @@ Lär dig dessa som hela uttryck:
 Det reflexiva pronomenet ändras ändå med subjektet:
 <span lang="sv">jag skyndar mig</span>, <span lang="sv">vi skyndar oss</span>, <span lang="sv">de skyndar sig</span>.
 
-## Håll isär tre system
+## Själv, egen och varandra
 
 - <span lang="sv">Hon tvättar sig.</span> — reflexivt objekt: Handlingen går tillbaka till henne.
 - <span lang="sv">Hon tar sin jacka.</span> — reflexivt ägande: Jackan är hennes.
@@ -113,7 +114,7 @@ Koppla objektet tillbaka till subjektet:
 	items={[
 		{ prompt: 'Fyll i: Vi skyndar ___.', answer: 'Vi skyndar oss.' },
 		{ prompt: 'Fyll i: Hon sätter ___.', answer: 'Hon sätter sig.' },
-		{ prompt: 'Rätta: De känner dem trötta.', answer: 'De känner sig trötta.' },
+		{ prompt: 'De är trötta. Fyll i pronomenet: De känner ___ trötta.', answer: 'De känner sig trötta.' },
 	]}
 />
 

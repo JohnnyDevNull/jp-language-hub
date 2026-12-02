@@ -1,6 +1,6 @@
 ---
 title: någon, något, ingen och inget
-description: Så väljer du svenska någon, något, några, ingen, inget och inga före substantiv och som pronomen.
+description: Så väljer du mellan någon, något, några, ingen, inget och inga.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -28,20 +28,20 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Före ett substantiv följer formen substantivet: <span lang="sv">någon</span> för ett
-  <span lang="sv">en</span>-ord, <span lang="sv">något</span> för ett <span lang="sv">ett</span>-ord och <span lang="sv">några</span> i plural.
-- När orden står ensamma är <span lang="sv">någon</span> en person, <span lang="sv">något</span> en sak och
-  <span lang="sv">några</span> en grupp i plural.
-- <span lang="sv">ingen</span>, <span lang="sv">inget</span> och <span lang="sv">inga</span> är negativa former i samma
-  tredelning.
+- Före ett substantiv använder du <span lang="sv">någon</span> för en-ord,
+  <span lang="sv">något</span> för ett-ord och <span lang="sv">några</span> i plural.
+- Om inget visst substantiv är underförstått syftar <span lang="sv">någon</span>
+  på en person, <span lang="sv">något</span> på en sak och <span lang="sv">några</span>
+  på flera personer eller saker.
+- För att säga nej finns <span lang="sv">ingen</span>, <span lang="sv">inget</span>
+  och <span lang="sv">inga</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenskan använder <span lang="sv">någon</span>, <span lang="sv">något</span> och <span lang="sv">några</span> för
-obestämd betydelse: ”ett visst antal”, ”vilken som helst” eller ”en person
-eller sak”. De negativa formerna är <span lang="sv">ingen</span>, <span lang="sv">inget</span> och
-<span lang="sv">inga</span>: ”inte alls”, ”ingen alls” eller ”ingenting”.
+Tänk dig att du vill boka ett rum och frågar
+<span lang="sv">Har ni några lediga rum?</span>. Om alla rum är bokade kan
+den du frågar svara <span lang="sv">Vi har inga lediga rum</span>.
 
 ## Grundformer
 
@@ -89,8 +89,8 @@ På tyska motsvaras det ofta av ”kein”, ”keine” eller ”nicht irgendein
 
 ## När orden står ensamma
 
-<span lang="sv">Någon</span> och <span lang="sv">något</span> kan också stå ensamma. Då väljer du mellan
-person och sak:
+<span lang="sv">Någon</span> och <span lang="sv">något</span> kan också stå utan substantiv. Om inget visst substantiv är underförstått
+väljer du efter om du menar en person, en sak eller flera:
 
 | Svenska | Betydelse | Exempel |
 | --- | --- | --- |
@@ -101,14 +101,11 @@ person och sak:
 | <span lang="sv">några</span> | några personer eller saker | <span lang="sv">Några kom tidigt.</span> |
 | <span lang="sv">inga</span> | inga personer eller saker | <span lang="sv">Inga kom för sent.</span> |
 
-Pluralformerna kan också ersätta ett underförstått pluralord:
-<span lang="sv">Jag köpte några</span> och <span lang="sv">Jag hittade inga</span>.
-
-Jämför:
-
-<LanguageComparison title="Någon, en person"><p slot="de">Siehst du jemanden dort?</p><p slot="en">Do you see anyone there?</p><p slot="sv">Ser du någon där?</p></LanguageComparison>
-
-<LanguageComparison title="Något, en sak"><p slot="de">Möchtest du etwas zu trinken?</p><p slot="en">Would you like something to drink?</p><p slot="sv">Vill du ha något att dricka?</p></LanguageComparison>
+När det redan är klart vilket substantiv du menar, behåller du den form
+som passar substantivet även när du utelämnar det.
+På frågan <span lang="sv">Hittade du någon nyckel?</span> kan du svara
+<span lang="sv">Nej, jag hittade ingen</span>.
+<span lang="sv">Ingen</span> syftar fortfarande på en nyckel, ett en-ord.
 
 ## Frågor och påståenden
 
@@ -137,20 +134,33 @@ På samma sätt blir <span lang="sv">något</span> ofta <span lang="sv">nåt</sp
 
 Använd standardformerna i vårdad skrift om inte tonen medvetet ska vara ledig.
 
-## Snabb beslutstabell
+## Formerna i korthet
 
 | Kontext | Välj efter | Använd |
 | --- | --- | --- |
 | Ett substantiv följer | <span lang="sv">en</span>, <span lang="sv">ett</span> eller plural | <span lang="sv">någon</span> / <span lang="sv">något</span> / <span lang="sv">några</span> |
-| En negativ nominalfras följer | <span lang="sv">en</span>, <span lang="sv">ett</span> eller plural | <span lang="sv">ingen</span> / <span lang="sv">inget</span> / <span lang="sv">inga</span> |
-| Inget substantiv följer | person, sak eller pluralgrupp | <span lang="sv">någon</span> = en person, <span lang="sv">något</span> = en sak, <span lang="sv">några</span> = ett antal personer eller saker |
-| Negativt utan substantiv | person, sak eller pluralgrupp | <span lang="sv">ingen</span> = ingen person, <span lang="sv">inget</span> = ingen sak, <span lang="sv">inga</span> = inga personer eller saker |
+| Du säger nej och nämner substantivet | <span lang="sv">en</span>, <span lang="sv">ett</span> eller plural | <span lang="sv">ingen</span> / <span lang="sv">inget</span> / <span lang="sv">inga</span> |
+| Substantivet är känt men utelämnat | Efter substantivet | <span lang="sv">ingen</span> för <span lang="sv">nyckel</span> |
+| Inget särskilt substantiv är underförstått | person, sak eller pluralgrupp | <span lang="sv">någon</span> = en person, <span lang="sv">något</span> = en sak, <span lang="sv">några</span> = ett antal personer eller saker |
+| Du säger nej utan att syfta på ett särskilt substantiv | person, sak eller pluralgrupp | <span lang="sv">ingen</span> = ingen person, <span lang="sv">inget</span> = ingen sak, <span lang="sv">inga</span> = inga personer eller saker |
 
-Den här sidan handlar om formerna och deras kongruens i nominalfrasen. För det
-större valet mellan satsnegation, negativ nominalfras och negativt adverb, se
+Mer om skillnaden mellan <span lang="sv">ingen</span>,
+<span lang="sv">inte</span> och <span lang="sv">aldrig</span> finns under
 [Negation](../../questions-negation/negation/).
 
-## Vanliga misstag
+## Direkt jämförelse
+
+<LanguageComparison title="Någon">
+	<p slot="de">Siehst du jemanden dort?</p>
+	<p slot="en">Do you see anyone there?</p>
+	<p slot="sv">Ser du någon där?</p>
+</LanguageComparison>
+
+<LanguageComparison title="Något">
+	<p slot="de">Möchtest du etwas zu trinken?</p>
+	<p slot="en">Would you like something to drink?</p>
+	<p slot="sv">Vill du ha något att dricka?</p>
+</LanguageComparison>
 
 <MistakeBox title="Vanliga misstag">
 	- ❌ <span lang="sv">något kyrka</span> ✅ <span lang="sv">någon kyrka</span>
@@ -160,13 +170,17 @@ större valet mellan satsnegation, negativ nominalfras och negativt adverb, se
 	  substantiv följer. Välj då efter <span lang="sv">en</span>, <span lang="sv">ett</span> eller plural.
 </MistakeBox>
 
-<MemoryTip title="Substantiv eller inget substantiv?">Följer ett substantiv, kontrollera <span lang="sv">en</span>, <span lang="sv">ett</span> eller plural. Följer inget, fråga efter person, sak eller pluralgrupp.</MemoryTip>
+<MemoryTip title="Vilket ord menar du?">
+Om substantivet nämns eller om det är klart vilket substantiv du menar,
+välj den form som passar det. Annars väljer du efter om det handlar om
+en person, en sak eller flera.
+</MemoryTip>
 
 <QuickCheck items={[
 	{ prompt: 'Fyll i: Finns det ___ hav här? (hav är ett ett-ord)', answer: 'Finns det något hav här?' },
-	{ prompt: 'Svara nekande: Har ni några lediga rum?', answer: 'Nej, vi har inga lediga rum.' },
+	{ prompt: 'Fyll i svaret på Har ni några lediga rum?: Nej, vi har ___ lediga rum.', answer: 'Nej, vi har inga lediga rum.' },
 	{ prompt: 'Rätta: Jag ser något där. (Du menar en person.)', answer: 'Jag ser någon där.' },
-	{ prompt: 'Fyll i utan att upprepa substantivet: Jag köpte ___. (några)', answer: 'Jag köpte några.' },
+	{ prompt: 'Du köpte ett par tomater. Utelämna tomater: Jag köpte ___.', answer: 'Jag köpte några.' },
 ]}/>
 
 <RelatedTopics topics={[

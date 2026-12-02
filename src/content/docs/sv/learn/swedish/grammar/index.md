@@ -1,33 +1,51 @@
 ---
 title: Grammatik
-description: Kanoniska grammatikförklaringar för svenska.
+description: Regler och exempel för dig som vill bygga meningar på svenska och välja rätt ordform.
 metaLanguage: sv
 grammarLanguage: sv
 tags:
   - grammar
 ---
 
-Grammatikämnena är ordnade efter grammatisk funktion. Varje referens förklarar den svenska regeln och jämför med tyska och engelska där jämförelsen förklarar regeln bättre.
+Börja med det du undrar över. Om du till exempel vill säga att huset är ditt
+kan du slå upp <span lang="sv">mitt hus</span> under pronomen. Exemplen visar hur
+samma tanke uttrycks på svenska, tyska och engelska.
 
-## Hitta regeln du behöver
+## Regler för meningar och ord
 
-- Bygger eller kontrollerar du en svensk sats? Börja med [Satsstruktur](./sentence-structure/) för huvudsatsordföljd, V2, inversion, bisatser och placeringen av *inte*.
-- Ställer du en fråga eller gör en sats nekande? Använd [Frågor och negation](./questions-negation/) innan du väljer frågeord, ja/nej-fråga eller negationsmönster.
-- Väljer du substantivform? Gå till [Substantiv och artiklar](./nouns-articles/) för *en*/*ett*, bestämd form, plural och possessiv.
-- Väljer du vem som gör vad med vem? Använd [Pronomen och roller](./pronouns-roles/) för personliga, possessiva, reflexiva, relativa och indefinita pronomen.
-- Placerar du en händelse i tid? Börja med [Verb & tidsformer](./verbs-time-forms/) för verbformer, tidsperspektiv, presens, preteritum, perfekt och futurum.
-- Beskriver du personer, saker eller handlingar? Använd [Adjektiv och adverb](./adjectives-adverbs/) för kongruens, komparation och adverbval.
-- Binder du ihop idéer, platser, tid eller fasta uttryck? Gå till [Prepositioner och funktionsord](./prepositions-function-words/) för prepositioner, *där-*/*här-*adverb och konnektorer.
+- I [Satsstruktur](./sentence-structure/) kan du se var verbet och
+  <span lang="sv">inte</span> står.
+- I [Frågor och negation](./questions-negation/) hittar du frågor med och
+  utan frågeord och meningar med <span lang="sv">inte</span>.
+- I [Substantiv och artiklar](./nouns-articles/) kan du slå upp när du ska
+  använda <span lang="sv">en</span> eller <span lang="sv">ett</span> och hur du
+  skriver <span lang="sv">boken</span>, <span lang="sv">böcker</span> eller
+  <span lang="sv">Annas bok</span>.
+- I [Pronomen](./pronouns-roles/) hittar du former som <span lang="sv">hon</span>,
+  <span lang="sv">hennes</span>, <span lang="sv">sig</span> och <span lang="sv">varandra</span>.
+- I [Verb och tidsformer](./verbs-time-forms/) kan du se hur du berättar om
+  det som händer nu, det som har hänt och det som ska hända.
+- I [Adjektiv och adverb](./adjectives-adverbs/) kan du till exempel se
+  hur du använder orden <span lang="sv">varmare</span> och <span lang="sv">snabbare</span>.
+- I [Prepositioner och funktionsord](./prepositions-function-words/) kan du
+  slå upp ord som <span lang="sv">i</span>, <span lang="sv">därför</span>
+  och <span lang="sv">eftersom</span>.
 
-## Svenskspecifika fördjupningar
+## Mer om verb och sambandsord
 
-- Behöver du verbgrupper, partiklar, modala verb, passiv, aktiv/passiv-val eller uppmaningar? Använd [Verbmönster & aktiv/passiv](./verb-patterns-voice/).
-- Behöver du villkor, artig distans eller återgiven information? Använd [Modus, artighet & återgivet tal](./mood-politeness-reports/). Jämför också [artiga önskemål](../sentence-patterns/polite-requests/) och [villkor och konsekvenser](../sentence-patterns/conditions-and-consequences/).
+- I [Verbmönster och aktiv eller passiv form](./verb-patterns-voice/) kan
+  du bland annat slå upp uppmaningar och verb med tillägg som
+  <span lang="sv">gå upp</span>.
+- I [Modus, artighet och återgivet tal](./mood-politeness-reports/) lär du
+  dig att uttrycka villkor, be om något och återge vad någon har sagt.
+  Se också [Artiga frågor och önskemål](../sentence-patterns/polite-requests/)
+  och [Villkor och konsekvenser](../sentence-patterns/conditions-and-consequences/).
 
-## Praktiska ingångar
+## Övning och repetition
 
-- Följ [Lärvägen](../learning-path/) när du vill ha en ordnad väg.
-- Använd [Satsmönster](../sentence-patterns/) när du vill kunna säga något innan du läser hela regeln.
-- Använd [Ordförråd](../vocabulary/) när problemet är ett ordområde snarare än en grammatikregel.
-- Kontrollera [Vanliga misstag](../common-mistakes/) när tyska eller engelska drar din svenska sats åt fel håll.
-- Använd [Fusklappar](../cheat-sheets/) för korta uppslag när du redan vet vilken regel du söker.
+- Följ [Lärvägen](../learning-path/) om du vill ta ett ämne i taget.
+- I [Meningsmönster](../sentence-patterns/) finns meningar att öva på.
+- I [Ordförråd](../vocabulary/) hittar du ord om till exempel mat och familj.
+- I [Vanliga misstag](../common-mistakes/) hittar du exempel på när svenskan
+  fungerar annorlunda än tyskan eller engelskan.
+- I [Fusklappar](../cheat-sheets/) hittar du korta sammanfattningar av reglerna.

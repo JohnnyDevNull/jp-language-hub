@@ -1,6 +1,6 @@
 ---
 title: Relativa pronomen
-description: Använd som, vilket och vars för att binda ihop satser och placera prepositionen där svenskan vill ha den.
+description: Så använder du som, vilket och vars och ser var prepositionen ska stå.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -27,21 +27,25 @@ import LanguageComparison from '~/components/LanguageComparison.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
-import RuleBox from '~/components/RuleBox.astro';
+import SentenceSchema from '~/components/SentenceSchema.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">Som</span> är oböjligt och gäller både personer och saker, som subjekt och objekt.
-- En preposition står inte före <span lang="sv">som</span>; i vanlig svenska hamnar den sent i relativsatsen, ofta sist.
-- <span lang="sv">Vilket</span> syftar tillbaka på en hel sats, och <span lang="sv">vars</span> är det formella ordet för ägande.
+- <span lang="sv">Som</span> har samma form för både personer och saker.
+- Med <span lang="sv">som</span> står en preposition ofta sist i relativsatsen.
+- <span lang="sv">Vilket</span> kan syfta på hela föregående satsen.
+  <span lang="sv">Vars</span> talar om vems något är.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenska relativsatser är enklare än tyska: relativpronomenet ändras inte efter genus, antal eller kasus. I nästan varje vardaglig mening är ordet <span lang="sv">som</span>.
+En [relativsats](../../../glossary/#relativsats) säger något mer om
+en person eller en sak. I <span lang="sv">Boken **som jag läste** var bra</span>
+talar den om vilken bok som var bra. I vardaglig svenska börjar en
+relativsats ofta med <span lang="sv">som</span>.
 
-## som är standardformen
+## Som om personer och saker
 
 <span lang="sv">Som</span> är oböjligt. Det fungerar för personer och saker, både som subjekt och objekt i relativsatsen:
 
@@ -51,62 +55,47 @@ Svenska relativsatser är enklare än tyska: relativpronomenet ändras inte efte
 
 Jämför de tyska motsvarigheterna, som ändrar form: <span lang="de">der Mann, **der** hier wohnt</span> jämfört med <span lang="de">das Buch, **das** ich gelesen habe</span>. Svenskan behåller <span lang="sv">som</span> i båda fallen.
 
-## Prepositionen står vanligen sent
+## Prepositionens plats
 
-Det här är den viktigaste regeln för tyskspråkiga. <span lang="sv">Som</span> följer inte efter en preposition. I vanlig svenska hamnar prepositionen sent i relativsatsen, ofta sist:
+Med <span lang="sv">som</span> står prepositionen längre bak i
+relativsatsen, ofta sist: <span lang="sv">huset som jag bor i</span>.
 
-<LanguageComparison title="I huset">
-	<p slot="de">das Haus, in dem ich wohne</p>
-	<p slot="en">the house I live in</p>
-	<p slot="sv">huset som jag bor i</p>
-</LanguageComparison>
+## När som kan utelämnas
 
-<LanguageComparison title="För bussen">
-	<p slot="de">der Bus, auf den wir warten</p>
-	<p slot="en">the bus we are waiting for</p>
-	<p slot="sv">bussen som vi väntar på</p>
-</LanguageComparison>
-
-<LanguageComparison title="Med personen">
-	<p slot="de">die Person, mit der ich gesprochen habe</p>
-	<p slot="en">the person I talked to</p>
-	<p slot="sv">personen som jag talade med</p>
-</LanguageComparison>
-
-Engelskan sätter ofta också prepositionen sist; tyskan flyttar den till början tillsammans med relativpronomenet.
-
-<RuleBox title="Regel">
-	Skriv inte en preposition direkt före <span lang="sv">som</span>. I det vanliga mönstret står den sent i relativsatsen, ofta sist: <span lang="sv">❌ huset i som jag bor</span>, <span lang="sv">✅ huset som jag bor i</span>.
-</RuleBox>
-
-## som kan utelämnas som objekt
-
-När <span lang="sv">som</span> är **objekt** i relativsatsen kan det utelämnas, precis som engelskans *that* kan utelämnas:
+När relativsatsen berättar vilken person eller sak du menar kan du ofta
+lämna bort <span lang="sv">som</span>, om relativsatsen har ett annat subjekt:
 
 - <span lang="sv">Boken (som) jag läste var bra.</span>
 
-När det är **subjekt** måste det stå kvar:
+Här är <span lang="sv">jag</span> subjekt i relativsatsen. Om
+<span lang="sv">som</span> står för subjektet behöver ordet vara kvar:
 
-- <span lang="sv">Mannen som bor här</span> — inte <span lang="sv">❌ Mannen bor här</span>; det är en helt annan sats.
+- <span lang="sv">Mannen som bor här</span> pekar ut vilken man du menar.
+  <span lang="sv">Mannen bor här</span> är en hel mening.
 
 ## vilket syftar på en hel sats
 
-<span lang="sv">Vilken / vilket / vilka</span> är det böjda relativpronomenet. I modern vardagssvenska behöver du främst en användning: <span lang="sv">vilket</span> syftar tillbaka på en hel föregående sats, där engelskan använder *which*:
+<span lang="sv">Vilket</span> kan syfta på allt som står i satsen före:
 
 - <span lang="sv">Han kom för sent, vilket irriterade alla.</span>
 - <span lang="sv">Det regnade hela veckan, vilket vi inte hade väntat oss.</span>
 
 Observera att tyskan vanligen använder <span lang="de">was</span> här, inte en form av <span lang="de">welcher</span>.
 
-Efter en preposition är <span lang="sv">vilken</span> den grammatiskt möjliga formen, men resultatet blir formellt och skriftligt: <span lang="sv">ett problem för vilket det inte finns någon lösning</span>. I tal är det bättre att formulera om satsen.
+I mer formell skrift kan en preposition stå före
+<span lang="sv">vilken</span> (en-ord), <span lang="sv">vilket</span>
+(ett-ord) eller <span lang="sv">vilka</span> (plural). Ett exempel är
+<span lang="sv">ett problem för vilket det inte finns någon lösning</span>.
 
-## vars för ägande
+## Vars visar vems något är
 
-<span lang="sv">Vars</span> är det genitiva relativpronomenet. Det är oböjligt, tar ingen artikel efter sig och hör till ett något formellt register:
+<span lang="sv">Vars</span> kan syfta på en person eller flera:
 
 - <span lang="sv">en författare vars böcker jag älskar</span>
+- <span lang="sv">de författare vars böcker jag älskar</span>
 
-Med ett pluralt huvudord använder formell svenska <span lang="sv">vilkas</span>. I vardagligt tal undviker man oftast båda formerna och bygger i stället om satsen med <span lang="sv">som</span> och ett possessiv.
+I plural går det också att skriva <span lang="sv">vilkas</span>. Det är
+en mer formell form.
 
 ## där och dit för platser
 
@@ -117,14 +106,45 @@ För en plats ersätter <span lang="sv">där</span> ofta <span lang="sv">som …
 
 ## Ordföljd i relativsatsen
 
-En relativsats är en bisats och följer därför bisatsmönstret: <span lang="sv">inte</span> och liknande adverb står **före** verbet.
+I en relativsats står <span lang="sv">inte</span> och
+<span lang="sv">aldrig</span> före det böjda verbet.
 
-- <span lang="sv">Mannen som inte bor här</span>
-- <span lang="sv">Boken som jag aldrig läste</span>
+<SentenceSchema
+	caption="Nekning i relativsatser"
+	rowHeader="Det som relativsatsen syftar på"
+	columns={['bisatsinledare', 'subjekt', 'satsadverbial', 'finit verb', 'adverbial']}
+	rows={[
+		{ label: 'Mannen', cells: ['som', '', 'inte', 'bor', 'här'] },
+		{ label: 'Boken', cells: ['som', 'jag', 'aldrig', 'läste', ''] },
+	]}
+/>
 
-Se [Bisatser](../../sentence-structure/subordinate-clauses/) för den allmänna satsramen och [BIFF](../../sentence-structure/biff/) för den snävare placeringen av satsadverb.
+På första raden står <span lang="sv">som</span> för mannen och gör
+subjektets jobb. Läs mer om [Nekning i bisatser (BIFF)](../../sentence-structure/biff/).
 
-## Vanliga misstag
+## Direkt jämförelse
+
+<LanguageComparison title="I huset">
+	<p slot="de">das Haus, in dem ich wohne</p>
+	<p slot="en">the house I live in</p>
+	<p slot="sv">huset som jag bor i</p>
+</LanguageComparison>
+
+<LanguageComparison title="Väntan på bussen">
+	<p slot="de">der Bus, auf den wir warten</p>
+	<p slot="en">the bus we are waiting for</p>
+	<p slot="sv">bussen som vi väntar på</p>
+</LanguageComparison>
+
+<LanguageComparison title="Samtal med någon">
+	<p slot="de">die Person, mit der ich gesprochen habe</p>
+	<p slot="en">the person I talked to</p>
+	<p slot="sv">personen som jag talade med</p>
+</LanguageComparison>
+
+I engelskan står prepositionen ofta sist, precis som i svenskan.
+I tyskan står den före relativpronomenet, som i
+<span lang="de">in dem</span> och <span lang="de">mit der</span>.
 
 <MistakeBox title="Vanliga misstag">
 	- ❌ <span lang="sv">huset i som jag bor</span>
@@ -149,7 +169,7 @@ Två meningar täcker det mesta du behöver: <span lang="sv"><strong>Bussen som 
 			answer: 'huset som jag bor i',
 		},
 		{
-			prompt: 'Slå ihop: Han kom för sent. Det irriterade alla.',
+			prompt: 'Slå ihop meningarna med vilket: Han kom för sent. Det irriterade alla.',
 			answer: 'Han kom för sent, vilket irriterade alla.',
 		},
 		{
@@ -168,7 +188,7 @@ Två meningar täcker det mesta du behöver: <span lang="sv"><strong>Bussen som 
 		{ href: '../../prepositions-function-words/prepositions/', label: 'Prepositioner' },
 		{
 			href: '../demonstratives-har-dar/',
-			label: 'Demonstrativa med här och där',
+			label: 'Uttryck med här och där',
 		},
 		{
 			href: '../../../common-mistakes/from-german/',

@@ -1,6 +1,6 @@
 ---
 title: Personliga pronomen
-description: Välj svenska subjekts- och objektspronomen för personer och saker utan att överföra ett tyskt kasusssystem för substantiv.
+description: Så väljer du mellan till exempel jag och mig, hon och henne eller de och dem.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -28,20 +28,26 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Använd subjektsformen för den som gör eller upplever något i satsen: <span lang="sv">hon kommer</span>.
-- Använd objektsformen efter verb eller preposition: <span lang="sv">jag ser henne</span>, <span lang="sv">med henne</span>.
-- Skrivet <span lang="sv">de</span> och <span lang="sv">dem</span> uttalas vanligen båda <span lang="sv">dom</span>.
+- Använd subjektsformen för den som gör något eller den du beskriver:
+  <span lang="sv">hon kommer</span>.
+- Använd objektsformen för den du till exempel ser, ringer eller följer med:
+  <span lang="sv">jag ser henne</span>, <span lang="sv">med henne</span>.
+- <span lang="sv">De</span> och <span lang="sv">dem</span> uttalas vanligen
+  båda <span lang="sv">dom</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenska personliga pronomen ändras främst efter subjekts- eller objektsroll. Det här är en kort uppslagsguide till form och roll, inte en svensk version av tyskans produktiva nominativ-, ackusativ- och dativsystem för substantiv.
+Personliga pronomen kan ersätta namn och substantiv. I
+<span lang="sv">Hon väntar</span> är <span lang="sv">hon</span> subjekt.
+I <span lang="sv">Jag ser henne</span> är <span lang="sv">henne</span>
+objekt.
 
-## Använd detta nu
+## Subjektsform och objektsform
 
 | Roll | Fråga | Exempel |
 | --- | --- | --- |
-| subjekt | Vem gör eller upplever något i satsen? | <span lang="sv">Hon väntar.</span> |
+| subjekt | Vem gör något eller vem beskrivs? | <span lang="sv">Hon väntar.</span> |
 | objekt | Vem eller vad påverkas av handlingen? | <span lang="sv">Jag ser henne.</span> |
 | efter preposition | Vilken form följer ord som <span lang="sv">med</span> eller <span lang="sv">till</span>? | <span lang="sv">med henne</span> |
 
@@ -70,7 +76,10 @@ Svenska personliga pronomen ändras främst efter subjekts- eller objektsroll. D
 - <span lang="sv">De väntar på oss.</span>
 - <span lang="sv">Vi åker med dem.</span>
 
-Prepositioner tar objektsform: <span lang="sv">med mig</span>, <span lang="sv">till dig</span>, <span lang="sv">från henne</span>.
+Subjektsformen är densamma även efter verbet: <span lang="sv">Kommer hon?</span>
+och <span lang="sv">Idag kommer hon</span>.
+
+Efter en preposition står objektsformen: <span lang="sv">med mig</span>, <span lang="sv">till dig</span>, <span lang="sv">från henne</span>.
 
 ## Hänvisa till saker
 
@@ -79,11 +88,12 @@ Använd <span lang="sv">den</span> för ett en-ord och <span lang="sv">det</span
 - <span lang="sv">Var är bilen? Den står ute.</span>
 - <span lang="sv">Var är brevet? Det ligger här.</span>
 
-Den här syftningen är skild från demonstrativa fraser som <span lang="sv">den här bilen</span>.
+Du kan också peka ut en viss bil med <span lang="sv">den här bilen</span>.
 
 ## Talat *dom* och skrivet *de/dem*
 
-I standardskrift används <span lang="sv">de</span> som subjekt och <span lang="sv">dem</span> som objekt: <span lang="sv">De såg oss</span>; <span lang="sv">vi såg dem</span>. I tal uttalas båda vanligen <span lang="sv">dom</span>, och <span lang="sv">dom</span> förekommer också i informell skrift.
+I skriven standardsvenska används <span lang="sv">de</span> som subjekt och <span lang="sv">dem</span> som objekt: <span lang="sv">De såg oss</span>; <span lang="sv">vi såg dem</span>. I tal uttalas båda vanligen <span lang="sv">dom</span>, och <span lang="sv">dom</span> förekommer också i ledigare text. Framför en sats som börjar med <span lang="sv">som</span> kan
+ibland båda formerna fungera.
 
 ## Direkt jämförelse
 
@@ -93,7 +103,9 @@ I standardskrift används <span lang="sv">de</span> som subjekt och <span lang="
   <p slot="sv">med henne</p>
 </LanguageComparison>
 
-Tyskan har ett bredare produktivt kasusssystem för artiklar, adjektiv och substantiv. Svenskan behåller främst kontrasten mellan subjekt och objekt i personliga pronomen.
+I tyskan kan artiklar och andra ord ändra form beroende på vad de gör
+i satsen. I svenskan syns skillnaden mellan subjekt och objekt främst
+hos personliga pronomen.
 
 <MistakeBox title="Vanliga misstag">
 - <span lang="sv">❌ med jag</span> → <span lang="sv">✅ med mig</span>
@@ -109,7 +121,7 @@ Lär varje par som en liten rytm: <span lang="sv"><strong>jag–mig, du–dig, h
   { prompt: 'Ersätt Anna: Anna kommer.', answer: 'Hon kommer.' },
   { prompt: 'Ersätt Erik: Jag ser Erik.', answer: 'Jag ser honom.' },
   { prompt: 'Rätta: Hon reser med jag.', answer: 'Hon reser med mig.' },
-  { prompt: 'Välj de eller dem: ___ hjälper ___.', answer: 'De hjälper dem.' },
+  { prompt: 'Använd de och dem en gång var: ___ hjälper ___.', answer: 'De hjälper dem.' },
 ]} />
 
 <RelatedTopics topics={[

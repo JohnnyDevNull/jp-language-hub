@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — V2 brought the Swedish explanations of grammar and pronouns
+  in line with S2. Quality, build and length checks passed, and the
+  comparison examples and self-check answers match the English source.
+  Three sample tasks await native Swedish review. Next: S3.
+
 - 2026-12-02 — D2 brought the German explanations of Swedish grammar and
   pronouns in line with S2. Quality, build and length checks passed, and the
   comparison examples and self-check answers match the English source.

@@ -1,6 +1,6 @@
 ---
 title: sin, sitt och sina
-description: Hur svenska reflexiva possessiv syftar tillbaka på subjektet i en sats.
+description: Så skiljer du mellan någons egen jacka och en jacka som tillhör någon annan.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -28,31 +28,32 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Använd <span lang="sv">sin</span>, <span lang="sv">sitt</span> eller <span lang="sv">sina</span> när possessivet syftar
-  tillbaka på subjektet i tredje person i samma sats.
-- <span lang="sv">hans</span>, <span lang="sv">hennes</span> och <span lang="sv">deras</span> syftar på någon annan än
-  det subjektet.
-- Formen följer det ägda substantivet: <span lang="sv">sin jacka</span>, <span lang="sv">sitt hus</span>,
-  <span lang="sv">sina vänner</span>.
+- <span lang="sv">Sin</span>, <span lang="sv">sitt</span> och <span lang="sv">sina</span>
+  syftar på den person eller grupp som är subjekt i samma sats.
+- <span lang="sv">Hans</span>, <span lang="sv">hennes</span>, <span lang="sv">hens</span>
+  och <span lang="sv">deras</span> syftar i sådana meningar på någon annan.
+- Substantivet avgör formen: <span lang="sv">sin jacka</span>,
+  <span lang="sv">sitt hus</span>, <span lang="sv">sina vänner</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenskan använder <span lang="sv">sin</span>, <span lang="sv">sitt</span> och <span lang="sv">sina</span> när ett subjekt
-i tredje person äger något och possessivet syftar tillbaka på just det subjektet.
+Anna och Sara har var sin jacka. När Anna tar den jacka som är hennes
+egen säger du <span lang="sv">Anna tar sin jacka</span>. Om Anna i stället
+tar Saras jacka säger du <span lang="sv">Anna tar hennes jacka</span>.
 
 ## Grundregel
 
-Formen stämmer med det som ägs, inte med ägaren:
+Välj formen efter vilket substantiv som kommer efter pronomenet.
 
-| Ägt substantiv | Form | Exempel |
+| Substantiv | Form | Exempel |
 | --- | --- | --- |
 | Singulariskt <span lang="sv">en</span>-ord | <span lang="sv">sin</span> | <span lang="sv">Sara tar sin jacka.</span> |
 | Singulariskt <span lang="sv">ett</span>-ord | <span lang="sv">sitt</span> | <span lang="sv">Sara säljer sitt hus.</span> |
 | Pluralord | <span lang="sv">sina</span> | <span lang="sv">Sara träffar sina vänner.</span> |
 
-I varje mening äger Sara jackan, huset eller vännerna. Hennes kön väljer inte
-formen; substantivets genus eller antal gör det.
+Det är Saras jacka, Saras hus och Saras vänner. Välj form efter om
+substantivet är ett en-ord, ett ett-ord eller står i plural.
 
 ## Egen eller någon annans sak?
 
@@ -68,10 +69,11 @@ som äger saken:
 | <span lang="sv">De tog sina jackor.</span> | De tog sina egna jackor. |
 | <span lang="sv">De tog deras jackor.</span> | De tog en annan grupps jackor. |
 
-Sammanhanget måste visa vem den andra personen eller gruppen är när
-<span lang="sv">hans</span>, <span lang="sv">hennes</span> eller <span lang="sv">deras</span> används.
+Sammanhanget berättar vem den andra personen är. Om du använder
+<span lang="sv">hen</span> om personen, använder du
+<span lang="sv">hens</span>: <span lang="sv">Anna tog hens jacka</span>.
 
-## Satsgränsen spelar roll
+## Subjektet i samma sats
 
 Det relevanta subjektet är subjektet i samma sats:
 
@@ -126,29 +128,27 @@ medan svenskan väljer:
 De tyska och engelska meningarna kan vara tvetydiga utan sammanhang. Svenskan
 använder normalt <span lang="sv">sin</span> för att göra ”sin egen” tydligt.
 
-## Vanliga misstag
-
 <MistakeBox title="Vanliga misstag">
 	- ❌ <span lang="sv">Anna säljer hennes hus.</span> när Anna säljer sitt eget hus
 	  ✅ <span lang="sv">Anna säljer sitt hus.</span>
 	- ❌ <span lang="sv">Erik träffar sin vänner.</span>
 	  ✅ <span lang="sv">Erik träffar sina vänner.</span>
 	- ❌ Välj <span lang="sv">sin</span> för att ägaren är en person.
-	  Välj efter det ägda substantivet: <span lang="sv">sin bil</span>, <span lang="sv">sitt hus</span>,
+	  Välj efter substantivet: <span lang="sv">sin bil</span>, <span lang="sv">sitt hus</span>,
 	  <span lang="sv">sina böcker</span>.
 </MistakeBox>
 
 <MemoryTip title="Två frågor">
 Fråga först: ”Syftar possessivet tillbaka på subjektet i tredje person i den
-här satsen?” Om ja: ”Är det ägda substantivet en, ett eller plural?”
+här satsen?” Om ja: ”Är substantivet en, ett eller plural?”
 </MemoryTip>
 
 <QuickCheck
 	items={[
-		{ prompt: 'Erik tog jackan som han själv äger: Erik tog ___ jacka.', answer: 'Erik tog sin jacka.' },
+		{ prompt: 'Jackan tillhör Erik: Erik tog ___ jacka.', answer: 'Erik tog sin jacka.' },
 		{ prompt: 'Erik tog en jacka som tillhör en annan man: Erik tog ___ jacka.', answer: 'Erik tog hans jacka.' },
 		{ prompt: 'Rätta: Erik träffar sin vänner.', answer: 'Erik träffar sina vänner.' },
-		{ prompt: 'Säg i en mening att Anna sa att Erik tog sin egen jacka.', answer: 'Anna sa att Erik tog sin jacka.' },
+		{ prompt: 'Jackan tillhör Erik: Anna sa att Erik tog ___ jacka.', answer: 'Anna sa att Erik tog sin jacka.' },
 	]}
 />
 
