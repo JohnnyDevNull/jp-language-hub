@@ -19,12 +19,12 @@ related:
   - /learn/swedish/grammar/pronouns-roles/relative-pronouns/
 ---
 
-## som täcker nästan allt
+## Relativsatser med som
 
 | Funktion | Exempel |
 | --- | --- |
 | Subjekt — måste stå kvar | <span lang="sv">Mannen som bor här heter Erik.</span> |
-| Objekt — kan utelämnas | <span lang="sv">Boken (som) jag läste var bra.</span> |
+| Objekt. Som kan utelämnas när satsen pekar ut det som menas. | <span lang="sv">Boken (som) jag läste var bra.</span> |
 | Står inte direkt efter en enkel preposition i vardagligt tal | <span lang="sv">huset som jag bor i</span> |
 
 <span lang="sv">Som</span> är oböjligt: inget genus, inget numerus, inget
@@ -50,9 +50,10 @@ preposition + <span lang="sv">vilken</span>/<span lang="sv">vilket</span>.
 | plats | <span lang="sv">där</span> | <span lang="sv">staden där jag bor</span> |
 | riktning | <span lang="sv">dit</span> | <span lang="sv">staden dit jag flyttade</span> |
 
-<span lang="sv">Vars</span> och preposition + <span lang="sv">vilken</span>/
-<span lang="sv">vilket</span> hör till skriftspråket. I tal bygger man i
-stället om meningen.
+Använd <span lang="sv">vars</span> om en eller flera:
+<span lang="sv">de författare vars böcker jag älskar</span>.
+Preposition följd av <span lang="sv">vilken</span> eller
+<span lang="sv">vilket</span> används främst i formella texter.
 
 ## Ordföljd inne i relativsatsen
 

@@ -19,7 +19,7 @@ related:
   - /learn/swedish/grammar/nouns-articles/plural-overview/
 ---
 
-Lär dig ett svenskt substantiv som en kedja av fyra former.
+Lär dig både en bil och bilen, och gör samma sak i plural: bilar och bilarna.
 
 | Betydelse | Obestämd singular | Bestämd singular | Obestämd plural | Bestämd plural |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Lär dig ett svenskt substantiv som en kedja av fyra former.
 - Bestämd plural lägger en bestämd ändelse till pluralformen:
   <span lang="sv">bilarna</span>, <span lang="sv">husen</span>.
 
-## Med ett bestämt adjektiv
+## När du beskriver något bestämt
 
 Svenska använder vanligen både en egen artikel och den bestämda
 substantivändelsen:
@@ -48,7 +48,10 @@ substantivändelsen:
 - <span lang="sv">det stora huset</span>
 - <span lang="sv">de stora bilarna</span>
 
-Det här mönstret kallas ofta dubbel bestämdhet.
+I <span lang="sv">den stora bilen</span> visar både <span lang="sv">den</span>
+och ändelsen <span lang="sv">-en</span> vilken bil du menar. Adjektivet slutar
+på <span lang="sv">-a</span>. Läs om
+[dubbel bestämdhet](../../glossary/#dubbel-bestämdhet).
 
 :::tip[Minnestips]
 Notera substantiv som <span lang="sv">en bil — bilen — bilar — bilarna</span>, inte

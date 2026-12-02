@@ -22,21 +22,29 @@ related:
 
 | Regel | Exempel |
 | --- | --- |
-| Partikeln står före objektet | <span lang="sv">Han slog på radion.</span> |
+| Partikeln står oftast före objektet | <span lang="sv">Han slog på radion.</span> |
 | Även före ett pronomenobjekt | <span lang="sv">Han slog på den.</span> |
-| <span lang="sv">inte</span> står mellan verb och partikel | <span lang="sv">Jag tycker inte om henne.</span> |
+| I en huvudsats med ett verb kan inte stå mellan verbet och partikeln | <span lang="sv">Jag tycker inte om henne.</span> |
 | Partikeln följer efter supinum | <span lang="sv">Jag har tagit med boken.</span> |
 
-Partikeln flyttar aldrig till satsens slut, som ett tyskt avskiljbart prefix
-gör: <span lang="de">Ich rufe ihn an</span> →
-<span lang="sv">Jag ringer upp honom.</span>
+I vissa uttryck står ett pronomen som syftar tillbaka på subjektet före
+partikeln. Ett exempel är <span lang="sv">ta sig fram</span>.
+
+I den tyska meningen står <span lang="de">an</span> sist. I den svenska står
+<span lang="sv">upp</span> före <span lang="sv">honom</span>:
+<span lang="de">Ich rufe ihn an</span> → <span lang="sv">Jag ringer upp honom.</span>
 
 ## Partikel eller preposition?
 
 | Test | Partikel | Preposition |
 | --- | --- | --- |
 | Betoning | på partikeln: <span lang="sv">tycka **om**</span> | på verbet: <span lang="sv">**tit**ta på</span> |
-| Med <span lang="sv">inte</span> | <span lang="sv">tycker inte om</span> | <span lang="sv">tittar inte på</span> |
+| Vad orden gör | <span lang="sv">tycka om</span> betyder gilla | <span lang="sv">på henne</span> visar vem man tittar på |
+
+Betoningen ger en ledtråd. En preposition kan också få betoning om den ska
+framhävas. <span lang="sv">Inte</span> kan stå före det korta ordet i båda
+fallen: <span lang="sv">tycker inte om</span> och
+<span lang="sv">tittar inte på</span>.
 
 ## Vanliga partikelverb
 

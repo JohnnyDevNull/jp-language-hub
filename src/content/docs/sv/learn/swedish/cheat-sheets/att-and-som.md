@@ -27,33 +27,36 @@ related:
 | bisatsinledare — en tanke eller ett påstående följer | att | Jag tycker att huset är dyrt. |
 | relativpronomen — det beskriver substantivet framför sig | som | en kompis som bor i Malmö |
 
-## Beslutet i en fråga
+## Vilket ord passar?
 
 Vad gör bisatsen?
 
 - Beskriver ordet framför sig → som
 - Anger vad någon tycker, säger eller vet → att
-- Ger en verbform utan nytt subjekt → att + infinitiv
+- Inleder ett verb i grundform → att + infinitiv
 
-Testfråga: går ordet att byta mot vilken, vilket eller vilka? Då är det som.
+Jämför <span lang="sv">nyheten som jag hörde</span> med
+<span lang="sv">nyheten att laget vann</span>. Första exemplet pekar ut
+vilken nyhet. Det andra säger vad nyheten var.
 
 ## Inuti bisatsen
 
-| Bisats | bisatsinledare | subjekt | finit verb |
+| Bisats | <span lang="sv">bisatsinledare</span> | <span lang="sv">subjekt</span> | <span lang="sv">finit verb</span> |
 | --- | --- | --- | --- |
 | Innehåll | att | han | kommer |
 | Relativ, subjekt | som | — | bor |
 | Relativ, objekt | som | jag | läste |
 
-Som är själv subjektet i rad två, så det fältet står tomt. Att fyller
-aldrig en roll, så ett subjekt följer alltid efter.
+I rad två står <span lang="sv">som</span> för den som bor där. I första
+raden inleder <span lang="sv">att</span> bisatsen och
+<span lang="sv">han</span> är bisatsens subjekt.
 
 ## Inget att efter ett modalt verb
 
 | Ren infinitiv | Med att |
 | --- | --- |
 | Jag kan simma. | Jag lär mig att simma. |
-| Vi ska åka. | Vi kommer att åka. |
+| Vi ska åka. | Vi kommer (att) åka. |
 | Du måste läsa. | Du glömde att läsa. |
 
 ## När det kan försvinna
@@ -61,8 +64,8 @@ aldrig en roll, så ett subjekt följer alltid efter.
 | Ord | Kan det utelämnas? |
 | --- | --- |
 | att + bisats | Ofta i talspråk: Jag tror (att) han kommer. |
-| att + infinitiv | Nej, förutom efter några få verb: Hon började (att) läsa. |
-| som | Bara objekt, aldrig subjekt |
+| att + infinitiv | Det beror på verbet. Båda går bra här: Hon började (att) läsa. |
+| som | Kan utelämnas när bisatsen pekar ut något och har eget subjekt: boken (som) jag läste. |
 
 :::tip[Minnestips]
 Något som min man vill göra. — det beskriver

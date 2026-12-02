@@ -1,6 +1,6 @@
 ---
 title: Fusklapp för adverb
-description: En kompakt guide till adverbbildning, de oregelbundna kedjorna och riktnings- och positionsparen.
+description: En kompakt guide till adverbbildning, de oregelbundna kedjorna och skillnaden mellan riktning och plats.
 sidebar:
   label: Adverb
 metaLanguage: sv
@@ -34,7 +34,7 @@ Många sättsadverb använder adjektivets ett-form:
 
 | Adverb | Komparativ | Superlativ |
 | --- | --- | --- |
-| <span lang="sv">bra / väl</span> | <span lang="sv">bättre</span> | <span lang="sv">bäst</span> |
+| <span lang="sv">bra</span> | <span lang="sv">bättre</span> | <span lang="sv">bäst</span> |
 | <span lang="sv">gärna</span> | <span lang="sv">hellre</span> | <span lang="sv">helst</span> |
 | <span lang="sv">illa</span> | <span lang="sv">värre</span> | <span lang="sv">värst</span> |
 
@@ -58,22 +58,27 @@ Samma uppdelning som frågeorden <span lang="sv">vart</span> och
 
 ## Satsadverb
 
-Många satsadverb, till exempel <span lang="sv">alltid</span>,
-<span lang="sv">aldrig</span> och <span lang="sv">ofta</span>, delar
-placeringsmönstret med <span lang="sv">inte</span>:
+Ord som <span lang="sv">alltid</span> och <span lang="sv">aldrig</span>
+står efter det böjda verbet i en huvudsats där subjektet kommer först.
+I en bisats står de före det böjda verbet.
 
 | Sats | Exempel |
 | --- | --- |
 | Huvudsats | <span lang="sv">Hon kommer **alltid** sent.</span> |
 | Bisats | <span lang="sv">…eftersom hon **alltid** kommer sent.</span> |
 
-## Attitydord
+## Vad du tror eller förutsätter
 
-<span lang="sv">ju</span> (som du redan vet), <span lang="sv">nog</span>
-(förmodligen), <span lang="sv">väl</span> (eller hur?),
-<span lang="sv">visst</span> — som tyskans
-<span lang="de">ja</span>, <span lang="de">wohl</span>,
-<span lang="de">doch</span>. Lär dig dem bäst av sammanhanget.
+| Exempel | Vad du uttrycker |
+| --- | --- |
+| <span lang="sv">Du vet ju det.</span> | Du utgår från att den andra vet. |
+| <span lang="sv">Hon kommer nog.</span> | Du räknar med att hon kommer. |
+| <span lang="sv">Du kommer väl?</span> | Du vill få bekräftat att den andra kommer. |
+| <span lang="sv">Visst är det fint?</span> | Du tänker att den andra håller med. |
+
+Här ber <span lang="sv">väl</span> om bekräftelse. I
+<span lang="sv">Han talar väl om henne</span> betyder det i stället att
+han säger positiva saker om henne.
 
 :::tip[Snabb minneshjälp]
 <span lang="sv">ett snabbt tåg</span> → <span lang="sv">han springer snabbt</span>.

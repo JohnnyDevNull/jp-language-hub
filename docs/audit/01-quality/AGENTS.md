@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — V9 revised the Swedish quick references and verified the Markdown table fields across all three locales.
+  Quality, build and length checks passed. Next: X1.
+
 - 2026-12-02 — D9 updated the German quick references and verified the Swedish sentence table in Markdown.
   Quality, build and length checks passed. Next: V9.
 

@@ -1,6 +1,6 @@
 ---
 title: Fusklapp för en, ett och adjektivändelser
-description: En kompakt guide till svenskt substantivgenus och grundläggande adjektivkongruens.
+description: Slå upp när du använder en eller ett och hur adjektivet ändras.
 sidebar:
   label: en, ett och adjektivändelser
 metaLanguage: sv
@@ -20,7 +20,7 @@ related:
   - /learn/swedish/grammar/adjectives-adverbs/agreement/
 ---
 
-## Tumregler för genus
+## Ledtrådar till en och ett
 
 | Ledtråd | Genus | Exempel |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ delade <span lang="sv">-skap</span>.
 
 | Stam | ett-form | plural/bestämd form |
 | --- | --- | --- |
-| betonad vokal: <span lang="sv">ny, blå</span> | <span lang="sv">nytt, blått</span> | <span lang="sv">nya, blåa</span> |
+| betonad vokal: <span lang="sv">ny, blå</span> | <span lang="sv">nytt, blått</span> | <span lang="sv">nya, blå(a)</span> |
 | vokal + <span lang="sv">d/t</span>: <span lang="sv">röd, vit</span> | <span lang="sv">rött, vitt</span> | <span lang="sv">röda, vita</span> |
 | <span lang="sv">-en</span>: <span lang="sv">öppen, mogen</span> | <span lang="sv">öppet, moget</span> | <span lang="sv">öppna, mogna</span> |
 | <span lang="sv">-er, -el</span>: <span lang="sv">vacker, enkel</span> | <span lang="sv">vackert, enkelt</span> | <span lang="sv">vackra, enkla</span> |
@@ -63,8 +63,11 @@ Oregelbundna: <span lang="sv">gammal → gammalt → gamla</span>,
 <span lang="sv">liten → litet → små</span> (bestämd singular
 <span lang="sv">lilla</span>).
 
-Böjs aldrig: <span lang="sv">bra, kul, äkta, rosa, lila, beige</span> —
-<span lang="sv">ett bra hus</span>.
+<span lang="sv">Bra, kul, äkta, rosa, lila</span> har samma form i singular
+och plural, till exempel <span lang="sv">ett bra hus</span> och
+<span lang="sv">bra hus</span>. I skrift behåller du också formen
+<span lang="sv">beige</span>. I tal kan du höra
+<span lang="sv">den beiga jackan</span>.
 
 :::tip[Minnestips]
 <span lang="sv">en stor — ett stort — flera stora</span>

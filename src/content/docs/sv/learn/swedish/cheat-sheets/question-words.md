@@ -30,8 +30,8 @@ related:
 | <span lang="sv">vilken/vilket/vilka</span> | ett val ur en mängd | <span lang="sv">hur</span> | sätt eller tillstånd |
 | <span lang="sv">hur mycket / många</span> | mängd eller antal | <span lang="sv">varför</span> | orsak |
 
-<span lang="sv">Vem</span> har ingen egen objektform. Av dessa kärnformer är
-det <span lang="sv">vilken</span>-serien som böjs efter genus och numerus:
+<span lang="sv">Vem</span> har samma form som subjekt och objekt.
+<span lang="sv">Vilken</span> ändras efter substantivet:
 <span lang="sv">vilken bok</span>, <span lang="sv">vilket hus</span>,
 <span lang="sv">vilka böcker</span>.
 
@@ -51,14 +51,14 @@ ibland <span lang="sv">var</span> även för riktning.
 
 | Typ | Mönster | Exempel |
 | --- | --- | --- |
-| Med frågeord | fundament + finit verb | <span lang="sv">Var bor du?</span> |
+| Direkt fråga om en plats | frågeord, verb och sedan subjekt | <span lang="sv">Var bor du?</span> |
 | Ja/nej-fråga | verb först, inget <span lang="sv">do</span> | <span lang="sv">Bor du här?</span> |
 | Indirekt | ingen inversion | <span lang="sv">Jag vet inte var hon bor.</span> |
 | Indirekt ja/nej | <span lang="sv">om</span> | <span lang="sv">Jag vet inte om hon kommer.</span> |
 
-## som markerar subjektet
+## När frågeordet är subjekt
 
-Bara i indirekta frågor:
+I en indirekt fråga lägger du till som när frågeordet självt är subjekt:
 
 | Roll | Exempel |
 | --- | --- |

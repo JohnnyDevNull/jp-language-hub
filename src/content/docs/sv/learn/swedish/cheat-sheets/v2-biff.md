@@ -23,10 +23,10 @@ related:
 
 Det finita verbet står normalt på den andra satspositionen.
 
-| 1 fundament | 2 finit verb | 3 subjekt | objekt / predikativ | adverbial |
-| --- | --- | --- | --- | --- |
-| <span lang="sv">Jag</span> | <span lang="sv">köper</span> | — | <span lang="sv">en bok</span> | <span lang="sv">idag.</span> |
-| <span lang="sv">Idag</span> | <span lang="sv">köper</span> | <span lang="sv">jag</span> | <span lang="sv">en bok.</span> | — |
+| <span lang="sv">1 fundament</span> | <span lang="sv">2 finit verb</span> | <span lang="sv">3 subjekt</span> | <span lang="sv">satsadverbial</span> | <span lang="sv">objekt / predikativ</span> | <span lang="sv">adverbial</span> |
+| --- | --- | --- | --- | --- | --- |
+| <span lang="sv">Jag</span> | <span lang="sv">köper</span> | — | — | <span lang="sv">en bok</span> | <span lang="sv">idag.</span> |
+| <span lang="sv">Idag</span> | <span lang="sv">köper</span> | <span lang="sv">jag</span> | <span lang="sv">inte</span> | <span lang="sv">boken.</span> | — |
 
 ✅ <span lang="sv">Idag köper jag en bok.</span>  
 ❌ <span lang="sv">Idag jag köper en bok.</span>
@@ -40,11 +40,15 @@ fylla hela den första positionen.
 
 <span lang="sv">Jag kommer inte idag.</span>
 
-När en annan satsdel kommer först utlöser V2 inversion:
+När något annat kommer först, står ett kort subjektspronomen som
+<span lang="sv">jag</span> efter det böjda verbet. Sätt
+<span lang="sv">inte</span> efter pronomenet:
 
 > fundament + finit verb + subjekt + <span lang="sv">inte</span> + …
 
-<span lang="sv">Idag kommer jag inte.</span>
+<span lang="sv">Idag kommer jag inte.</span> Om subjektet är ett substantiv
+kan <span lang="sv">inte</span> stå före eller efter subjektet. Läs mer om
+[var inte står](../../grammar/sentence-structure/inte-placement/).
 
 ## Bisats: BIFF
 

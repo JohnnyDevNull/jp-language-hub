@@ -36,10 +36,11 @@ Formen är densamma för alla personer:
 
 | Betydelse | Mönster | Exempel |
 | --- | --- | --- |
-| Presens, vana, kontextuell framtid | presens | <span lang="sv">Jag köper en bok.</span> |
-| Avslutad förfluten ram | preteritum | <span lang="sv">Jag köpte boken i går.</span> |
+| Nutid eller vana | presens | <span lang="sv">Jag köper ofta böcker.</span> |
+| Plan med tidsuttryck | presens | <span lang="sv">Imorgon köper jag en bok.</span> |
+| Avslutad förfluten ram | preteritum | <span lang="sv">Jag köpte boken igår.</span> |
 | Dåtid med koppling till nutid | <span lang="sv">har</span> + supinum | <span lang="sv">Jag har köpt boken.</span> |
-| Tidigare än en annan förfluten händelse | <span lang="sv">hade</span> + supinum | <span lang="sv">Jag hade köpt boken.</span> |
+| Tidigare än en annan förfluten händelse | <span lang="sv">hade</span> + supinum | <span lang="sv">Jag hade köpt boken innan kursen började.</span> |
 
 ## Grundmönster för verbgrupper
 
@@ -54,9 +55,9 @@ Formen är densamma för alla personer:
 
 | Passiv | Mönster | Exempel |
 | --- | --- | --- |
-| s-passiv, presens | presensändelse → <span lang="sv">-s</span> | <span lang="sv">Rummet städas varje dag.</span> |
-| s-passiv, preteritum | preteritum + <span lang="sv">-s</span> | <span lang="sv">Cykeln stals i går.</span> |
-| s-passiv, supinum | supinum + <span lang="sv">-s</span> | <span lang="sv">Dörren har öppnats.</span> |
+| s-passiv, presens | <span lang="sv">städar → städas</span> | <span lang="sv">Rummet städas varje dag.</span> |
+| s-passiv, preteritum | <span lang="sv">stal → stals</span> | <span lang="sv">Cykeln stals igår.</span> |
+| s-passiv, supinum | <span lang="sv">öppnat → öppnats</span> | <span lang="sv">Dörren har öppnats.</span> |
 | bli-passiv | <span lang="sv">bli</span> + kongruerande particip | <span lang="sv">Huset blev sålt.</span> |
 
 Rutin eller en allmän regel leder ofta till s-passiv.

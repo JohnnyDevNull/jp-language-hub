@@ -7,22 +7,18 @@ tags:
   - cheat-sheet
 ---
 
-Fusklappar ger en snabb påminnelse efter att ett ämne har lärts in. De
-förblir kompakta, länkar tillbaka till fullständiga förklaringar och går att
-använda på små skärmar.
+Slå upp en form eller se var ett ord brukar stå i meningen. Varje fusklapp
+länkar till den utförliga förklaringen.
 
-## Det viktigaste
+## Vad vill du slå upp?
 
-- [Fusklapp för en, ett och adjektivändelser](./en-ett-adjectives/)
-- [Fusklapp för V2 och BIFF](./v2-biff/)
-- [Fusklapp för substantivformer](./noun-forms/)
-- [Fusklapp för verbformer](./verb-forms/)
-- [Fusklapp för partikelverb](./particle-verbs/)
-- [Fusklapp för räkneord](./numbers/)
-- [Fusklapp för relativa pronomen](./relative-pronouns/)
+- [En, ett och adjektivändelser](./en-ett-adjectives/)
+- [V2 och biff](./v2-biff/)
+- [Substantivformer](./noun-forms/)
+- [Verbformer](./verb-forms/)
+- [Partikelverb](./particle-verbs/)
+- [Räkneord](./numbers/)
+- [Relativa pronomen](./relative-pronouns/)
 - [att och som](./att-and-som/)
-- [Fusklapp för frågeord](./question-words/)
-- [Fusklapp för adverb](./adverbs/)
-
-Utförliga grammatiksidor förblir den auktoritativa källan när en kort
-översikt inte räcker.
+- [Frågeord](./question-words/)
+- [Adverb](./adverbs/)

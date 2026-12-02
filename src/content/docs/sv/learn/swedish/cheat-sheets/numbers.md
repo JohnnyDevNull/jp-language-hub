@@ -34,7 +34,7 @@ related:
 | Fristående 1 böjs efter substantivet | <span lang="sv">en bil</span>, <span lang="sv">ett hus</span> |
 | Sista siffran 1 efter tiotal är normalt <span lang="sv">-en</span> | <span lang="sv">tjugoen kronor</span>, <span lang="sv">trettioen fartyg</span> |
 | Sista <span lang="sv">-ett</span> kvarstår i etablerade uttryck | <span lang="sv">tjugoett år</span>, <span lang="sv">nummer tjugoett</span>, <span lang="sv">tjugoett öre</span> |
-| Alla andra tal böjs inte | <span lang="sv">två bilar</span>, <span lang="sv">två hus</span> |
+| Tal som två och tre har samma form | <span lang="sv">två bilar</span>, <span lang="sv">två hus</span> |
 
 ## Ordningstal
 
@@ -45,10 +45,11 @@ related:
 | 13:e–19:e | vanligen grundtal + <span lang="sv">-de</span>: <span lang="sv">trettonde, fjortonde, nittonde</span> |
 | Hela tiotal | tiotalsform: <span lang="sv">tjugo → tjugonde</span>, <span lang="sv">trettio → trettionde</span> |
 | Sammansatt | endast sista ledet: <span lang="sv">tjugoförsta, fyrtioandra</span> |
-| Som siffror | <span lang="sv">1:a, 2:a</span> — men <span lang="sv">3:e, 4:e, 24:e</span> |
+| Som siffror | kolon och sista bokstaven: <span lang="sv">1:a, 3:e, 42:a</span> |
 
-Ordningstal följer normalt <span lang="sv">den</span>:
-<span lang="sv">den första maj</span>.
+Du kan skriva <span lang="sv">den 3 maj</span> och läsa
+<span lang="sv">den tredje maj</span>. Vid datum framgår det redan
+att siffran ska läsas som ett ordningstal.
 
 ## Stora tal och decimaltal
 
@@ -73,7 +74,7 @@ tiotalet kommer först, precis som på engelska.
 - ❌ <span lang="sv">tjugoett kronor</span> → ✅ <span lang="sv">tjugoen kronor</span>
 - ❌ <span lang="sv">trettioett fartyg</span> → ✅ <span lang="sv">trettioen fartyg</span>
 - ❌ <span lang="sv">fyrtiondeandra</span> → ✅ <span lang="sv">fyrtioandra</span>
-- ❌ <span lang="sv">den 3:a maj</span> → ✅ <span lang="sv">den 3:e maj</span>
+- ❌ <span lang="sv">den 3:a maj</span> → ✅ <span lang="sv">den 3 maj</span>
 
 ## Fullständiga referenser
 
