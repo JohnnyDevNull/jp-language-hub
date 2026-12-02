@@ -22,20 +22,20 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Presens böjs inte efter person: <span lang="sv">jag jobbar</span>, <span lang="sv">vi jobbar</span>.
-- Tidsinledda rutinmeningar följer V2-mönstret:
+- Verbet har samma form i <span lang="sv">jag jobbar</span> och
+  <span lang="sv">vi jobbar</span>.
+- Om du börjar med tiden, kommer verbet efter tidsuttrycket:
   <span lang="sv">På morgonen dricker jag kaffe.</span>
-- Lär dig rutiner som hela fraser: <span lang="sv">gå upp</span>,
-  <span lang="sv">gå och lägga sig</span>.
+- Lär dig hela uttryck som <span lang="sv">gå upp</span> och
+  <span lang="sv">Jag går och lägger mig</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Använd den här sidan för att prata om vad som brukar hända under en dag.
-Orden är enkla, men de övar presens och vanliga tidsuttryck. För ordföljden
-bakom tidsinledda meningar, se [V2-regeln](../../grammar/sentence-structure/v2/).
+Här kan du öva på att berätta vad du brukar göra under en vanlig dag och
+när du gör det.
 
-## Rutinverb
+## Det du gör varje dag
 
 | Svenska | Förklaring |
 | --- | --- |
@@ -63,7 +63,7 @@ bakom tidsinledda meningar, se [V2-regeln](../../grammar/sentence-structure/v2/)
 | <span lang="sv">ofta</span> | vid upprepade tillfällen |
 | <span lang="sv">ibland</span> | då och då |
 
-## Vardagsmönster
+## Säg vad du brukar göra
 
 | Behov | Svenskt mönster |
 | --- | --- |
@@ -73,25 +73,30 @@ bakom tidsinledda meningar, se [V2-regeln](../../grammar/sentence-structure/v2/)
 | säga hur ofta | <span lang="sv">Jag tränar ofta.</span> |
 | fråga om en vana | <span lang="sv">Vad gör du på kvällen?</span> |
 
-## Kort rutin
+I <span lang="sv">gå och lägga sig</span> beror det sista ordet på vem
+som lägger sig. Jämför <span lang="sv">Jag går och lägger mig</span>
+och <span lang="sv">Hon går och lägger sig</span>.
+
+## Från morgon till kväll
 
 <p lang="sv">På morgonen går jag upp klockan sju.</p>
 <p lang="sv">Jag äter frukost och dricker kaffe.</p>
 <p lang="sv">Sedan går jag till jobbet.</p>
 <p lang="sv">På kvällen lagar jag mat och läser.</p>
+<p lang="sv">Vid elva går jag och lägger mig.</p>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fyll i: ___ dricker jag kaffe.',
+			prompt: 'Säg att du dricker kaffe på morgonen. Börja med tiden.',
 			answer: 'På morgonen dricker jag kaffe.',
 		},
 		{
-			prompt: 'Fyll i frågan: Vad gör du ___ kvällen?',
+			prompt: 'Fråga vad någon brukar göra på kvällen.',
 			answer: 'Vad gör du på kvällen?',
 		},
 		{
-			prompt: 'Fyll i: Jag pluggar ___.',
+			prompt: 'Säg att du pluggar ofta.',
 			answer: 'Jag pluggar ofta.',
 		},
 	]}

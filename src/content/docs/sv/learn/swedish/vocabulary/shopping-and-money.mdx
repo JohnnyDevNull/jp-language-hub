@@ -22,7 +22,8 @@ import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
 - Priser uttrycks med <span lang="sv">kostar</span>: <span lang="sv">Vad kostar den?</span>
-- Peka med <span lang="sv">den här</span> eller <span lang="sv">det här</span> när du inte kan ordet.
+- Med <span lang="sv">en jacka</span> kan du säga <span lang="sv">den här</span>.
+  Med <span lang="sv">ett paraply</span> kan du säga <span lang="sv">det här</span>.
 - Betalningsuttryck är korta: <span lang="sv">med kort</span>, <span lang="sv">med Swish</span>,
   <span lang="sv">kontant</span>.
 </KeyTakeaway>
@@ -45,7 +46,7 @@ förstå de vanligaste orden i kassan.
 | betalning | <span lang="sv">ett kort, kort</span> | plastbricka för att betala |
 | betalning | <span lang="sv">kontanter</span> | sedlar och mynt |
 
-## Butiksmönster
+## Frågor i butiken
 
 | Behov | Svenskt mönster |
 | --- | --- |
@@ -56,7 +57,10 @@ förstå de vanligaste orden i kassan.
 | betala med kort | <span lang="sv">Jag betalar med kort.</span> |
 | be om ett kvitto | <span lang="sv">Kan jag få kvitto?</span> |
 
-## Prisord
+Om butiken tar Swish kan du fråga <span lang="sv">Kan jag betala med Swish?</span>.
+Swish är en svensk tjänst för att betala med mobilen.
+
+## Ord för priser och öppettider
 
 | Svenska | Förklaring |
 | --- | --- |
@@ -73,15 +77,15 @@ Vid priser säger man på svenska oftast talet plus <span lang="sv">kronor</span
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fyll i frågan: Vad kostar ___?',
+			prompt: 'Peka på en jacka och fråga vad den kostar. Använd den här.',
 			answer: 'Vad kostar den här?',
 		},
 		{
-			prompt: 'Fyll i: Jag betalar med ___.',
+			prompt: 'Säg att du betalar med kort.',
 			answer: 'Jag betalar med kort.',
 		},
 		{
-			prompt: 'Fyll i frågan: Kan jag få ___?',
+			prompt: 'Be om kvitto. Börja med Kan jag få.',
 			answer: 'Kan jag få kvitto?',
 		},
 	]}

@@ -37,10 +37,10 @@ enkelt, läsa en grundläggande meny och anpassa vad du beställer.
 
 | Användning | Svenska | Förklaring |
 | --- | --- | --- |
-| dryck | <span lang="sv">en kaffe, kaffe</span> | dryck bryggd på rostade bönor |
-| dryck | <span lang="sv">ett te, teer</span> | vatten draget på torkade blad |
-| dryck | <span lang="sv">ett vatten, vatten</span> | den vanligaste och enklaste drycken |
-| dryck | <span lang="sv">en mjölk</span> | vit dryck från kor |
+| dryck | <span lang="sv">kaffe · en kaffe</span> | drycken i allmänhet eller en portion |
+| dryck | <span lang="sv">te · en kopp te</span> | drycken i allmänhet eller en kopp |
+| dryck | <span lang="sv">vatten · ett glas vatten</span> | drycken i allmänhet eller ett glas |
+| dryck | <span lang="sv">mjölk · lite mjölk</span> | drycken i allmänhet eller en liten mängd |
 | mat | <span lang="sv">en bulle, bullar</span> | runt bakverk med kanel |
 | mat | <span lang="sv">en smörgås, smörgåsar</span> | skiva bröd med pålägg |
 | mat | <span lang="sv">en sallad, sallader</span> | maträtt av rå grönsaker |
@@ -48,9 +48,9 @@ enkelt, läsa en grundläggande meny och anpassa vad du beställer.
 | sött | <span lang="sv">en kaka, kakor</span> | bakverk till kaffet |
 | sött | <span lang="sv">en glass, glassar</span> | fryst, söt dessert |
 
-Massubstantiv som <span lang="sv">kaffe</span>, <span lang="sv">te</span> och <span lang="sv">vatten</span> klarar sig
-ofta utan plural vid vardaglig beställning. Använd artikeln när du menar en
-portion: <span lang="sv">en kaffe</span>, <span lang="sv">ett vatten</span>.
+Beställ <span lang="sv">ett glas vatten</span> eller <span lang="sv">en kopp te</span>.
+På ett kafé betyder <span lang="sv">en kaffe</span> en portion kaffe.
+Med <span lang="sv">lite mjölk</span> ber du om en liten mängd.
 
 ## Beställningsmönster
 
@@ -76,7 +76,7 @@ portion: <span lang="sv">en kaffe</span>, <span lang="sv">ett vatten</span>.
 | <span lang="sv">söt</span> | med smak av socker |
 | <span lang="sv">kall</span> / <span lang="sv">varm</span> | nedkyld / uppvärmd |
 
-## Kort dialog
+## Beställa på ett kafé
 
 <p lang="sv">A: Hej! Vad vill du ha?</p>
 <p lang="sv">B: Jag skulle vilja ha en kaffe och en bulle.</p>
@@ -86,15 +86,15 @@ portion: <span lang="sv">en kaffe</span>, <span lang="sv">ett vatten</span>.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fyll i: Jag ___ vilja ha en kaffe och en bulle.',
+			prompt: 'Beställ en kaffe och en bulle. Börja med Jag skulle vilja ha.',
 			answer: 'Jag skulle vilja ha en kaffe och en bulle.',
 		},
 		{
-			prompt: 'Fyll i: Kan jag få en smörgås ___ lök?',
+			prompt: 'Du vill ha en smörgås men ingen lök. Börja med Kan jag få.',
 			answer: 'Kan jag få en smörgås utan lök?',
 		},
 		{
-			prompt: 'Fyll i: En ___, tack.',
+			prompt: 'Du vill ha ytterligare en bulle. Säg det kort och avsluta med tack.',
 			answer: 'En till, tack.',
 		},
 	]}

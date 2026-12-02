@@ -28,19 +28,19 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Klockslag klaras med bara fem ord: <span lang="sv">klockan</span>, <span lang="sv">över</span>,
-  <span lang="sv">i</span>, <span lang="sv">halv</span> och <span lang="sv">kvart</span>.
-- <span lang="sv">halv</span> räknar mot den kommande timmen, precis som tyskans
-  <span lang="de">halb</span>: <span lang="sv">halv tre</span> är 2:30, inte 3:30.
-- Minuterna räknas från den närmaste referenspunkten, som kan vara
-  halvtimmen: <span lang="sv">tio i halv nio</span> är 8:20.
+- <span lang="sv">Fem över två</span> är 2.05 och <span lang="sv">fem i två</span>
+  är 1.55. <span lang="sv">Över</span> betyder efter och <span lang="sv">i</span> betyder före.
+- Med <span lang="sv">halv</span> säger du vilken hel timme som kommer härnäst.
+  <span lang="sv">Halv tre</span> är 2.30, precis som tyskans <span lang="de">halb drei</span>.
+- Du kan också räkna från en halvtimme. <span lang="sv">Tio över halv nio</span>
+  och <span lang="sv">tjugo i nio</span> betyder båda 8.40.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenskans klockslag är ett litet slutet system. Lär dig de fem orden
-och de två riktningarna de pekar i, så följer varje tid på dygnet av
-sig själv.
+När du frågar <span lang="sv">Vad är klockan?</span> kan svaret vara en tid
+räknad från en hel eller en halv timme. Här ser du hur det låter och hur du
+skriver samma tid med siffror.
 
 ## Grundregel
 
@@ -82,9 +82,8 @@ minuter före nästa timme:
 
 ## Halva timmar
 
-<span lang="sv">halv</span> pekar mot den timme den räknar mot, inte mot timmen som
-just passerat. Minuterna kan sedan mätas från den halvtimmespunkten i
-båda riktningarna:
+I <span lang="sv">halv nio</span> är klockan 8.30. Du kan sedan räkna minuter
+före eller efter 8.30.
 
 | Svenska | Klockslag |
 | --- | --- |
@@ -102,11 +101,12 @@ båda riktningarna:
 
 ## Skriven och talad tid
 
-Tidtabeller, öppettider och möten skrivs digitalt med punkt:
-<span lang="sv">14.30</span>. Uppläst blir det <span lang="sv">fjorton och trettio</span>, medan
-den talade vardagsformen för samma tidpunkt är <span lang="sv">halv tre</span>.
+I en tidtabell kan det stå <span lang="sv">14.30</span> med punkt eller
+<span lang="sv">14:30</span> med kolon. Läs timmen och sedan minuterna:
+<span lang="sv">fjorton trettio</span>. Om det framgår att du menar eftermiddagen
+kan du också säga <span lang="sv">halv tre</span>.
 
-## Snabbmönster
+## Så säger du vad klockan är
 
 | Betydelse | Svenskt mönster |
 | --- | --- |
@@ -119,9 +119,9 @@ den talade vardagsformen för samma tidpunkt är <span lang="sv">halv tre</span>
 
 ## Direkt jämförelse
 
-Halvtimmen är där de tre språken verkligen skiljer sig åt: tyskan
-räknar framåt som svenskan, engelskan räknar bakåt från timmen som
-just passerat.
+På svenska och tyska säger du vilken timme som kommer härnäst.
+Med engelskans <span lang="en">half past</span> säger du vilken timme som
+just har gått.
 
 <LanguageComparison title="8:30">
 	<p slot="de">halb neun</p>
@@ -146,9 +146,8 @@ just passerat.
 	correct="halv tre = 2:30"
 	lang="sv"
 >
-	Engelskans „half three“ och svenskans <span lang="sv">halv tre</span> avser olika
-	tidpunkter. Härled inte heller <span lang="sv">över</span> och <span lang="sv">i</span> från en
-	allmän prepositionsregel; klockslag följer sitt eget mönster.
+	I vardaglig brittisk engelska betyder <span lang="en">half three</span>
+	3.30. På svenska betyder <span lang="sv">halv tre</span> 2.30.
 </MistakeBox>
 
 <MemoryTip>
@@ -161,19 +160,19 @@ Kommer du från engelskan, lägg till „past“ och dra bort ett:
 <QuickCheck
 	items={[
 		{
-			prompt: 'Välj rätt form för 7.30: "halv åtta" eller "halv sju"?',
+			prompt: 'Välj rätt form för 7.30: ”halv åtta” eller ”halv sju”?',
 			answer: 'halv åtta',
 		},
 		{
-			prompt: 'Vilken tid är "tio över halv sex"?',
+			prompt: 'Vilken tid är ”tio över halv sex”?',
 			answer: '5:40',
 		},
 		{
-			prompt: 'Välj rätt form för 4.45: "kvart i fem" eller "kvart över fyra"?',
+			prompt: 'Välj rätt form för 4.45: ”kvart i fem” eller ”kvart över fyra”?',
 			answer: 'kvart i fem',
 		},
 		{
-			prompt: 'Fyll i: "___ är klockan? – Klockan är ___."',
+			prompt: 'Fråga vad klockan är och svara att den är tre.',
 			answer: 'Vad är klockan? – Klockan är tre.',
 		},
 	]}

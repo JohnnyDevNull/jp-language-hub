@@ -24,29 +24,29 @@ related:
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import LanguageComparison from '~/components/LanguageComparison.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SpecialRule from '~/components/SpecialRule.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Svenskan namnger vägen genom släkten: <span lang="sv">mormor</span> är mammas mamma,
-  <span lang="sv">farmor</span> är pappas mamma.
-- Läs en släktsammansättning från höger. Sista leden är personen, leden före är
-  vägen dit.
-- <span lang="sv">mamma</span> och <span lang="sv">pappa</span> är vardagsorden.
-  <span lang="sv">mor</span> och <span lang="sv">far</span> låter formella utanför sammansättningar.
+- <span lang="sv">Mormor</span> är mammas mamma. <span lang="sv">Farmor</span>
+  är pappas mamma.
+- Läs båda delarna av ordet. <span lang="sv">Far</span> visar vilken sida
+  och <span lang="sv">mor</span> vem du menar i <span lang="sv">farmor</span>.
+- <span lang="sv">Mamma</span> och <span lang="sv">pappa</span> är vanliga i
+  vardagen. I vissa familjer säger man också <span lang="sv">mor</span> och
+  <span lang="sv">far</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenskan saknar ett enda ord för det som tyskan och engelskan täcker med
-<span lang="de">Oma</span>, <span lang="de">Tante</span> och <span lang="en">nephew</span>. Varje
-sådant ord byggs av släktingarna däremellan, så ordet säger redan vilken sida av
-släkten du menar.
+Med <span lang="sv">farmor</span> hör du direkt vilken sida av släkten som
+menas. Andra ord är gemensamma för båda
+sidorna, till exempel <span lang="sv">barnbarn</span> och
+<span lang="sv">syskonbarn</span>.
 
-## Använd direkt
+## Vad släktingarna heter
 
 | Du menar | Svenska |
 | --- | --- |
@@ -58,16 +58,15 @@ släkten du menar.
 | ditt barns barn | <span lang="sv">mitt barnbarn</span> |
 | morbrors eller fasters barn | <span lang="sv">min kusin</span> |
 
-## Huvudregel
+## Så är orden uppbyggda
 
-> En släktsammansättning namnger vägen, inte relationen. Sista leden är
-> personen; allt före den är kedjan dit, räknad utåt från dig själv.
+I <span lang="sv">farmor</span> börjar du med <span lang="sv">far</span>,
+din pappa. Sedan går du ett steg vidare till hans mamma,
+<span lang="sv">mor</span>.
 
-<span lang="sv">mor</span> plus <span lang="sv">mor</span> ger <span lang="sv">mormor</span>,
-<span lang="sv">far</span> plus <span lang="sv">bror</span> ger <span lang="sv">farbror</span>. Inget
-skjuts in mellan leden. <span lang="sv">moster</span> och <span lang="sv">faster</span> följer samma
-regel, bara nednötta: de började som <span lang="sv">morsyster</span> och
-<span lang="sv">farsyster</span>.
+På samma sätt är <span lang="sv">farbror</span> din pappas bror.
+<span lang="sv">Moster</span> (mammas syster) och <span lang="sv">faster</span>
+(pappas syster) är gamla förkortade former.
 
 ## Föräldrar, barn och syskon
 
@@ -108,8 +107,8 @@ bak sätts prefixet <span lang="sv">gammel-</span> framför: <span lang="sv">gam
 | <span lang="sv">en kusin</span> | <span lang="sv">kusiner</span> | barn till en förälders syskon |
 | <span lang="sv">en syssling</span> | <span lang="sv">sysslingar</span> | barn till en förälders kusin |
 
-Den som gift sig in i den rollen har inget eget ord. Namnge blodssläktingen
-i stället: <span lang="sv">min mosters man</span>.
+Du kan förklara hur någon har gift sig in i släkten: säg till
+exempel <span lang="sv">min mosters man</span>.
 
 ## Syskonbarn och barnbarn
 
@@ -147,12 +146,11 @@ båda tillsammans blir <span lang="sv">svärföräldrar</span>.
 
 ## Bonusfamilj
 
-<span lang="sv">styv-</span> är det formella prefixet: <span lang="sv">styvmor</span>,
-<span lang="sv">styvfar</span>, <span lang="sv">styvbarn</span>, <span lang="sv">styvsyskon</span>. I vardagen
-föredrar svenskan <span lang="sv">bonus-</span>, som inte bär något kyligt:
-<span lang="sv">bonusmamma</span>, <span lang="sv">bonuspappa</span>, <span lang="sv">bonusbarn</span>, och
-hela hushållet heter <span lang="sv">en bonusfamilj</span>. Ett syskon med bara en
-gemensam förälder är <span lang="sv">ett halvsyskon</span>.
+De traditionella orden börjar med <span lang="sv">styv-</span>, som i
+<span lang="sv">styvmor</span> och <span lang="sv">styvbarn</span>. Du kan också
+höra <span lang="sv">bonusmamma</span>, <span lang="sv">bonuspappa</span>,
+<span lang="sv">bonusbarn</span> och <span lang="sv">bonusfamilj</span>.
+Om du och ett syskon har en gemensam förälder är ni halvsyskon.
 
 ## Direkt jämförelse
 
@@ -168,24 +166,20 @@ gemensam förälder är <span lang="sv">ett halvsyskon</span>.
 	<p slot="sv">Min moster bor i Malmö. / Min faster bor i Malmö.</p>
 </LanguageComparison>
 
-Valet går inte att undvika med ett neutralt ord, för något sådant finns inte.
-Vet du inte vilken sida det gäller, fråga.
+Om du är osäker på vilken sida det gäller, fråga
+<span lang="sv">Är det på mammas eller pappas sida?</span>
 
-<MistakeBox incorrect="Det här är min mor." correct="Det här är min mamma." lang="sv">
-	Tyskans <span lang="de">Mutter</span> är det neutrala ordet, så inlärare tar
-	<span lang="sv">mor</span>. På svenska är det tvärtom:
-	<span lang="sv">mamma</span> är neutralt både i tal och i skrift, medan
-	<span lang="sv">mor</span> och <span lang="sv">far</span> låter formella eller ålderdomliga
-	utanför sammansättningar och fasta uttryck.
-</MistakeBox>
+<span lang="sv">Min mamma</span> och <span lang="sv">min pappa</span> är vanliga
+i samtal. <span lang="sv">Min mor</span> och <span lang="sv">min far</span>
+är också korrekta och kan låta mer formella eller traditionella, beroende
+på hur man brukar säga i familjen eller trakten.
 
-<SpecialRule language="Swedish" title="Där svenskan delar och slår ihop">
-	Svenskan delar där tyskan och engelskan slår ihop, och slår ihop där de delar.
-	<span lang="sv">mormor</span>, <span lang="sv">moster</span>, <span lang="sv">farbror</span>,
-	<span lang="sv">systerdotter</span> och <span lang="sv">barnbarn</span> tvingar alla fram ett val
-	av sida. Men <span lang="sv">kusin</span> täcker både <span lang="de">Cousin</span> och
-	<span lang="de">Cousine</span>, och <span lang="sv">ett syskon</span> ger svenskan ett
-	singularord som <span lang="de">Geschwister</span> saknar.
+<SpecialRule language="Swedish" title="Ord som passar för flera släktingar">
+	<span lang="sv">Barnbarn</span> kan vara din sons eller dotters barn.
+	<span lang="sv">Syskonbarn</span> kan vara din systers eller brors barn.
+	<span lang="sv">Kusin</span> täcker både tyskans <span lang="de">Cousin</span>
+	och <span lang="de">Cousine</span>. Du kan säga <span lang="sv">ett syskon</span>
+	om en bror eller syster.
 </SpecialRule>
 
 <MemoryTip>
@@ -197,19 +191,19 @@ Vet du inte vilken sida det gäller, fråga.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Säg "pappas mamma" med ett ord.',
+			prompt: 'Säg ”min pappas mamma” på ett annat sätt.',
 			answer: 'min farmor',
 		},
 		{
-			prompt: 'Din syster har en son. Vad är han för dig?',
+			prompt: 'Din syster har en son. Vad är han för dig? Börja med min.',
 			answer: 'min systerson',
 		},
 		{
-			prompt: 'Säg "Mammas syster bor i Uppsala."',
+			prompt: 'Säg ”min mammas syster bor i Uppsala” på ett annat sätt.',
 			answer: 'Min moster bor i Uppsala.',
 		},
 		{
-			prompt: 'Säg "mina barns barn" med ett ord.',
+			prompt: 'Säg ”mina barns barn” och använd ett ord för barnens barn.',
 			answer: 'mina barnbarn',
 		},
 	]}

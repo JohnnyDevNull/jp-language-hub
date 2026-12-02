@@ -44,9 +44,11 @@ biljett och fråga när något avgår.
 | plats | <span lang="sv">en hållplats, hållplatser</span> | ställe där bussen stannar |
 | plats | <span lang="sv">en station, stationer</span> | större hållplats, ofta för tåg |
 | biljett | <span lang="sv">en biljett, biljetter</span> | bevis på att man betalat för resan |
+| biljett | <span lang="sv">en enkelbiljett, enkelbiljetter</span> | biljett i en riktning |
+| biljett | <span lang="sv">tur och retur</span> | resa dit och tillbaka |
 | tid | <span lang="sv">en avgång, avgångar</span> | tidpunkt då ett fordon lämnar |
 
-## Resmönster
+## Fråga om resan och köp biljett
 
 | Behov | Svenskt mönster |
 | --- | --- |
@@ -69,7 +71,11 @@ biljett och fråga när något avgår.
 | <span lang="sv">här</span> | på den här platsen |
 | <span lang="sv">där</span> | på den platsen, inte här |
 
-## Kort rutt
+På en skylt kan du läsa <span lang="sv">mot centrum</span>. Vill du
+veta om bussen går hela vägen dit, fråga
+<span lang="sv">Går den här bussen till centrum?</span>
+
+## Hitta rätt buss
 
 <p lang="sv">A: Ursäkta, går den här bussen till stationen?</p>
 <p lang="sv">B: Nej, ta buss 5 mot centrum.</p>
@@ -79,15 +85,15 @@ biljett och fråga när något avgår.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fyll i frågan: Går den här bussen ___ stationen?',
+			prompt: 'Fråga om den här bussen går till stationen.',
 			answer: 'Går den här bussen till stationen?',
 		},
 		{
-			prompt: 'Fyll i: En ___ till Lund, tack.',
+			prompt: 'Köp en biljett till Lund och avsluta med tack.',
 			answer: 'En biljett till Lund, tack.',
 		},
 		{
-			prompt: 'Vilket ord markerar en riktskylt: till eller mot?',
+			prompt: 'Vilket ord passar om bussen går i riktning mot centrum: bussen ___ centrum?',
 			answer: 'mot',
 		},
 	]}

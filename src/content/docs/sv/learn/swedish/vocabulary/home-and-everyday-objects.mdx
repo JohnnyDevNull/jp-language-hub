@@ -24,8 +24,8 @@ import TagList from '~/components/TagList.astro';
 <KeyTakeaway>
 - Hemvokabulär är bra för att öva <span lang="sv">en</span>, <span lang="sv">ett</span> och pluralformer.
 - Använd <span lang="sv">i</span> för rum och slutna platser: <span lang="sv">i köket</span>.
-- Använd <span lang="sv">på</span> för många ytor och aktiviteter hemma: <span lang="sv">på bordet</span>,
-  <span lang="sv">på jobbet</span>.
+- Använd <span lang="sv">på</span> när något ligger på en yta,
+  till exempel <span lang="sv">på bordet</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -67,17 +67,18 @@ ihop dem till korta meningar om var något finns.
 | säga att det finns något i ett rum | <span lang="sv">Det finns ett bord i köket.</span> |
 | säga att du är hemma | <span lang="sv">Jag är hemma.</span> |
 
-Den bestämda formen dyker ofta upp naturligt när föremålet är känt:
-<span lang="sv">nyckeln</span>, <span lang="sv">väskan</span>, <span lang="sv">bordet</span>.
+När du menar en viss nyckel eller ett visst bord, använd bestämd form:
+<span lang="sv">en nyckel → nyckeln</span> och <span lang="sv">ett bord → bordet</span>.
+Så här kan orden stå tillsammans: <span lang="sv">Nyckeln ligger på bordet.</span>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fyll i: ___ ligger på bordet.',
+			prompt: 'Berätta att nyckeln ligger på bordet. Börja med Nyckeln.',
 			answer: 'Nyckeln ligger på bordet.',
 		},
 		{
-			prompt: 'Fyll i frågan: Var är ___?',
+			prompt: 'Fråga var väskan är. Börja med Var.',
 			answer: 'Var är väskan?',
 		},
 		{

@@ -45,7 +45,7 @@ Svenska räkneord är praktiskt ordförråd för priser, datum, klockslag,
 adresser och mängder. När de första tjugo sitter följer de flesta
 vardagliga formerna ett förutsägbart mönster.
 
-## Använd detta nu
+## Vilken form ska jag välja?
 
 | Om du vill... | Använd |
 | --- | --- |
@@ -54,7 +54,7 @@ vardagliga formerna ett förutsägbart mönster.
 | räkna ett substantiv för sig | välj <span lang="sv">en</span> eller <span lang="sv">ett</span> efter substantivets genus |
 | bilda 21, 31, 41 framför ett substantiv | använd normalt sista <span lang="sv">-en</span>: <span lang="sv">trettioen fartyg</span> |
 | använda etablerade uttryck med t-formen | använd <span lang="sv">-ett</span>: <span lang="sv">tjugoett år</span>, <span lang="sv">nummer tjugoett</span>, <span lang="sv">tjugoett öre</span> |
-| skriva datum | använd ordningstalet efter <span lang="sv">den</span>: <span lang="sv">den tredje maj</span> |
+| skriva datum | skriv <span lang="sv">den 3 maj</span> och läs <span lang="sv">den tredje maj</span> |
 | skriva decimaltal | använd kommatecken: <span lang="sv">3,5</span> |
 
 ## Grundtal
@@ -132,8 +132,8 @@ Använd <span lang="sv">-ett</span> i etablerade uttryck med t-formen, särskilt
 - <span lang="sv">tjugoett öre</span>
 - <span lang="sv">klockan tjugoett</span>
 
-Alla andra tal böjs inte. Se
-[en / ett](../../grammar/nouns-articles/en-ett/) för substantivgenus.
+Tal som <span lang="sv">två</span> och <span lang="sv">tre</span> har samma
+form framför en- och ett-ord. Se [en och ett](../../grammar/nouns-articles/en-ett/).
 
 ## Ordningstal
 
@@ -172,10 +172,12 @@ Ordningstal följer normalt efter <span lang="sv">den</span>:
 - <span lang="sv">Vi ses den första maj.</span> — vi träffas den 1 maj
 - <span lang="sv">Det är hennes tredje bok.</span> — det är hennes bok nummer tre
 
-Skrivet med siffror markerar svenskan ordningstalet med kolon plus
-ändelse: <span lang="sv">1:a</span> och <span lang="sv">2:a</span> för
-formerna på <span lang="sv">-a</span>, och <span lang="sv">3:e</span>,
-<span lang="sv">4:e</span>, <span lang="sv">24:e</span> för de övriga.
+I datum kan du skriva siffran utan ändelse. <span lang="sv">Den 3 maj</span>
+läser du <span lang="sv">den tredje maj</span>. När ordningstalet behöver en
+ändelse skriver du kolon och den sista bokstaven: <span lang="sv">1:a</span>
+för <span lang="sv">första</span>, <span lang="sv">3:e</span> för
+<span lang="sv">tredje</span> och <span lang="sv">42:a</span> för
+<span lang="sv">fyrtioandra</span>.
 
 ## Miljoner, miljarder och decimaltal
 
@@ -209,7 +211,7 @@ mellanslag för att gruppera tusental: <span lang="sv">3,5</span> läses
 	- ❌ <span lang="sv">trettioett fartyg</span>
 	  ✅ <span lang="sv">trettioen fartyg</span>
 	- ❌ <span lang="sv">den 3:a maj</span>
-	  ✅ <span lang="sv">den 3:e maj</span>
+	  ✅ <span lang="sv">den 3 maj</span>
 	- Gör inte båda delarna av ett sammansatt ordningstal till
 	  ordningstal:
 	  <span lang="sv">❌ fyrtiondeandra</span>,
@@ -230,15 +232,15 @@ tiotal-före-ental blir automatisk i stället för översatt.
 			answer: 'fyrtiotvå, hundrafemtiosex',
 		},
 		{
-			prompt: 'Fyll i sista siffran 1: trettio___ fartyg · tjugo___ år.',
+			prompt: 'Skriv båda uttrycken i sin helhet. Välj -en eller -ett: trettio___ fartyg · tjugo___ år.',
 			answer: 'trettioen fartyg · tjugoett år',
 		},
 		{
-			prompt: 'Skriv datumet 3 maj med utskrivet ordningstal.',
+			prompt: 'Skriv datumet 3 maj med utskrivet ordningstal. Börja med den.',
 			answer: 'den tredje maj',
 		},
 		{
-			prompt: 'Vilket ord betyder 10⁹?',
+			prompt: 'Vilket ord betyder 10⁹? Ta med artikeln.',
 			answer: 'en miljard',
 		},
 	]}

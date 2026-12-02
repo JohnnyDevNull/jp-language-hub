@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — V8 revised the Swedish vocabulary wording and checked examples and exercises.
+  Quality, build and length checks passed. Next: S9.
+
 - 2026-12-02 — D8 aligned German vocabulary explanations and exercises with S8.
   Quality, build and length checks passed. Next: V8.
 
