@@ -3,6 +3,7 @@ title: Indefinite pronouns
 description: Use someone, anyone, no one, and related compounds with the right polarity and agreement.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A2, B1]
 tags: [grammar, pronouns]
 related:
@@ -10,6 +11,7 @@ related:
   - /learn/english/grammar/nouns-articles/countable-and-uncountable-nouns/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from "~/components/KeyTakeaway.astro";
 import MistakeBox from "~/components/MistakeBox.astro";
 import QuickCheck from "~/components/QuickCheck.astro";
@@ -17,26 +19,47 @@ import RelatedTopics from "~/components/RelatedTopics.astro";
 import TagList from "~/components/TagList.astro";
 
 <KeyTakeaway>
-- Use *some-*, *any-*, *no-*, and *every-* compounds for unspecified people,
-  things, and places.
-- These compounds usually take singular verbs: *Everyone is ready.*
+- Use *some-*, *any-*, *no-*, and *every-* forms to refer to people, things, and places without naming them.
+- Person and thing forms such as “everyone” take a singular verb: *Everyone is ready.*
 - Use singular *they/them/their* naturally when you refer back to an unknown
   person: *Everyone should bring their ticket.*
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
+
+“Someone is at the door” leaves the identity open. “No one is at the door”
+says nobody is there. Similar forms can refer to a thing or a place
+without naming it.
 
 ## Use this now
 
 | Meaning                  | Person     | Thing        | Place        |
 | ------------------------ | ---------- | ------------ | ------------ |
 | unspecified positive     | _someone_  | _something_  | _somewhere_  |
-| question/negative choice | _anyone_   | _anything_   | _anywhere_   |
+| questions, negatives, or any choice | _anyone_   | _anything_   | _anywhere_   |
 | zero                     | _no one_   | _nothing_    | _nowhere_    |
 | all                      | _everyone_ | _everything_ | _everywhere_ |
 
 ## Core rule
 
-Choose the compound for the meaning, then keep its verb singular: _Nobody knows._ Polarity belongs to [Any vs no](../../questions-negation/any-vs-no/): do not make this page a second lesson on double negatives. For noun quantifiers such as _many, much, few,_ and _little_, use [Countable and uncountable nouns](../../nouns-articles/countable-and-uncountable-nouns/).
+Use “Anyone can join” to say there is no restriction on who joins. In
+“Did anyone call?”, you ask whether a person called. See
+[any vs no](../../questions-negation/any-vs-no/) for more on “any”.
+
+The verb agrees with “everyone” in “Everyone is ready”. When you refer
+back to one person with “they”, use the usual “they are” form:
+“Someone is here. They are waiting outside.”
+
+## Direct comparison
+
+<LanguageComparison title="Talking about everyone">
+	<p slot="de">Alle sind bereit.</p>
+	<p slot="en">Everyone is ready.</p>
+	<p slot="sv">Alla är redo.</p>
+</LanguageComparison>
+
+German uses a plural verb with <span lang="de">alle</span>. English treats
+“everyone” as singular. Swedish <span lang="sv">är</span> has the same
+form for one person and several.
 
 <MistakeBox
   incorrect="Everyone are ready."

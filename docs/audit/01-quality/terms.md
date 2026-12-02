@@ -45,6 +45,12 @@ belongs in; a term used in several trees is listed once per tree.
 | definite form (`bestämd form`) | sv | the form for “the car” or “the cars” already identifiable in context | S6 noun-forms |
 | genitive (`genitiv`) | sv | the form showing whose something is, such as `Annas` | S6 possession |
 | indefinite form (`obestämd form`) | sv | the form for “a car” or “cars” without identifying which | S6 noun-forms, plural-overview |
+| case | en | form that depends on the role of a word, such as `I` and `me` | E4 sentence-roles-and-pronoun-case |
+| demonstrative | en | a word such as `this` that points out something | E4 demonstrative-pronouns |
+| determiner | en | a word that starts a noun phrase, such as `the` or `my` | E4 possessive-pronouns |
+| do-support | en | adding `do`, `does` or `did` as a helping verb | E4 questions-and-do-support |
+| object | en | who or what a verb acts on, or who or what a preposition relates to | E4 sentence-roles-and-pronoun-case |
+| subject | en | who or what does, is or experiences what a clause says | E4 sentence-roles-and-pronoun-case |
 | CEFR levels | all | language levels from A1 (beginner) to C1 | reader feedback, learning path |
 | case | de | form that shows a word's role | P0 dative |
 | dative | de | case for receivers and many prepositions | P0 dative |

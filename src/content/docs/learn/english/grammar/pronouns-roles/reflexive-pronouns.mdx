@@ -3,6 +3,7 @@ title: Reflexive pronouns
 description: Use myself, yourself, and related forms when an action returns to its subject.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A2, B1]
 tags: [grammar, pronouns]
 related:
@@ -10,6 +11,7 @@ related:
   - /learn/english/grammar/pronouns-roles/sentence-roles-and-pronoun-case/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from "~/components/KeyTakeaway.astro";
 import MistakeBox from "~/components/MistakeBox.astro";
 import QuickCheck from "~/components/QuickCheck.astro";
@@ -19,14 +21,35 @@ import TagList from "~/components/TagList.astro";
 <KeyTakeaway>
 - Use a reflexive pronoun when subject and object are the same: *She hurt
   herself.*
-- Use it for emphasis after a noun or pronoun: *I wrote it myself.*
+- Use it for emphasis, such as when you want to say you did something yourself: *I wrote it myself.*
 - Do not use a reflexive form as a general polite replacement for *me* or *I*.
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
+“I saw myself in the mirror” means the person I saw was me.
+“Myself” is a reflexive pronoun. It points back to the subject of
+the sentence. It can also emphasize who did something.
+
 ## Core rule
 
-The forms are _myself, yourself, himself, herself, itself, ourselves, yourselves,_ and _themselves_. Singular _they_ normally takes _themselves_: _Each person can introduce themselves._ Use a reflexive when the action comes back to its subject, not merely because a pronoun follows a verb.
+The forms are _myself, yourself, himself, herself, itself, ourselves, yourselves,_ and _themselves_. With singular “they”, “themselves” is common. “Themself” is also used
+when referring to one person. For example, “Everyone can introduce
+themselves.”
+
+For emphasis, “I made it myself” says I was the person who did it.
+For a separate object, use the usual form: “Please contact me”.
+
+## Direct comparison
+
+<LanguageComparison title="Looking at your own reflection">
+	<p slot="de">Ich habe mich im Spiegel gesehen.</p>
+	<p slot="en">I saw myself in the mirror.</p>
+	<p slot="sv">Jag såg mig i spegeln.</p>
+</LanguageComparison>
+
+English uses “myself” here. The forms <span lang="de">mich</span> and
+<span lang="sv">mig</span> also appear as ordinary object pronouns in
+German and Swedish.
 
 <MistakeBox
   incorrect="Please contact myself."

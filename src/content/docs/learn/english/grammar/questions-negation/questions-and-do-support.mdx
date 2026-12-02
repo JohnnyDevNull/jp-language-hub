@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A1
   - A2
@@ -33,18 +34,20 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Most English questions move an auxiliary before the subject: *Are you ready?*,
+- Most yes-or-no questions put a helping verb or a form of “be” before the subject: *Are you ready?*,
   *Can she come?*, *Have they arrived?*
 - Present and past simple questions usually add *do*: *Do you work here?*,
   *Did he call?*
-- When the question word is the subject, keep statement order and do not add
-  *do*: *Who lives here?*
+- When a question word is the subject, use the subject–verb order of a
+  statement in an ordinary positive question: *Who lives here?*
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-German can ask by moving the main verb to the front. English is stricter: most
-questions need a helper verb in front of the subject.
+“You work here” becomes “Do you work here?” Adding “do” in an
+ordinary question is called [do-support](../../../glossary/#do-support).
+If “be” is the main verb or you already have a helping verb, you can
+usually move that verb: “Are you ready?” or “Have you finished?”
 
 ## Use this now
 
@@ -61,7 +64,7 @@ Ask one question before thinking about the full rule:
 
 ## Core rule
 
-English question order is:
+In questions with a helping verb, put that verb before the subject:
 
 <SentenceSchema
 	caption="English question order with auxiliaries"
@@ -78,16 +81,8 @@ English question order is:
 			cells: ['Where', 'does', 'she', 'live?', '', ''],
 		},
 		{
-			label: 'Be',
-			cells: ['', 'Is', 'he', '', 'ready?', ''],
-		},
-		{
 			label: 'Modal',
 			cells: ['When', 'can', 'we', 'start?', '', ''],
-		},
-		{
-			label: 'Subject question',
-			cells: ['Who', '', '', 'lives', '', 'here?'],
 		},
 	]}
 />
@@ -97,8 +92,8 @@ form after *do / does / did*: *Does she work here?*, not *Does she works here?*
 
 ## When do-support appears
 
-Use do-support when the statement is present simple or past simple and has no
-other auxiliary:
+In a yes-or-no question with an ordinary main verb in the simple present
+or past, use “do”, “does” or “did” if there is no helping verb:
 
 | Statement | Question |
 | --- | --- |
@@ -117,7 +112,17 @@ See [simple present](../../verbs-time-forms/simple-present/) and
 
 ## No do-support with be, modals, or auxiliaries
 
-If there is already a helper verb, move that helper. Do not add *do*.
+Move the first helping verb. If “be” is the main verb, use “be” itself:
+
+<SentenceSchema
+	caption="Question with be as the main verb"
+	rowHeader="Question type"
+	lang="en"
+	columns={['verb', 'subject', 'object / complement']}
+	rows={[
+		{ label: 'Yes/no', cells: ['Is', 'he', 'ready?'] },
+	]}
+/>
 
 | Statement | Question |
 | --- | --- |
@@ -129,15 +134,23 @@ If there is already a helper verb, move that helper. Do not add *do*.
 The same applies to negative questions: *Isn't she ready?*, *Can't you help?*,
 *Haven't they finished?*
 
-This page owns **question formation**: which helper moves and when *do* is
-inserted. [Auxiliary verbs](../../verb-patterns-voice/auxiliary-verbs/) explains
-the wider system behind tense, aspect, voice, negation, and inversion; it does
-not change the question-building decision here.
+See [auxiliary verbs](../../verb-patterns-voice/auxiliary-verbs/) for
+more ways to use helping verbs.
 
 ## Subject questions
 
-When the question word itself is the subject, keep normal statement order after
-it. Do not add *do* just because the sentence is a question.
+When “who” is the subject, keep the same order as in “Someone lives here”.
+An ordinary positive subject question uses “Who lives here?”
+
+<SentenceSchema
+	caption="A question word as subject"
+	rowHeader="Question type"
+	lang="en"
+	columns={['subject', 'verb', 'adverbial']}
+	rows={[
+		{ label: 'Question about the subject', cells: ['Who', 'lives', 'here?'] },
+	]}
+/>
 
 | Meaning | Question |
 | --- | --- |
@@ -145,23 +158,24 @@ it. Do not add *do* just because the sentence is a question.
 | Something happened. What? | *What happened?* |
 | Someone called you. Who? | *Who called you?* |
 
-Use do-support when the question word asks about the object or another part of
-the sentence: *Who did you call?*
+Add “do” if the question asks about the object of an ordinary present or
+past main verb, as in *Who did you call?*
 
 ## Direct comparison
 
-<LanguageComparison title="Yes/no question" languages={['de', 'en']}>
+<LanguageComparison title="Yes/no question" >
 	<p slot="de">Wohnst du hier?</p>
 	<p slot="en">Do you live here?</p>
+	<p slot="sv">Bor du här?</p>
 </LanguageComparison>
 
-<LanguageComparison title="Question word" languages={['de', 'en']}>
+<LanguageComparison title="Question word" >
 	<p slot="de">Wo wohnst du?</p>
 	<p slot="en">Where do you live?</p>
+	<p slot="sv">Var bor du?</p>
 </LanguageComparison>
 
-German moves the main verb. English moves an auxiliary; if there is no
-auxiliary, English creates one with *do*.
+German and Swedish use the main verb in these questions. English adds “do”.
 
 <MistakeBox incorrect="Where live you?" correct="Where do you live?" lang="en">
 	This is German verb-fronting copied into English. Keep the English subject
@@ -174,8 +188,8 @@ auxiliary, English creates one with *do*.
 </MistakeBox>
 
 <MemoryTip>
-Do not move the main verb in English unless the main verb is *be*. Move the
-helper; create *do* only when there is no helper.
+For a yes-or-no question, start with the helping verb or the form of
+“be”. Add “do”, “does” or “did” for most other simple present or past verbs.
 </MemoryTip>
 
 <QuickCheck

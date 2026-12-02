@@ -3,6 +3,7 @@ title: Personal pronouns
 description: Use English personal pronouns for people, things, and inclusive singular they.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2]
 tags: [grammar, pronouns, important]
 related:
@@ -10,6 +11,7 @@ related:
   - /learn/english/grammar/pronouns-roles/possessive-pronouns/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from "~/components/KeyTakeaway.astro";
 import MemoryTip from "~/components/MemoryTip.astro";
 import QuickCheck from "~/components/QuickCheck.astro";
@@ -20,7 +22,7 @@ import TagList from "~/components/TagList.astro";
 - Use *I, you, he, she, it, we,* and *they* to replace a known noun phrase.
 - Use singular *they* for a person whose gender is unknown, irrelevant, or who
   uses *they*.
-- The subject/object choice belongs to [Sentence roles and pronoun case](../sentence-roles-and-pronoun-case/).
+- For the choice between “I” and “me”, see [Sentence roles and pronoun case](../sentence-roles-and-pronoun-case/).
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
@@ -32,11 +34,26 @@ Personal pronouns keep a conversation from repeating names and nouns. English _y
 | --------------------- | ---------------------- | ------------------ |
 | speaker               | _I_                    | _I am ready._      |
 | listener, one or more | _you_                  | _You are welcome._ |
-| known person or thing | _he / she / it / they_ | _They are late._   |
+| known person or thing | _he / she / it_ | _She is ready._ |
+| the speaker and others | _we_ | _We are ready._ |
+| other people, or one person | _they_ | _They are late._   |
 
 ## Core rule
 
-Use a pronoun when the listener can identify its referent from the conversation: _Maria is here. She is ready._ Avoid _it_ for a person. Use _they_ when a person has not been identified by gender: _Someone left their bag; they may return._ Singular _they_ also respects a person who uses those pronouns.
+Use a pronoun when the listener can tell who or what you mean: _Maria is here. She is ready._ Avoid _it_ for a person. Use _they_ when a person has not been identified by gender: _Someone left their bag; they may return._ When “they” refers to one person, the verb still has the same form as
+with plural “they”: “They are here”. Use “they” for a person who uses
+that pronoun.
+
+## Direct comparison
+
+<LanguageComparison title="One pronoun for several listeners">
+	<p slot="de">Ihr seid bereit.</p>
+	<p slot="en">You are ready.</p>
+	<p slot="sv">Ni är redo.</p>
+</LanguageComparison>
+
+English “you” also works for one person. In these examples German “ihr”
+and Swedish “ni” address several people.
 
 <MemoryTip>
   Use the form a person asks you to use. In ordinary formal and informal
@@ -44,10 +61,10 @@ Use a pronoun when the listener can identify its referent from the conversation:
 </MemoryTip>
 <QuickCheck
   items={[
-    { prompt: "Replace Maria: Maria is ready.", answer: "She is ready." },
+    { prompt: "Maria uses she/her. Rewrite: Maria is ready.", answer: "She is ready." },
     {
-      prompt: "Replace an unknown person: Someone forgot a coat.",
-      answer: "They forgot a coat.",
+      prompt: "Refer back to the person with they: Someone forgot a coat. I hope ___ come back.",
+      answer: "I hope they come back.",
     },
     {
       prompt: "Choose for two listeners: ___ are welcome.",

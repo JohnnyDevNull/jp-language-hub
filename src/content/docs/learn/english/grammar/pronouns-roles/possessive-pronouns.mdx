@@ -3,6 +3,7 @@ title: Possessive pronouns
 description: Distinguish possessive determiners before a noun from independent possessive pronouns.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2, B1]
 tags: [grammar, pronouns, important]
 related:
@@ -10,6 +11,7 @@ related:
   - /learn/english/grammar/pronouns-roles/personal-pronouns/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from "~/components/KeyTakeaway.astro";
 import MistakeBox from "~/components/MistakeBox.astro";
 import QuickCheck from "~/components/QuickCheck.astro";
@@ -17,7 +19,7 @@ import RelatedTopics from "~/components/RelatedTopics.astro";
 import TagList from "~/components/TagList.astro";
 
 <KeyTakeaway>
-- Put a possessive determiner before a noun: *my book, their plan*.
+- Put “my”, “your” or “their” before a noun: *my book, their plan*.
 - Use an independent possessive form without the noun: *The book is mine; the
   plan is theirs.*
 - Use [Possession](../../nouns-articles/possession/) for noun owners such as
@@ -25,15 +27,35 @@ import TagList from "~/components/TagList.astro";
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
+“This is my coat” names the owner before the noun. “This coat is mine”
+says the same thing without repeating “coat” after “mine”. “My” is a
+[determiner](../../../glossary/#determiner), a word used before a noun
+to help say which person or thing you mean.
+
 ## Use this now
 
-| Before a noun                         | Without the noun                       |
-| ------------------------------------- | -------------------------------------- |
-| _my, your, his, her, its, our, their_ | _mine, yours, his, hers, ours, theirs_ |
+| Before a noun | Without the noun |
+| --- | --- |
+| my coat | mine |
+| your coat | yours |
+| his coat | his |
+| her coat | hers |
+| its cover | use the noun, as in “its cover” |
+| our coat | ours |
+| their coat | theirs |
 
 ## Core rule
 
-The determiner needs a following noun: _our tickets_. The independent form replaces that whole noun phrase: _The tickets are ours._ There is no independent form _its_ in standard modern English.
+These possessive determiners go before a noun: _our tickets_. The independent form replaces that whole noun phrase: _The tickets are ours._ “Its” normally describes a noun, as in “its cover”. To leave out the
+noun, you can often rephrase with “belongs to it”.
+
+## Direct comparison
+
+<LanguageComparison title="Talking about ownership without repeating the noun">
+	<p slot="de">Der Mantel ist meiner.</p>
+	<p slot="en">The coat is mine.</p>
+	<p slot="sv">Kappan är min.</p>
+</LanguageComparison>
 
 <MistakeBox incorrect="This book is my." correct="This book is mine." lang="en">
   Use *my* before a noun and *mine* when the noun is omitted.

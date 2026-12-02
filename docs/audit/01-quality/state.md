@@ -1,7 +1,7 @@
 # Audit State
 
 **Phase:** 2 — canonical audit
-**Next:** audit E4. Native German review is pending for F0, D1–D9. Native
+**Next:** audit E5. Native German review is pending for F0, D1–D9. Native
 Swedish review remains unconfirmed for F0, V1–V9. Both glossary mirror
 reader checks from E1 are also pending.
 **Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
@@ -50,7 +50,7 @@ Sidebar labels are not in U1; they are backlog B-05 with their own task.
 | E1 | `learn/english/{index.md,common-mistakes/,grammar/index.mdx,grammar/sentence-structure/}`, three English glossary locales | 10 + 3 | done@afa6026 | done |
 | E2 | `learn/english/grammar/verbs-time-forms/` | 15 | done@25805a9 | done |
 | E3 | `learn/english/grammar/{verb-patterns-voice,mood-politeness-reports}/` | 11 | done@413ef6c | done |
-| E4 | `learn/english/grammar/{pronouns-roles,questions-negation}/` | 11 | open | open |
+| E4 | `learn/english/grammar/{pronouns-roles,questions-negation}/` | 11 | done@9e3ff7f | done |
 | E5 | `learn/english/grammar/{nouns-articles,adjectives-adverbs}/` | 11 | open | open |
 | E6 | `learn/english/grammar/{prepositions-function-words,word-formation-particles}/` | 8 | open | open |
 | G1 | `learn/german/{index.md,common-mistakes/,grammar/index.md,grammar/cases/}` | 11 | open | open |

@@ -3,7 +3,7 @@ title: Sentence roles and pronoun case
 description: Choose subject or object pronouns by the job a noun phrase does in an English clause.
 metaLanguage: en
 grammarLanguage: en
-comparisonLanguages: [de, en]
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2, B1]
 tags: [grammar, pronouns, important]
 related:
@@ -22,13 +22,16 @@ import TagList from "~/components/TagList.astro";
 <KeyTakeaway>
 - Use subject forms for the person or thing that does or is something in the
   clause: *I called her; they arrived.*
-- Use object forms after a verb or preposition: *She called me; with them.*
+- Use object forms for the object of a verb or preposition: *She called me; with them.*
 - English nouns do not inflect through a German-style case system, but pronouns
   retain this practical contrast: *I/me, he/him, she/her, we/us, they/them*.
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-This is the decision page for personal-pronoun form. The other pronoun pages are form-and-use lookups.
+In “I called her”, “I” is the [subject](../../../glossary/#subject) and
+“her” is the [object](../../../glossary/#object). In “She called me”, their
+jobs switch, so the pronouns change too. This difference in form by job
+is called [case](../../../glossary/#case).
 
 ## Use this now
 
@@ -40,11 +43,15 @@ This is the decision page for personal-pronoun form. The other pronoun pages are
 
 ## Core rule
 
-Ask what the noun phrase does, not which German case name it might resemble. English word order normally marks roles, while personal pronouns still show a small form contrast. After _be_, everyday English commonly uses object forms: _It’s me._
+In an ordinary statement such as “He called me”, the subject comes
+before the verb. In a question such as “Who did you call?”, “you” is
+the subject and “who” asks about the object. After “be”, everyday English
+often uses a form like “me” in “It’s me”.
 
-<LanguageComparison title="Object pronoun" languages={["de", "en"]}>
+<LanguageComparison title="Object pronoun">
   <p slot="de">Sie ruft mich an.</p>
   <p slot="en">She calls me.</p>
+  <p slot="sv">Hon ringer mig.</p>
 </LanguageComparison>
 
 <MistakeBox incorrect="Him called me." correct="He called me." lang="en">
@@ -52,8 +59,8 @@ Ask what the noun phrase does, not which German case name it might resemble. Eng
   *me*.
 </MistakeBox>
 <MemoryTip>
-  Before the verb, ask “Who does it?” After a verb or preposition, ask “Who
-  receives it or is connected to it?”
+  Look at the pronoun’s job. Ask “Who called?” for the subject and “Who
+  did they call?” for the object.
 </MemoryTip>
 <QuickCheck
   items={[

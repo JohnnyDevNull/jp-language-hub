@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -35,9 +36,9 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Both patterns can describe absence. The useful choice is not about how much of
-a noun you can count; it is about where the negative meaning sits in the
-clause.
+“We don’t have any tickets” and “We have no tickets” describe the same
+shortage. The examples below show when to use “not … any” and when “no”
+can do the job before the noun.
 
 ## Use this now
 
@@ -46,7 +47,7 @@ clause.
 | the clause | *not … any* | *We do not have any tickets.* |
 | the noun phrase | *no* | *We have no tickets.* |
 | a question | usually *any* | *Do you have any tickets?* |
-| a positive offer or request | often *some* | *Would you like some tea?* |
+| an offer or request | often *some* | *Would you like some tea?* |
 
 ## Core rule
 
@@ -60,10 +61,11 @@ clause.
 - *She has no money.*
 - *There are no seats left.*
 
-The two forms often report the same absence. *No* is compact and can sound more
-firm; *not … any* keeps the ordinary clause-negation frame visible.
+Use either form to report the absence. If you mean “it doesn’t matter
+which”, “any” is also possible in a positive sentence: “Take any seat”.
+Use “some” to offer an amount, such as “Would you like some tea?”
 
-### Keep one negative carrier
+### Use one negative pattern in standard English
 
 Do not combine the two patterns when you mean one ordinary negative statement:
 
@@ -72,18 +74,19 @@ Do not combine the two patterns when you mean one ordinary negative statement:
 - not *I do not have no questions.*
 
 For forms such as *someone, anything,* and *nobody*, use the separate
-Indefinite pronouns lookup rather than treating this page as a pronoun list.
-For *many, much, few,* and *little*, use Countable and uncountable nouns.
+[indefinite pronouns](../../pronouns-roles/indefinite-pronouns/).
+For *many, much, few,* and *little*, see [countable and uncountable nouns](../../nouns-articles/countable-and-uncountable-nouns/).
 
 ## Direct comparison
 
-<LanguageComparison title="No time" languages={['de', 'en']}>
+<LanguageComparison title="No time" >
 	<p slot="de">Ich habe keine Zeit.</p>
 	<p slot="en">I do not have any time. / I have no time.</p>
+	<p slot="sv">Jag har ingen tid.</p>
 </LanguageComparison>
 
-German *keine* often maps to either English pattern. English does not need a
-second negative when *no* already supplies the negative meaning.
+Both English forms match German <span lang="de">keine Zeit</span> and
+Swedish <span lang="sv">ingen tid</span> in this example.
 
 <MistakeBox incorrect="I do not have no money." correct="I do not have any money. / I have no money." lang="en">
 For standard English with one negative meaning, choose either clause negation
@@ -110,8 +113,8 @@ the noun phrase. Then use the other part as a normal indefinite expression.
 			answer: 'Do you have any questions?',
 		},
 		{
-			prompt: 'Correct: I do not know no answer.',
-			answer: 'I do not know any answer. / I know no answer.',
+			prompt: 'Rewrite with not … any: We do not have no tickets.',
+			answer: 'We do not have any tickets.',
 		},
 	]}
 	answerLang="en"

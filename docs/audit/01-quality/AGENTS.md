@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — E4 aligned English pronoun, question and negative examples with their actual sentence roles, added Swedish comparisons and expanded the glossary.
+  Quality, build and length checks passed. Next: E5.
+
 - 2026-12-02 — E3 corrected English verb patterns, conditionals and reports and added comparisons and glossary entries.
   Quality, build and length checks passed. Next: E4.
 

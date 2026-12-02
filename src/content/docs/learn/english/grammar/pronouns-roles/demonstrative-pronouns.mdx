@@ -3,12 +3,14 @@ title: Demonstrative pronouns
 description: Choose this, that, these, or those by distance and number.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2]
 tags: [grammar, pronouns]
 related:
   - /learn/english/grammar/pronouns-roles/personal-pronouns/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from "~/components/KeyTakeaway.astro";
 import QuickCheck from "~/components/QuickCheck.astro";
 import RelatedTopics from "~/components/RelatedTopics.astro";
@@ -21,6 +23,11 @@ import TagList from "~/components/TagList.astro";
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
+“This book” points to a book you have near you. “That book” can point to
+one across the room. “This”, “that”, “these” and “those” are
+[demonstratives](../../../glossary/#demonstrative): they help you point
+out which thing you mean.
+
 ## Use this now
 
 |         | Singular                        | Plural                              |
@@ -28,9 +35,23 @@ import TagList from "~/components/TagList.astro";
 | near    | _this book_ / _This is useful._ | _these books_ / _These are useful._ |
 | distant | _that book_ / _That is useful._ | _those books_ / _Those are useful._ |
 
-## Core rule
+## With or without a noun
 
-Demonstratives can stand alone (_Those are mine_) or introduce a noun (_those shoes_). “Near” can be physical, temporal, or conversational: _this week_, _that idea_, _those days_.
+Demonstratives can stand alone (_Those are mine_) or introduce a noun (_those shoes_). “Near” can mean close in time, as in “this week”. It can also point to
+an idea in the conversation, as in “that idea”.
+
+## Direct comparison
+
+<LanguageComparison title="Pointing to one nearby object">
+	<p slot="de">Dieses Buch gehört mir.</p>
+	<p slot="en">This book is mine.</p>
+	<p slot="sv">Den här boken är min.</p>
+</LanguageComparison>
+
+English uses “this” with either “book” or “house”. German changes
+<span lang="de">dieses</span> to <span lang="de">dieser</span> before
+<span lang="de">Tisch</span> (table). Swedish uses
+<span lang="sv">det här</span> with <span lang="sv">huset</span> (the house).
 
 <QuickCheck
   items={[

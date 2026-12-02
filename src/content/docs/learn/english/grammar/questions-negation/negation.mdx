@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A1
   - A2
@@ -31,7 +32,7 @@ import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
 - Put *not* after the first auxiliary: *She is not ready*; *They have not left*.
-- If a present or past simple clause has no auxiliary, add *do / does / did*:
+- For an ordinary main verb without a helping verb, add *do / does / did*:
   *I do not know*; *He did not call*.
 - After *do / does / did*, use the base verb: *does not work*, not *does not
   works*.
@@ -39,9 +40,9 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-To say that an ordinary clause is not true, first find its helper verb. English
-places *not* after that helper; simple present and past need *do*-support. For
-the wider helper system, see [Auxiliary verbs](../../verb-patterns-voice/auxiliary-verbs/).
+“She is ready” becomes “She is not ready”. When the main verb is “is”,
+you can add “not” after it. In “She works here”, add “does not” and
+use “work”: “She does not work here”.
 
 ## Use this now
 
@@ -61,15 +62,25 @@ the wider helper system, see [Auxiliary verbs](../../verb-patterns-voice/auxilia
 	lang="en"
 	columns={['subject', 'auxiliary', 'not', 'main verb', 'object / complement', 'adverbial']}
 	rows={[
-		{ label: 'Be', cells: ['She', 'is', 'not', '', 'ready.', ''] },
-		{ label: 'Modal', cells: ['We', 'can', 'not', 'stay', '', 'long.'] },
+		{ label: 'Modal', cells: ['We', 'will', 'not', 'stay', '', 'long.'] },
 		{ label: 'Present simple', cells: ['He', 'does', 'not', 'work', '', 'here.'] },
 		{ label: 'Past simple', cells: ['They', 'did', 'not', 'call', '', 'yesterday.'] },
 	]}
 />
 
-The first auxiliary carries the negative marker. In a simple clause without an
-auxiliary, *do* becomes that first helper. Contractions are normal in speech
+With “be” as the main verb, you can put “not” directly after it:
+
+<SentenceSchema
+	caption="Negation with be as the main verb"
+	rowHeader="Clause type"
+	lang="en"
+	columns={['subject', 'verb', 'not', 'object / complement']}
+	rows={[
+		{ label: 'Simple present', cells: ['She', 'is', 'not', 'ready.'] },
+	]}
+/>
+
+Write the ordinary negative of “can” as “cannot” or “can’t”. Contractions are normal in speech
 and informal writing: *isn't, don't, doesn't, didn't, can't,* and *haven't*.
 
 ### Keep the main verb in the base form
@@ -80,18 +91,19 @@ does not repeat it:
 - *She does not **like** coffee.* — not *does not likes*
 - *They did not **go** home.* — not *did not went*
 
-This page gives the clause-negation pattern. [Any vs no](../any-vs-no/) owns
-the next choice: whether to say *not … any* or put *no* in the noun phrase.
+For a negative quantity, see [any vs no](../any-vs-no/) to compare
+“not … any” and “no”.
 
 ## Direct comparison
 
-<LanguageComparison title="Simple present negation" languages={['de', 'en']}>
+<LanguageComparison title="Simple present negation" >
 	<p slot="de">Er arbeitet heute nicht.</p>
 	<p slot="en">He does not work today.</p>
+	<p slot="sv">Han jobbar inte idag.</p>
 </LanguageComparison>
 
-German can negate the lexical verb directly. In English simple present and past,
-use *do* before *not* unless *be* or another auxiliary is already available.
+German and Swedish use their negative words without adding a helping
+verb in these examples. English adds “does” before “not”.
 
 <MistakeBox incorrect="She not likes coffee." correct="She does not like coffee." lang="en">
 In an ordinary simple-present clause, *not* needs *do / does*. Do not put it
@@ -99,8 +111,9 @@ directly before the main verb.
 </MistakeBox>
 
 <MemoryTip>
-Find the first helper. Put **not** after it; if there is no helper in simple
-present or past, make one with **do**.
+Put “not” after the first helping verb or after am, is, are, was or were
+when they are the main verb. For most other verbs in the simple present
+or past, add “do”, “does” or “did”.
 </MemoryTip>
 
 <QuickCheck
