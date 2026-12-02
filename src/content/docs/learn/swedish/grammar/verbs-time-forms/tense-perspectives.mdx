@@ -1,6 +1,6 @@
 ---
-title: Tense perspectives
-description: See Swedish presens, preteritum, perfekt, pluskvamperfekt, futurum, and futurum preteriti as a simple time map.
+title: Verb forms for now and then
+description: See how Swedish says what happened before, at or after the time you are talking about.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -29,19 +29,20 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Choose a tense by asking where the action sits relative to **now** or to a
-  **past reference point**, not by translating the German tense name.
-- The now perspective is perfect — present — future time, with several
-  possible future constructions.
-- The past perspective is pluperfect — preterite — <span lang="sv">skulle</span> +
-  infinitive.
+- From now, look back with <span lang="sv">har</span>: <span lang="sv">Jag har
+  skrivit mejlet</span> (I have written the email).
+- From a past moment, look further back with <span lang="sv">hade</span>:
+  <span lang="sv">Jag hade packat väskan</span> (I had packed the bag).
+- From that past moment, look ahead with <span lang="sv">skulle</span>:
+  <span lang="sv">Tåget skulle gå tio minuter senare</span> (The train was due
+  to leave ten minutes later).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish tense choices become easier when they are viewed from two perspectives:
-what is anchored around **now** and what is anchored around a point in the
-**past**.
+Start with the time you are talking about. For example, take the moment
+you got to the station. Packing your bag happened earlier. The train was
+due to leave later. Different verb forms show these relationships.
 
 ## The now perspective
 
@@ -49,25 +50,28 @@ what is anchored around **now** and what is anchored around a point in the
 | --- | --- | --- | --- |
 | before now | perfect | <span lang="sv">Jag har skrivit mejlet.</span> | I have written the email. |
 | now | present | <span lang="sv">Jag läser svaret.</span> | I am reading the answer. |
-| after now | future time | <span lang="sv">Jag ringer / ska ringa Anna.</span> | I am calling / going to call Anna. |
+| after now | future time | <span lang="sv">Jag ringer Anna imorgon.</span> | I will call Anna tomorrow. |
 
-The present is the basic finite form for present-time statements. The perfect
-uses <span lang="sv">har</span> + supine to connect an earlier action with the
-present. Future time can use the contextual present, <span lang="sv">ska</span>,
-<span lang="sv">tänker</span>, or <span lang="sv">kommer att</span>; the
-[Future forms](../future-forms/) page owns that choice.
+The perfect connects earlier events with now. The
+[supine](../../../glossary/#supinum) is the verb form after
+<span lang="sv">har</span>, here <span lang="sv">skrivit</span>.
+For another way to look ahead from now, see
+[future forms](../future-forms/).
 
 ## The past perspective
 
 | Position | Swedish tense | Example | Meaning |
 | --- | --- | --- | --- |
-| before then | pluperfect | <span lang="sv">Jag hade packat väskan.</span> | I had packed the bag. |
-| then | preterite | <span lang="sv">Resan började.</span> | The trip began. |
-| after then | future in the past | <span lang="sv">Jag skulle köpa biljetten.</span> | I was going to buy the ticket. |
+| before then | past with hade | <span lang="sv">Jag hade packat väskan.</span> | I had packed the bag. |
+| then | simple past | <span lang="sv">Jag kom till stationen.</span> | I got to the station. |
+| after then | future in the past | <span lang="sv">Tåget skulle gå tio minuter senare.</span> | The train was due to leave ten minutes later. |
 
-The past perspective is useful when telling a story. First establish a past
-reference point, then choose whether another action happened before, at, or
-after that point.
+The three sentences form a short story. The packing happened before
+you got to the station, so it uses
+[the pluperfect](../../../glossary/#pluskvamperfekt):
+<span lang="sv">hade</span> plus the same form that follows
+<span lang="sv">har</span>. The train was due to leave later, so that part
+uses <span lang="sv">skulle</span> and the basic verb form.
 
 ## Direct comparison
 
@@ -96,32 +100,27 @@ after that point.
 </LanguageComparison>
 
 <LanguageComparison title="Then">
-	<p slot="de">Die Reise begann.</p>
-	<p slot="en">The trip began.</p>
-	<p slot="sv">Resan började.</p>
+	<p slot="de">Ich kam am Bahnhof an.</p>
+	<p slot="en">I got to the station.</p>
+	<p slot="sv">Jag kom till stationen.</p>
 </LanguageComparison>
 
 <LanguageComparison title="After then">
-	<p slot="de">Ich wollte kaufen.</p>
-	<p slot="en">I was going to buy.</p>
-	<p slot="sv">Jag skulle köpa.</p>
+	<p slot="de">Der Zug sollte zehn Minuten später abfahren.</p>
+	<p slot="en">The train was due to leave ten minutes later.</p>
+	<p slot="sv">Tåget skulle gå tio minuter senare.</p>
 </LanguageComparison>
 
-The forms look familiar if you know German or English, but the usage boundaries
-do not match perfectly. Treat this page as a map; use the individual tense
-pages for the details.
+## Finding the verb that shows the tense
 
-## What is <span lang="sv">finit</span>?
-
-For word order, identify the <span lang="sv">finit verb</span>:
-
-- <span lang="sv">Jag skriver mejlet.</span> — <span lang="sv">skriver</span> is <span lang="sv">finit</span>.
-- <span lang="sv">Jag har skrivit mejlet.</span> — <span lang="sv">har</span> is <span lang="sv">finit</span>.
-- <span lang="sv">Jag hade skrivit mejlet.</span> — <span lang="sv">hade</span> is <span lang="sv">finit</span>.
-- <span lang="sv">Jag ska skriva mejlet.</span> — <span lang="sv">ska</span> is <span lang="sv">finit</span>.
-
-This matters for [V2](../../sentence-structure/v2/) and for the
-placement of <span lang="sv">inte</span>.
+The [conjugated verb](../../../glossary/#finit-verb) shows the tense.
+Compare <span lang="sv">Jag **skriver** mejlet</span> with
+<span lang="sv">Jag **har** skrivit mejlet</span> and
+<span lang="sv">Jag **hade** skrivit mejlet</span>. When the sentence begins
+with a time such as <span lang="sv">igår</span>, put this verb next:
+<span lang="sv">Igår **hade** jag redan skrivit mejlet</span>.
+See [Verb in second position (V2)](../../sentence-structure/v2/) for other
+ways to begin a sentence.
 
 <MistakeBox title="Common mistakes">
 	- Do not use the infinitive after <span lang="sv">har</span> or
@@ -142,16 +141,16 @@ This separates tense from translation names.
 	items={[
 			{
 				prompt:
-					'Place skriva before a past reference point: Jag ... mejlet.',
+					'The email was already written before you got there. Use skriva: Jag … mejlet.',
 				answer: 'Jag hade skrivit mejlet.',
 			},
 		{
-			prompt: 'Add a clear future time while keeping the present: Jag ringer Anna.',
-			answer: 'Jag ringer Anna i morgon.',
+			prompt: 'Add the Swedish word for “tomorrow” at the end: Jag ringer Anna.',
+			answer: 'Jag ringer Anna imorgon.',
 		},
 		{
-			prompt: 'Which verb is finite in “Jag hade skrivit mejlet”?',
-			answer: 'hade',
+			prompt: 'Rewrite with igår first: Jag hade redan skrivit mejlet.',
+			answer: 'Igår hade jag redan skrivit mejlet.',
 		},
 	]}
 />

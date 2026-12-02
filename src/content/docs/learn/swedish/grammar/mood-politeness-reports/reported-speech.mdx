@@ -30,18 +30,20 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Report a statement with <span lang="sv">att</span>, a yes/no question with <span lang="sv">om</span>, and
-  a wh-question with its question word.
-- Reported questions use subordinate-clause order, not direct-question
-  inversion.
-- Change pronouns and time or place words when the reporting viewpoint changes;
-  Swedish tense does not require automatic English-style backshift.
+- Use <span lang="sv">att</span> to report a statement:
+  <span lang="sv">Hon säger att hon kommer</span> (She says she's coming).
+- For a yes-or-no question, use <span lang="sv">om</span>. If there is a
+  question word like <span lang="sv">när</span>, keep it.
+- In the report, put the subject before the verb:
+  <span lang="sv">Hon frågar när tåget går</span> (She asks when the train leaves).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Reported speech presents the content of somebody's words without repeating the
-original sentence as a quotation.
+Use reported speech to pass on what someone said or asked. If Lisa
+says <span lang="sv">Jag är trött</span> (I'm tired), you can tell someone
+<span lang="sv">Lisa säger att hon är trött</span> (Lisa says she's tired).
+The word <span lang="sv">hon</span> now stands for Lisa.
 
 ## Use this now
 
@@ -76,30 +78,27 @@ question word. Both use subordinate-clause order:
 - <span lang="sv">Han frågar om du inte kan komma.</span>
 - <span lang="sv">Jag undrar varför hon gick hem.</span>
 
-Do not keep direct-question inversion: <span lang="sv">varför hon gick</span>, not
-<span lang="sv">varför gick hon</span> inside the report.
+In a report, say <span lang="sv">varför hon gick</span> (why she left).
+If the question word stands for the subject, add <span lang="sv">som</span>:
+<span lang="sv">Hon frågar vem som ringde</span> (She asks who called).
 
-## Viewpoint changes
+## Words that change with the situation
 
-Adjust forms only when the reporting situation requires it:
+If Nora says <span lang="sv">Jag läser min bok</span> (I'm reading my book),
+you can say <span lang="sv">Nora säger att hon läser sin bok</span>.
+In the report, <span lang="sv">sin bok</span> is still Nora's book.
+If you are reporting from a different day or place,
+<span lang="sv">idag</span> (today) can become
+<span lang="sv">den dagen</span> (that day), and
+<span lang="sv">här</span> (here) can become <span lang="sv">där</span> (there).
 
-- person: <span lang="sv">jag</span> may become <span lang="sv">hon</span> or <span lang="sv">han</span>
-- possession: <span lang="sv">min</span> may become <span lang="sv">hennes</span>, <span lang="sv">hans</span>, or a
-  reflexive possessive in the relevant clause
-- time: <span lang="sv">i dag</span> may become <span lang="sv">den dagen</span>
-- place: <span lang="sv">här</span> may become <span lang="sv">där</span>
+## Present or past in the report?
 
-If the original viewpoint is still shared, a change may be unnecessary.
-
-## Tense behavior
-
-Swedish often keeps a tense that is still true or still relevant:
-<span lang="sv">Hon sa att hon bor i Malmö.</span> can report a current fact. A past form is
-also natural when the report belongs to a past frame or the situation no longer
-holds: <span lang="sv">Hon sa att hon bodde i Malmö.</span>
-
-Do not apply a mechanical English backshift rule. Choose the tense from the
-speaker's current time perspective and the intended meaning.
+<span lang="sv">Hon sa att hon bor i Malmö</span> (She said she lives in
+Malmö) presents it as still true. With
+<span lang="sv">Hon sa att hon bodde i Malmö</span> (She said she lived in
+Malmö), you are describing what she said at the time. The past form
+alone does not tell you whether she still lives there.
 
 ## Direct comparison
 
@@ -127,7 +126,7 @@ order.
 <QuickCheck
 	items={[
 		{ prompt: 'Report: Hon säger: “Jag är trött.”', answer: 'Hon säger att hon är trött.' },
-		{ prompt: 'Report: Han asks me, “Kommer du?”', answer: 'Han frågar om jag kommer.' },
+		{ prompt: 'He asks you Kommer du? Report his question beginning Han frågar …', answer: 'Han frågar om jag kommer.' },
 		{ prompt: 'Correct: Hon frågar var bor du.', answer: 'Hon frågar var du bor.' },
 	]}
 />

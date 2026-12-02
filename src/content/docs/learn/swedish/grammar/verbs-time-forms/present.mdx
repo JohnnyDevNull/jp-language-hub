@@ -42,18 +42,22 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- The present form is the same for every subject: <span lang="sv">jag arbetar</span>,
-  <span lang="sv">hon arbetar</span>, <span lang="sv">de arbetar</span>.
-- The ending follows the verb group: <span lang="sv">-ar</span>, <span lang="sv">-er</span> or plain
-  <span lang="sv">-r</span>.
-- Swedish has no progressive form; the ordinary present also covers
-  <span lang="en">I am working</span> and, in a clear context, a planned future.
+- The form stays the same for every subject:
+  <span lang="sv">jag arbetar</span>, <span lang="sv">hon arbetar</span>,
+  <span lang="sv">de arbetar</span>.
+- Common endings are <span lang="sv">-ar</span>, <span lang="sv">-er</span>
+  and <span lang="sv">-r</span>. Some verbs need their own forms, such as
+  <span lang="sv">är</span> (is).
+- Use the ordinary present for “I am working” as well as “I work”.
+  A time word can also give it a future meaning.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The Swedish present tense describes what happens now, what happens regularly,
-and—in a clear context—what is planned or expected to happen later.
+<span lang="sv">Jag arbetar</span> can mean “I work” or “I am working”.
+To show when it happens, say <span lang="sv">Jag arbetar just nu</span>
+(I'm working right now) or <span lang="sv">Jag arbetar imorgon</span>
+(I'm working tomorrow).
 
 ## Core rule
 
@@ -85,8 +89,9 @@ Some frequent verbs are irregular, for example <span lang="sv">vara → är</spa
 
 <span lang="sv">Jag läser just nu.</span> — I am reading right now.
 
-Swedish normally uses the ordinary present here. It does not require an English-style
-<span lang="en">am/is/are + -ing</span> form.
+The ordinary present is enough here. If you want to emphasize that you
+are in the middle of doing something, you can say
+<span lang="sv">Jag håller på att läsa</span> (I’m in the middle of reading).
 
 ### Habits and repeated events
 
@@ -98,10 +103,9 @@ Swedish normally uses the ordinary present here. It does not require an English-
 
 ### Future meaning from context
 
-<span lang="sv">Jag åker till Malmö i morgon.</span> — I am going to Malmö tomorrow.
+<span lang="sv">Jag åker till Malmö imorgon.</span> — I am going to Malmö tomorrow.
 
-The time expression makes the future meaning clear. Other future constructions
-are used when the context requires them.
+The time expression makes the future meaning clear. See [future forms](../future-forms/) for other ways to talk about the future.
 
 ## Direct comparison
 
@@ -120,12 +124,12 @@ are used when the context requires them.
 <LanguageComparison title="Planned future">
 	<p slot="de">Ich fahre morgen.</p>
 	<p slot="en">I am leaving tomorrow.</p>
-	<p slot="sv">Jag åker i morgon.</p>
+	<p slot="sv">Jag åker imorgon.</p>
 </LanguageComparison>
 
 ## Negation and word order
 
-In a main clause, <span lang="sv">inte</span> normally follows the finite verb:
+In a main clause, <span lang="sv">inte</span> normally follows the conjugated verb:
 
 <span lang="sv">Jag arbetar inte idag.</span>
 
@@ -134,10 +138,8 @@ In a subordinate clause, the order normally changes:
 <span lang="sv">… eftersom jag inte arbetar idag.</span>
 
 This is a word-order rule, not a different present-tense form. See the pages on
-[V2](../../sentence-structure/v2/) and
-[BIFF](../../sentence-structure/biff/).
-
-## Common mistakes
+[Verb in second position (V2)](../../sentence-structure/v2/) and
+[Negation in subordinate clauses (BIFF)](../../sentence-structure/biff/).
 
 <MistakeBox title="Common mistakes">
 	- Do not add a person ending modeled on English or German: Swedish uses
@@ -158,11 +160,11 @@ This is a word-order rule, not a different present-tense form. See the pages on
 			answer: 'Hon arbetar på måndagar.',
 		},
 		{
-			prompt: 'Translate: I am going to Malmö tomorrow.',
-			answer: 'Jag åker till Malmö i morgon.',
+			prompt: 'Use the present form of åka: I am going to Malmö tomorrow.',
+			answer: 'Jag åker till Malmö imorgon.',
 		},
 		{
-			prompt: 'Where does inte go in “Jag arbetar idag”?',
+			prompt: 'Add inte: Jag arbetar idag.',
 			answer: 'Jag arbetar inte idag.',
 		},
 	]}

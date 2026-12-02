@@ -1,6 +1,6 @@
 ---
 title: Perfect
-description: How Swedish forms and uses the perfect tense with har and the supine.
+description: Say what has happened or what you have done so far using har and a form such as köpt.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -43,18 +43,21 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- The perfect is <span lang="sv">har</span> + supine, and <span lang="sv">har</span> is the same for every
-  subject.
-- Use it when the present result, the experience or an unfinished time period
-  matters.
-- The supine is a form of its own: <span lang="sv">har köpt</span>, never
-  <span lang="sv">har köpa</span> or <span lang="sv">har köpte</span>.
+- To say “I have bought”, use <span lang="sv">Jag har köpt</span>.
+  <span lang="sv">Har</span> stays the same for every subject.
+- Use this tense when an earlier event matters now, for example
+  <span lang="sv">Jag har tappat nyckeln</span> (I've lost the key).
+- When you say when it happened in a finished past time, use the simple past:
+  <span lang="sv">Jag såg filmen i lördags</span> (I saw the film last Saturday).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The Swedish perfect connects a past event or state to the present. It is formed
-with present-tense <span lang="sv">har</span> plus the verb's supine.
+Use the perfect to connect something earlier with now. In
+<span lang="sv">Jag har köpt en bok</span> (I've bought a book),
+<span lang="sv">har</span> is the helper verb. The
+[supine](../../../glossary/#supinum) is the verb form after
+<span lang="sv">har</span>, here <span lang="sv">köpt</span>.
 
 ## Core rule
 
@@ -64,8 +67,7 @@ with present-tense <span lang="sv">har</span> plus the verb's supine.
 - <span lang="sv">Hon har skrivit ett mejl.</span>
 - <span lang="sv">Vi har bott här länge.</span>
 
-The auxiliary <span lang="sv">har</span> is identical for every subject. The
-supine is a dedicated verb form:
+<span lang="sv">Har</span> stays the same for every subject. Compare the next verb across the groups:
 
 <VerbTable
 	caption="Perfect forms, one verb per group"
@@ -74,11 +76,6 @@ supine is a dedicated verb form:
 		value: `har ${verb.morphology.supine}`,
 	}))}
 />
-
-<MistakeBox title="Supine, not infinitive">
-After <span lang="sv">har</span>, use <span lang="sv">köpt</span>, not
-<span lang="sv">köpa</span> or <span lang="sv">köpte</span>.
-</MistakeBox>
 
 ## Main uses
 
@@ -105,7 +102,7 @@ Without further context, this normally means that we still live here.
 <span lang="sv">Jag har läst två kapitel idag.</span>
 
 Today is treated as still current. If the speaker instead narrates a completed
-past occasion, the preterite may be the appropriate perspective.
+past occasion, the simple past may fit better.
 
 ## Perfect or preterite?
 
@@ -128,26 +125,23 @@ past occasion, the preterite may be the appropriate perspective.
 	<p slot="sv">Jag såg filmen i lördags.</p>
 </LanguageComparison>
 
-English provides a useful structural bridge—<span lang="en">have + past
-participle</span>—but English and Swedish tense choices do not align in every
+English provides a useful structural bridge—<span lang="en">have</span> plus the form you see in “have seen”—but English and Swedish tense choices do not align in every
 context. German also forms a perfect with an auxiliary and a participle, yet
 spoken German uses it more broadly for ordinary past narration: the second
 block above keeps the German perfect where Swedish takes the preterite.
 
 ## Negation and word order
 
-In a main clause, <span lang="sv">inte</span> follows the finite auxiliary:
+In a main clause, <span lang="sv">inte</span> follows the conjugated helper verb:
 
 <span lang="sv">Jag har inte läst boken.</span>
 
-In a subordinate clause, it normally precedes the finite auxiliary:
+In a subordinate clause, it normally precedes the conjugated helper verb:
 
 <span lang="sv">… eftersom jag inte har läst boken.</span>
 
-Only <span lang="sv">har</span> is finite; <span lang="sv">läst</span> is the
-supine. This distinction helps when applying V2 and BIFF.
-
-## Common mistakes
+<span lang="sv">Har</span> is the conjugated verb; <span lang="sv">läst</span> is the
+supine. See [placement of inte](../../sentence-structure/inte-placement/) for more examples.
 
 <MistakeBox title="Common mistakes">
 	- ❌ <span lang="sv">Jag har köpa boken.</span>
@@ -169,7 +163,7 @@ supine. This distinction helps when applying V2 and BIFF.
 			answer: 'Jag har köpt boken.',
 		},
 		{
-			prompt: 'Where does inte go in “Jag har läst boken”?',
+			prompt: 'Add inte: Jag har läst boken.',
 			answer: 'Jag har inte läst boken.',
 		},
 	]}

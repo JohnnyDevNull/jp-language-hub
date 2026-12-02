@@ -13,7 +13,7 @@ belongs in; a term used in several trees is listed once per tree.
 | auxiliary | sv, en | helper verb, e.g. `har`, `have` | P0 perfect, present-perfect |
 | past participle | en | form after `have`: `seen`, `worked` | P0 present-perfect |
 | participle | sv | verb form used like an adjective | P0 verb-forms |
-| preterite (`preteritum`) | sv | simple past form: `köpte` | P0 perfect, verb-forms |
+| preterite (`preteritum`) | sv | simple past form: `köpte` | P0, S4 preterite, verb-forms |
 | imperative | sv | command form: `köp!` | P0 verb-forms |
 | infinitive | sv | basic form: `(att) köpa` | P0 verb-forms |
 | subordinate clause (`bisats`) | sv | part of a sentence that usually cannot stand on its own | P0 biff, perfect |
@@ -27,6 +27,7 @@ belongs in; a term used in several trees is listed once per tree.
 | agent | sv | who does the action in a passive | P0 verb-forms |
 | compound | sv | word built from two words | P0 family-and-relatives |
 | verb particle (`partikel`) | sv | short word that belongs with a verb and can change what it means | S1 from-german |
+| pluperfect (`pluskvamperfekt`) | sv | `hade` and the form after `har`, as in “had packed” | S4 tense-perspectives, verb-forms |
 | relative clause (`relativsats`) | sv | part of a sentence that adds a detail about a person or thing | S2 relative-pronouns |
 | CEFR levels | all | language levels from A1 (beginner) to C1 | reader feedback, learning path |
 | case | de | form that shows a word's role | P0 dative |

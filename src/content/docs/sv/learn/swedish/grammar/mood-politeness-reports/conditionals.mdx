@@ -65,11 +65,12 @@ Använd presens efter <span lang="sv">om</span> när villkoret verkligen är mö
 Lägg inte automatiskt till ett futurumhjälpverb i <span lang="sv">om</span>-satsen.
 
 <SentenceSchema
-	caption="Öppna villkor och deras konsekvenser"
-	columns={['fundament', 'finit verb', 'adverbial', 'huvudsats']}
+	caption="Möjliga villkor och följder"
+	rowHeader="Vad följer"
+	columns={['1 fundament', '2 finit verb', '3 subjekt', 'objekt / predikativ', 'adverbial']}
 	rows={[
-		{ label: 'Öppet', lang: 'sv', cells: ['Om det', 'regnar', '', 'stannar vi hemma'] },
-		{ label: 'Öppet', lang: 'sv', cells: ['Om du', 'har', 'tid', 'ring mig'] },
+		{ label: 'Stanna hemma', cells: ['Om det regnar', 'stannar', 'vi', '', 'hemma.'] },
+		{ label: 'Ta bussen', cells: ['Om det snöar', 'tar', 'vi', 'bussen.', ''] },
 	]}
 />
 

@@ -41,26 +41,34 @@ export const buy = verbs.find(({ id }) => id === 'sv-kopa')?.data ?? (() => {
 })();
 
 <KeyTakeaway>
-- A Swedish verb has one finite form per tense: the same form for
-  <span lang="sv">jag</span>, <span lang="sv">du</span>, <span lang="sv">hon</span> and <span lang="sv">de</span>.
-- Five core forms organize the basic active form chain: infinitive, imperative,
-  present, preterite and supine. Participles and passive forms add further
-  patterns when you need them.
-- The supine is the form after <span lang="sv">har</span> or <span lang="sv">hade</span>; it is never the
-  infinitive and never the preterite.
+- Swedish uses the same form for “I buy” and “she buys”:
+  <span lang="sv">jag köper</span>, <span lang="sv">hon köper</span>.
+- For “I bought” use <span lang="sv">Jag köpte</span>. For “I have bought”
+  use <span lang="sv">Jag har köpt</span>.
+- Learn the basic form <span lang="sv">köpa</span> and the command
+  <span lang="sv">köp!</span> along with these other forms.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish verbs do not change according to person or number. The main learning
-task is therefore recognizing the form and choosing the right tense.
+The verb <span lang="sv">köpa</span> (buy) has several forms. For example,
+use <span lang="sv">köpte</span> to tell someone what you bought yesterday.
+Use the table to look up which form fits what you want to say.
 
 ## Core rule
 
-Learn every new verb with the core chain **infinitive — imperative — present —
-preterite — supine**. It is a practical learning frame, not a claim that these
-are the only forms Swedish verbs can have. Using <span lang="sv">köpa</span> (“buy”) as an
-example:
+Here are the most useful forms of <span lang="sv">köpa</span> (buy).
+
+- The [infinitive](../../../glossary/#infinitiv) is the basic form,
+  <span lang="sv">köpa</span>.
+- The [imperative](../../../glossary/#imperativ) is the command form,
+  <span lang="sv">köp!</span>.
+- The present form is <span lang="sv">köper</span>.
+- The [preterite](../../../glossary/#preteritum) is the simple past,
+  <span lang="sv">köpte</span>.
+- The [supine](../../../glossary/#supinum) is the form after
+  <span lang="sv">har</span> or <span lang="sv">hade</span>, here
+  <span lang="sv">köpt</span>.
 
 <VerbTable
 	caption="köpa — core forms"
@@ -74,7 +82,7 @@ example:
 	]}
 />
 
-Each form has one job:
+Here is one use for each form:
 
 - Infinitive after a modal verb: <span lang="sv">Jag vill köpa boken.</span>
 - Imperative for a command: <span lang="sv">Köp boken!</span>
@@ -89,8 +97,7 @@ present form.
 
 ## The form chain
 
-Learning a verb as a short form chain is more useful than learning only its
-infinitive:
+Look across a row to see how the same verb changes:
 
 <table>
 	<thead>
@@ -126,7 +133,9 @@ constructions, see [tense perspectives](../tense-perspectives/).
 
 ## Building compound tenses
 
-The supine combines with a finite form of <span lang="sv">ha</span>:
+Use <span lang="sv">har</span> for the [perfect](../perfect/) (have bought)
+and <span lang="sv">hade</span> for the
+[pluperfect](../../../glossary/#pluskvamperfekt) (had bought):
 
 - Perfect: <span lang="sv">Jag har köpt en bok.</span> — I have bought a book.
 - Pluperfect: <span lang="sv">Jag hade köpt boken.</span> — I had bought the book.
@@ -134,7 +143,7 @@ The supine combines with a finite form of <span lang="sv">ha</span>:
 The supine is not the same as the infinitive or the preterite:
 
 - <span lang="sv">Jag vill köpa boken.</span> — infinitive after a modal verb
-- <span lang="sv">Jag köpte boken i går.</span> — preterite
+- <span lang="sv">Jag köpte boken igår.</span> — preterite
 - <span lang="sv">Jag har köpt boken.</span> — supine after <span lang="sv">har</span>
 
 ## Direct comparison
@@ -160,8 +169,6 @@ The supine is not the same as the infinitive or the preterite:
 English may use a progressive form where Swedish uses the ordinary present.
 The similar-looking perfect constructions are useful bridges, but their usage
 does not match perfectly in every context.
-
-## Common mistakes
 
 <MistakeBox
 	incorrect={`Jag har ${buy.lemma} en bok.`}
@@ -189,7 +196,7 @@ infinitive when it is not already obvious.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Give the form chain of köpa: present, preterite, supine.',
+			prompt: 'Write the present and simple past of köpa, then its form after har.',
 			answer: 'köper — köpte — köpt',
 		},
 		{
@@ -197,7 +204,7 @@ infinitive when it is not already obvious.
 			answer: 'Jag har köpt en bok.',
 			},
 			{
-				prompt: 'Which form follows hade in “Jag hade … boken”?',
+				prompt: 'Complete using köpa: Jag hade … boken.',
 				answer: 'Jag hade köpt boken.',
 			},
 	]}

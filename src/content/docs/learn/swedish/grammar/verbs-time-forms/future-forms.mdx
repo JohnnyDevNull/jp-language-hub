@@ -30,52 +30,54 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use the present when a time expression or the situation already makes the
-  future clear.
-- Use <span lang="sv">ska</span> for decisions, promises, arrangements, or expected events;
-  use <span lang="sv">tänker</span> for a personal intention.
-- Use <span lang="sv">kommer att</span> mainly for a prediction or development not presented
-  as someone's plan.
+- A time can make the future clear: <span lang="sv">Tåget går klockan åtta</span>
+  (The train leaves at eight).
+- Use <span lang="sv">ska</span> for a plan or promise, or
+  <span lang="sv">tänker</span> for what you intend to do.
+- <span lang="sv">Kommer (att)</span> is common for predictions:
+  <span lang="sv">Det kommer att regna</span> (It is going to rain).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish expresses future time with several ordinary constructions. Choose by
-meaning instead of translating English *will* or German *werden* mechanically.
+You can say <span lang="sv">Jag ringer imorgon</span> or
+<span lang="sv">Jag ska ringa imorgon</span> for “I'll call tomorrow”.
+The first uses an ordinary present form and the second makes the plan clear.
+Choose the form that fits what you want to say.
 
 ## Use this now
 
 | Meaning | Useful choice | Example |
 | --- | --- | --- |
 | scheduled or clear from context | present | <span lang="sv">Tåget går klockan åtta.</span> |
-| decision, promise, arrangement, expectation | <span lang="sv">ska</span> + infinitive | <span lang="sv">Jag ska ringa i kväll.</span> |
-| personal intention | <span lang="sv">tänker</span> + infinitive | <span lang="sv">Jag tänker söka jobbet.</span> |
-| prediction or development | <span lang="sv">kommer att</span> + infinitive | <span lang="sv">Det kommer att regna.</span> |
+| decision, promise, arrangement, expectation | <span lang="sv">ska</span> + basic verb form | <span lang="sv">Jag ska ringa ikväll.</span> |
+| personal intention | <span lang="sv">tänker</span> + basic verb form | <span lang="sv">Jag tänker söka jobbet.</span> |
+| prediction or development | <span lang="sv">kommer (att)</span> + basic verb form | <span lang="sv">Det kommer att regna.</span> |
 
-These are tendencies, not four airtight boxes. Context and speaker perspective
-can make more than one choice natural.
+Several forms can work in the same situation. For example, with
+<span lang="sv">imorgon</span> either of the two ways of saying “I'll call”
+above works.
 
-## Core rule
+## Verb forms after ska, tänker and kommer
 
-The contextual present needs a clear future anchor such as <span lang="sv">i morgon</span>,
-<span lang="sv">nästa vecka</span>, or a scheduled event. <span lang="sv">Ska</span> and intention
-<span lang="sv">tänker</span> take a bare infinitive, while <span lang="sv">kommer att</span> includes the
-infinitive marker <span lang="sv">att</span>:
+After <span lang="sv">ska</span> and <span lang="sv">tänker</span> for an
+intention, use the basic form of the verb without <span lang="sv">att</span>:
 
-- <span lang="sv">Jag ska resa.</span>
-- <span lang="sv">Jag tänker resa.</span>
-- <span lang="sv">Det kommer att regna.</span>
+- <span lang="sv">Jag ska resa.</span> (I'm going to travel.)
+- <span lang="sv">Jag tänker resa.</span> (I intend to travel.)
 
-The <span lang="sv">att</span> in <span lang="sv">kommer att</span> belongs to that construction; it is not
-part of the bare-infinitive pattern used after <span lang="sv">ska</span> and intention
-<span lang="sv">tänker</span>.
+With <span lang="sv">kommer</span>, the
+[infinitive marker](../../../glossary/#infinitivmärke)
+<span lang="sv">att</span> is common in writing.
+<span lang="sv">Det kommer att regna</span> and
+<span lang="sv">Det kommer regna</span> are both possible.
 
 ## Direct comparison
 
 <LanguageComparison title="A personal plan">
 	<p slot="de">Ich werde morgen anrufen.</p>
 	<p slot="en">I am going to call tomorrow.</p>
-	<p slot="sv">Jag ska ringa i morgon.</p>
+	<p slot="sv">Jag ska ringa imorgon.</p>
 </LanguageComparison>
 
 <LanguageComparison title="A prediction">
@@ -90,7 +92,7 @@ part of the bare-infinitive pattern used after <span lang="sv">ska</span> and in
 	- ❌ <span lang="sv">Jag ska att ringa.</span>
 	  ✅ <span lang="sv">Jag ska ringa.</span>
 	- A present form can refer to the future when the time is already clear:
-	  <span lang="sv">Vi ses i morgon.</span>
+	  <span lang="sv">Vi ses imorgon.</span>
 </MistakeBox>
 
 <MemoryTip>
@@ -101,8 +103,8 @@ prediction. Then choose the construction.
 <QuickCheck
 	items={[
 		{ prompt: 'Use the present for a timetable: The train leaves at eight.', answer: 'Tåget går klockan åtta.' },
-		{ prompt: 'State a personal intention with tänker: I intend to study tonight.', answer: 'Jag tänker studera i kväll.' },
-		{ prompt: 'Correct: Jag ska att ringa i morgon.', answer: 'Jag ska ringa i morgon.' },
+		{ prompt: 'State a personal intention with tänker: I intend to study tonight.', answer: 'Jag tänker studera ikväll.' },
+		{ prompt: 'Correct: Jag ska att ringa imorgon.', answer: 'Jag ska ringa imorgon.' },
 	]}
 />
 

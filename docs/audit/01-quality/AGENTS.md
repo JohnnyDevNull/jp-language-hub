@@ -98,6 +98,12 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — S4 audited and fixed ten Swedish verb and reported-speech
+  pages. It clarified future forms with optional `att`, added a
+  connected past-tense example and fixed the conditional table. The
+  table alone was synchronized in both mirrors to satisfy the shared
+  schema check. Quality, build and length checks passed. Next: D4.
+
 - 2026-12-02 — V3 brought the Swedish explanations of sentence structure,
   questions and negation in line with S3. Quality, build and length
   checks passed, and the examples, sentence tables and self-check

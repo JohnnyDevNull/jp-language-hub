@@ -1,6 +1,6 @@
 ---
 title: Conditionals
-description: Build real, hypothetical, and past counterfactual Swedish conditions through B2.
+description: Use om to talk about a real possibility, an imagined situation or how the past could have been different.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,26 +31,30 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use <span lang="sv">om</span> + present for a real or open condition; the consequence can
-  use the present, an imperative, or a suitable future expression.
-- Use preterite with <span lang="sv">skulle</span> for an imagined present or future.
-- Use pluperfect with <span lang="sv">skulle ha</span> + supine for a past situation that did
-  not happen.
+- For a real possibility, use the present:
+  <span lang="sv">Om det regnar, stannar vi hemma</span> (If it rains, we
+  will stay home).
+- For an imagined situation, use a past form with
+  <span lang="sv">om</span> and <span lang="sv">skulle</span> for what
+  would follow.
+- To imagine a different past, use <span lang="sv">om … hade</span> and
+  <span lang="sv">skulle ha</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-A conditional connects a condition with its consequence. The verb forms show
-whether the speaker treats the condition as open, imagined, or contrary to a
-known past.
+A condition tells you what needs to happen for something else to follow.
+In <span lang="sv">Om det regnar, stannar vi hemma</span>, rain is a real
+possibility. You can also use <span lang="sv">om</span> to imagine what
+you would do or what you would have done.
 
 ## Use this now
 
 | Meaning | Condition | Consequence |
 | --- | --- | --- |
 | real or open | <span lang="sv">om</span> + present | present, imperative, or future expression |
-| imagined present/future | <span lang="sv">om</span> + preterite | <span lang="sv">skulle</span> + infinitive |
-| unreal past | <span lang="sv">om</span> + pluperfect | <span lang="sv">skulle ha</span> + supine |
+| imagined present or future | <span lang="sv">om</span> + simple past | <span lang="sv">skulle</span> + basic verb form |
+| a different past | <span lang="sv">om</span> + <span lang="sv">hade vetat</span> | <span lang="sv">skulle ha ringt</span> |
 
 ## Real and open conditions
 
@@ -62,32 +66,39 @@ Use present after <span lang="sv">om</span> when the condition is genuinely poss
 
 Do not add a future auxiliary automatically inside the <span lang="sv">om</span> clause.
 
+When an ordinary statement starts with the whole “if” part, place the
+conjugated verb of the main clause directly after it.
+
 <SentenceSchema
 	caption="Open conditions and their consequences"
-	columns={['fundament', 'finit verb', 'adverbial', 'huvudsats']}
+	rowHeader="What follows"
+	columns={['1 fundament', '2 finit verb', '3 subjekt', 'objekt / predikativ', 'adverbial']}
 	rows={[
-		{ label: 'Open', lang: 'sv', cells: ['Om det', 'regnar', '', 'stannar vi hemma'] },
-		{ label: 'Open', lang: 'sv', cells: ['Om du', 'har', 'tid', 'ring mig'] },
+		{ label: 'Staying home', cells: ['Om det regnar', 'stannar', 'vi', '', 'hemma.'] },
+		{ label: 'Taking the bus', cells: ['Om det snöar', 'tar', 'vi', 'bussen.', ''] },
 	]}
 />
 
 ## Present and future hypothetical
 
-Use a preterite form in the condition and <span lang="sv">skulle</span> + infinitive in the
-consequence when you imagine a less real present or future:
+Use a simple past form after <span lang="sv">om</span> and then
+<span lang="sv">skulle</span> with the basic form of the verb.
 
 <span lang="sv">Om jag hade mer tid, skulle jag läsa mer.</span>
 
-The preterite here signals distance from reality, not simply past time.
+You are imagining having more time now or in the future.
 
 ## Past counterfactual
 
-For a past condition that did not happen, use pluperfect in the condition and
-<span lang="sv">skulle ha</span> + supine in the consequence:
+To imagine a different past, use <span lang="sv">hade</span> in the
+<span lang="sv">om</span> part and <span lang="sv">skulle ha</span> for
+what would have followed. After both, use the
+[supine](../../../glossary/#supinum), the same form that goes after
+<span lang="sv">har</span>.
 
 <span lang="sv">Om jag hade vetat det, skulle jag ha ringt.</span>
 
-This practical B2 pattern is enough for most everyday counterfactuals.
+Here the speaker did not know at the time and therefore did not call.
 
 ## Alternatives to <span lang="sv">om</span>
 
@@ -117,15 +128,15 @@ assuming English *unless* has only one fixed Swedish form.
 </MistakeBox>
 
 <MemoryTip>
-Open: present. Imagined now or later: preterite + <span lang="sv">skulle</span>. Unreal past:
-pluperfect + <span lang="sv">skulle ha</span>.
+Open: present. Imagined now or later: past form + <span lang="sv">skulle</span>. Unreal past:
+<span lang="sv">hade</span> + <span lang="sv">skulle ha</span>.
 </MemoryTip>
 
 <QuickCheck
 	items={[
-		{ prompt: 'Complete an open condition: Om det regnar, …', answer: 'Om det regnar, stannar vi hemma.' },
+		{ prompt: 'Finish the sentence so it means “If it rains, we’ll stay home”: Om det regnar, …', answer: 'Om det regnar, stannar vi hemma.' },
 		{ prompt: 'Make it hypothetical: I would travel if I had time.', answer: 'Jag skulle resa om jag hade tid.' },
-		{ prompt: 'Make it past counterfactual: If I had known, I would have called.', answer: 'Om jag hade vetat, skulle jag ha ringt.' },
+		{ prompt: 'Say what would have happened: If I had known, I would have called.', answer: 'Om jag hade vetat, skulle jag ha ringt.' },
 	]}
 />
 

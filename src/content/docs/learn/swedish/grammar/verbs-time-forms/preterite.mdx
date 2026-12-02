@@ -1,6 +1,6 @@
 ---
-title: Preterite
-description: How Swedish forms and uses the simple past tense.
+title: Simple past (preterite)
+description: See how Swedish uses forms like köpte and bodde to talk about the past.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -42,24 +42,24 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- The preterite is the normal tense for a completed past event, a past
-  sequence and a past state.
-- It is identical for every subject: <span lang="sv">jag arbetade</span>,
-  <span lang="sv">de arbetade</span>.
-- Use it whenever the event sits in a finished past time frame; use the
-  perfect when the present result matters.
+- Use the simple past for things that happened at a finished time:
+  <span lang="sv">Jag köpte boken igår</span> (I bought the book yesterday).
+- The form stays the same no matter who did it:
+  <span lang="sv">jag arbetade</span>, <span lang="sv">de arbetade</span>.
+- Use <span lang="sv">har</span> plus another verb form if what matters
+  is the result now: <span lang="sv">Jag har köpt boken</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The Swedish preterite places an event or state in a past time frame. It is the
-normal tense for completed past events, narratives, and descriptions of what
-happened then.
+Use the [simple past](../../../glossary/#preteritum) (preterite) for what
+happened at a past time. In <span lang="sv">Jag köpte boken igår</span>,
+<span lang="sv">köpte</span> means “bought”. You also use it to relate events
+in a story or describe life at a past time.
 
 ## Core rule
 
-Like all Swedish finite verb forms, the preterite is identical for every
-subject:
+The form stays the same for every subject:
 
 - <span lang="sv">Jag arbetade.</span>
 - <span lang="sv">Hon arbetade.</span>
@@ -76,16 +76,16 @@ The form depends on the verb group. One representative verb per group:
 />
 
 Group 1 commonly adds <span lang="sv">-ade</span>, group 2 <span lang="sv">-de</span> or <span lang="sv">-te</span>, and
-group 3 <span lang="sv">-dde</span>. Forms in the conventional group 4 and irregular area
-vary; many strong verbs change the stem vowel, but this is not one universal
-ending rule. See [Verb groups](../../verb-patterns-voice/verb-groups/) for the
+group 3 <span lang="sv">-dde</span>. In group 4, many verbs change the vowel instead, for example
+<span lang="sv">skriva → skrev</span> (write → wrote). Learn irregular
+forms with the verb. See [Verb groups](../../verb-patterns-voice/verb-groups/) for the
 patterns and their limits.
 
 ## When to use it
 
 ### A completed past event
 
-<span lang="sv">Jag köpte boken i går.</span> — I bought the book yesterday.
+<span lang="sv">Jag köpte boken igår.</span> — I bought the book yesterday.
 
 ### A past sequence
 
@@ -103,26 +103,25 @@ period.
 
 ## Preterite or perfect?
 
-Use the preterite when the event belongs to a clearly completed past frame:
+Use the preterite when the event belongs to a finished time:
 
 <span lang="sv">Jag såg filmen förra veckan.</span>
 
-Use the perfect when the present result or experience is central and the event
-is not placed in a completed past frame:
+Use the perfect when the result or experience matters now and you are not saying when it happened:
 
 <span lang="sv">Jag har sett filmen.</span>
 
-This distinction is about perspective, not merely the presence of a time word.
-An ongoing time period can still allow the perfect:
+You can still use the perfect with a time such as “today” when that
+period is still going on:
 
 <span lang="sv">Jag har druckit två koppar kaffe idag.</span>
 
 ## Direct comparison
 
 <LanguageComparison title="Completed past event">
-	<p slot="de">Ich kaufte gestern das Buch.</p>
+	<p slot="de">Ich habe das Buch gestern gekauft.</p>
 	<p slot="en">I bought the book yesterday.</p>
-	<p slot="sv">Jag köpte boken i går.</p>
+	<p slot="sv">Jag köpte boken igår.</p>
 </LanguageComparison>
 
 <LanguageComparison title="Past state">
@@ -132,14 +131,13 @@ An ongoing time period can still allow the perfect:
 </LanguageComparison>
 
 German often prefers the spoken perfect in contexts where Swedish naturally
-uses the preterite. Choose the Swedish tense from its function, not by matching
-the German surface form.
-
-## Common mistakes
+uses the preterite. For a past event placed yesterday, Swedish uses
+<span lang="sv">köpte</span> even when the German sentence uses
+<span lang="de">habe gekauft</span>.
 
 <MistakeBox title="Common mistakes">
-	- ❌ <span lang="sv">Jag har köpt boken i går.</span>
-	  ✅ <span lang="sv">Jag köpte boken i går.</span>
+	- ❌ <span lang="sv">Jag har köpt boken igår.</span>
+	  ✅ <span lang="sv">Jag köpte boken igår.</span>
 	- ❌ <span lang="sv">Hon köpade en bil.</span>
 	  ✅ <span lang="sv">Hon köpte en bil.</span>
 	- Do not form irregular verbs by attaching a regular ending. Learn their
@@ -157,8 +155,8 @@ the German surface form.
 			answer: 'Hon köpte en bil.',
 		},
 		{
-			prompt: 'Preterite or perfect? Jag … filmen i lördags.',
-			answer: 'Preterite: Jag såg filmen i lördags.',
+			prompt: 'Use se to finish the sentence about last Saturday: Jag … filmen i lördags.',
+			answer: 'Jag såg filmen i lördags.',
 		},
 	]}
 />
