@@ -1,5 +1,5 @@
 ---
-title: Konnektorer
+title: Bindeord
 description: Välj svenska bindeord för tillägg, kontrast, alternativ, orsak, följd, villkor och exempel.
 metaLanguage: sv
 grammarLanguage: sv
@@ -30,15 +30,21 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Välj konnektor efter relationen: tillägg, kontrast, alternativ, orsak, följd, villkor eller exempel.
-- Konnektorer kan binda ihop huvudsatser, inleda bisatser eller vara adverb som syftar tillbaka.
-- När konnektorn påverkar ordföljden följer du den kanoniska satsregeln: V2 i huvudsats och bisatsordföljd i bisats.
+- <span lang="sv">Och</span> lägger till något,
+  <span lang="sv">men</span> visar en skillnad och
+  <span lang="sv">eller</span> ger ett val.
+- <span lang="sv">Eftersom</span> inleder en orsak.
+  <span lang="sv">Därför</span> visar vad som följer av orsaken.
+- När <span lang="sv">därför</span> står först kommer verbet sedan:
+  <span lang="sv">Därför stannade jag hemma</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenska konnektorer för en tanke vidare till nästa. Sidan är en valkarta: den
-visar vilken ordfamilj du behöver och var du hittar regeln när konnektorn ändrar satsens form.
+Bindeord förbinder delar av en mening eller tankar i flera meningar.
+I <span lang="sv">Jag stannade hemma eftersom jag var sjuk</span>
+berättar den senare delen varför jag stannade hemma.
+Tabellen hjälper dig att välja rätt ord.
 
 ## Använd detta nu
 
@@ -74,6 +80,10 @@ En följdkonnektor säger vad som hände sedan:
 
 - <span lang="sv">Jag var sjuk. Därför stannade jag hemma.</span>
 - <span lang="sv">Det regnade, så vi stannade inne.</span>
+
+Efter <span lang="sv">så</span> står subjektet <span lang="sv">vi</span>
+här först. I <span lang="sv">Det regnade. Därför stannade vi inne</span>
+kommer verbet efter <span lang="sv">därför</span>.
 
 <span lang="sv">Därför</span> och <span lang="sv">därför att</span> är lätta att blanda ihop. Den exakta
 kontrasten finns på [*där-* och *här*-adverb](../dar-har-adverbs/).
@@ -129,9 +139,9 @@ förklara med <span lang="sv">eftersom</span>, visa följd med <span lang="sv">d
 </MemoryTip>
 
 <QuickCheck items={[
-	{ prompt: 'Välj en konnektor: ”Ich blieb zu Hause, weil ich krank war.”', answer: 'Jag stannade hemma eftersom jag var sjuk. / Jag stannade hemma därför att jag var sjuk.' },
-	{ prompt: 'Välj en följdkonnektor: ”Ich war krank. Deshalb blieb ich zu Hause.”', answer: 'Jag var sjuk. Därför stannade jag hemma.' },
-	{ prompt: 'Lägg till en exempelmarkör: Jag gillar svensk mat, ___ köttbullar.', answer: 'Jag gillar svensk mat, till exempel köttbullar.' },
+	{ prompt: 'Använd eftersom för att lägga till orsaken: Jag stannade hemma ___ jag var sjuk.', answer: 'Jag stannade hemma eftersom jag var sjuk.' },
+	{ prompt: 'Börja den andra meningen med Därför: Jag var sjuk. Jag stannade hemma.', answer: 'Jag var sjuk. Därför stannade jag hemma.' },
+	{ prompt: 'Lägg till två ord så att köttbullar blir ett exempel: Jag gillar svensk mat, ___ köttbullar.', answer: 'Jag gillar svensk mat, till exempel köttbullar.' },
 ]} />
 
 <RelatedTopics topics={[

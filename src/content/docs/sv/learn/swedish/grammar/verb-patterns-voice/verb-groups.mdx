@@ -1,6 +1,6 @@
 ---
 title: Verbgrupper
-description: En praktisk översikt över de viktigaste regelbundna svenska böjningsmönstren.
+description: Så ser du vilka svenska verb som har samma ändelser.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -43,20 +43,22 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- En verbgrupp hjälper dig att förutse återkommande ändelser i presens,
-  preteritum och supinum när du väl vet vilket mönster verbet följer.
-- De fyra mönstren är <span lang="sv">-ar/-ade/-at</span>, <span lang="sv">-er/-de eller -te/-t</span>,
-  <span lang="sv">-r/-dde/-tt</span> och stamvokalväxlingen i grupp 4.
-- En infinitiv på <span lang="sv">-a</span> tillhör inte automatiskt grupp 1: jämför
-  <span lang="sv">tala</span> med <span lang="sv">köpa</span>.
+- Verb i samma grupp har ofta liknande former:
+  <span lang="sv">talar, talade, talat</span> och
+  <span lang="sv">pratar, pratade, pratat</span>.
+- Grundformen visar inte alltid vilken grupp det är. Jämför
+  <span lang="sv">tala → talade</span> och
+  <span lang="sv">köpa → köpte</span>.
+- I vissa verb ändras vokalen:
+  <span lang="sv">skriva → skrev → skrivit</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenska verbgrupper beskriver återkommande mönster för presens, preteritum
-och supinum. De hjälper dig att förutse former när gruppen väl är känd, men
-infinitiven ensam avslöjar inte alltid gruppen, och vanliga oregelbundna
-former måste ändå läras in individuellt.
+Verbgrupper hjälper dig att känna igen ändelser. Både
+<span lang="sv">tala</span> och <span lang="sv">prata</span> får
+<span lang="sv">-ade</span> i dåtid. Lär dig presens, dåtid och
+[formen efter har](../../../glossary/#supinum) för varje nytt verb.
 
 ## Översikt
 
@@ -83,18 +85,16 @@ Det här är den största och mest produktiva regelbundna gruppen.
 
 ## Grupp 2: -er, -de/-te, -t
 
-För många verb i grupp 2 hittar du stammen genom att ta bort infinitivens
-avslutande <span lang="sv">-a</span>:
+Om du tar bort det sista <span lang="sv">-a</span> i grundformen
+får du fram stammen, till exempel <span lang="sv">ring-</span>:
 
-- <span lang="sv">stäng-a → stänger → stängde → stängt</span>
-- <span lang="sv">ring-a → ringer → ringde → ringt</span>
+- <span lang="sv">ringa → ringer → ringde → ringt</span>
+- <span lang="sv">köpa → köper → köpte → köpt</span>
 
-Preteritumändelsen är oftast <span lang="sv">-de</span> efter en tonande stamändelse och
-<span lang="sv">-te</span> efter vissa tonlösa konsonanter. För en nybörjare är det
-säkrare att lära sig preteritum och supinum tillsammans med varje verb än
-att enbart lita på stavningsregler.
-
-Vissa verb i grupp 2 uppvisar stavningsanpassningar, till exempel
+I dåtid är <span lang="sv">-de</span> vanligt. Efter ett tonlöst
+ljud som <span lang="sv">p</span> i <span lang="sv">köp-</span>
+blir ändelsen ofta <span lang="sv">-te</span>.
+I vissa verb ändras stavningen, som i
 <span lang="sv">läsa → läste → läst</span>.
 
 ## Grupp 3: korta infinitiver
@@ -145,6 +145,10 @@ Försök inte konstruera fram dessa former ur en enda universell regel.
 	<p slot="sv">Jag skrev.</p>
 </LanguageComparison>
 
+I det första exemplet får verbet en ändelse i dåtid på alla tre
+språken. I det andra ändras vokalen. Lär dig den formen tillsammans
+med grundformen.
+
 ## Vanliga misstag
 
 <MistakeBox title="Vanliga misstag">
@@ -164,15 +168,15 @@ Rytmen gör sambandet mellan formerna lättare att minnas.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Vilken grupp tillhör köpa, och vad är dess preteritum?',
-			answer: 'Grupp 2b: köpte',
+			prompt: 'Skriv köpa i preteritum.',
+			answer: 'köpte',
 		},
 		{
-			prompt: 'Ge hela kedjan för bo: presens, preteritum, supinum.',
+			prompt: 'Skriv presens, dåtidsformen och formen efter har för bo.',
 			answer: 'bor — bodde — bott',
 		},
 		{
-			prompt: 'Rätta den här kedjan: skriva → skrivade → skrivat.',
+			prompt: 'Rätta formerna: skriva → skrivade → skrivat.',
 			answer: 'skriva → skrev → skrivit',
 		},
 	]}

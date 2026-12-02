@@ -1,6 +1,6 @@
 ---
-title: Aktiv vs. passiv
-description: Välj aktiv eller passiv svenska utifrån informationsfokus, aktörens relevans och kommunikativt syfte.
+title: Aktiv och passiv
+description: Så väljer du om du vill säga vem som gjorde något eller vad som hände.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -27,45 +27,41 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Välj aktiv när aktören är känd och relevant; välj passiv när händelsen,
-  resultatet eller den påverkade parten är viktigare.
-- Utelämna aktören när den är okänd, uppenbar, allmän eller medvetet nedtonad.
-- Vardagssvenska använder ofta aktivt <span lang="sv">man</span> där tyska eller engelska
-  använder ett opersonligt passiv.
+- <span lang="sv">Anna öppnade dörren</span> är aktiv.
+  Subjektet Anna gör något.
+- <span lang="sv">Dörren öppnades</span> är passiv.
+  Något händer med dörren, som är subjektet.
+- Använd <span lang="sv">man</span> för människor i allmänhet:
+  <span lang="sv">Man betalar i kassan</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Den här sidan handlar om kommunikativt fokus. För bildning och igenkänning av
-s-passiv, <span lang="sv">bli</span> + particip och <span lang="sv">vara</span> + particip, se
-[Passiv](../passive/).
+Börja med det du vill att den andra ska få veta.
+<span lang="sv">Anna öppnade dörren</span> berättar vad Anna gjorde.
+<span lang="sv">Dörren öppnades</span> berättar vad som hände med dörren.
+Hur du bildar sådana former kan du läsa om under [Passiv](../passive/).
 
 ## Använd detta nu
 
 | Vad du vill lyfta fram | Lämpligt val | Exempel |
 | --- | --- | --- |
 | aktören och vad hen gör | aktiv | <span lang="sv">Anna öppnade dörren.</span> |
-| händelsen eller den påverkade parten | passiv | <span lang="sv">Dörren öppnades.</span> |
+| händelsen eller den som handlingen gäller | passiv | <span lang="sv">Dörren öppnades.</span> |
 | människor i allmänhet i vardagligt tal | aktiv med <span lang="sv">man</span> | <span lang="sv">Man betalar i kassan.</span> |
 | aktören trots passivt fokus | passiv + <span lang="sv">av</span> | <span lang="sv">Boken skrevs av Selma Lagerlöf.</span> |
 
-## Kärnval
+## Vem gjorde det?
 
-Aktiv ger aktören subjektsrollen. Passiv lyfter fram den påverkade parten
-eller presenterar händelsen utan att nämna någon aktör. Den passiva aktören är
-valfri och införs med <span lang="sv">av</span> när det är användbart.
+I aktiv form gör subjektet något. I passiv form är subjektet den
+som något händer med. Du kan också säga vem som gjorde det
+med <span lang="sv">av</span>:
+<span lang="sv">Boken skrevs av Selma Lagerlöf</span>.
 
-Att utelämna aktören är naturligt när den är:
+Du kan utelämna den som gjorde det, till exempel när det inte går att
+veta vem det var: <span lang="sv">Min cykel blev stulen</span>.
 
-- okänd: <span lang="sv">Min cykel blev stulen.</span>
-- uppenbar av situationen: <span lang="sv">Ansökan behandlas nu.</span>
-- allmän: <span lang="sv">Här säljs biljetter.</span>
-- mindre viktig än resultatet: <span lang="sv">Vägen är stängd.</span>
-
-Om aktören är den nya eller viktiga informationen är en aktiv sats ofta
-tydligare: <span lang="sv">Kommunen stängde vägen.</span>
-
-## Generiskt <span lang="sv">man</span>
+## Man om människor i allmänhet
 
 <span lang="sv">Man</span> håller satsen aktiv men lämnar aktören allmän:
 <span lang="sv">I Sverige dricker man mycket kaffe.</span> Det är särskilt användbart i
@@ -97,9 +93,9 @@ aktivt <span lang="sv">man</span>.
 
 <QuickCheck
 	items={[
-		{ prompt: 'Fyll i passivformen: Min cykel ___ stulen.', answer: 'Min cykel blev stulen.' },
-		{ prompt: 'Fyll i med generiskt man: I Sverige ___ man mycket kaffe.', answer: 'I Sverige dricker man mycket kaffe.' },
-		{ prompt: 'Gör om till aktiv med känd aktör: Vägen stängdes av kommunen.', answer: 'Kommunen stängde vägen.' },
+		{ prompt: 'Säg med blev att din cykel har blivit stulen: Min cykel ___ stulen.', answer: 'Min cykel blev stulen.' },
+		{ prompt: 'Använd man och dricka. Börja med I Sverige och säg att människor i allmänhet dricker mycket kaffe.', answer: 'I Sverige dricker man mycket kaffe.' },
+		{ prompt: 'Skriv om med Kommunen som subjekt: Vägen stängdes av kommunen.', answer: 'Kommunen stängde vägen.' },
 	]}
 />
 

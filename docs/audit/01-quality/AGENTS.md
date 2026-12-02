@@ -98,6 +98,12 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — V5 aligned the Swedish explanations of verb patterns,
+  passive forms and prepositions with S5. It replaced German prompts
+  on the Swedish connectors page with Swedish production tasks. Quality,
+  build and length checks passed, and the gloss check skipped no tables.
+  Native Swedish review is unconfirmed. Next: S6.
+
 - 2026-12-02 — D5 brought the German explanations of verb patterns,
   passive forms and prepositions in line with S5. Quality, build and
   length checks passed, and the examples, sentence tables and answers

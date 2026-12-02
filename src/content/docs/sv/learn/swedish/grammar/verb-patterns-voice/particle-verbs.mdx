@@ -26,93 +26,62 @@ import LanguageComparison from '~/components/LanguageComparison.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
-import RuleBox from '~/components/RuleBox.astro';
+import SentenceSchema from '~/components/SentenceSchema.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- En partikel är betonad och ändrar verbets betydelse; ett obetonat litet ord
-  efter verbet är en preposition.
-- Partikeln stannar inuti verbfrasen och framför objektet, även framför ett
-  pronomen: <span lang="sv">Han slog på den.</span>
-- <span lang="sv">Inte</span> står mellan det finita verbet och partikeln:
-  <span lang="sv">Jag tycker inte om henne.</span>
+- Ett kort ord kan ändra verbets betydelse:
+  <span lang="sv">tycka om</span> betyder att gilla.
+- I <span lang="sv">Han slog på den</span> står
+  <span lang="sv">på</span> före <span lang="sv">den</span>.
+- I <span lang="sv">Jag tycker inte om henne</span> står
+  <span lang="sv">inte</span> före partikeln.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Ett partikelverb är ett verb plus ett kort betonat ord som
-<span lang="sv">på</span>, <span lang="sv">av</span>,
-<span lang="sv">om</span>, <span lang="sv">ut</span>, eller
-<span lang="sv">med</span>. Tillsammans bildar de en betydelseenhet som de två delarna inte
-avslöjar var för sig:
-<span lang="sv">tycka om</span> betyder *att gilla*, inte *att tänka på*.
+En [verbpartikel](../../../glossary/#partikel) är ett kort ord
+som hör ihop med ett verb och kan ändra vad det betyder.
+<span lang="sv">Gå upp</span> kan till exempel betyda att kliva ur sängen.
+I många sådana uttryck har partikeln den starkaste betoningen.
 
-Partikelverb är extremt vanliga i vardagssvenska, så det lönar sig att lära
-dem som hela enheter från början.
+## Betydelse och betoning
 
-## Använd detta nu
+| Vad kan du lyssna efter? | Exempel |
+| --- | --- |
+| Vad betyder hela uttrycket? | <span lang="sv">Tycka om</span> betyder att gilla. |
+| Vilket ord har starkast betoning? | <span lang="sv">Jag tycker **om** henne.</span> |
+| Hör ordet till objektet? | I <span lang="sv">Jag **tit**tar på henne</span> talar <span lang="sv">på henne</span> om vem jag tittar på. |
 
-När du möter ett verb följt av ett kort ord, ta tre snabba beslut:
+Betoningen ger en ledtråd. En preposition kan också få betoning om
+du vill framhäva den. Lär dig betydelsen av hela uttrycket.
 
-1. **Lyssna efter betoningen.** Är det lilla ordet betonat och har paret en
-   särskild betydelse, spara verb och partikel tillsammans:
-   <span lang="sv">tycka om</span>, <span lang="sv">slå på</span>,
-   <span lang="sv">ta med</span>. Stannar betoningen på verbet och pekar det lilla ordet
-   bara mot objektet, behandla det som en preposition:
-   <span lang="sv">titta på någon</span>.
-2. **Håll partikeln bredvid verbet.** Sätt den före både substantivobjekt och
-   pronomenobjekt: <span lang="sv">Han slog på radion.</span> ->
-   <span lang="sv">Han slog på den.</span>
-3. **Använd samma regel för** <span lang="sv">inte</span> **som annars.** I en huvudsats
-   följer det det finita verbet och hamnar därför före partikeln:
-   <span lang="sv">Jag tycker inte om henne.</span> Se
-   [Placering av inte](../../sentence-structure/inte-placement/) för hela
-   ordföljdsmönstret.
+## Partikeln och objektet
 
-Är du osäker på om ett par är ett partikelverb, lär dig hela uttrycket för
-tillfället och kontrollera betoningen senare. Det är säkrare än att flytta det
-lilla ordet till slutet av meningen efter mönster från tyska eller engelska.
+Partikeln kommer oftast före objektet, som i
+<span lang="sv">Han slog på radion</span> och
+<span lang="sv">Han slog på den</span>. I vissa uttryck kommer ett
+reflexivt pronomen före partikeln, till exempel
+<span lang="sv">ta sig fram</span>.
 
-## Partikeln bär betoningen
+## Partikeln och inte
 
-Betoningen är det säkraste sättet att känna igen en partikel:
+Med två verb kommer partikeln efter det andra verbet:
+<span lang="sv">Jag har tagit med boken</span>.
+Följ den vanliga regeln för
+[placering av inte](../../sentence-structure/inte-placement/).
 
-- <span lang="sv">Jag tycker **om** henne.</span> — Partikeln
-  <span lang="sv">om</span> är betonad.
-- <span lang="sv">Jag **tit**tar på henne.</span> — Här är
-  <span lang="sv">på</span> en obetonad preposition.
-
-<RuleBox title="Regel">
-Om det lilla ordet efter verbet är betonat och ändrar verbets betydelse är det
-en partikel. Är det obetonat och bara inleder objektet är det en preposition.
-</RuleBox>
-
-## Ordföljd: partikeln stannar i verbfrasen
-
-Partikeln står **före** objektet, oavsett om objektet är ett substantiv eller
-ett pronomen. Utan ett satsadverb emellan följer den direkt efter verbet:
-
-- <span lang="sv">Han slog på radion.</span>
-- <span lang="sv">Han slog på den.</span>
-
-Det är just här engelska vanor orsakar fel: engelskan kan dela verbet
-(*switch it on*), det kan svenskan inte.
-
-I en sammansatt tidsform står partikeln efter supinum:
-
-<p lang="sv">Jag har tagit med boken.</p>
-
-### Nekande ord hamnar mellan verb och partikel
-
-<span lang="sv">Inte</span> placeras efter det finita verbet och alltså
-**före** partikeln:
-
-- <span lang="sv">Jag tycker inte om henne.</span>
-- <span lang="sv">Han slog inte på radion.</span>
-
-Se [Placering av inte](../../sentence-structure/inte-placement/) för det
-allmänna mönstret.
+<SentenceSchema
+	caption="Partikeln efter verbet"
+	rowHeader="Påstående"
+	columns={['1 fundament', '2 finit verb', 'satsadverbial', 'infinit verb', 'adverbial']}
+	rows={[
+		{ label: 'Ett verb', cells: ['Han', 'gick', '', '', 'upp.'] },
+		{ label: 'Med inte', cells: ['Han', 'gick', 'inte', '', 'upp.'] },
+		{ label: 'Två verb', cells: ['Han', 'har', 'inte', 'gått', 'upp.'] },
+	]}
+/>
 
 ## Direkt jämförelse
 
@@ -139,21 +108,21 @@ meningen. Partikeln stannar helt enkelt där verbet är.
 
 | Svenska | Engelska | Tyska |
 | --- | --- | --- |
-| <span lang="sv">tycka om</span> | to like | <span lang="de">mögen</span> |
-| <span lang="sv">komma ihåg</span> | to remember | <span lang="de">sich erinnern</span> |
-| <span lang="sv">komma på</span> | to think of, to realize | <span lang="de">einfallen</span> |
-| <span lang="sv">se ut</span> | to look, to appear | <span lang="de">aussehen</span> |
-| <span lang="sv">känna igen</span> | to recognize | <span lang="de">wiedererkennen</span> |
-| <span lang="sv">ta med</span> | to bring along | <span lang="de">mitnehmen</span> |
-| <span lang="sv">ta på sig</span> | to put on (clothes) | <span lang="de">anziehen</span> |
-| <span lang="sv">ta av sig</span> | to take off (clothes) | <span lang="de">ausziehen</span> |
-| <span lang="sv">ta reda på</span> | to find out | <span lang="de">herausfinden</span> |
-| <span lang="sv">slå på</span> | to switch on | <span lang="de">einschalten</span> |
-| <span lang="sv">stänga av</span> | to switch off | <span lang="de">ausschalten</span> |
-| <span lang="sv">tala om</span> | to tell, to inform | <span lang="de">erzählen, mitteilen</span> |
-| <span lang="sv">hålla på</span> | to be busy doing something | <span lang="de">gerade dabei sein</span> |
-| <span lang="sv">passa på</span> | to take the opportunity | <span lang="de">die Gelegenheit nutzen</span> |
-| <span lang="sv">hitta på</span> | to make up, to come up with | <span lang="de">sich ausdenken</span> |
+| <span lang="sv">tycka om</span> | <span lang="en">to like</span> | <span lang="de">mögen</span> |
+| <span lang="sv">komma ihåg</span> | <span lang="en">to remember</span> | <span lang="de">sich erinnern</span> |
+| <span lang="sv">komma på</span> | <span lang="en">to think of, to realize</span> | <span lang="de">einfallen</span> |
+| <span lang="sv">se ut</span> | <span lang="en">to look, to appear</span> | <span lang="de">aussehen</span> |
+| <span lang="sv">känna igen</span> | <span lang="en">to recognize</span> | <span lang="de">wiedererkennen</span> |
+| <span lang="sv">ta med</span> | <span lang="en">to bring along</span> | <span lang="de">mitnehmen</span> |
+| <span lang="sv">ta på sig</span> | <span lang="en">to put on (clothes)</span> | <span lang="de">anziehen</span> |
+| <span lang="sv">ta av sig</span> | <span lang="en">to take off (clothes)</span> | <span lang="de">ausziehen</span> |
+| <span lang="sv">ta reda på</span> | <span lang="en">to find out</span> | <span lang="de">herausfinden</span> |
+| <span lang="sv">slå på</span> | <span lang="en">to switch on</span> | <span lang="de">einschalten</span> |
+| <span lang="sv">stänga av</span> | <span lang="en">to switch off</span> | <span lang="de">ausschalten</span> |
+| <span lang="sv">tala om</span> | <span lang="en">to tell, to inform</span> | <span lang="de">erzählen, mitteilen</span> |
+| <span lang="sv">hålla på</span> | <span lang="en">to be busy doing something</span> | <span lang="de">gerade dabei sein</span> |
+| <span lang="sv">passa på</span> | <span lang="en">to take the opportunity</span> | <span lang="de">die Gelegenheit nutzen</span> |
+| <span lang="sv">hitta på</span> | <span lang="en">to make up, to come up with</span> | <span lang="de">sich ausdenken</span> |
 
 Spara varje uttryck med sin partikel, precis som du sparar ett substantiv med
 dess genus. Flera av dessa uttryck går inte att reducera till en enda
@@ -170,10 +139,10 @@ dess genus. Flera av dessa uttryck går inte att reducera till en enda
 | <span lang="sv">hålla på att</span> + infinitiv | nästan göra något | <span lang="sv">Jag höll på att ramla.</span> — *Jag ramlade nästan.* |
 | fristående | hålla i sig, fortsätta envist | <span lang="sv">Han höll på i timmar.</span> — *Han fortsatte i timmar.* |
 
-De två sista raderna delar samma konstruktion, så bara sammanhanget skiljer
-dem åt. Presens beskriver oftast en pågående handling, medan preteritum med
-ett verb som <span lang="sv">ramla</span> eller
-<span lang="sv">tappa</span> oftast betyder *nästan*.
+Andra och tredje raden använder samma mönster. Handlingen och sammanhanget
+visar om handlingen pågick eller var nära att hända.
+<span lang="sv">Jag höll på att laga mat när du ringde</span>
+beskriver något som pågick i dåtiden.
 
 ### <span lang="sv">passa på</span>
 
@@ -250,20 +219,20 @@ verbet. Betoningen avslöjar vilket av de två du har att göra med.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Ersätt objektet med ett pronomen: Han slog på radion.',
+			prompt: 'Ersätt radion med ett pronomen: Han slog på radion.',
 			answer: 'Han slog på den.',
 		},
 		{
-			prompt: 'Gör meningen nekande: Jag tycker om henne.',
+			prompt: 'Lägg till inte: Jag tycker om henne.',
 			answer: 'Jag tycker inte om henne.',
 		},
 			{
 				prompt:
-					'Behåll prepositionen i meningen: Jag tittar på henne.',
-				answer: 'Jag tittar på henne.',
+					'Lägg till inte: Jag tittar på henne.',
+				answer: 'Jag tittar inte på henne.',
 			},
 		{
-			prompt: 'Fyll i verbet: Jag ___ på att laga mat.',
+			prompt: 'Beskriv vad du gör just nu med hålla på: Jag ___ på att laga mat.',
 			answer: 'Jag håller på att laga mat.',
 		},
 	]}

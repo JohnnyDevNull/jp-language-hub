@@ -1,8 +1,8 @@
 # Audit State
 
-**Phase:** 4 — translation audit
-**Next:** audit V5. Native German review is pending for F0, D1–D5. Native
-Swedish review remains unconfirmed for F0, V1–V4.
+**Phase:** 2 — canonical audit (find only)
+**Next:** audit S6. Native German review is pending for F0, D1–D5. Native
+Swedish review remains unconfirmed for F0, V1–V5.
 **Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
 `rule-proposals.md` as `proposed` and wait for Phase 5.
 
@@ -74,7 +74,7 @@ canonical scope under `de/` (ledger `D<n>`) and `sv/` (ledger `V<n>`); batch
 | 2 | done@f67eb47 | done | done@a347a27 | done |
 | 3 | done@4274dd7 | done | done@bd8d6ff | done |
 | 4 | done@8c28fce | done | done@49d66ae | done |
-| 5 | done@92083e2 | done | open | open |
+| 5 | done@92083e2 | done | done@ca1eb04 | done |
 | 6 | open | open | open | open |
 | 7 | open | open | open | open |
 | 8 | open | open | open | open |
