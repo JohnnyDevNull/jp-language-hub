@@ -26,94 +26,63 @@ import LanguageComparison from '~/components/LanguageComparison.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
-import RuleBox from '~/components/RuleBox.astro';
+import SentenceSchema from '~/components/SentenceSchema.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- A particle is stressed and changes the meaning of the verb; an unstressed
-  small word after the verb is a preposition.
-- The particle stays inside the verb phrase and before the object, also before
-  a pronoun: <span lang="sv">Han slog på den.</span>
-- <span lang="sv">Inte</span> comes between the finite verb and the particle:
-  <span lang="sv">Jag tycker inte om henne.</span>
+- A short word can change the meaning of a verb:
+  <span lang="sv">tycka om</span> means “to like”.
+- In <span lang="sv">Han slog på den</span> (He switched it on),
+  <span lang="sv">på</span> comes before <span lang="sv">den</span>.
+- In a statement such as <span lang="sv">Jag tycker inte om henne</span>
+  (I don't like her), <span lang="sv">inte</span> comes before the particle.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-A particle verb is a verb plus a short stressed word such as
-<span lang="sv">på</span>, <span lang="sv">av</span>,
-<span lang="sv">om</span>, <span lang="sv">ut</span>, or
-<span lang="sv">med</span>. Together they form one unit of meaning that the
-two parts do not reveal on their own:
-<span lang="sv">tycka om</span> means *to like*, not *to think about*.
-
-Particle verbs are extremely frequent in everyday Swedish, so they are worth
-learning as complete units from the beginning.
+A [verb particle](../../../glossary/#partikel) is a short word that
+belongs with a verb and can change what it means. For example,
+<span lang="sv">gå upp</span> can mean “get up”. In many such phrases
+the small word has the strongest stress. Listen for it and learn both
+words together.
 
 ## Use this now
 
-When you meet a verb followed by a short word, make three quick decisions:
+| What to check | Example |
+| --- | --- |
+| What does the whole phrase mean? | <span lang="sv">Tycka om</span> means “to like”. |
+| Which word has the main stress? | <span lang="sv">Jag tycker **om** henne.</span> |
+| Does the word introduce the object? | In <span lang="sv">Jag **tit**tar på henne</span>, <span lang="sv">på henne</span> means “at her”. |
 
-1. **Listen for stress.** If the small word is stressed and the pair has a
-   special meaning, store the verb and particle together:
-   <span lang="sv">tycka om</span>, <span lang="sv">slå på</span>,
-   <span lang="sv">ta med</span>. If the stress stays on the verb and the small word only
-   points to the object, treat it as a preposition:
-   <span lang="sv">titta på någon</span>.
-2. **Keep the particle beside the verb.** Put it before both noun objects and
-   pronoun objects: <span lang="sv">Han slog på radion.</span> ->
-   <span lang="sv">Han slog på den.</span>
-3. **Reuse the normal rule for** <span lang="sv">inte</span>. In a main clause, it follows the
-   <span lang="sv">finit verb</span> and therefore lands before the particle:
-   <span lang="sv">Jag tycker inte om henne.</span> See
-   [Placement of *inte*](../../sentence-structure/inte-placement/) for the
-   full word-order pattern.
+Stress is a clue. A preposition may also be stressed when you emphasize
+it. Learn the whole phrase if you are unsure.
 
-If you are unsure whether a pair is a particle verb, learn the whole expression
-for now and check the stress later. That is safer than moving the small word to
-the end of the sentence by analogy with German or English.
+## The particle and the object
 
-## The particle carries the stress
+With an ordinary object, the particle usually comes first:
+<span lang="sv">Han slog på radion</span> (He switched on the radio)
+and <span lang="sv">Han slog på den</span> (He switched it on).
+Some expressions put a pronoun referring back to the subject before the
+particle, for example <span lang="sv">ta sig fram</span> (get through).
 
-Stress is the most reliable way to identify a particle:
+## The particle and inte
 
-- <span lang="sv">Jag tycker **om** henne.</span> — *I like her.* The particle
-  <span lang="sv">om</span> is stressed.
-- <span lang="sv">Jag **tit**tar på henne.</span> — *I am looking at her.*
-  Here <span lang="sv">på</span> is an unstressed preposition.
+In a statement with two verbs, the particle follows the second verb:
+<span lang="sv">Jag har tagit med boken</span> (I have brought the book).
+Use the usual order for
+[placement of inte](../../sentence-structure/inte-placement/).
 
-<RuleBox title="Rule">
-If the small word after the verb is stressed and changes the meaning of the
-verb, it is a particle. If it is unstressed and simply introduces the object,
-it is a preposition.
-</RuleBox>
-
-## Word order: the particle stays in the verb phrase
-
-The particle comes **before** the object, whether the object is a noun or a
-pronoun. Without an intervening sentence adverb it follows the verb directly:
-
-- <span lang="sv">Han slog på radion.</span> — *He switched on the radio.*
-- <span lang="sv">Han slog på den.</span> — *He switched it on.*
-
-This is the point where English habits cause errors: English can split the
-verb (*switch it on*), Swedish cannot.
-
-In a compound tense the particle follows the supine:
-
-<p lang="sv">Jag har tagit med boken.</p>
-
-### Negation goes between verb and particle
-
-<span lang="sv">Inte</span> is placed after the finite verb and therefore
-**before** the particle:
-
-- <span lang="sv">Jag tycker inte om henne.</span>
-- <span lang="sv">Han slog inte på radion.</span>
-
-See [Placement of *inte*](../../sentence-structure/inte-placement/) for
-the general pattern.
+<SentenceSchema
+	caption="Particle position after the verb"
+	rowHeader="Statement"
+	columns={['1 fundament', '2 finit verb', 'satsadverbial', 'infinit verb', 'adverbial']}
+	rows={[
+		{ label: 'One verb', cells: ['Han', 'gick', '', '', 'upp.'] },
+		{ label: 'With inte', cells: ['Han', 'gick', 'inte', '', 'upp.'] },
+		{ label: 'Two verbs', cells: ['Han', 'har', 'inte', 'gått', 'upp.'] },
+	]}
+/>
 
 ## Direct comparison
 
@@ -123,18 +92,16 @@ the general pattern.
 	<p slot="sv">Jag ringer upp honom.</p>
 </LanguageComparison>
 
-German moves the separable prefix to the end of the clause, English may split
-the particle from the verb with a pronoun, and Swedish keeps the particle in
-the verb phrase before the object.
+In this German statement, <span lang="de">an</span> comes at the end.
+English puts the object pronoun before <span lang="en">up</span>.
+Swedish puts <span lang="sv">upp</span> before
+<span lang="sv">honom</span>.
 
 <LanguageComparison title="Negated particle verb">
 	<p slot="de">Ich mag sie nicht.</p>
 	<p slot="en">I do not like her.</p>
 	<p slot="sv">Jag tycker inte om henne.</p>
 </LanguageComparison>
-
-For German speakers this is good news: nothing has to be moved to the end of
-the sentence. The particle simply stays where the verb is.
 
 ## Frequent particle verbs
 
@@ -171,10 +138,10 @@ what follows the particle decides the meaning.
 | <span lang="sv">hålla på att</span> + infinitive | to almost do something | <span lang="sv">Jag höll på att ramla.</span> — *I almost fell.* |
 | on its own | to keep at it | <span lang="sv">Han höll på i timmar.</span> — *He kept at it for hours.* |
 
-The last two rows share the same construction, so only the context separates
-them. A present tense usually describes an ongoing action, while a preterite
-with a verb such as <span lang="sv">ramla</span> or
-<span lang="sv">tappa</span> usually means *almost*.
+The second and third rows use the same pattern. The action and context
+show whether it was already happening or nearly happened.
+<span lang="sv">Jag höll på att laga mat när du ringde</span> means
+“I was cooking when you called”, even though the verb is in the past.
 
 ### <span lang="sv">passa på</span>
 
@@ -229,15 +196,13 @@ When a particle verb becomes an adjective or a noun, the parts are written
 together: <span lang="sv">radion är påslagen</span>,
 <span lang="sv">tågets avgång</span>.
 
-## Common mistakes
-
 <MistakeBox title="Common mistakes">
 	- ❌ <span lang="sv">Jag tycker om inte henne.</span>
 	  ✅ <span lang="sv">Jag tycker inte om henne.</span>
 	- ❌ <span lang="sv">Han slog den på.</span> — English word order
 	  ✅ <span lang="sv">Han slog på den.</span>
 	- Do not translate a German separable verb by moving the particle to the end
-	  of the clause. Swedish keeps it next to the verb.
+	  of the clause. Use the word order shown above.
 	- Do not learn a single translation for <span lang="sv">hålla på</span>. Learn the
 	  construction that follows the particle.
 	</MistakeBox>
@@ -245,7 +210,7 @@ together: <span lang="sv">radion är påslagen</span>,
 <MemoryTip>
 Say the verb aloud and listen for the beat. <span lang="sv">tycka **OM**</span>
 has its weight on the particle; <span lang="sv">**TIT**ta på</span> has it on
-the verb. The stress tells you which of the two you are dealing with.
+the verb. Compare the stress and learn the meaning of the whole phrase.
 </MemoryTip>
 
 <QuickCheck
@@ -260,8 +225,8 @@ the verb. The stress tells you which of the two you are dealing with.
 		},
 			{
 				prompt:
-					'Keep the preposition in the sentence: Jag tittar på henne.',
-				answer: 'Jag tittar på henne.',
+					'Add inte to the sentence: Jag tittar på henne.',
+				answer: 'Jag tittar inte på henne.',
 			},
 		{
 			prompt: 'Say “I am cooking right now” with hålla på.',

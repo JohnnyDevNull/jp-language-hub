@@ -1,8 +1,12 @@
 ---
 title: Verb groups
-description: A practical overview of the main regular Swedish conjugation patterns.
+description: Learn which Swedish verbs share endings and which have forms you need to remember.
 metaLanguage: en
 grammarLanguage: sv
+comparisonLanguages:
+  - de
+  - en
+  - sv
 levels:
   - A2
 tags:
@@ -17,6 +21,7 @@ related:
 ---
 
 import { getCollection } from 'astro:content';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -38,20 +43,22 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- A verb group helps predict recurring present, preterite and supine endings
-  once you know which pattern the verb follows.
-- The four patterns are <span lang="sv">-ar/-ade/-at</span>, <span lang="sv">-er/-de eller -te/-t</span>,
-  <span lang="sv">-r/-dde/-tt</span> and the stem-vowel change of group 4.
-- An infinitive in <span lang="sv">-a</span> is not automatically group 1: compare
-  <span lang="sv">tala</span> with <span lang="sv">köpa</span>.
+- Verbs in the same group follow similar patterns:
+  <span lang="sv">talar, talade, talat</span> and
+  <span lang="sv">pratar, pratade, pratat</span>.
+- The basic form alone does not always tell you the group.
+  Compare <span lang="sv">tala → talade</span> and
+  <span lang="sv">köpa → köpte</span>.
+- Some verbs change the vowel:
+  <span lang="sv">skriva → skrev → skrivit</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish verb groups describe recurring patterns for the present, preterite,
-and supine. They help predict forms after the group is known, but the
-infinitive alone does not always reveal the group and common irregular forms
-still need to be learned individually.
+Verb groups help you recognize endings. For example,
+<span lang="sv">tala</span> (speak) and <span lang="sv">prata</span> (talk)
+both use <span lang="sv">-ade</span> in the simple past. Learn the present,
+past and [form after har](../../../glossary/#supinum) with each new verb.
 
 ## Overview
 
@@ -69,25 +76,25 @@ materials. The form chain is more important than the number assigned to it.
 ## Group 1: -ar, -ade, -at
 
 Group 1 verbs normally have an infinitive ending in unstressed
-<span lang="sv">-a</span>. The full infinitive remains before the endings:
+<span lang="sv">-a</span>. Keep the <span lang="sv">-a</span> and add <span lang="sv">-r</span>,
+<span lang="sv">-de</span> or <span lang="sv">-t</span>:
 
 - <span lang="sv">arbeta → arbetar → arbetade → arbetat</span>
 - <span lang="sv">prata → pratar → pratade → pratat</span>
 
-This is the largest and most productive regular group.
+This is the largest and regular group that gets most new verbs.
 
 ## Group 2: -er, -de/-te, -t
 
-For many group 2 verbs, remove the infinitive's final
-<span lang="sv">-a</span> to find the stem:
+For many group 2 verbs, remove the final <span lang="sv">-a</span>.
+The part left, such as <span lang="sv">ring-</span>, is the stem.
 
-- <span lang="sv">stäng-a → stänger → stängde → stängt</span>
-- <span lang="sv">ring-a → ringer → ringde → ringt</span>
+- <span lang="sv">ringa → ringer → ringde → ringt</span>
+- <span lang="sv">köpa → köper → köpte → köpt</span>
 
-The preterite ending is usually <span lang="sv">-de</span> after a voiced
-stem ending and <span lang="sv">-te</span> after certain voiceless consonants.
-For a beginner, it is safer to learn the preterite and supine with each verb
-than to rely only on spelling rules.
+The past ending is often <span lang="sv">-de</span>. After sounds
+without a voice, such as <span lang="sv">p</span> in
+<span lang="sv">köp-</span>, it is often <span lang="sv">-te</span>.
 
 Some group 2 verbs show spelling adjustments, for example
 <span lang="sv">läsa → läste → läst</span>.
@@ -105,8 +112,8 @@ The common pattern is present <span lang="sv">-r</span>, preterite
 
 ## Group 4 and irregular verbs
 
-These verbs do not follow the regular weak-verb endings. Many change their stem
-vowel:
+Many of these verbs change a vowel. Compare
+<span lang="sv">skriva → skrev → skrivit</span> (write → wrote → written):
 
 - <span lang="sv">komma → kommer → kom → kommit</span>
 - <span lang="sv">gå → går → gick → gått</span>
@@ -125,7 +132,22 @@ Do not try to manufacture these forms from one universal rule.
 3. Mark genuinely irregular forms instead of treating every verb as irregular.
 4. Revisit the form in a complete sentence.
 
-## Common mistakes
+## Direct comparison
+
+<LanguageComparison title="A past tense with an ending">
+	<p slot="de">Ich fragte.</p>
+	<p slot="en">I asked.</p>
+	<p slot="sv">Jag frågade.</p>
+</LanguageComparison>
+
+<LanguageComparison title="A past tense with a vowel change">
+	<p slot="de">Ich schrieb.</p>
+	<p slot="en">I wrote.</p>
+	<p slot="sv">Jag skrev.</p>
+</LanguageComparison>
+
+All three languages use an ending in the first example. In the second,
+the vowel changes, so it helps to learn the form with the verb.
 
 <MistakeBox title="Common mistakes">
 	- ❌ <span lang="sv">köpa → köpade</span>
@@ -144,8 +166,8 @@ The rhythm makes the relationship between the forms easier to retrieve.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Which group is köpa in, and what is its preterite?',
-			answer: 'Group 2b: köpte',
+			prompt: 'Write the simple past of köpa.',
+			answer: 'köpte',
 		},
 		{
 			prompt: 'Give the full chain of bo: present, preterite, supine.',

@@ -30,19 +30,21 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Pick the connector by the relationship you mean: addition, contrast,
-  alternative, reason, result, condition, or example.
-- Connectors can join main clauses, introduce subordinate clauses, or act as
-  adverbs that point back to earlier information.
-- When the connector affects word order, follow the canonical clause page:
-  V2 for main clauses and Subordinate clauses for dependent clauses.
+- Use <span lang="sv">och</span> for “and”,
+  <span lang="sv">men</span> for “but”, and <span lang="sv">eller</span>
+  for “or”.
+- Use <span lang="sv">eftersom</span> to give a reason and
+  <span lang="sv">därför</span> to tell what happened because of it.
+- After <span lang="sv">därför</span> at the start of a statement,
+  put the verb next: <span lang="sv">Därför stannade jag hemma</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish connectors help you join one idea to the next. This page is a choice
-map: it tells you which word family to reach for and where to look for the
-word-order rule when the connector changes the clause shape.
+These words connect parts of a sentence or ideas across sentences.
+For example, <span lang="sv">Jag stannade hemma eftersom jag var sjuk</span>
+means “I stayed home because I was ill”.
+The table helps you choose a word for the connection you need.
 
 ## Use this now
 
@@ -66,7 +68,7 @@ The smallest connectors join words, phrases, or clauses:
 
 For a stronger written link, Swedish often uses an adverbial connector such as
 <span lang="sv">dessutom</span> or <span lang="sv">däremot</span>. When it starts the next main clause,
-follow [V2](../../sentence-structure/v2/).
+follow [Verb in second position (V2)](../../sentence-structure/v2/).
 
 ## Reasons and results
 
@@ -80,8 +82,12 @@ Use a result connector when the second clause says what followed:
 - <span lang="sv">Jag var sjuk. Därför stannade jag hemma.</span>
 - <span lang="sv">Det regnade, så vi stannade inne.</span>
 
+The part with <span lang="sv">så</span> starts with <span lang="sv">vi</span>,
+the subject. If you say <span lang="sv">Det regnade. Därför stannade vi
+inne</span>, the verb comes directly after <span lang="sv">därför</span>.
+
 <span lang="sv">Därför</span> and <span lang="sv">därför att</span> are easy to confuse because they share
-the same first word. The focused lexical contrast belongs to
+the same kind of word. Compare the examples on
 [*där-* and *här-* adverbs](../dar-har-adverbs/).
 
 ## Conditions and consequences
@@ -100,7 +106,7 @@ For production frames such as warnings, offers, and consequences, use
 For the grammar system behind conditional meaning, use
 [conditionals](../../mood-politeness-reports/conditionals/).
 
-## Examples
+## Ways to give an example
 
 For examples, the safest everyday expression is
 <span lang="sv">till exempel</span>:
@@ -135,7 +141,7 @@ For ready-made explanation phrases, use
 	- Keep <span lang="sv">därför</span> for *therefore* and
 	  <span lang="sv">därför att</span> for *because*.
 	- When a connector changes the clause type, do not guess the word order.
-	  Use [V2](../../sentence-structure/v2/) or
+	  Use [Verb in second position (V2)](../../sentence-structure/v2/) or
 	  [subordinate clauses](../../sentence-structure/subordinate-clauses/).
 </MistakeBox>
 
@@ -148,8 +154,8 @@ Choose the relationship before the word: add with <span lang="sv">och</span>, co
 <QuickCheck
 	items={[
 		{
-			prompt: 'Choose a connector: “I stayed home because I was ill.”',
-			answer: 'Jag stannade hemma eftersom jag var sjuk. / Jag stannade hemma därför att jag var sjuk.',
+			prompt: 'Use eftersom to say “I stayed home because I was ill.”',
+			answer: 'Jag stannade hemma eftersom jag var sjuk.',
 		},
 		{
 			prompt: 'Choose a result connector: “I was ill. Therefore I stayed home.”',

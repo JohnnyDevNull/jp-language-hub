@@ -3,6 +3,10 @@ title: Verbgruppen
 description: Ein praktischer Überblick über die wichtigsten regelmäßigen schwedischen Konjugationsmuster.
 metaLanguage: de
 grammarLanguage: sv
+comparisonLanguages:
+  - de
+  - en
+  - sv
 levels:
   - A2
 tags:
@@ -17,6 +21,7 @@ related:
 ---
 
 import { getCollection } from 'astro:content';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -127,6 +132,20 @@ herzuleiten.
 3. Markiere wirklich unregelmäßige Formen, statt jedes Verb als unregelmäßig
    zu behandeln.
 4. Wiederhole die Form in einem vollständigen Satz.
+
+## Direkter Vergleich
+
+<LanguageComparison title="Vergangenheit mit Endung">
+	<p slot="de">Ich fragte.</p>
+	<p slot="en">I asked.</p>
+	<p slot="sv">Jag frågade.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Vergangenheit mit Vokalwechsel">
+	<p slot="de">Ich schrieb.</p>
+	<p slot="en">I wrote.</p>
+	<p slot="sv">Jag skrev.</p>
+</LanguageComparison>
 
 ## Häufige Fehler
 

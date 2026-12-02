@@ -1,6 +1,6 @@
 ---
 title: Active vs passive
-description: Choose active or passive Swedish by information focus, agent relevance, and communicative purpose.
+description: See when to name who did something and when to say what happened instead.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -27,36 +27,37 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Choose active voice when the actor is known and relevant; choose passive
-  when the event, result, or affected participant matters more.
-- Omit the agent when it is unknown, obvious, generic, or intentionally
-  backgrounded.
-- Everyday Swedish often uses active <span lang="sv">man</span> when English or German uses
-  an impersonal passive.
+- <span lang="sv">Anna öppnade dörren</span> (Anna opened the door)
+  is active. The subject tells you who did it.
+- <span lang="sv">Dörren öppnades</span> (The door was opened) is passive.
+  The subject tells you what the action happened to.
+- Use <span lang="sv">man</span> to talk about what people generally do:
+  <span lang="sv">Man betalar i kassan</span> (You pay at the checkout).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-This page is about communicative focus. For the formation and recognition of
-the s-passive, <span lang="sv">bli</span> + participle, and <span lang="sv">vara</span> + participle, use
-[Passive](../passive/).
+Start with the piece of information that matters most. To say what
+Anna did, say <span lang="sv">Anna öppnade dörren</span>. To say what
+happened to the door, say <span lang="sv">Dörren öppnades</span>.
+See [Passive](../passive/) for how to form that verb.
 
 ## Use this now
 
-| What you want to foreground | Useful choice | Example |
+| What matters most | Useful choice | Example |
 | --- | --- | --- |
 | the actor and what they do | active | <span lang="sv">Anna öppnade dörren.</span> |
-| the event or affected participant | passive | <span lang="sv">Dörren öppnades.</span> |
+| what happened or what it happened to | passive | <span lang="sv">Dörren öppnades.</span> |
 | people in general in everyday speech | active with <span lang="sv">man</span> | <span lang="sv">Man betalar i kassan.</span> |
-| the actor despite passive focus | passive + <span lang="sv">av</span> | <span lang="sv">Boken skrevs av Selma Lagerlöf.</span> |
+| what happened and also who did it | passive + <span lang="sv">av</span> | <span lang="sv">Boken skrevs av Selma Lagerlöf.</span> |
 
 ## Core choice
 
-Active voice gives the actor the subject role. Passive voice promotes the
-affected participant or presents the event without naming an actor. The
-passive agent is optional and introduced with <span lang="sv">av</span> when it is useful.
-
-Agent omission is natural when the actor is:
+In the active version, the subject does the action. In the passive
+version, it is the thing the action happens to. If you also want to say
+who did it, add <span lang="sv">av</span> (“by”):
+<span lang="sv">Boken skrevs av Selma Lagerlöf</span> (The book was written by
+Selma Lagerlöf). Leave that part out if the person is:
 
 - unknown: <span lang="sv">Min cykel blev stulen.</span>
 - obvious from the situation: <span lang="sv">Ansökan behandlas nu.</span>
@@ -66,7 +67,7 @@ Agent omission is natural when the actor is:
 If the actor is the new or important information, an active sentence is often
 clearer: <span lang="sv">Kommunen stängde vägen.</span>
 
-## Generic <span lang="sv">man</span>
+## Statements about people in general
 
 <span lang="sv">Man</span> keeps the clause active while leaving the actor generic:
 <span lang="sv">I Sverige dricker man mycket kaffe.</span> It is especially useful in spoken,
@@ -83,22 +84,21 @@ institutional: <span lang="sv">Här serveras kaffe.</span>
 
 <MistakeBox title="Common mistakes">
 	- Do not keep a passive merely because the German or English source has one.
-	  Ask whether Swedish should foreground the actor, the event, or the result.
-	- Do not add an <span lang="sv">av</span> phrase when the agent is obvious or irrelevant.
-	- Use [Passive](../passive/) for form choice; this page does not replace its
-	  formation tables.
+	  Ask whether Swedish should foreground who did it, what happened, or what changed.
+	- Do not add an <span lang="sv">av</span> phrase when it is clear who did it or their name does not matter.
+	- Use [Passive](../passive/) for form choice; the tables there give several forms.
 </MistakeBox>
 
 <MemoryTip>
-Choose the subject by focus: actor first means active; event or affected thing
-first often means passive. For generic people, test active <span lang="sv">man</span>.
+Ask whether the subject does the action or has something done to it.
+Use <span lang="sv">man</span> if you mean people in general.
 </MemoryTip>
 
 <QuickCheck
 	items={[
-		{ prompt: 'Background the unknown thief: Someone stole my bicycle.', answer: 'Min cykel blev stulen.' },
+		{ prompt: 'Say “My bicycle was stolen” using blev.', answer: 'Min cykel blev stulen.' },
 		{ prompt: 'Use generic man: Coffee is drunk a lot in Sweden.', answer: 'I Sverige dricker man mycket kaffe.' },
-		{ prompt: 'Make the known actor central: Vägen stängdes av kommunen.', answer: 'Kommunen stängde vägen.' },
+		{ prompt: 'Rewrite with Kommunen as the subject: Vägen stängdes av kommunen.', answer: 'Kommunen stängde vägen.' },
 	]}
 />
 

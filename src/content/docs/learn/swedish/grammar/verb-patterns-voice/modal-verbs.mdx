@@ -1,6 +1,6 @@
 ---
 title: Modal verbs
-description: Use core Swedish modal verbs and choose a bare infinitive or an infinitive with att.
+description: Say that someone can, wants to, has to or is allowed to do something.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -30,19 +30,20 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Core modal verbs such as <span lang="sv">kan</span>, <span lang="sv">vill</span>, <span lang="sv">måste</span>,
-  <span lang="sv">får</span>, <span lang="sv">bör</span>, and <span lang="sv">ska</span> normally take a bare infinitive.
-- Ordinary verbs vary: some require <span lang="sv">att</span>, while others allow or prefer
-  a bare infinitive in specific patterns.
-- Learn the meaning and the following pattern together; do not add
-  <span lang="sv">att</span> automatically between two verbs.
+- Combine <span lang="sv">kan</span>, <span lang="sv">vill</span>
+  or <span lang="sv">måste</span> with the basic form of another verb,
+  as in <span lang="sv">Jag kan simma</span> (I can swim).
+- These helper verbs take the next verb without <span lang="sv">att</span>.
+- Other verbs may take <span lang="sv">att</span>. Learn the two words
+  together, as in <span lang="sv">planera att resa</span> (plan to travel).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Modal verbs express ability, desire, necessity, permission, advice, intention,
-or expectation. They are finite; the following lexical verb stays in the
-infinitive.
+Modal verbs say what you can, want to or have to do. In
+<span lang="sv">Jag kan simma</span>, <span lang="sv">kan</span> says
+what I am able to do and <span lang="sv">simma</span> names the action.
+<span lang="sv">Simma</span> stays in its basic form.
 
 ## Use this now
 
@@ -55,40 +56,34 @@ infinitive.
 | advice | <span lang="sv">bör</span> | <span lang="sv">Du bör vila.</span> |
 | plan, expectation, or obligation | <span lang="sv">ska</span> | <span lang="sv">Jag ska ringa.</span> |
 
-## Core rule: bare infinitive after a modal
+## The basic form after a modal
 
-The core pattern is **finite modal + bare infinitive**:
+Use a modal verb and the basic form of the action verb:
 
 - <span lang="sv">Jag kan tala svenska.</span>
 - <span lang="sv">Vi vill beställa.</span>
 - <span lang="sv">Du måste vänta.</span>
 
 Do not insert <span lang="sv">att</span>: <span lang="sv">kan tala</span>, not <span lang="sv">kan att tala</span>.
-The finite modal occupies the verb position used by Swedish word-order rules;
-the infinitive follows as the second verb. See [V2](../../sentence-structure/v2/)
-for the main-clause position pattern.
+The helper verb shows the tense, while the next verb stays in its
+basic form. See [Verb in second position (V2)](../../sentence-structure/v2/)
+for where the helper verb goes in a statement.
 
-## Ordinary two-verb patterns
+## Two verbs with or without att
 
-Outside the core modal set, learn the construction with the first verb:
+Some combinations often have <span lang="sv">att</span>, such as
+<span lang="sv">planera att resa</span> (plan to travel).
+Some usually omit it, such as <span lang="sv">brukar arbeta</span>
+(usually work). Both forms are possible with some verbs:
+<span lang="sv">börja (att) arbeta</span> (start to work),
+<span lang="sv">lova (att) komma</span> (promise to come).
 
-- normally required <span lang="sv">att</span>: <span lang="sv">planera att resa</span>,
-  <span lang="sv">lova att komma</span>
-- established bare-infinitive patterns: <span lang="sv">brukar arbeta</span>,
-  <span lang="sv">orkar vänta</span>
-- optional variation in many contexts: <span lang="sv">börja arbeta</span> or
-  <span lang="sv">börja att arbeta</span>; <span lang="sv">försöka förstå</span> or
-  <span lang="sv">försöka att förstå</span>
+## Ska for future plans
 
-Usage varies by verb and register, so one universal “two verbs need
-<span lang="sv">att</span>” rule will fail. Store the complement pattern with the verb.
-
-## <span lang="sv">Ska</span>: syntax here, future choice there
-
-This page owns the pattern <span lang="sv">ska</span> + bare infinitive and its modal range.
-Use [Future forms](../../verbs-time-forms/future-forms/) to decide whether
-<span lang="sv">ska</span>, a contextual present, <span lang="sv">tänker</span>, or <span lang="sv">kommer att</span>
-best expresses future time.
+Use <span lang="sv">ska</span> without <span lang="sv">att</span>:
+<span lang="sv">Jag ska ringa</span> (I'm going to call).
+See [future forms](../../verbs-time-forms/future-forms/) for other
+ways to talk about a future event.
 
 ## Direct comparison
 
@@ -116,7 +111,7 @@ Learn a short unit: <span lang="sv">kan simma</span>, <span lang="sv">vill stann
 	items={[
 		{ prompt: 'Correct: Jag kan att simma.', answer: 'Jag kan simma.' },
 		{ prompt: 'Ask permission with får: May I come in?', answer: 'Får jag komma in?' },
-		{ prompt: 'Complete with a bare infinitive: Vi måste … nu.', answer: 'Vi måste gå nu.' },
+		{ prompt: 'Complete with the basic form of gå: Vi måste … nu.', answer: 'Vi måste gå nu.' },
 	]}
 />
 

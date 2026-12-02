@@ -12,7 +12,7 @@ belongs in; a term used in several trees is listed once per tree.
 | non-finite verb (`infinit verb`) | sv | verb form without tense | P0 biff |
 | auxiliary | sv, en | helper verb, e.g. `har`, `have` | P0 perfect, present-perfect |
 | past participle | en | form after `have`: `seen`, `worked` | P0 present-perfect |
-| participle | sv | verb form used like an adjective | P0 verb-forms |
+| past participle (`perfekt particip`) | sv | verb form used like an adjective, changing to match the thing described | P0 verb-forms, S5 passive |
 | preterite (`preteritum`) | sv | simple past form: `köpte` | P0, S4 preterite, verb-forms |
 | imperative | sv | command form: `köp!` | P0 verb-forms |
 | infinitive | sv | basic form: `(att) köpa` | P0 verb-forms |
@@ -23,7 +23,7 @@ belongs in; a term used in several trees is listed once per tree.
 | BIFF | sv | memory rule for `inte` in subordinate clauses | P0 perfect |
 | predicative adjective | sv | adjective after `är`: `Huset är stort` | P0 from-german |
 | inflect | sv | change a word's ending | P0 from-german |
-| s-passive | sv | passive with `-s`: `städas` | P0 verb-forms |
+| s-passive (`s-passiv`) | sv | verb form with `-s` telling what happens to something: `städas` | P0 verb-forms, S5 passive |
 | agent | sv | who does the action in a passive | P0 verb-forms |
 | compound | sv | word built from two words | P0 family-and-relatives |
 | verb particle (`partikel`) | sv | short word that belongs with a verb and can change what it means | S1 from-german |

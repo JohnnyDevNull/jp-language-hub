@@ -98,6 +98,13 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — S5 audited and fixed eleven Swedish verb, preposition and
+  connector pages. It corrected particle word order and stress,
+  explained the difference between a future time and a duration, and
+  supplied a direct comparison for verb groups. The comparison metadata
+  and examples were synchronized in both mirrors. Quality, build and
+  length checks passed. Next: D5.
+
 - 2026-12-02 — V4 brought the Swedish explanations of verb forms,
   conditions and reported speech in line with S4 and added five
   glossary entries. Quality, build and length checks passed. Three

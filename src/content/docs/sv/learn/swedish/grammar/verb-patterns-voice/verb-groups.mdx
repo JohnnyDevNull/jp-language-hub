@@ -3,6 +3,10 @@ title: Verbgrupper
 description: En praktisk översikt över de viktigaste regelbundna svenska böjningsmönstren.
 metaLanguage: sv
 grammarLanguage: sv
+comparisonLanguages:
+  - de
+  - en
+  - sv
 levels:
   - A2
 tags:
@@ -17,6 +21,7 @@ related:
 ---
 
 import { getCollection } from 'astro:content';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -125,6 +130,20 @@ Försök inte konstruera fram dessa former ur en enda universell regel.
 3. Markera genuint oregelbundna former i stället för att behandla varje verb
    som oregelbundet.
 4. Repetera formen i en fullständig mening.
+
+## Direkt jämförelse
+
+<LanguageComparison title="Dåtid med ändelse">
+	<p slot="de">Ich fragte.</p>
+	<p slot="en">I asked.</p>
+	<p slot="sv">Jag frågade.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Dåtid med vokalbyte">
+	<p slot="de">Ich schrieb.</p>
+	<p slot="en">I wrote.</p>
+	<p slot="sv">Jag skrev.</p>
+</LanguageComparison>
 
 ## Vanliga misstag
 
