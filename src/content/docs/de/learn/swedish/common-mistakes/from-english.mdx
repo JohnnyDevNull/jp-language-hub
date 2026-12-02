@@ -1,6 +1,6 @@
 ---
 title: Fehler aus dem Englischen
-description: Häufige Schwedischfehler, die durch die Übertragung englischer Wortstellung, Artikel- und Kongruenzmuster entstehen.
+description: Welche englischen Muster bei Fragen, Artikeln und der Wortstellung auf Schwedisch zu Fehlern führen können.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -33,30 +33,36 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Das Schwedische hat ein Präsens; es gibt keine Verlaufsform und kein
-  Hilfsverb *do*.
-- Der bestimmte Artikel ist eine Endung am Substantiv, kein eigenes Wort:
-  <span lang="sv">huset</span>.
-- Das Schwedische flektiert Adjektive und invertiert das Verb nach einem
-  vorangestellten Satzglied, während das Englische beides nicht tut.
+- <span lang="sv">Jag arbetar</span> kann sowohl
+  <span lang="en">I work</span> als auch <span lang="en">I am working</span>
+  heißen. Wo im Englischen <span lang="en">Do you work?</span> steht,
+  beginnt die schwedische Frage mit dem Verb für „arbeiten“.
+- Der bestimmte Artikel wird meist zur Endung. Aus
+  <span lang="sv">hus</span> („Haus“) wird
+  <span lang="sv">huset</span> („das Haus“).
+- Adjektive können ihre Endung ändern. Beginnt ein Aussagesatz mit einer
+  Zeitangabe wie „heute“, ändert sich auch die Wortstellung.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Das Englische liefert dir viele erkennbare Wörter, aber kaum Hilfe bei der
-schwedischen Morphologie. Das sind die Muster, die es versehentlich exportiert.
+Viele schwedische Wörter kommen dir bekannt vor, wenn du Englisch kannst.
+Ganze Sätze funktionieren aber oft anders. Die Frage
+<span lang="en">Do you speak Swedish?</span> beginnt zum Beispiel mit
+<span lang="en">do</span>. Auf Schwedisch fängst du mit dem Verb für
+„sprechen“ an: <span lang="sv">Talar du svenska?</span>.
 
-## Eine Verlaufsform bilden
+## Was gerade passiert
 
 <MistakeBox incorrect="Jag är arbetande nu." correct="Jag arbetar nu." lang="sv">
-	Ein einziges Präsens deckt sowohl "I work" als auch "I am working" ab. Wenn
-	die andauernde Handlung wirklich wichtig ist, verwendet das Schwedische eine
-	Konstruktion, kein Partizip: <span lang="sv">Jag håller på att arbeta.</span> oder
-	<span lang="sv">Jag sitter och arbetar.</span> Siehe
-	[Präsens](../../grammar/verbs-time-forms/present/).
+	Dieselbe Form passt für <span lang="en">I work</span> und
+	<span lang="en">I am working</span>. Willst du betonen, dass du mitten
+	in der Arbeit bist, kannst du <span lang="sv">Jag håller på att arbeta.</span>
+	oder <span lang="sv">Jag sitter och arbetar.</span> sagen. Mehr dazu unter
+	[Gegenwart (Präsens)](../../grammar/verbs-time-forms/present/).
 </MistakeBox>
 
-## Zur do-Stütze greifen
+## Fragen und Verneinung ohne do
 
 <LanguageComparison title="Frage ohne do" languages={['en', 'sv']}>
 	<p slot="en">Do you speak Swedish?</p>
@@ -68,7 +74,7 @@ schwedischen Morphologie. Das sind die Muster, die es versehentlich exportiert.
 	<p slot="sv">Jag vet inte.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Fragewort plus Inversion" languages={['en', 'sv']}>
+<LanguageComparison title="Wortstellung nach einem Fragewort" languages={['en', 'sv']}>
 	<p slot="en">Where does she live?</p>
 	<p slot="sv">Var bor hon?</p>
 </LanguageComparison>
@@ -78,27 +84,33 @@ schwedischen Morphologie. Das sind die Muster, die es versehentlich exportiert.
 	<p slot="sv">Såg du det inte?</p>
 </LanguageComparison>
 
-Direkte Fragen verwenden das schon vorhandene <span lang="sv">finit verb</span> statt des englischen
-*do*. Siehe [Fragen](../../grammar/questions-negation/questions/) für den
-wiederverwendbaren Rahmen. Die schwedische Satznegation fügt <span lang="sv">inte</span>
-hinzu; wähle die Negationsform auf [Negation](../../grammar/questions-negation/negation/)
-und platziere <span lang="sv">inte</span> mit
-[Stellung von inte](../../grammar/sentence-structure/inte-placement/).
+In einer Ja-Nein-Frage steht das konjugierte Verb
+(<span lang="sv">finit verb</span>) vor dem Subjekt. Zum Verneinen fügst du
+<span lang="sv">inte</span> („nicht“) hinzu. Englisch verwendet
+<span lang="en">do</span> als Hilfsverb in manchen Fragen und Verneinungen.
+Das schwedische Verb für „tun“ oder „machen“ verwendest du weiterhin, etwa
+in <span lang="sv">Vad gör du?</span> („Was machst du?“).
 
-## Einen eigenen bestimmten Artikel schreiben
+## Die Endung für den bestimmten Artikel
 
 <MistakeBox incorrect="den hus, det stora hus" correct="huset, det stora huset" lang="sv">
-	Bestimmtheit ist eine Endung: <span lang="sv">hus</span> → <span lang="sv">huset</span>, <span lang="sv">bil</span> →
-	<span lang="sv">bilen</span>, Plural <span lang="sv">husen</span>, <span lang="sv">bilarna</span>. Mit einem Adjektiv
-	erscheinen sowohl der Artikel *als auch* die Endung — doppelte Bestimmtheit.
-	Siehe [Substantivformen](../../grammar/nouns-articles/noun-forms/).
+	Der bestimmte Artikel hängt am Wort. Aus <span lang="sv">hus</span>
+	wird <span lang="sv">huset</span>, aus <span lang="sv">bil</span> wird
+	<span lang="sv">bilen</span>. Im Plural lauten die Formen
+	<span lang="sv">husen</span> und <span lang="sv">bilarna</span>. Steht
+	ein Adjektiv davor, kommt meistens noch ein eigener Artikel dazu.
+	Man nennt das [doppelte Bestimmtheit](../../glossary/#dubbel-bestämdhet),
+	weil „der, die, das“ zweimal ausgedrückt wird. Mehr dazu unter
+	[Substantivformen](../../grammar/nouns-articles/noun-forms/).
 </MistakeBox>
 
-## Die Adjektivkongruenz weglassen
+## Adjektivendungen beim Substantiv
 
-Das Englische lässt Adjektive in den Mustern, auf die Anfänger sich stützen,
-meist unflektiert. Schwedische Adjektive ändern sich nach Genus, Numerus und
-Bestimmtheit:
+Auf Englisch bleibt <span lang="en">big</span> in
+<span lang="en">a big house</span> und <span lang="en">big houses</span>
+gleich. Auf Schwedisch kommt es darauf an, ob das Substantiv zu
+<span lang="sv">en</span> oder <span lang="sv">ett</span> gehört, ob du
+eines oder mehrere meinst und ob ein bestimmter Artikel dazugehört.
 
 | Form | Beispiel |
 | --- | --- |
@@ -106,63 +118,61 @@ Bestimmtheit:
 | <span lang="sv">ett</span>-Substantiv | <span lang="sv">ett stort hus</span> |
 | Plural / bestimmt | <span lang="sv">stora hus</span>, <span lang="sv">det stora huset</span> |
 
-Siehe [Adjektivkongruenz](../../grammar/adjectives-adverbs/agreement/).
+Mehr dazu unter [Adjektivendungen](../../grammar/adjectives-adverbs/agreement/).
 
-## for und since
+## Zeitangaben mit for und since
 
 <LanguageComparison title="Dauer" languages={['en', 'sv']}>
 	<p slot="en">I have lived here for three years.</p>
 	<p slot="sv">Jag har bott här i tre år.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Startzeitpunkt" languages={['en', 'sv']}>
+<LanguageComparison title="Beginn" languages={['en', 'sv']}>
 	<p slot="en">I have lived here since 2020.</p>
 	<p slot="sv">Jag har bott här sedan 2020.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Verneinter Zeitraum" languages={['en', 'sv']}>
+<LanguageComparison title="Wie lange ist es her?" languages={['en', 'sv']}>
 	<p slot="en">I haven't seen him for three years.</p>
 	<p slot="sv">Jag har inte sett honom på tre år.</p>
 </LanguageComparison>
 
-Ein Zeitraum ist <span lang="sv">i</span>, ein Startzeitpunkt ist <span lang="sv">sedan</span>, und ein
-verneinter Zeitraum nimmt <span lang="sv">på</span>.
+Mit <span lang="sv">i</span> sagst du, wie lange etwas schon so ist.
+Mit <span lang="sv">sedan</span> sagst du, wann es begonnen hat. Zusammen
+mit <span lang="sv">inte</span> zeigt <span lang="sv">på</span>, wie lange
+etwas schon nicht mehr passiert ist.
 
-## Präpositionen Wort für Wort übersetzen
+## Präpositionen in häufigen Wendungen
 
-Das sind diagnostische Fallen, keine zweite Präpositionen-Referenz. Wenn eine
-Wendung hier nicht aufgeführt ist, nutze die fokussierte Seite zu
+| Englische Wendung | Schwedische Wendung | Häufiger Fehler |
+| --- | --- | --- |
+| <span lang="en">wait for</span> | <span lang="sv">vänta på</span> | <span lang="sv">vänta för</span> |
+| <span lang="en">listen to</span> | <span lang="sv">lyssna på</span> | <span lang="sv">på</span> weglassen, wenn du sagst, wem oder was du zuhörst |
+| <span lang="en">think about</span> | <span lang="sv">tänka på</span> | <span lang="sv">tänka om</span> bedeutet „umdenken“ |
+| <span lang="en">ask for</span> | <span lang="sv">be om</span> | <span lang="sv">be för</span> bedeutet „für jemanden beten“ |
+| <span lang="en">interested in</span> | <span lang="sv">intresserad av</span> | <span lang="sv">intresserad i</span> |
+| <span lang="en">on Monday</span> | <span lang="sv">på måndag</span> | <span lang="sv">i måndag</span> |
+| <span lang="en">in the morning</span> | <span lang="sv">på morgonen</span> | <span lang="sv">i morgonen</span> |
+
+Lerne die ganze schwedische Wendung. Weitere Beispiele findest du unter
 [Präpositionen](../../grammar/prepositions-function-words/prepositions/).
 
-| Englisches Muster | Schwedische Korrektur | Nicht verwechseln mit |
-| --- | --- | --- |
-| wait for | <span lang="sv">vänta på</span> | *vänta för* |
-| listen to | <span lang="sv">lyssna på</span> | <span lang="sv">lyssna</span> ohne Präposition |
-| think about | <span lang="sv">tänka på</span> | *tänka om* (= umdenken) |
-| ask for | <span lang="sv">be om</span> | *be för* |
-| interested in | <span lang="sv">intresserad av</span> | *intresserad i* |
-| on Monday | <span lang="sv">på måndag</span> | *i måndag* |
-| in the morning | <span lang="sv">på morgonen</span> | *i morgonen* |
-
-Die Präposition gehört zur Konstruktion. Nutze diese Tabelle, um einen
-englischen Transferfehler zu erkennen, und schau dann bei
-[Präpositionen](../../grammar/prepositions-function-words/prepositions/) für
-die umfassendere Auswahl nach.
-
-## Die englische Wortstellung nach einem vorangestellten Satzglied beibehalten
+## Wortstellung nach einer Zeitangabe
 
 <MistakeBox incorrect="Idag jag köper en bil." correct="Idag köper jag en bil." lang="sv">
-	Ein vorangestellter Zeitausdruck füllt die erste Position, sodass als
-	Nächstes das <span lang="sv">finit verb</span> kommt und das <span lang="sv">subjekt</span> dahinter rückt. Das
-	Englische behält Subjekt vor Verb bei; übernimm das nicht. Siehe
-	[V2](../../grammar/sentence-structure/v2/).
+	Beginnt ein schwedischer Aussagesatz mit einer Zeitangabe wie
+	<span lang="sv">idag</span>, folgt das konjugierte Verb direkt danach.
+	Das Subjekt steht dahinter. Im Englischen bleibt
+	<span lang="en">I</span> vor dem Verb: <span lang="en">Today I’m buying
+	a car</span>. Mehr dazu unter
+	[Das Verb an zweiter Stelle (V2)](../../grammar/sentence-structure/v2/).
 </MistakeBox>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Übersetze: I am reading a book right now.',
-			answer: 'Jag läser en bok just nu.',
+			prompt: 'Formuliere den Satz so, wie man es auf Schwedisch sagt: Hon är arbetande just nu.',
+			answer: 'Hon arbetar just nu.',
 		},
 		{
 			prompt: 'Übersetze: Do you live in Stockholm?',
@@ -173,8 +183,8 @@ die umfassendere Auswahl nach.
 			answer: 'det stora huset',
 		},
 		{
-			prompt: 'Übersetze: I have worked here for two years.',
-			answer: 'Jag har jobbat här i två år.',
+			prompt: 'Setz die Präposition ein: Jag har bott här ___ två år. (Ich wohne seit zwei Jahren hier.)',
+			answer: 'i',
 		},
 	]}
 />
@@ -183,8 +193,8 @@ die umfassendere Auswahl nach.
 	topics={[
 		{ href: '../../grammar/verbs-time-forms/present/', label: 'Präsens' },
 		{ href: '../../grammar/nouns-articles/noun-forms/', label: 'Substantivformen' },
-		{ href: '../../grammar/adjectives-adverbs/agreement/', label: 'Adjektivkongruenz' },
-		{ href: '../../grammar/sentence-structure/v2/', label: 'V2-Regel' },
+		{ href: '../../grammar/adjectives-adverbs/agreement/', label: 'Adjektivendungen' },
+		{ href: '../../grammar/sentence-structure/v2/', label: 'Das Verb an zweiter Stelle (V2)' },
 		{ href: '../../grammar/questions-negation/questions/', label: 'Fragen' },
 		{ href: '../../grammar/questions-negation/negation/', label: 'Negation' },
 		{ href: '../../grammar/sentence-structure/inte-placement/', label: 'Stellung von inte' },

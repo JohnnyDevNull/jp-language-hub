@@ -1,6 +1,6 @@
 ---
 title: Schwedisch
-description: Einstieg zum Schwedischlernen über Grammatikreferenz, Lernpfad, Alltagssatzmuster, Wortschatz und Transferfehler.
+description: Dein Einstieg ins Schwedische mit Sätzen für den Alltag, Wortschatz, Grammatik und Hilfe bei typischen Fehlern.
 metaLanguage: de
 grammarLanguage: sv
 related:
@@ -11,24 +11,25 @@ related:
   - /learn/swedish/common-mistakes/
 ---
 
-Schwedisch ist heute der zentrale Referenzbaum. Beginne mit dem Lernpfad, wenn
-du eine Reihenfolge möchtest, oder springe direkt zu Grammatik, Wortschatz,
-Satzmustern und typischen Transferfehlern, wenn du etwas Bestimmtes suchst.
+Im Lernpfad findest du einen Einstieg, auch wenn du schon ein bisschen
+Schwedisch kannst. Wenn du eine bestimmte Frage hast, kommst du unten direkt
+zum passenden Thema.
 
-## Hier anfangen
+## Wo fängst du an?
 
-| Wenn du brauchst … | Öffne |
+| Was möchtest du tun? | Passendes Thema |
 | --- | --- |
-| eine geordnete Route durch den Baum | [Lernpfad](./learning-path/) |
-| die Grammatikreferenz | [Grammatiküberblick](./grammar/) |
-| praktische Satzrahmen für den Alltag | [Satzmuster](./sentence-patterns/) |
-| thematischen Wortschatz | [Wortschatz](./vocabulary/) |
-| Diagnose für Transferfehler | [Typische Fehler](./common-mistakes/) |
+| Die Grundlagen Schritt für Schritt lernen | [Lernpfad](./learning-path/) |
+| Eine Regel nachschlagen oder die Wortstellung prüfen | [Grammatik](./grammar/) |
+| Sätze für den Alltag bilden | [Satzmuster](./sentence-patterns/) |
+| Wörter zu Themen wie Essen oder Reisen lernen | [Wortschatz](./vocabulary/) |
+| Herausfinden, warum eine Übersetzung aus dem Deutschen oder Englischen seltsam klingt | [Häufige Fehler](./common-mistakes/) |
 
-## Schnelle Wege
+## Zum schnellen Nachschlagen
 
-- [Aussprache-Grundlagen](./pronunciation-basics/) erklärt das Lautsystem, das
-  schwedische Wörter leichter merkbar macht.
-- [Wichtig](./important/) sammelt besonders nützliche Referenzseiten.
-- [Spickzettel](./cheat-sheets/) bieten kompakte Nachschlageseiten für
-  Endungen, Wortstellung, Verbformen und häufige Funktionswörter.
+- Unter [Grundlagen der Aussprache](./pronunciation-basics/) siehst du, was
+  die Schreibweise über den Klang eines Wortes verrät.
+- Auf der Seite [Wichtigste Regeln](./important/) findest du Regeln für
+  Fragen, Verneinungen und andere Sätze, die du im Alltag oft brauchst.
+- Auf den [Spickzetteln](./cheat-sheets/) findest du Tabellen zu Endungen,
+  Verbformen und Wortstellung.

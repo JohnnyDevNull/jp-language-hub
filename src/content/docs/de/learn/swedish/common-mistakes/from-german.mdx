@@ -1,6 +1,6 @@
 ---
 title: Fehler aus dem Deutschen
-description: Häufige Schwedischfehler, die durch die Übertragung deutscher Grammatikmuster entstehen.
+description: Wo es bei en und ett, Adjektivendungen und der Stellung von inte zu Fehlern aus dem Deutschen kommt.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -33,86 +33,101 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Das deutsche Genus sagt nichts über <span lang="sv">en</span> oder <span lang="sv">ett</span> voraus; die
-  beiden Systeme sind unabhängig voneinander.
-- Schwedisch flektiert das prädikative Adjektiv, wo Deutsch es unverändert
-  lässt: <span lang="sv">Huset är stort.</span>
-- <span lang="sv">inte</span> steht im Hauptsatz direkt nach dem <span lang="sv">finit verb</span>, während
-  deutsches *nicht* ans Satzende wandert.
+- Lerne jedes Substantiv zusammen mit <span lang="sv">en</span> oder
+  <span lang="sv">ett</span>. Am deutschen Artikel kannst du das
+  schwedische Geschlecht nicht erkennen.
+- Auch nach dem Verb kann ein Adjektiv seine Endung ändern:
+  <span lang="sv">Huset är stort.</span>
+- In <span lang="sv">Jag kommer inte</span> steht
+  <span lang="sv">inte</span> („nicht“) nach dem Verb. Wenn die Zeit zuerst
+  steht, kommt es nach dem Subjekt:
+  <span lang="sv">Idag kommer jag inte.</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Deutsch ist die beste verfügbare Brücke zum Schwedischen – genau deshalb
-schleichen sich seine Muster unbemerkt ein. Jeder Eintrag verlinkt zur Regel,
-die den Fehler behebt.
+Im Schwedischen kommen dir viele Wörter aus dem Deutschen bekannt vor.
+„Ein Buch“ heißt zum Beispiel <span lang="sv">en bok</span>, obwohl „Buch“
+im Deutschen sächlich ist. Hier siehst du, bei welchen Artikeln, Endungen
+und Satzmustern sich ein zweiter Blick lohnt.
 
-## en/ett aus dem deutschen Genus erraten
+## En und ett bei Substantiven
 
 <MistakeBox incorrect="ett bok, en brev, en bord" correct="en bok, ett brev, ett bord" lang="sv">
-	*das Buch* heißt <span lang="sv">en bok</span>, *der Brief* heißt <span lang="sv">ett brev</span>, *der
-	Tisch* heißt <span lang="sv">ett bord</span>. Lerne das Genus zusammen mit dem Substantiv
-	und nutze die Endungssignale statt des Deutschen. Siehe
-	[en / ett](../../grammar/nouns-articles/en-ett/).
+	„Ein Buch“ heißt <span lang="sv">en bok</span>, „ein Brief“ heißt
+	<span lang="sv">ett brev</span> und „ein Tisch“ heißt
+	<span lang="sv">ett bord</span>. Auf Deutsch passt dreimal „ein“. Auf
+	Schwedisch sind die Artikel verschieden. Lerne den Artikel mit dem Wort.
+	Mehr dazu unter
+	[Genus: en- und ett-Wörter](../../grammar/nouns-articles/en-ett/).
 </MistakeBox>
 
-## Das prädikative Adjektiv unverändert lassen
+## Adjektivendungen nach „ist“ und „sind“
 
-Deutsch flektiert ein Adjektiv vor einem Substantiv, aber nicht nach *sein*.
-Schwedisch flektiert es in beiden Positionen:
+Bei „ein großes Haus“ hat das Adjektiv die Endung „-es“. In „Das Haus
+ist groß“ fällt sie weg. Im Schwedischen steht bei
+<span lang="sv">ett hus</span> in beiden Fällen ein
+<span lang="sv">-t</span> am Adjektiv. Im Plural endet es auf
+<span lang="sv">-a</span>.
 
-<LanguageComparison title="Attributives Adjektiv" languages={['de', 'sv']}>
+<LanguageComparison title="Das Adjektiv vor dem Substantiv" languages={['de', 'sv']}>
 	<p slot="de">ein großes Haus</p>
 	<p slot="sv">ett stort hus</p>
 </LanguageComparison>
 
-<LanguageComparison title="Prädikatives Adjektiv" languages={['de', 'sv']}>
+<LanguageComparison title="Das Adjektiv nach „ist“" languages={['de', 'sv']}>
 	<p slot="de">Das Haus ist groß.</p>
 	<p slot="sv">Huset är stort.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Prädikatives Adjektiv im Plural" languages={['de', 'sv']}>
+<LanguageComparison title="Das Adjektiv nach „sind“" languages={['de', 'sv']}>
 	<p slot="de">Die Häuser sind groß.</p>
 	<p slot="sv">Husen är stora.</p>
 </LanguageComparison>
 
-Siehe [Adjektivkongruenz](../../grammar/adjectives-adverbs/agreement/).
+Mehr dazu unter [Adjektivendungen](../../grammar/adjectives-adverbs/agreement/).
 
-## sin statt hans/hennes
+## Sin, sitt und sina für das, was dem Subjekt gehört
 
 <MistakeBox
-	incorrect="Anna såg Erik och hans hund. (wenn der Hund Anna gehört)"
-	correct="Anna såg Erik och sin hund."
+	incorrect="Anna gick ut med hennes hund."
+	correct="Anna gick ut med sin hund."
 	lang="sv"
 >
-	Verwende <span lang="sv">sin</span>, <span lang="sv">sitt</span>, <span lang="sv">sina</span>, wenn der Besitzer das
-	<span lang="sv">subjekt</span> desselben Satzes ist; <span lang="sv">hans</span> und <span lang="sv">hennes</span> verweisen auf
-	jemand anderen. Deutsches *sein* deckt beides ab, daher muss die
-	Unterscheidung bewusst getroffen werden. Siehe
+	Ist Annas eigener Hund gemeint, sagst du <span lang="sv">sin</span>.
+	Anna ist hier das Subjekt. „Anna ging mit ihrem Hund raus“ kann auf
+	Deutsch auch heißen, dass der Hund einer anderen Person gehört.
+	Ist eine andere Frau gemeint, steht auf Schwedisch
+	<span lang="sv">hennes</span>. Bei einem <span lang="sv">ett</span>-Wort
+	nimmst du <span lang="sv">sitt</span>, im Plural
+	<span lang="sv">sina</span>. Mehr dazu unter
 	[sin, sitt und sina](../../grammar/pronouns-roles/sin-sitt-sina/).
 </MistakeBox>
 
-## Deutsche Nebensatz-Wortstellung
+## Wortstellung nach „weil“
 
 <MistakeBox
 	incorrect="Jag stannar hemma eftersom jag inte tid har."
 	correct="Jag stannar hemma eftersom jag inte har tid."
 	lang="sv"
 >
-	Deutsch schickt das <span lang="sv">finit verb</span> ans Ende des Nebensatzes. Schwedisch hält das
-	<span lang="sv">finit verb</span> nach Satzadverbialen wie <span lang="sv">inte</span>: <span lang="sv">subjekt</span>, <span lang="sv">inte</span>,
-	<span lang="sv">finit verb</span>, dann der Rest. Siehe
-	[BIFF](../../grammar/sentence-structure/biff/).
+	Der Teil, der mit <span lang="sv">eftersom</span> („weil“) beginnt,
+	ist ein [Nebensatz](../../glossary/#bisats). Ein Nebensatz hängt vom
+	übrigen Satz ab. Im Deutschen steht „habe“ in „weil ich keine Zeit habe“ am
+	Ende. Im Schwedischen steht das konjugierte Verb
+	(<span lang="sv">finit verb</span>) nach <span lang="sv">inte</span>
+	und noch vor <span lang="sv">tid</span>. Mehr dazu unter
+	[Verneinung im Nebensatz (BIFF)](../../grammar/sentence-structure/biff/).
 </MistakeBox>
 
-## Auf der Suche nach dem fehlenden Kasussystem
+## Substantivformen im Satz
 
-Schwedisch hat kein produktives Nominativ-Akkusativ-Dativ-System nach
-deutschem Muster für Substantive, Artikel und Adjektive. Substantive haben
-weiterhin eine Grundform und einen s-Genitiv – ersetze deutsche Kasusendungen
-also nicht mechanisch durch zusätzliche Präpositionen oder Artikelformen:
+Im Deutschen ändert sich die Form je nach Aufgabe im Satz. Als Subjekt
+heißt es „der Mann“. Wenn er etwas bekommt, heißt es „dem Mann“.
+Im Schwedischen steht in beiden Fällen <span lang="sv">mannen</span>.
+Ein <span lang="sv">-s</span> am Wort zeigt, wem etwas gehört.
 
-<LanguageComparison title="Indirektes Objekt ohne Kasusmarkierung" languages={['de', 'sv']}>
+<LanguageComparison title="Wer bekommt das Buch?" languages={['de', 'sv']}>
 	<p slot="de">Ich gebe dem Mann das Buch.</p>
 	<p slot="sv">Jag ger mannen boken.</p>
 </LanguageComparison>
@@ -127,16 +142,21 @@ also nicht mechanisch durch zusätzliche Präpositionen oder Artikelformen:
 	<p slot="sv">med bilen</p>
 </LanguageComparison>
 
-Personalpronomen unterscheiden weiterhin Subjekt- und Objektrolle:
-<span lang="sv">med mig</span>, <span lang="sv">till honom</span>, niemals <span lang="sv">med jag</span>. Siehe
-[Personalpronomen](../../grammar/pronouns-roles/personal-pronouns/) und
-[Besitz](../../grammar/nouns-articles/possession/) für die beiden gezielten
-Nachschlageseiten.
+Pronomen können ihre Form ändern. „Ich“ heißt zum Beispiel
+<span lang="sv">jag</span>, „mit mir“ heißt <span lang="sv">med mig</span>.
+Mehr dazu unter [Personalpronomen](../../grammar/pronouns-roles/personal-pronouns/)
+und [Besitz](../../grammar/nouns-articles/possession/).
 
-## Deutsche Verbpartikeln annehmen
+## Verben mit Partikeln
 
-Deutsche trennbare Präfixe wandern ans Satzende. Eine lose schwedische Partikel
-bleibt direkt hinter dem Verb, und nur <span lang="sv">inte</span> darf dazwischentreten:
+Eine [Verbpartikel](../../glossary/#partikel) ist ein kurzes Wort, das
+zum Verb gehört, etwa <span lang="sv">upp</span> in
+<span lang="sv">gå upp</span> („aufstehen“). In einem deutschen
+Hauptsatz kann der abgetrennte Teil am Ende stehen. Im Schwedischen bleibt
+die Partikel meist in der Nähe des Verbs. Wörter wie
+<span lang="sv">inte</span> („nicht“) oder
+<span lang="sv">ofta</span> („oft“) können dazwischenstehen:
+<span lang="sv">Jag går ofta upp tidigt.</span>
 
 <LanguageComparison title="Lose Partikel" languages={['de', 'sv']}>
 	<p slot="de">Ich stehe um sieben auf.</p>
@@ -144,35 +164,37 @@ bleibt direkt hinter dem Verb, und nur <span lang="sv">inte</span> darf dazwisch
 </LanguageComparison>
 
 <LanguageComparison title="Verneintes Partikelverb" languages={['de', 'sv']}>
-	<p slot="de">Ich mag Fisch nicht.</p>
+	<p slot="de">Ich mag keinen Fisch.</p>
 	<p slot="sv">Jag tycker inte om fisk.</p>
 </LanguageComparison>
 
 Siehe [Partikelverben](../../grammar/verb-patterns-voice/particle-verbs/).
 
-## inte an die Stelle von nicht setzen
+## Die Stellung von inte im Hauptsatz
 
 <MistakeBox incorrect="Jag kommer idag inte." correct="Jag kommer inte idag." lang="sv">
-	Im Hauptsatz steht <span lang="sv">inte</span> direkt nach dem <span lang="sv">finit verb</span>, vor
-	<span lang="sv">adverbial</span> und den meisten <span lang="sv">objekt</span>. Siehe
-	[Stellung von inte](../../grammar/sentence-structure/inte-placement/).
-	Für *kein* verwende <span lang="sv">ingen</span>, <span lang="sv">inget</span>, <span lang="sv">inga</span>:
-	<span lang="sv">Jag har ingen bil.</span>
+	Wenn ein einfacher Aussagesatz mit dem Subjekt beginnt, steht
+	<span lang="sv">inte</span> nach dem konjugierten Verb. Steht die Zeitangabe
+	am Anfang, kann das Subjekt zwischen Verb und
+	<span lang="sv">inte</span> stehen: <span lang="sv">Idag kommer jag inte.</span>
+	„Kein“ vor einem Substantiv heißt <span lang="sv">ingen</span>,
+	<span lang="sv">inget</span> oder <span lang="sv">inga</span>, etwa in
+	<span lang="sv">Jag har ingen bil.</span> („Ich habe kein Auto.“)
 </MistakeBox>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Übersetze: Der Brief ist lang.',
-			answer: 'Brevet är långt. (ett brev, daher långt)',
+			prompt: 'Ergänze die passende Form von lång: Brevet är ___.',
+			answer: 'Brevet är långt.',
 		},
 		{
 			prompt: 'Korrigiere: Jag åker inte till Göteborg eftersom jag tid inte har.',
 			answer: 'Jag åker inte till Göteborg eftersom jag inte har tid.',
 		},
 		{
-			prompt: 'Anna hat Erik und ihre eigene Schwester getroffen. Sag es auf Schwedisch.',
-			answer: 'Anna träffade Erik och sin syster.',
+			prompt: 'Füll die Lücke: Anna gick ut med ___ hund. Der Hund gehört Anna.',
+			answer: 'sin',
 		},
 		{
 			prompt: 'Verneine: Jag tycker om fisk.',
@@ -183,10 +205,10 @@ Siehe [Partikelverben](../../grammar/verb-patterns-voice/particle-verbs/).
 
 <RelatedTopics
 	topics={[
-		{ href: '../../grammar/nouns-articles/en-ett/', label: 'en / ett' },
+		{ href: '../../grammar/nouns-articles/en-ett/', label: 'Genus: en- und ett-Wörter' },
 		{ href: '../../grammar/nouns-articles/possession/', label: 'Besitz' },
 		{ href: '../../grammar/pronouns-roles/personal-pronouns/', label: 'Personalpronomen' },
-		{ href: '../../grammar/adjectives-adverbs/agreement/', label: 'Adjektivkongruenz' },
+		{ href: '../../grammar/adjectives-adverbs/agreement/', label: 'Adjektivendungen' },
 		{ href: '../../grammar/sentence-structure/inte-placement/', label: 'Stellung von inte' },
 		{ href: '../../grammar/verb-patterns-voice/particle-verbs/', label: 'Partikelverben' },
 		{ href: '../../../../false-friends/', label: 'Falsche Freunde' },

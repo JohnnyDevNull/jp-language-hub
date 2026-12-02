@@ -1,6 +1,6 @@
 ---
 title: Wichtigste Regeln
-description: Die als besonders wichtig markierten schwedischen Regeln, nach der jeweils ersten deklarierten CEFR-Stufe gruppiert.
+description: Die häufigsten Regeln fürs Schwedische, nach Sprachniveau geordnet.
 metaLanguage: de
 grammarLanguage: sv
 tags:
@@ -15,52 +15,28 @@ related:
 import { getCollection } from 'astro:content';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
+import { groupImportantRules } from '~/lib/important-rules';
 
-export const TREE_PREFIX = 'learn/swedish/';
-export const LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1'];
-export const UNLEVELLED = 'Jede Stufe';
-
-export const entries = await getCollection(
-	'docs',
-	({ id, data }) => id.startsWith(TREE_PREFIX) && (data.tags ?? []).includes('important'),
-);
-
-export const rules = entries
-	.map(({ id, data }) => ({
-		/* A relative href keeps the base path and the meta locale without this
-		   page having to know either. */
-		href: `../${id.slice(TREE_PREFIX.length)}/`,
-		title: data.title,
-		description: data.description,
-		level: LEVEL_ORDER.find((level) => (data.levels ?? []).includes(level)) ?? UNLEVELLED,
-	}))
-	.sort((a, b) => a.title.localeCompare(b.title, 'en'));
-
-export const groups = [...LEVEL_ORDER, UNLEVELLED]
-	.map((level) => ({ level, rules: rules.filter((rule) => rule.level === level) }))
-	.filter((group) => group.rules.length > 0);
+export const groups = groupImportantRules(await getCollection('docs'), 'de', 'Für jedes Niveau');
 
 <KeyTakeaway>
-- Diese Regeln verändern besonders viele Sätze. Ein Fehler wirkt sich nicht
-  nur auf eine einzelne Konstruktion aus.
-- Die Gruppierung verwendet die erste passende CEFR-Stufe jeder Seite; die
-  alphabetische Liste innerhalb einer Stufe ist eine Hilfe zum Nachschlagen,
-  keine Lernreihenfolge.
-- Diese Seite entsteht aus dem Tag `important`; sie bleibt dadurch mit der
-  Referenz synchron statt eine zweite Liste zum Pflegen zu sein.
+- Hier kannst du Regeln wiederholen, die du im Alltag oft brauchst, etwa
+  die Wortstellung in Fragen.
+- Jede Regel steht bei dem Niveau, ab dem du sie lernen kannst. Innerhalb
+  jedes Niveaus stehen die Themen in alphabetischer Reihenfolge.
 </KeyTakeaway>
 
-Wenn du die Referenz der Reihe nach durcharbeitest, nutze stattdessen den
-[Lernpfad](../learning-path/). Diese Seite beantwortet eine andere Frage: Was
-solltest du wiederholen, wenn etwas falsch klingt und du nicht weißt, welche
-Regel gebrochen wurde?
+Die [Sprachniveaus](../glossary/#cefr) reichen hier von A1 für den Einstieg
+bis C1 für Fortgeschrittene. Wenn du gerade erst Schwedisch lernst, kannst du
+bei A1 anfangen. Der [Lernpfad](../learning-path/) zeigt dir, in welcher
+Reihenfolge du die Themen lernen kannst.
 
 {groups.map((group) => (
 	<section>
 		<h2>{group.level}</h2>
 		<ul>
 			{group.rules.map((rule) => (
-				<li>
+				<li lang={rule.lang}>
 					<a href={rule.href}>{rule.title}</a> — {rule.description}
 				</li>
 			))}
@@ -71,7 +47,7 @@ Regel gebrochen wurde?
 <RelatedTopics
 	topics={[
 		{ href: '../learning-path/', label: 'Lernpfad' },
-		{ href: '../common-mistakes/', label: 'Typische Fehler' },
+		{ href: '../common-mistakes/', label: 'Häufige Fehler' },
 		{ href: '../cheat-sheets/', label: 'Spickzettel' },
 	]}
 />
