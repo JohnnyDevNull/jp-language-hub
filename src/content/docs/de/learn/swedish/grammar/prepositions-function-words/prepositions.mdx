@@ -31,15 +31,22 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Lerne eine Präposition im ganzen Ausdruck, nicht als Übersetzung einer deutschen oder englischen.
-- Ein Verb mit fester Präposition ist eine Einheit: <span lang="sv">vänta på</span>, <span lang="sv">gifta sig med</span>.
-- <span lang="sv">Om en vecka</span> zählt von jetzt vorwärts, <span lang="sv">för en vecka sedan</span> rückwärts.
+- Lerne den ganzen Ausdruck:
+  <span lang="sv">i Malmö</span> heißt „in Malmö“ und
+  <span lang="sv">på Sveavägen</span> heißt „in der Straße Sveavägen“.
+- Zu manchen Verben gehört eine feste Präposition:
+  <span lang="sv">vänta på</span> (warten auf) oder
+  <span lang="sv">gifta sig med</span> (jemanden heiraten).
+- <span lang="sv">Om en vecka</span> heißt „in einer Woche“.
+  <span lang="sv">I en vecka</span> heißt „eine Woche lang“.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Lerne schwedische Präpositionen in vollständigen Ausdrücken. Deutsche oder
-englische Präpositionen sind keine zuverlässige Eins-zu-eins-Übersetzung.
+Präpositionen sind kurze Wörter wie „in“, „an“ oder „zu“.
+<span lang="sv">På biblioteket</span> bedeutet „in der Bibliothek“,
+<span lang="sv">till biblioteket</span> „zur Bibliothek“.
+Lerne die Wörter in ganzen Ausdrücken, die du selbst sagen kannst.
 
 ## Jetzt anwenden
 
@@ -49,7 +56,7 @@ Deutschen oder Englischen.
 | Bedarf | Beginne mit | Beispiel |
 | --- | --- | --- |
 | in einem Land, einer Stadt, Gegend oder einem Raum | <span lang="sv">i</span> | <span lang="sv">Jag bor i Malmö.</span> |
-| an einem Aktivitätsort, in einer Straße, in Verkehrsmitteln | <span lang="sv">på</span> | <span lang="sv">Jag bor på Sveavägen.</span> |
+| an manchen öffentlichen Orten, in einer Straße, in Verkehrsmitteln | <span lang="sv">på</span> | <span lang="sv">Jag bor på Sveavägen.</span> |
 | neben oder bei etwas | <span lang="sv">vid</span> | <span lang="sv">Vi ses vid stationen.</span> |
 | Bewegung zu einem Ziel | <span lang="sv">till</span> | <span lang="sv">Jag går till biblioteket.</span> |
 | Richtung, Strecke oder Schild | <span lang="sv">mot</span> | <span lang="sv">Tåget mot Göteborg.</span> |
@@ -83,12 +90,12 @@ Frage: Geht es um Ort, Richtung, Zeit oder eine feste Verbgruppe? Bei Ort:
 Die Präposition <span lang="sv">till</span> steht, wenn das Ziel der Bewegung gemeint ist,
 <span lang="sv">mot</span> für Richtung, Linie, Schild oder Strecke.
 
-## Häufige feste Wahlen
+## Häufige Ausdrücke
 
 Manche häufigen Wahlen müssen als Ausdruck gespeichert werden:
 
 <LanguageComparison title="Wohnen in einer Straße">
-	<p slot="de">Ich wohne in der Sveavägen.</p>
+	<p slot="de">Ich wohne in der Straße Sveavägen.</p>
 	<p slot="en">I live on Sveavägen.</p>
 	<p slot="sv">Jag bor på Sveavägen.</p>
 </LanguageComparison>
@@ -156,24 +163,28 @@ ein. Bei <span lang="sv">tycka om</span> gehört die betonte Partikel zum Verb u
 Den Betonungstest und die Folgen für die Wortstellung erklärt
 [Partikelverben](../../verb-patterns-voice/particle-verbs/).
 
-## Zeit: wann etwas passiert
+## Zeit und Dauer
 
-| Präposition | Typische Idee | Beispiel |
+| Präposition | Bedeutung | Beispiel |
 | --- | --- | --- |
-| <span lang="sv">på</span> | kommender Wochentag oder Tageszeit | <span lang="sv">Vi ses på måndag.</span> |
-| <span lang="sv">i</span> | feste Ausdrücke für heute und gestern | <span lang="sv">Jag kommer i kväll.</span> |
-| <span lang="sv">om</span> | nach einem Zeitraum ab jetzt | <span lang="sv">Vi ses om en vecka.</span> |
-| <span lang="sv">för … sedan</span> | Zeitraum rückwärts ab jetzt | <span lang="sv">Jag flyttade hit för ett år sedan.</span> |
-| <span lang="sv">i</span> | Dauer | <span lang="sv">Jag bodde i Lund i tre år.</span> |
+| <span lang="sv">på</span> | an einem Wochentag | <span lang="sv">Vi ses på måndag.</span> |
+| <span lang="sv">i</span> | in einigen festen Ausdrücken | <span lang="sv">Jag flyttade hit i våras.</span> |
+| <span lang="sv">om</span> | nach einer bestimmten Zeit, von jetzt an | <span lang="sv">Vi ses om en vecka.</span> |
+| <span lang="sv">för … sedan</span> | vor einer bestimmten Zeit | <span lang="sv">Jag flyttade hit för ett år sedan.</span> |
+| <span lang="sv">i</span> | wie lange etwas dauert | <span lang="sv">Jag bodde i Lund i tre år.</span> |
 | <span lang="sv">under</span> | während | <span lang="sv">Vi reser under sommaren.</span> |
 | <span lang="sv">mellan</span> | zwischen zwei Zeitpunkten | <span lang="sv">Mötet är mellan två och tre.</span> |
 
-Besonders wichtig sind <span lang="sv">om</span> und <span lang="sv">för … sedan</span>: Schwedisch ändert
-die ganze Konstruktion.
-<span lang="sv">På måndag</span> weist auf den kommenden, <span lang="sv">i måndags</span> auf den vorigen
-Montag. <span lang="sv">På måndagar</span> im Plural beschreibt eine Gewohnheit.
+<span lang="sv">Om en vecka</span> sagt, wann etwas passieren wird.
+<span lang="sv">För en vecka sedan</span> sagt, wann es passiert ist.
+<span lang="sv">I en vecka</span> sagt, wie lange es dauert, auch in der
+Zukunft: <span lang="sv">Jag stannar i en vecka</span>
+(Ich bleibe eine Woche lang).
 
-Für Uhrzeiten siehe [Uhrzeit](../../../vocabulary/telling-time/).
+In <span lang="sv">Vi ses på måndag</span> ist der kommende Montag gemeint.
+<span lang="sv">I måndags</span> heißt „letzten Montag“ und
+<span lang="sv">på måndagar</span> „montags“.
+Mehr dazu unter [Uhrzeit](../../../vocabulary/telling-time/).
 
 <MistakeBox title="Typische Fehler">
 	- Übersetze deutsche oder englische Präpositionen nicht mechanisch.
@@ -193,7 +204,7 @@ Speichere den ganzen Ausdruck: <span lang="sv"><strong>bo på en gata</strong></
 	{ prompt: 'Ergänze: Jag väntar ___ bussen.', answer: 'Jag väntar på bussen.' },
 	{ prompt: 'Sage „in einer Woche“ und „vor einer Woche“ auf Schwedisch.', answer: 'om en vecka — för en vecka sedan' },
 	{ prompt: 'Korrigiere: Jag gifte mig henne.', answer: 'Jag gifte mig med henne.' },
-	{ prompt: 'Wähle i, på oder till: Jag går ___ biblioteket.', answer: 'Jag går till biblioteket.' },
+	{ prompt: 'Die Bibliothek ist dein Ziel. Ergänze i, på oder till: Jag går ___ biblioteket.', answer: 'Jag går till biblioteket.' },
 ]} />
 
 <RelatedTopics topics={[

@@ -26,95 +26,61 @@ import LanguageComparison from '~/components/LanguageComparison.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
-import RuleBox from '~/components/RuleBox.astro';
+import SentenceSchema from '~/components/SentenceSchema.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Eine Partikel ist betont und verändert die Bedeutung des Verbs; ein
-  unbetontes kleines Wort nach dem Verb ist eine Präposition.
-- Die Partikel bleibt innerhalb der Verbalphrase und vor dem Objekt, auch vor
-  einem Pronomen: <span lang="sv">Han slog på den.</span>
-- <span lang="sv">Inte</span> steht zwischen dem finiten Verb und der Partikel:
-  <span lang="sv">Jag tycker inte om henne.</span>
+- Ein kurzes Wort kann die Bedeutung eines Verbs ändern.
+  <span lang="sv">Tycka om</span> heißt „mögen“.
+- In <span lang="sv">Han slog på den</span> (Er schaltete es ein)
+  steht <span lang="sv">på</span> vor <span lang="sv">den</span>.
+- In <span lang="sv">Jag tycker inte om henne</span> (Ich mag sie
+  nicht) steht <span lang="sv">inte</span> vor der Partikel.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Ein Partikelverb ist ein Verb plus ein kurzes betontes Wort wie
-<span lang="sv">på</span>, <span lang="sv">av</span>,
-<span lang="sv">om</span>, <span lang="sv">ut</span>, oder
-<span lang="sv">med</span>. Zusammen bilden sie eine Bedeutungseinheit, die sich aus den
-beiden Teilen allein nicht erschließt:
-<span lang="sv">tycka om</span> heißt *mögen*, nicht *über etwas nachdenken*.
+Eine [Verbpartikel](../../../glossary/#partikel) ist ein kurzes Wort,
+das zum Verb gehört und dessen Bedeutung ändern kann.
+<span lang="sv">Gå upp</span> kann „aufstehen“ heißen. In vielen solchen
+Ausdrücken liegt die stärkste Betonung auf dem kurzen Wort.
 
-Partikelverben sind im Alltagsschwedischen extrem häufig, daher lohnt es sich,
-sie von Anfang an als vollständige Einheiten zu lernen.
+## Bedeutung und Betonung
 
-## Jetzt anwenden
+| Was du prüfen kannst | Beispiel |
+| --- | --- |
+| Was bedeutet die ganze Verbindung? | <span lang="sv">Tycka om</span> heißt „mögen“. |
+| Welches Wort ist am stärksten betont? | <span lang="sv">Jag tycker **om** henne.</span> |
+| Gehört das kurze Wort zum Objekt? | In <span lang="sv">Jag **tit**tar på henne</span> beschreibt <span lang="sv">på henne</span>, wen ich anschaue. |
 
-Wenn dir ein Verb begegnet, dem ein kurzes Wort folgt, triff drei schnelle
-Entscheidungen:
+Die Betonung hilft dir, die Partikel zu erkennen. Wenn man eine
+Präposition hervorhebt, kann auch sie betont sein.
 
-1. **Höre auf die Betonung.** Ist das kleine Wort betont und hat das Paar eine
-   besondere Bedeutung, speichere Verb und Partikel zusammen:
-   <span lang="sv">tycka om</span>, <span lang="sv">slå på</span>,
-   <span lang="sv">ta med</span>. Bleibt die Betonung auf dem Verb und weist das kleine Wort
-   nur auf das Objekt hin, behandle es als Präposition:
-   <span lang="sv">titta på någon</span>.
-2. **Halte die Partikel neben dem Verb.** Setze sie vor Nomen- und vor
-   Pronomenobjekte: <span lang="sv">Han slog på radion.</span> ->
-   <span lang="sv">Han slog på den.</span>
-3. **Wende die normale Regel für** <span lang="sv">inte</span> **an.** Im Hauptsatz folgt es
-   dem <span lang="sv">finit verb</span> und steht daher vor der Partikel:
-   <span lang="sv">Jag tycker inte om henne.</span> Siehe
-   [Stellung von inte](../../sentence-structure/inte-placement/) für das
-   vollständige Wortstellungsmuster.
+## Partikel und Objekt
 
-Bist du unsicher, ob ein Paar ein Partikelverb ist, lerne vorerst den ganzen
-Ausdruck und prüfe die Betonung später. Das ist sicherer, als das kleine Wort
-in Analogie zu Deutsch oder Englisch ans Satzende zu stellen.
+Die Partikel steht meist vor dem Objekt: <span lang="sv">Han slog på radion</span>
+(Er schaltete das Radio ein) oder <span lang="sv">Han slog på den</span>
+(Er schaltete es ein). In manchen festen Ausdrücken steht ein
+Reflexivpronomen zuerst, etwa in <span lang="sv">ta sig fram</span>
+(vorankommen).
 
-## Die Partikel trägt die Betonung
+## Die Partikel und inte
 
-Die Betonung ist der zuverlässigste Weg, eine Partikel zu erkennen:
+Bei zwei Verben steht die Partikel hinter dem zweiten Verb:
+<span lang="sv">Jag har tagit med boken</span> (Ich habe das Buch mitgebracht).
+Sieh nach, wo [inte im Satz steht](../../sentence-structure/inte-placement/).
 
-- <span lang="sv">Jag tycker **om** henne.</span> — *Ich mag sie.* Die Partikel
-  <span lang="sv">om</span> ist betont.
-- <span lang="sv">Jag **tit**tar på henne.</span> — *Ich schaue sie an.*
-  Hier ist <span lang="sv">på</span> eine unbetonte Präposition.
-
-<RuleBox title="Regel">
-Ist das kleine Wort nach dem Verb betont und verändert es die Bedeutung des
-Verbs, handelt es sich um eine Partikel. Ist es unbetont und leitet es nur das
-Objekt ein, handelt es sich um eine Präposition.
-</RuleBox>
-
-## Wortstellung: Die Partikel bleibt in der Verbalphrase
-
-Die Partikel steht **vor** dem Objekt, egal ob Nomen oder Pronomen. Ohne ein
-dazwischentretendes Satzadverbial folgt sie direkt auf das Verb:
-
-- <span lang="sv">Han slog på radion.</span> — *Er schaltete das Radio ein.*
-- <span lang="sv">Han slog på den.</span> — *Er schaltete es ein.*
-
-Genau hier verursachen englische Gewohnheiten Fehler: Englisch kann das Verb
-trennen (*switch it on*), Schwedisch nicht.
-
-In einer zusammengesetzten Zeitform folgt die Partikel dem Supinum:
-
-<p lang="sv">Jag har tagit med boken.</p>
-
-### Verneinung steht zwischen Verb und Partikel
-
-<span lang="sv">Inte</span> steht nach dem finiten Verb und daher
-**vor** der Partikel:
-
-- <span lang="sv">Jag tycker inte om henne.</span>
-- <span lang="sv">Han slog inte på radion.</span>
-
-Siehe [Stellung von inte](../../sentence-structure/inte-placement/) für
-das allgemeine Muster.
+<SentenceSchema
+	caption="Die Partikel nach dem Verb"
+	rowHeader="Aussagesatz"
+	columns={['1 fundament', '2 finit verb', 'satsadverbial', 'infinit verb', 'adverbial']}
+	rows={[
+		{ label: 'Ein Verb', cells: ['Han', 'gick', '', '', 'upp.'] },
+		{ label: 'Mit inte', cells: ['Han', 'gick', 'inte', '', 'upp.'] },
+		{ label: 'Zwei Verben', cells: ['Han', 'har', 'inte', 'gått', 'upp.'] },
+	]}
+/>
 
 ## Direkter Vergleich
 
@@ -173,10 +139,10 @@ Bedeutung.
 | <span lang="sv">hålla på att</span> + Infinitiv | etwas beinahe tun | <span lang="sv">Jag höll på att ramla.</span> — *Ich wäre beinahe gefallen.* |
 | allein stehend | dabeibleiben, weitermachen | <span lang="sv">Han höll på i timmar.</span> — *Er machte stundenlang weiter.* |
 
-Die letzten beiden Zeilen teilen dieselbe Konstruktion, nur der Kontext
-unterscheidet sie. Präsens beschreibt meist eine andauernde Handlung, während
-Präteritum mit einem Verb wie <span lang="sv">ramla</span> oder
-<span lang="sv">tappa</span> meist *beinahe* bedeutet.
+Die zweite und dritte Zeile nutzen dieselbe Form. Aus der Handlung
+und dem Zusammenhang ergibt sich, ob sie gerade lief oder fast geschah.
+<span lang="sv">Jag höll på att laga mat när du ringde</span> heißt
+„Ich war gerade am Kochen, als du anriefst“.
 
 ### <span lang="sv">passa på</span>
 
@@ -213,7 +179,7 @@ Ohne die Partikel ist <span lang="sv">passa</span> ein ganz anderes Verb:
 | + Kleidungsstück | anziehen | <span lang="sv">Ta på dig jackan.</span> — *Zieh deine Jacke an.* |
 | + abstraktes Nomen | übernehmen, auf sich nehmen | <span lang="sv">Han tog på sig ansvaret.</span> — *Er übernahm die Verantwortung.* |
 
-## Getrennte und präfigierte Formen
+## Getrennt und zusammengeschrieben
 
 Manche Partikelverben existieren auch als zusammengeschriebene, präfigierte
 Form. Die präfigierte Form ist meist formeller und bedeutet oft etwas deutlich
@@ -247,26 +213,26 @@ zusammengeschrieben: <span lang="sv">radion är påslagen</span>,
 <MemoryTip>
 Sprich das Verb laut aus und höre auf den Takt. <span lang="sv">tycka **OM**</span>
 hat sein Gewicht auf der Partikel; <span lang="sv">**TIT**ta på</span> hat es auf
-dem Verb. Die Betonung verrät dir, mit welchem der beiden du es zu tun hast.
+dem Verb. Lerne die Bedeutung des ganzen Ausdrucks zusammen mit der Betonung.
 </MemoryTip>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Ersetze das Objekt durch ein Pronomen: Han slog på radion.',
+			prompt: 'Ersetze das Radio durch ein Pronomen: Han slog på radion.',
 			answer: 'Han slog på den.',
 		},
 		{
-			prompt: 'Verneine: Jag tycker om henne.',
+			prompt: 'Füge inte ein: Jag tycker om henne.',
 			answer: 'Jag tycker inte om henne.',
 		},
 			{
 				prompt:
-					'Behalte die Präposition im Satz: Jag tittar på henne.',
-				answer: 'Jag tittar på henne.',
+					'Füge inte ein: Jag tittar på henne.',
+				answer: 'Jag tittar inte på henne.',
 			},
 		{
-			prompt: 'Sage auf Schwedisch mit hålla på: „Ich koche gerade.“',
+			prompt: 'Sage mit hålla på: „Ich koche gerade.“',
 			answer: 'Jag håller på att laga mat.',
 		},
 	]}

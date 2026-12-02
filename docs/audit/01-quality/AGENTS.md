@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — D5 brought the German explanations of verb patterns,
+  passive forms and prepositions in line with S5. Quality, build and
+  length checks passed, and the examples, sentence tables and answers
+  match the English source. Native German review is pending. Next: V5.
+
 - 2026-12-02 — S5 audited and fixed eleven Swedish verb, preposition and
   connector pages. It corrected particle word order and stress,
   explained the difference between a future time and a duration, and

@@ -1,5 +1,5 @@
 ---
-title: Konnektoren
+title: Verbindungswörter
 description: Wähle schwedische Verbindungswörter für Ergänzung, Gegensatz, Alternativen, Gründe, Folgen, Bedingungen und Beispiele.
 metaLanguage: de
 grammarLanguage: sv
@@ -30,19 +30,21 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Wähle den Konnektor nach der Beziehung: Ergänzung, Gegensatz, Alternative,
-  Grund, Folge, Bedingung oder Beispiel.
-- Konnektoren können Hauptsätze verbinden, Nebensätze einleiten oder als
-  Adverbien auf vorherige Information verweisen.
-- Wenn ein Konnektor die Wortstellung beeinflusst, gilt die kanonische
-  Satzseite: V2 im Hauptsatz, Nebensatzstellung im Nebensatz.
+- <span lang="sv">Och</span> heißt „und“,
+  <span lang="sv">men</span> „aber“ und
+  <span lang="sv">eller</span> „oder“.
+- <span lang="sv">Eftersom</span> leitet einen Grund ein.
+  <span lang="sv">Därför</span> zeigt, was daraus folgt.
+- Steht <span lang="sv">därför</span> am Anfang, kommt das Verb danach:
+  <span lang="sv">Därför stannade jag hemma</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedische Konnektoren verbinden einen Gedanken mit dem nächsten. Diese Seite
-ist eine Entscheidungshilfe: Sie zeigt die passende Wortfamilie und die Seite
-für die Wortstellung, wenn der Konnektor die Satzform verändert.
+Diese Wörter verbinden Satzteile oder Gedanken. Zum Beispiel
+heißt <span lang="sv">Jag stannade hemma eftersom jag var sjuk</span>
+„Ich blieb zu Hause, weil ich krank war“. In der Tabelle findest du
+die passende Verbindung für das, was du sagen möchtest.
 
 ## Jetzt anwenden
 
@@ -58,7 +60,7 @@ für die Wortstellung, wenn der Konnektor die Satzform verändert.
 
 ## Ergänzung, Gegensatz und Alternativen
 
-Die kleinsten Konnektoren verbinden Wörter, Wortgruppen oder Sätze:
+Die kleinsten Verbindungswörter verbinden Wörter, Wortgruppen oder Sätze:
 
 - <span lang="sv">Jag dricker kaffe och te.</span>
 - <span lang="sv">Jag vill gå, men jag hinner inte.</span>
@@ -70,16 +72,21 @@ am Anfang des nächsten Hauptsatzes, gilt [V2](../../sentence-structure/v2/).
 
 ## Gründe und Folgen
 
-Verwende einen Grund-Konnektor, wenn der zweite Satz erklärt, warum etwas
+Verwende einen Wort wie eftersom, wenn der zweite Satz erklärt, warum etwas
 geschah:
 
 - <span lang="sv">Jag stannade hemma eftersom jag var sjuk.</span>
 - <span lang="sv">Jag stannade hemma därför att jag var sjuk.</span>
 
-Verwende einen Folgen-Konnektor, wenn der zweite Satz sagt, was daraus folgte:
+Verwende einen Wort wie därför, wenn der zweite Satz sagt, was daraus folgte:
 
 - <span lang="sv">Jag var sjuk. Därför stannade jag hemma.</span>
 - <span lang="sv">Det regnade, så vi stannade inne.</span>
+
+Nach <span lang="sv">så</span> kommt hier zuerst das Subjekt
+<span lang="sv">vi</span>. Wenn du <span lang="sv">Det regnade. Därför
+stannade vi inne</span> sagst, folgt das Verb auf
+<span lang="sv">därför</span>.
 
 <span lang="sv">Därför</span> und <span lang="sv">därför att</span> sind leicht zu verwechseln, weil sie mit
 demselben Wort beginnen. Den genauen Gegensatz behandelt
@@ -146,15 +153,15 @@ einen Gegensatz, erkläre mit <span lang="sv">eftersom</span>, zeige eine Folge 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Wähle einen Konnektor: „Ich blieb zu Hause, weil ich krank war.“',
-			answer: 'Jag stannade hemma eftersom jag var sjuk. / Jag stannade hemma därför att jag var sjuk.',
+			prompt: 'Verwende eftersom: „Ich blieb zu Hause, weil ich krank war.“',
+			answer: 'Jag stannade hemma eftersom jag var sjuk.',
 		},
 		{
-			prompt: 'Wähle einen Folgen-Konnektor: „Ich war krank. Deshalb blieb ich zu Hause.“',
+			prompt: 'Sag auf Schwedisch: „Ich war krank. Deshalb blieb ich zu Hause.“',
 			answer: 'Jag var sjuk. Därför stannade jag hemma.',
 		},
 		{
-			prompt: 'Ergänze eine Beispielsmarkierung: Jag gillar svensk mat, ___ köttbullar.',
+			prompt: 'Ergänze das schwedische „zum Beispiel“: Jag gillar svensk mat, ___ köttbullar.',
 			answer: 'Jag gillar svensk mat, till exempel köttbullar.',
 		},
 	]}

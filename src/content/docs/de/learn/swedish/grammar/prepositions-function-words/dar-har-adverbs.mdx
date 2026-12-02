@@ -1,6 +1,6 @@
 ---
 title: där- und här-Adverbien
-description: Verstehe därför, därmed, härmed und varav und halte därför von därför att auseinander.
+description: So unterscheidest du därför und därför att, här und hit sowie där und dit.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -30,19 +30,23 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">där</span>, <span lang="sv">här</span> und <span lang="sv">var</span> bilden mit einer Präposition ein
-  Wort, genau wie deutsch <span lang="de">darum</span> oder <span lang="de">hiermit</span>.
-- <span lang="sv">Därför</span> bedeutet *deshalb* und hat das Verb an zweiter Stelle;
-  <span lang="sv">därför att</span> bedeutet *weil* und eröffnet einen Nebensatz.
-- Für Ort stehen <span lang="sv">här</span> und <span lang="sv">där</span>, für Richtung <span lang="sv">hit</span> und <span lang="sv">dit</span>.
+- Wörter wie <span lang="sv">därför</span> und
+  <span lang="sv">härmed</span> verbinden zwei kleine Wörter, ähnlich wie
+  „darum“ und „hiermit“ im Deutschen.
+- <span lang="sv">Därför</span> bedeutet „deshalb“. Steht es am Anfang,
+  kommt danach das Verb.
+- <span lang="sv">Här</span> und <span lang="sv">där</span> zeigen,
+  wo etwas ist. <span lang="sv">Hit</span> und <span lang="sv">dit</span>
+  zeigen, wohin es geht.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedisch verbindet <span lang="sv">där</span>, <span lang="sv">här</span> und <span lang="sv">var</span> mit einer
-Präposition zu einem Wort. Deutschsprachige kennen das Prinzip aus
-<span lang="de">darum</span>, <span lang="de">damit</span> und
-<span lang="de">hiermit</span>; schwedische Wörter entstehen genauso.
+<span lang="sv">Därför</span> heißt „aus diesem Grund“.
+<span lang="sv">Därför att</span> leitet den Grund selbst ein.
+Auch andere Wörter mit <span lang="sv">här-</span>,
+<span lang="sv">där-</span> oder <span lang="sv">var-</span> können sich
+auf etwas bereits Genanntes beziehen.
 
 ## Das Muster
 
@@ -70,11 +74,16 @@ und <span lang="sv">varför</span> sind alltagssprachlich. <span lang="sv">Härm
 sie, aber beim Sprechen ist Präposition + <span lang="sv">det</span> normal:
 <span lang="sv">Jag är intresserad av det</span> statt <span lang="sv">Jag är intresserad därav</span>.
 
-## därför und därför att sind nicht dasselbe
+Ein Beispiel mit <span lang="sv">varav</span>:
+<span lang="sv">Tre personer kom, varav två barn</span>.
+Drei Personen kamen, darunter zwei Kinder.
 
-Hier passieren die entscheidenden Fehler. <span lang="sv">Därför</span> allein bedeutet
-*deshalb* und leitet einen Hauptsatz ein. <span lang="sv">Därför att</span> bedeutet *weil*
-und leitet einen Nebensatz ein.
+## Därför und därför att
+
+<span lang="sv">Därför</span> bedeutet „aus diesem Grund“. Es kann
+am Anfang oder weiter hinten stehen: <span lang="sv">Jag stannade
+därför hemma</span> (Ich blieb deshalb zu Hause).
+<span lang="sv">Därför att</span> bedeutet „weil“ und leitet einen Nebensatz ein.
 
 - <span lang="sv">Jag var sjuk. Därför stannade jag hemma.</span> — *Ich war krank. Deshalb blieb ich zu Hause.*
 - <span lang="sv">Jag stannade hemma därför att jag var sjuk.</span> — *Ich blieb zu Hause, weil ich krank war.*
@@ -105,7 +114,7 @@ eigene Form:
 - <span lang="sv">Jag bor här.</span> — *Ich wohne hier.*
 - <span lang="sv">Kom hit!</span> — *Komm her!* 
 - <span lang="sv">Hon arbetar där.</span> — *Sie arbeitet dort.*
-- <span lang="sv">Vi åker dit i morgon.</span> — *Wir fahren morgen dorthin.*
+- <span lang="sv">Vi åker dit imorgon.</span> — *Wir fahren morgen dorthin.*
 
 Die Fragewörter folgen derselben Trennung: <span lang="sv">var</span> fragt nach dem Ort,
 <span lang="sv">vart</span> nach der Richtung. Siehe [Fragewörter](../../questions-negation/question-words/).
@@ -150,10 +159,10 @@ deshalb, Verb an zweiter Stelle. <span lang="sv"><strong>… därför att jag va
 
 <QuickCheck
 	items={[
-		{ prompt: 'här oder hit: Kom ___!', answer: 'Kom hit!' },
-		{ prompt: 'här oder hit: Jag bor ___.', answer: 'Jag bor här.' },
+		{ prompt: 'Ergänze här oder hit: Kom ___!', answer: 'Kom hit!' },
+		{ prompt: 'Ergänze här oder hit: Jag bor ___.', answer: 'Jag bor här.' },
 		{ prompt: 'Korrigiere: Jag stannade hemma därför jag var sjuk.', answer: 'Jag stannade hemma därför att jag var sjuk.' },
-		{ prompt: 'Führe mit Därför fort: Jag var sjuk. + Jag stannade hemma.', answer: 'Därför stannade jag hemma.' },
+		{ prompt: 'Schreibe den zweiten Satz mit Därför am Anfang: Jag var sjuk. Jag stannade hemma.', answer: 'Därför stannade jag hemma.' },
 	]}
 />
 
@@ -162,7 +171,7 @@ deshalb, Verb an zweiter Stelle. <span lang="sv"><strong>… därför att jag va
 		{ href: '../../sentence-structure/v2/', label: 'V2-Regel' },
 		{ href: '../../sentence-structure/subordinate-clauses/', label: 'Nebensätze' },
 		{ href: '../prepositions/', label: 'Präpositionen' },
-		{ href: '../connectors/', label: 'Konnektoren' },
+		{ href: '../connectors/', label: 'Verbindungswörter' },
 		{ href: '../../questions-negation/question-words/', label: 'Fragewörter' },
 	]}
 />
