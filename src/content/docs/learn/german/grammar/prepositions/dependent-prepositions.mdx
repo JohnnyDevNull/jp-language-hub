@@ -3,6 +3,7 @@ title: "Dependent prepositions"
 description: "Learn frequent German verb- and adjective-plus-preposition combinations as reusable phrases."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -16,6 +17,7 @@ related:
   - /learn/german/grammar/cases/cases-as-roles/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -23,11 +25,7 @@ import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
-<KeyTakeaway>
-- Learn a dependent preposition together with the verb or adjective that selects it.
-- The combination fixes the meaning; the preposition then fixes the case of a following noun phrase.
-- Keep the whole phrase: <span lang="de">warten auf + Akkusativ</span>, not just <span lang="de">warten</span>.
-</KeyTakeaway>
+<KeyTakeaway>Learn the preposition and case with the verb or adjective: <span lang="de">warten auf</span> with the accusative, <span lang="de">teilnehmen an</span> with the dative.</KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
@@ -52,10 +50,7 @@ Store the pattern in three parts: **word + preposition + case**.
 
 ## Core rule
 
-The verb or adjective chooses the preposition; the preposition chooses the
-case. Compare <span lang="de">warten auf den Bus</span> (accusative) with
-<span lang="de">abhängen von der Entscheidung</span> (dative). The case is not chosen by
-the English translation of *for* or *on*.
+Learn the preposition and case with the verb or adjective. <span lang="de">Denken an</span> takes the accusative in <span lang="de">Sie denkt an den Termin</span>. <span lang="de">Teilnehmen an</span> takes the dative in <span lang="de">Sie nimmt an einem Kurs teil</span>. The same preposition can have different cases in different patterns.
 
 ### Make the phrase productive
 
@@ -70,6 +65,20 @@ With a thing or idea, a da-compound is often more natural:
 For a person, keep the preposition and pronoun separate:
 <span lang="de">Ich warte auf ihn</span>. See [Prepositional adverbs](../prepositional-adverbs/)
 for that distinction.
+
+## Direct comparison
+
+<LanguageComparison title="Waiting for the bus">
+	<p slot="de">Ich warte auf den Bus.</p>
+	<p slot="en">I’m waiting for the bus.</p>
+	<p slot="sv">Jag väntar på bussen.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Joining a meeting">
+	<p slot="de">Sie nimmt an der Sitzung teil.</p>
+	<p slot="en">She’s attending the meeting.</p>
+	<p slot="sv">Hon deltar i mötet.</p>
+</LanguageComparison>
 
 <MistakeBox
 	incorrect="Ich warte für den Bus."
@@ -92,7 +101,7 @@ Write the preposition into the vocabulary entry: <span lang="de">warten auf</spa
 		{ prompt: 'Complete: Ich warte ___ den Zug.', answer: 'auf' },
 		{ prompt: 'Case in “Sie ist stolz auf ihren Sohn”?', answer: 'Akkusativ' },
 		{ prompt: 'Complete: Das hängt ___ der Zeit ab.', answer: 'von' },
-		{ prompt: 'Person: Ich spreche ___ ihm.', answer: 'mit' },
+		{ prompt: 'Use ein in the right form: Sie nimmt an ___ Kurs teil.', answer: 'Sie nimmt an einem Kurs teil.' },
 	]}
 />
 
@@ -100,7 +109,7 @@ Write the preposition into the vocabulary entry: <span lang="de">warten auf</spa
 	topics={[
 		{ href: '../', label: 'Prepositions' },
 		{ href: '../prepositions-and-case/', label: 'Prepositions And Case' },
-		{ href: '../prepositional-adverbs/', label: 'Prepositional Adverbs' },
+		{ href: '../prepositional-adverbs/', label: 'Prepositional adverbs' },
 		{ href: '../../cases/cases-as-roles/', label: 'Cases As Roles' },
 	]}
 />

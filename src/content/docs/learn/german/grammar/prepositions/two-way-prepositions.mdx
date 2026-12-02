@@ -3,6 +3,7 @@ title: "Two-way prepositions"
 description: "Choose accusative for direction and dative for location after German two-way prepositions."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -17,63 +18,58 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Two-way prepositions choose accusative for “where to?”
-- They choose dative for “where?”
-- The verb often helps: stellen/legen/setzen are direction; stehen/liegen/sitzen are location.
+For place phrases with two-way prepositions, use the accusative for a destination and the dative for the place where something happens.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Two-way prepositions are the bridge between case and movement: the same preposition can take two cases.
+<span lang="de">Ich laufe in den Park</span> means I run into the park. <span lang="de">Ich laufe im Park</span> means I run in the park. Both involve running. Only the first names a destination.
 
-## Use this now
+## Ask where or where to
 
-Ask one question: <span lang="de">wohin?</span> gives accusative; <span lang="de">wo?</span> gives dative. <span lang="de">Ich lege das Buch auf den Tisch</span>; <span lang="de">Das Buch liegt auf dem Tisch</span>.
+The nine [two-way prepositions](../../../glossary/#wechselpräposition) are <span lang="de">an</span>, <span lang="de">auf</span>, <span lang="de">hinter</span>, <span lang="de">in</span>, <span lang="de">neben</span>, <span lang="de">über</span>, <span lang="de">unter</span>, <span lang="de">vor</span> and <span lang="de">zwischen</span>.
 
-## Core rule
+| Question | Case | Example |
+| --- | --- | --- |
+| <span lang="de">Wohin?</span> Where to? | Accusative | <span lang="de">Ich lege das Buch auf den Tisch.</span> |
+| <span lang="de">Wo?</span> Where? | Dative | <span lang="de">Das Buch liegt auf dem Tisch.</span> |
+| <span lang="de">Wo?</span> Where does the action take place? | Dative | <span lang="de">Die Kinder spielen hinter dem Haus.</span> |
 
-The two-way set is <span lang="de">an, auf, hinter, in, neben, über, unter, vor, zwischen</span>. Direction into a target takes accusative; static position takes dative.
+This method is for place phrases. Learn the case separately with a dependent pattern such as <span lang="de">auf den Bus warten</span>.
 
-Movement alone is not enough: <span lang="de">Ich laufe im Park</span> stays
-dative because the park is the location, while <span lang="de">Ich laufe in den
-Park</span> is accusative because it names the destination. Let the question
-<span lang="de">wo?</span> or <span lang="de">wohin?</span>, not the verb alone,
-decide.
+## Direct comparison
 
+<LanguageComparison title="Running into a place">
+	<p slot="de">Ich laufe in den Park.</p>
+	<p slot="en">I run into the park.</p>
+	<p slot="sv">Jag springer in i parken.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Das Buch liegt auf den Tisch."
-	correct="Das Buch liegt auf dem Tisch."
-	lang="de"
->
-	Static location answers <span lang="de">wo?</span>, so the two-way preposition takes dative.
-</MistakeBox>
-
-<MemoryTip>
-Movement to a target: accusative. Resting at a place: dative.
-</MemoryTip>
+<LanguageComparison title="Running within a place">
+	<p slot="de">Ich laufe im Park.</p>
+	<p slot="en">I run in the park.</p>
+	<p slot="sv">Jag springer i parken.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Wohin: Ich stelle die Tasse auf ___ Tisch.', answer: 'den Tisch' },
-		{ prompt: 'Wo: Die Tasse steht auf ___ Tisch.', answer: 'dem Tisch' },
-		{ prompt: 'Name three two-way prepositions.', answer: 'in, auf, unter' },
+		{ prompt: "The cup is already on the table. Complete: Die Tasse steht auf ___ Tisch.", answer: "Die Tasse steht auf dem Tisch." },
+		{ prompt: "Move the cup onto the table. Complete: Ich stelle die Tasse auf ___ Tisch.", answer: "Ich stelle die Tasse auf den Tisch." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../prepositions-and-case/', label: 'Prepositions And Case' },
-		{ href: '../../cases/accusative/', label: 'Accusative' },
-		{ href: '../../cases/dative/', label: 'Dative' },
+		{ href: '../prepositions-and-case/', label: "Prepositions and case" },
+		{ href: '../dependent-prepositions/', label: "Dependent prepositions" },
+		{ href: '../../cases/accusative/', label: "Accusative" },
+		{ href: '../../cases/dative/', label: "Dative" },
 	]}
 />

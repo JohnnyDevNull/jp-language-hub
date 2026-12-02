@@ -3,6 +3,7 @@ title: "Prepositions and case"
 description: "Use German prepositions as reliable case triggers."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -19,70 +20,55 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Some prepositions always take accusative, some always take dative, and some choose by meaning.
-- Two-way prepositions use accusative for direction and dative for location.
-- Learn frequent preposition phrases as chunks, not word-for-word translations.
+Learn how each preposition is used. It may take one case in a familiar pattern, vary with the meaning, or belong to a particular expression.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Prepositions are where case becomes practical. The small word often decides the case of the whole phrase.
+<span lang="de">Ich fahre mit dem Bus in den Park.</span> The article <span lang="de">dem</span> follows <span lang="de">mit</span>. The article <span lang="de">den</span> follows <span lang="de">in</span> here because the park is the destination.
 
-## Use this now
+## Choose the pattern first
 
-| Preposition type | Case | Example |
-| --- | --- | --- |
-| fixed accusative | accusative | <span lang="de">durch den Park</span> |
-| fixed dative | dative | <span lang="de">mit dem Bus</span> |
-| two-way direction | accusative | <span lang="de">in den Park gehen</span> |
-| two-way location | dative | <span lang="de">im Park sein</span> |
+A [preposition](../../../glossary/#präposition) such as <span lang="de">mit</span> introduces a phrase. The pattern tells you which case to use for its noun or pronoun.
 
-## Core rule
+| Pattern | Example |
+| --- | --- |
+| Common accusative preposition | <span lang="de">durch den Park</span> |
+| Common dative preposition | <span lang="de">mit dem Bus</span> |
+| Genitive in careful writing | <span lang="de">wegen des Wetters</span> |
+| Two-way preposition with a destination | <span lang="de">in den Park fahren</span> |
+| The same preposition with a location | <span lang="de">im Park spazieren gehen</span> |
+| Preposition with a particular verb | <span lang="de">auf den Bus warten</span> |
 
-When a preposition belongs to a phrase, choose the case from the preposition pattern before you think about the noun phrase in isolation.
+Once you have the case, choose the article. The masculine phrase <span lang="de">der Park</span> becomes <span lang="de">den Park</span> in the accusative and <span lang="de">dem Park</span> in the dative. <span lang="de">In dem</span> commonly combines to <span lang="de">im</span>.
 
-Separate two decisions: first identify the preposition pattern, then inflect
-the noun phrase. A phrase such as <span lang="de">mit dem neuen Bus</span>
-contains a fixed dative preposition, while <span lang="de">in den neuen Park</span>
-uses accusative because it expresses a destination. Verb- or adjective-led
-combinations are collected on [Dependent prepositions](../dependent-prepositions/).
+## Direct comparison
 
-
-
-<MistakeBox
-	incorrect="Ich gehe mit den Bus."
-	correct="Ich gehe mit dem Bus."
-	lang="de"
->
-	Do not translate English “with the” mechanically; <span lang="de">mit</span> requires dative.
-</MistakeBox>
-
-<MemoryTip>
-Treat the preposition as a case switch attached to the phrase.
-</MemoryTip>
+<LanguageComparison title="Taking the bus">
+	<p slot="de">Ich fahre mit dem Bus.</p>
+	<p slot="en">I’m going by bus.</p>
+	<p slot="sv">Jag åker buss.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Case after für?', answer: 'Akkusativ' },
-		{ prompt: 'Case after bei?', answer: 'Dativ' },
-		{ prompt: 'Where to: in den Park or im Park?', answer: 'in den Park' },
+		{ prompt: "Choose the usual definite article in Ich fahre mit ___ Bus.", answer: "Ich fahre mit dem Bus." },
+		{ prompt: "Which form gives a destination: in den Park or im Park?", answer: "in den Park" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../../cases/cases-as-roles/', label: 'Cases As Roles' },
-		{ href: '../accusative-prepositions/', label: 'Accusative Prepositions' },
-		{ href: '../dative-prepositions/', label: 'Dative Prepositions' },
-		{ href: '../two-way-prepositions/', label: 'Two Way Prepositions' },
-		{ href: '../prepositional-adverbs/', label: 'Prepositional Adverbs' },
+		{ href: '../accusative-prepositions/', label: "Accusative prepositions" },
+		{ href: '../dative-prepositions/', label: "Dative prepositions" },
+		{ href: '../two-way-prepositions/', label: "Two-way prepositions" },
+		{ href: '../dependent-prepositions/', label: "Dependent prepositions" },
 	]}
 />

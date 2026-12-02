@@ -3,6 +3,7 @@ title: "Genitive prepositions"
 description: "Recognize formal German prepositions that take genitive."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - B1
   - B2
@@ -15,62 +16,60 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Trotz, während, wegen, and statt often take genitive in standard writing.
-- Dative variants are common in speech for some prepositions.
-- Reading formal German is easier when you recognize the genitive signal.
+In careful writing, use the genitive with <em lang="de">wegen</em>, <em lang="de">während</em>, <em lang="de">trotz</em> and <em lang="de">statt</em> in phrases like these.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Genitive prepositions are less urgent for first speaking, but important for reading, writing, and formal style.
+<span lang="de">Wegen des Regens bleiben wir zu Hause</span> says why we are staying home. The article <span lang="de">des</span> and the ending in <span lang="de">Regens</span> mark the [genitive](../../../glossary/#genitiv).
 
-## Use this now
+## Read the noun phrase
 
-Expect genitive in careful writing after <span lang="de">trotz</span>, <span lang="de">während</span>, <span lang="de">wegen</span>, and <span lang="de">statt</span>.
+| Meaning | Example |
+| --- | --- |
+| Because of | <span lang="de">wegen des Regens</span> |
+| During | <span lang="de">während der Woche</span> |
+| In spite of | <span lang="de">trotz des Sturms</span> |
+| Instead of | <span lang="de">statt eines Treffens</span> |
 
-## Core rule
+Many masculine and neuter nouns add <span lang="de">-s</span> or <span lang="de">-es</span>, as in <span lang="de">des Treffens</span> and <span lang="de">des Windes</span>. The feminine noun in <span lang="de">der Woche</span> keeps its form.
 
-A genitive preposition assigns genitive to the following noun phrase: <span lang="de">wegen des Regens</span>, <span lang="de">während der Woche</span>.
+## Recognize variants
 
-The standard written pattern is <span lang="de">wegen des Wetters</span>,
-<span lang="de">während des Gesprächs</span>, and
-<span lang="de">statt eines Treffens</span>. In speech, dative variants such as
-<span lang="de">wegen dem Wetter</span> are widespread; recognize them, but use
-genitive in careful writing and in formal reference examples.
+You may hear <span lang="de">wegen dem Wetter</span> or <span lang="de">während dem Gespräch</span> in speech. For a careful written version of these phrases, use <span lang="de">wegen des Wetters</span> and <span lang="de">während des Gesprächs</span>. Some fixed expressions, including <span lang="de">trotz allem</span>, use the dative.
 
+## Direct comparison
 
+<LanguageComparison title="Because of the rain">
+	<p slot="de">Wegen des Regens bleiben wir zu Hause.</p>
+	<p slot="en">We’re staying home because of the rain.</p>
+	<p slot="sv">Vi stannar hemma på grund av regnet.</p>
+</LanguageComparison>
 
-<MistakeBox
-	incorrect="während dem Meeting"
-	correct="während des Meetings"
-	lang="de"
->
-	In standard written German, <span lang="de">während</span> takes genitive.
-</MistakeBox>
-
-<MemoryTip>
-Genitive prepositions often sound compact and formal: despite, during, because of, instead of.
-</MemoryTip>
+<LanguageComparison title="During a conversation">
+	<p slot="de">Während des Gesprächs war mein Handy aus.</p>
+	<p slot="en">My phone was off during the conversation.</p>
+	<p slot="sv">Min mobil var avstängd under samtalet.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Standard: wegen ___ Wetters', answer: 'des Wetters' },
-		{ prompt: 'Case after statt in formal writing?', answer: 'Genitiv' },
-		{ prompt: 'Translate “during the week”.', answer: 'während der Woche' },
+		{ prompt: "Rewrite for careful writing: wegen dem Wetter.", answer: "wegen des Wetters" },
+		{ prompt: "Which article and ending occur in trotz des Sturms?", answer: "des, -s" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../prepositions-and-case/', label: 'Prepositions And Case' },
-		{ href: '../../cases/genitive/', label: 'Genitive' },
+		{ href: '../prepositions-and-case/', label: "Prepositions and case" },
+		{ href: '../dative-prepositions/', label: "Dative prepositions" },
+		{ href: '../../cases/genitive/', label: "Genitive" },
 	]}
 />

@@ -99,6 +99,9 @@ belongs in; a term used in several trees is listed once per tree.
 | Konjunktiv II | de | forms for imagined situations, wishes and requests | G5 konjunktiv-ii, all three German glossary locales |
 | indirekte Rede | de | reported speech | G5 reported-speech, all three German glossary locales |
 | Verneinung | de | negation | G5 negation, all three German glossary locales |
+| Präposition | de | preposition | G6 prepositions-and-case, all three German glossary locales |
+| Wechselpräposition | de | two-way preposition for different senses of a place phrase | G6 two-way-prepositions, all three German glossary locales |
+| Präpositionaladverb | de | reference or question form with a preposition | G6 prepositional-adverbs, all three German glossary locales |
 
 
 ## School terms per meta language (R-13)

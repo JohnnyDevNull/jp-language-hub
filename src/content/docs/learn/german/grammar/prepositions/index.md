@@ -14,49 +14,18 @@ related:
   - /learn/german/grammar/prepositions/genitive-prepositions/
 ---
 
-Prepositions are the bridge between abstract case roles and real phrases.
-Some always take one case, while two-way prepositions choose by direction or
-location.
+<span lang="de">Ich fahre mit dem Bus in den Park.</span> Use the dative after
+<span lang="de">mit</span>. Use the accusative after <span lang="de">in</span>
+here because the park is your destination. Start with the pattern you need.
 
-## Choose by question
+## Choose a topic
 
-| If you need to know... | Start with |
+| Your question | Start here |
 | --- | --- |
-| which case follows this preposition | [Prepositions and case](./prepositions-and-case/) |
-| common prepositions with accusative | [Accusative prepositions](./accusative-prepositions/) |
-| common prepositions with dative | [Dative prepositions](./dative-prepositions/) |
-| whether a two-way preposition means location or motion | [Two-way prepositions](./two-way-prepositions/) |
-| formal written prepositions with genitive | [Genitive prepositions](./genitive-prepositions/) |
-| which verb or adjective needs a particular preposition | [Dependent prepositions](./dependent-prepositions/) |
-| how to say *with it*, *about that*, or *what for* | [Prepositional adverbs](./prepositional-adverbs/) |
-
-## Fixed case
-
-- [Accusative prepositions](./accusative-prepositions/) covers high-frequency
-  words such as *durch*, *für*, *gegen*, *ohne*, and *um*.
-- [Dative prepositions](./dative-prepositions/) covers words such as *mit*,
-  *nach*, *bei*, *seit*, *von*, and *zu*.
-- [Genitive prepositions](./genitive-prepositions/) keeps formal and written
-  patterns visible without making them the beginner entry point.
-
-## Direction vs location
-
-[Two-way prepositions](./two-way-prepositions/) is the page for *in*, *an*,
-*auf*, *unter*, *über*, and similar words. The core question is simple:
-movement into a target usually points to accusative; location usually points
-to dative.
-
-## Prepositional objects
-
-[Prepositional adverbs](./prepositional-adverbs/) explains *da-* and *wo-*
-forms such as *damit*, *dafür*, and *woran*. These matter because English and
-Swedish often keep the preposition plus pronoun where German prefers a compact
-compound.
-
-## Dependent combinations
-
-[Dependent prepositions](./dependent-prepositions/) is a phrase lookup for
-frequent combinations such as <span lang="de">warten auf</span> and
-<span lang="de">stolz auf</span>. It complements the case pages: the
-combination tells you which preposition to learn with the verb or adjective,
-while the preposition still determines the following case.
+| Which case follows this preposition? | [Prepositions and case](./prepositions-and-case/) |
+| Which common prepositions take the accusative? | [Accusative prepositions](./accusative-prepositions/) |
+| How do I say <span lang="de">mit dem Zug</span> or <span lang="de">zur Schule</span>? | [Dative prepositions](./dative-prepositions/) |
+| Does the phrase give the destination or the location of the action? | [Two-way prepositions](./two-way-prepositions/) |
+| How do I write <span lang="de">wegen des Wetters</span> or <span lang="de">während der Woche</span>? | [Genitive prepositions](./genitive-prepositions/) |
+| Which preposition and case go with this verb or adjective? | [Dependent prepositions](./dependent-prepositions/) |
+| How do I refer back to a thing with a preposition or ask what it refers to? | [Prepositional adverbs](./prepositional-adverbs/) |

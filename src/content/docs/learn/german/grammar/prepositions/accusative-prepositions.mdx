@@ -3,6 +3,7 @@ title: "Accusative prepositions"
 description: "Use accusative after common fixed accusative prepositions."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -16,63 +17,59 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Durch, für, gegen, ohne, and um normally take accusative.
-- Bis often appears without an article or with another preposition.
-- The preposition, not English meaning, decides the case.
+Use the accusative after <em lang="de">durch</em>, <em lang="de">für</em>, <em lang="de">gegen</em>, <em lang="de">ohne</em> and <em lang="de">um</em>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Fixed accusative prepositions make case choice easier: once you see the preposition, the following noun phrase is accusative.
+<span lang="de">Der Brief ist für den Nachbarn.</span> The preposition <span lang="de">für</span> gives <span lang="de">den Nachbarn</span> the [accusative](../../../glossary/#akkusativ).
 
-## Use this now
+## Learn the prepositions in phrases
 
-Memorize the core set as a phrase: <span lang="de">durch, für, gegen, ohne, um</span>. Example: <span lang="de">für den Freund</span>.
+| Preposition | Example |
+| --- | --- |
+| <span lang="de">durch</span> | <span lang="de">Wir gehen durch den Park.</span> |
+| <span lang="de">für</span> | <span lang="de">Das Geschenk ist für meinen Bruder.</span> |
+| <span lang="de">gegen</span> | <span lang="de">Das Fahrrad ist gegen die Wand gefallen.</span> |
+| <span lang="de">ohne</span> | <span lang="de">Ich gehe ohne meinen Mantel raus.</span> |
+| <span lang="de">um</span> | <span lang="de">Sie geht um das Haus herum.</span> |
 
-## Core rule
+Compare masculine <span lang="de">der Park → durch den Park</span> with feminine <span lang="de">die Wand → gegen die Wand</span>. The feminine article looks the same in both cases.
 
-A fixed accusative preposition assigns accusative to its object even if English does not feel like a direct object.
+<span lang="de">Bis</span> often has no article, as in <span lang="de">bis Montag</span>. In <span lang="de">bis zum Abend</span>, the dative follows from <span lang="de">zu</span>.
 
-The high-frequency core is <span lang="de">durch, für, gegen, ohne,
-um</span>. <span lang="de">Bis</span> behaves differently: it is often used
-without an article (<span lang="de">bis Montag</span>) or together with another
-preposition (<span lang="de">bis zum Abend</span>), so do not force it into the
-same list.
+## Direct comparison
 
+<LanguageComparison title="Through a park">
+	<p slot="de">Wir gehen durch den Park.</p>
+	<p slot="en">We’re walking through the park.</p>
+	<p slot="sv">Vi går genom parken.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="für der Freund"
-	correct="für den Freund"
-	lang="de"
->
-	After <span lang="de">für</span>, masculine singular <span lang="de">der</span> becomes <span lang="de">den</span>.
-</MistakeBox>
-
-<MemoryTip>
-Accusative prepositions push the phrase toward <span lang="de">den</span> for masculine singular.
-</MemoryTip>
+<LanguageComparison title="Without a coat">
+	<p slot="de">Ich gehe ohne meinen Mantel raus.</p>
+	<p slot="en">I’m going out without my coat.</p>
+	<p slot="sv">Jag går ut utan min jacka.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Fill: ohne ___ Kaffee', answer: 'ohne den Kaffee' },
-		{ prompt: 'Case after gegen?', answer: 'Akkusativ' },
-		{ prompt: 'List three fixed accusative prepositions.', answer: 'durch, für, gegen' },
+		{ prompt: "Use the definite article: Wir gehen durch ___ Park.", answer: "Wir gehen durch den Park." },
+		{ prompt: "Use mein in the right form: ohne ___ Mantel.", answer: "ohne meinen Mantel" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../prepositions-and-case/', label: 'Prepositions And Case' },
-		{ href: '../../cases/accusative/', label: 'Accusative' },
-		{ href: '../two-way-prepositions/', label: 'Two Way Prepositions' },
+		{ href: '../prepositions-and-case/', label: "Prepositions and case" },
+		{ href: '../dative-prepositions/', label: "Dative prepositions" },
+		{ href: '../../cases/accusative/', label: "Accusative" },
 	]}
 />
