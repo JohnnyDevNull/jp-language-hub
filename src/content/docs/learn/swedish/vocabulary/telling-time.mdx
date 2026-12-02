@@ -28,18 +28,19 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Clock time runs through five words only: <span lang="sv">klockan</span>, <span lang="sv">över</span>,
-  <span lang="sv">i</span>, <span lang="sv">halv</span> and <span lang="sv">kvart</span>.
-- <span lang="sv">halv</span> counts towards the coming hour, exactly like German
-  <span lang="de">halb</span>: <span lang="sv">halv tre</span> is 2:30, not 3:30.
-- Minutes are counted from the nearest reference point, which may be the half
-  hour: <span lang="sv">tio i halv nio</span> is 8:20.
+- Use <span lang="sv">över</span> for minutes after and <span lang="sv">i</span> for minutes before:
+  <span lang="sv">fem över två</span> is 2:05 and <span lang="sv">fem i två</span> is 1:55.
+- With <span lang="sv">halv</span>, name the hour that is coming up.
+  <span lang="sv">Halv tre</span> is 2:30, like German <span lang="de">halb drei</span>.
+- You can also count from the half hour. <span lang="sv">Tio över halv nio</span>
+  and <span lang="sv">tjugo i nio</span> both mean 8:40.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish clock time is a small closed system. Learn the five words and the two
-directions they point in, and every time of day follows.
+When you ask <span lang="sv">Vad är klockan?</span>, you may hear an answer that
+counts from an hour or a half hour. Learn these phrases alongside the digits
+you would see on a sign or schedule.
 
 ## Core rule
 
@@ -101,9 +102,10 @@ directions:
 
 ## Written and spoken time
 
-Timetables, opening hours and appointments are written digitally with a period:
-<span lang="sv">14.30</span>. Read aloud that becomes <span lang="sv">fjorton och trettio</span>, while the
-spoken everyday form for the same moment is <span lang="sv">halv tre</span>.
+In a timetable you may see <span lang="sv">14.30</span> with a dot or
+<span lang="sv">14:30</span> with a colon. Read the digits as
+<span lang="sv">fjorton trettio</span>, or say <span lang="sv">halv tre</span> if it’s clear
+you mean the afternoon.
 
 ## Quick pattern
 
@@ -118,8 +120,8 @@ spoken everyday form for the same moment is <span lang="sv">halv tre</span>.
 
 ## Direct comparison
 
-The half hour is where the three languages genuinely diverge: German counts
-forward like Swedish, English counts back from the hour just passed.
+Swedish and German name the hour that is coming up. English *half past*
+names the hour that just passed.
 
 <LanguageComparison title="8:30">
 	<p slot="de">halb neun</p>
@@ -144,7 +146,8 @@ forward like Swedish, English counts back from the hour just passed.
 	correct="halv tre = 2:30"
 	lang="sv"
 >
-	English "half three" and Swedish <span lang="sv">halv tre</span> name different moments.
+	In informal British English, *half three* means 3:30. Swedish
+	<span lang="sv">halv tre</span> means 2:30.
 	Also do not derive <span lang="sv">över</span> and <span lang="sv">i</span> from a general preposition
 	rule; clock time uses its own pattern.
 </MistakeBox>

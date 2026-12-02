@@ -24,7 +24,6 @@ related:
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import LanguageComparison from '~/components/LanguageComparison.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SpecialRule from '~/components/SpecialRule.astro';
@@ -36,16 +35,17 @@ import TagList from '~/components/TagList.astro';
 - Read a kinship compound from the right. The last part is the person, the parts
   before it are the way to them.
 - <span lang="sv">mamma</span> and <span lang="sv">pappa</span> are the everyday words.
-  <span lang="sv">mor</span> and <span lang="sv">far</span> sound formal outside compounds.
+  Some families also use <span lang="sv">mor</span> and <span lang="sv">far</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish has no single word for grandmother, aunt, uncle, niece or nephew. It
-builds each one out of the relatives in between, so the word already says which
-side of the family you mean. That makes the list long but almost free to learn.
+In Swedish, a word such as <span lang="sv">farmor</span> tells you which of
+your grandmothers it means. Other words are more general:
+<span lang="sv">barnbarn</span> means a grandchild, and <span lang="sv">syskonbarn</span>
+means a niece or nephew.
 
-## Use this now
+## The words for different relatives
 
 | You mean | Swedish |
 | --- | --- |
@@ -57,17 +57,15 @@ side of the family you mean. That makes the list long but almost free to learn.
 | my grandchild | <span lang="sv">mitt barnbarn</span> |
 | my cousin | <span lang="sv">min kusin</span> |
 
-## Core rule
+## How the words are built
 
-> A kinship compound names the path, not the relationship. The final element is
-> the person; everything in front of it is the chain leading to them, counted
-> outwards from you.
+In <span lang="sv">farmor</span>, the first part <span lang="sv">far</span> tells you
+to start with your father. The second part <span lang="sv">mor</span> tells you
+to go one step further, to his mother.
 
-<span lang="sv">mor</span> plus <span lang="sv">mor</span> gives <span lang="sv">mormor</span>,
-<span lang="sv">far</span> plus <span lang="sv">bror</span> gives <span lang="sv">farbror</span>. Nothing
-is inserted between the parts. <span lang="sv">moster</span> and <span lang="sv">faster</span> are
-the same rule worn down by use: they started as <span lang="sv">morsyster</span> and
-<span lang="sv">farsyster</span>.
+The same pattern gives <span lang="sv">farbror</span>, your father’s brother.
+The words <span lang="sv">moster</span> and <span lang="sv">faster</span> are older
+shortened forms for your mother’s sister and father’s sister.
 
 ## Parents, children and siblings
 
@@ -108,8 +106,8 @@ back, prefix <span lang="sv">gammel-</span>: <span lang="sv">gammelmormor</span>
 | <span lang="sv">en kusin</span> | <span lang="sv">kusiner</span> | cousin, either side |
 | <span lang="sv">en syssling</span> | <span lang="sv">sysslingar</span> | second cousin |
 
-An aunt or uncle by marriage has no word of its own. Name the relative you are
-related to: <span lang="sv">min mosters man</span>.
+For an aunt or uncle by marriage, you can explain the connection with
+<span lang="sv">min mosters man</span> (my mother’s sister’s husband).
 
 ## Nieces, nephews and grandchildren
 
@@ -147,12 +145,12 @@ The same path logic names a single grandchild: <span lang="sv">sonson</span>,
 
 ## Step-family
 
-<span lang="sv">styv-</span> is the formal prefix: <span lang="sv">styvmor</span>,
-<span lang="sv">styvfar</span>, <span lang="sv">styvbarn</span>, <span lang="sv">styvsyskon</span>. Everyday
-Swedish prefers <span lang="sv">bonus-</span>, which carries no coldness:
-<span lang="sv">bonusmamma</span>, <span lang="sv">bonuspappa</span>, <span lang="sv">bonusbarn</span>, and
-the household as a whole is <span lang="sv">en bonusfamilj</span>. A sibling sharing one
-parent is <span lang="sv">ett halvsyskon</span>.
+The traditional terms use <span lang="sv">styv-</span>, as in
+<span lang="sv">styvmor</span> (stepmother) and <span lang="sv">styvbarn</span>
+(stepchild). You may also hear <span lang="sv">bonusmamma</span>,
+<span lang="sv">bonuspappa</span>, <span lang="sv">bonusbarn</span> and
+<span lang="sv">bonusfamilj</span>. A sibling who shares one parent with
+you is <span lang="sv">ett halvsyskon</span>.
 
 ## Direct comparison
 
@@ -168,23 +166,22 @@ parent is <span lang="sv">ett halvsyskon</span>.
 	<p slot="sv">Min moster bor i Malmö. / Min faster bor i Malmö.</p>
 </LanguageComparison>
 
-You cannot avoid the choice by picking a neutral word, because there is none.
-If you do not know the side, ask.
+These comparisons use the more specific Swedish family words. If
+you are unsure which side a Swedish speaker means, ask
+<span lang="sv">Är det på mammas eller pappas sida?</span>
+(Is it on your mother’s or father’s side?).
 
-<MistakeBox incorrect="Det här är min mor." correct="Det här är min mamma." lang="sv">
-	German <span lang="de">Mutter</span> is the neutral word, so learners reach for
-	<span lang="sv">mor</span>. In Swedish it is the other way round:
-	<span lang="sv">mamma</span> is neutral in speech and in writing, while
-	<span lang="sv">mor</span> and <span lang="sv">far</span> sound formal or old outside compounds
-	and fixed phrases.
-</MistakeBox>
+<span lang="sv">Min mamma</span> and <span lang="sv">min pappa</span> are common
+in everyday conversation. <span lang="sv">Min mor</span> and
+<span lang="sv">min far</span> are also correct. They can sound more formal
+or traditional, depending on the family or region.
 
-<SpecialRule language="Swedish" title="Where Swedish splits and merges">
-	Swedish splits what German and English merge, and merges what they split.
-	Grandparent, aunt, uncle, niece, nephew and grandchild all force a choice of
-	side. But <span lang="sv">kusin</span> covers both German <span lang="de">Cousin</span> and
-	<span lang="de">Cousine</span>, and <span lang="sv">ett syskon</span> gives Swedish a singular
-	that German <span lang="de">Geschwister</span> lacks.
+<SpecialRule language="Swedish" title="Words that cover more than one relative">
+	<span lang="sv">Barnbarn</span> means “grandchild” on either side.
+	<span lang="sv">Syskonbarn</span> covers a brother’s or sister’s child.
+	<span lang="sv">Kusin</span> covers both German <span lang="de">Cousin</span> and
+	<span lang="de">Cousine</span>. For one sibling, say <span lang="sv">ett syskon</span>,
+	where German can use <span lang="de">ein Geschwisterteil</span>.
 </SpecialRule>
 
 <MemoryTip>

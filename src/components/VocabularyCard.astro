@@ -25,11 +25,11 @@ const { swedish, gender, german, english, forms = [], level } = Astro.props;
 		{level && <p class="vocabulary-card-level">{level}</p>}
 	</header>
 	{forms.length > 0 && (
-		<dl class="vocabulary-card-forms" lang="sv">
+		<dl class="vocabulary-card-forms">
 			{forms.map((form) => (
 				<div class="vocabulary-card-form">
 					<dt>{form.label}</dt>
-					<dd>{form.value}</dd>
+					<dd lang="sv">{form.value}</dd>
 				</div>
 			))}
 		</dl>

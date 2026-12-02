@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — S8 corrected vocabulary explanations for family words, date
+  ordinals and clock readings, added usable ordering and shopping examples,
+  and fixed card language markup in all three locale builds (B-06).
+  Quality, build and length checks passed. Next: D8.
+
 - 2026-12-02 — V7 revised the Swedish explanations for Swedish sentence
   patterns and checked that examples, dialogues and answers match the revised
   source. Quality, build and length checks passed. Next: S8.

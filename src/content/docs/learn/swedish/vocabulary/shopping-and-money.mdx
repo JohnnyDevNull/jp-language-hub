@@ -22,7 +22,8 @@ import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
 - Prices use <span lang="sv">kostar</span>: <span lang="sv">Vad kostar den?</span>
-- Point with <span lang="sv">den här</span> or <span lang="sv">det här</span> when you do not know the word.
+- Use <span lang="sv">den här</span> for an <span lang="sv">en</span>-word like <span lang="sv">en jacka</span>
+  and <span lang="sv">det här</span> for an <span lang="sv">ett</span>-word like <span lang="sv">ett paraply</span>.
 - Payment frames are short: <span lang="sv">med kort</span>, <span lang="sv">med Swish</span>,
   <span lang="sv">kontant</span>.
 </KeyTakeaway>
@@ -49,12 +50,15 @@ basic checkout words.
 
 | Need | Swedish frame |
 | --- | --- |
-| ask the price | <span lang="sv">Vad kostar den?</span> |
-| ask about a neuter thing | <span lang="sv">Vad kostar det här?</span> |
+| ask the price of this jacket | <span lang="sv">Vad kostar den här?</span> |
+| ask the price of this umbrella | <span lang="sv">Vad kostar det här?</span> |
 | say you want this one | <span lang="sv">Jag tar den här.</span> |
 | ask for help | <span lang="sv">Kan du hjälpa mig?</span> |
 | pay by card | <span lang="sv">Jag betalar med kort.</span> |
 | ask for a receipt | <span lang="sv">Kan jag få kvitto?</span> |
+
+If a shop takes Swish, you can ask <span lang="sv">Kan jag betala med Swish?</span>.
+Swish is a Swedish mobile payment service.
 
 ## Price words
 
@@ -73,7 +77,7 @@ With prices, Swedish normally says the number plus <span lang="sv">kronor</span>
 <QuickCheck
 	items={[
 		{
-			prompt: 'Ask “How much is this?” while pointing at an en-word.',
+			prompt: 'Ask the price while pointing at a jacket (en jacka).',
 			answer: 'Vad kostar den här?',
 		},
 		{
