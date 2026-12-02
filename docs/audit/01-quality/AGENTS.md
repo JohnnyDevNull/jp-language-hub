@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — G8: audited eleven German adjective, adverb and word-formation pages, corrected subordinate field models, and added five glossary headwords.
+  Quality, build and length checks passed. Next: closing.
+
 - 2026-12-02 — G7: audited twelve German pronoun, noun and article pages, distinguished possessive roles and added six glossary headwords.
   Quality, build and length checks passed. Next: G8.
 

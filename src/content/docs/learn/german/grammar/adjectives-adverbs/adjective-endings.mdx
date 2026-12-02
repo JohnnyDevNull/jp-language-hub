@@ -3,6 +3,7 @@ title: "Adjective endings"
 description: "Choose German adjective endings from article signal, gender, number, and case."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -18,81 +19,83 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Definite articles usually trigger weak adjective endings; ein-words trigger mixed endings; no determiner triggers strong endings.
-- First choose the noun phrase case and article type, then add the adjective ending that supplies any missing signal.
-- Predicate adjectives and adverbs do not use these attributive agreement endings.
+An adjective before a noun takes an ending. Look at the article, case, gender and number to pick the pattern.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose German adjective endings from article signal, gender, number, and case.
+<span lang="de">Der gute Kaffee</span>, <span lang="de">ein guter Kaffee</span> and <span lang="de">guter Kaffee</span> name the same kind of drink. The article changes which [adjective ending](../../../glossary/#adjektivendung) you use.
 
-## Use this now
+## After the definite article (weak)
 
-Use this four-step check before you look at a table:
+With the definite article, compare <span lang="de">der gute Kaffee</span> and <span lang="de">den guten Kaffee</span>.
 
-1. Is the adjective before the noun?
-2. Which case does the noun phrase have?
-3. Does the article already show gender, number, and case clearly?
-4. Add the adjective ending that completes the missing signal.
+| Case | Masculine | Feminine | Neuter | Plural |
+| --- | --- | --- | --- | --- |
+| Nominative | <span lang="de">-e</span> | <span lang="de">-e</span> | <span lang="de">-e</span> | <span lang="de">-en</span> |
+| Accusative | <span lang="de">-en</span> | <span lang="de">-e</span> | <span lang="de">-e</span> | <span lang="de">-en</span> |
+| Dative | <span lang="de">-en</span> | <span lang="de">-en</span> | <span lang="de">-en</span> | <span lang="de">-en</span> |
+| Genitive | <span lang="de">-en</span> | <span lang="de">-en</span> | <span lang="de">-en</span> | <span lang="de">-en</span> |
 
-## Core rule
+## After an indefinite article, kein or a possessive
 
-German adjective endings share the noun phrase's gender, number, and case
-signal. The ending pattern depends on whether the determiner already shows
-that information:
+Compare <span lang="de">ein guter Kaffee</span>, <span lang="de">ein gutes Buch</span> and <span lang="de">keine guten Bücher</span>. The plural column is for <span lang="de">kein</span> and possessives.
 
-| Noun phrase type | Signal logic | Example |
-| --- | --- | --- |
-| Definite article: weak | The article shows the signal, so the adjective usually uses weak endings. | <span lang="de">der gute Kaffee</span>, <span lang="de">den guten Kaffee</span> |
-| Ein-word: mixed | The article shows some forms but not all; the adjective supplies the missing signal. | <span lang="de">ein guter Kaffee</span>, <span lang="de">einem guten Kaffee</span> |
-| No article: strong | The adjective carries the full visible signal. | <span lang="de">guter Kaffee</span>, <span lang="de">frisches Wasser</span> |
+| Case | Masculine | Feminine | Neuter | Plural |
+| --- | --- | --- | --- | --- |
+| Nominative | <span lang="de">-er</span> | <span lang="de">-e</span> | <span lang="de">-es</span> | <span lang="de">-en</span> |
+| Accusative | <span lang="de">-en</span> | <span lang="de">-e</span> | <span lang="de">-es</span> | <span lang="de">-en</span> |
+| Dative | <span lang="de">-en</span> | <span lang="de">-en</span> | <span lang="de">-en</span> | <span lang="de">-en</span> |
+| Genitive | <span lang="de">-en</span> | <span lang="de">-en</span> | <span lang="de">-en</span> | <span lang="de">-en</span> |
 
-Predicate adjectives do not take these endings: <span lang="de">Der Kaffee ist gut</span>, not <span lang="de">*Der Kaffee ist guter</span>. The ending belongs to the adjective inside the noun phrase.
+## Without an article (strong)
 
-## Signal sharing
+Compare <span lang="de">guter Kaffee</span>, <span lang="de">mit frischem Wasser</span> and <span lang="de">der Geschmack guten Weins</span>. In the last example the noun also carries a genitive ending.
 
-The useful mental model is signal sharing: definite articles trigger weak
-endings, ein-words trigger mixed endings, and no determiner triggers strong
-endings. Learn the pattern through the article signal before consulting a full
-paradigm.
+| Case | Masculine | Feminine | Neuter | Plural |
+| --- | --- | --- | --- | --- |
+| Nominative | <span lang="de">-er</span> | <span lang="de">-e</span> | <span lang="de">-es</span> | <span lang="de">-e</span> |
+| Accusative | <span lang="de">-en</span> | <span lang="de">-e</span> | <span lang="de">-es</span> | <span lang="de">-e</span> |
+| Dative | <span lang="de">-em</span> | <span lang="de">-er</span> | <span lang="de">-em</span> | <span lang="de">-en</span> |
+| Genitive | <span lang="de">-en</span> | <span lang="de">-er</span> | <span lang="de">-en</span> | <span lang="de">-er</span> |
 
+## When the adjective stands after a verb
 
+In <span lang="de">Der Kaffee ist gut</span>, <span lang="de">gut</span> has no agreement ending. Use the tables when the adjective belongs to the noun phrase, as in <span lang="de">der gute Kaffee</span>.
 
-<MistakeBox
-	incorrect="Ich sehe den gut Mann."
-	correct="Ich sehe den guten Mann."
-	lang="de"
->
-	After definite masculine accusative <span lang="de">den</span>, the adjective takes weak <span lang="de">-en</span>.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Article signal first, adjective ending second.
-</MemoryTip>
+<LanguageComparison title="An adjective in a noun phrase">
+	<p slot="de">Das ist ein gutes Buch.</p>
+	<p slot="en">That’s a good book.</p>
+	<p slot="sv">Det är en bra bok.</p>
+</LanguageComparison>
+
+<LanguageComparison title="The same description after a verb">
+	<p slot="de">Das Buch ist gut.</p>
+	<p slot="en">The book is good.</p>
+	<p slot="sv">Boken är bra.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'the good man, accusative', answer: 'den guten Mann' },
-		{ prompt: 'a good book', answer: 'ein gutes Buch' },
-		{ prompt: 'good books', answer: 'gute Bücher' },
+		{ prompt: "Use gut with the right ending: Ich trinke den ___ Kaffee.", answer: "Ich trinke den guten Kaffee." },
+		{ prompt: "Use frisch with the right ending: mit ___ Wasser.", answer: "mit frischem Wasser" },
+		{ prompt: "Complete: Das Buch ist ___. (gut)", answer: "Das Buch ist gut." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../../nouns-articles/articles-and-gender/', label: 'Articles and Gender' },
-		{ href: '../../cases/cases-as-roles/', label: 'Cases as Roles' },
-		{ href: '../adjective-comparison/', label: 'Adjective Comparison' },
-		{ href: '../adverbs/', label: 'Adverbs' },
-		{ href: '../adjectives-vs-adverbs/', label: 'Adjectives vs Adverbs' },
+		{ href: '../adjectives-vs-adverbs/', label: "Adjectives vs adverbs" },
+		{ href: '../../nouns-articles/ein-words/', label: "Ein-words" },
+		{ href: '../../cases/cases-as-roles/', label: "Cases as roles" },
 	]}
 />

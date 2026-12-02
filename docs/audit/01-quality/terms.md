@@ -108,6 +108,11 @@ belongs in; a term used in several trees is listed once per tree.
 | Genus | de | grammatical gender | G7 articles-and-gender, all three German glossary locales |
 | Artikel | de | word that accompanies a noun | G7 articles-and-gender, all three German glossary locales |
 | Plural | de | grammatical form for more than one | G7 plural-nouns, all three German glossary locales |
+| Adjektivendung | de | agreement ending on an adjective before a noun | G8 adjective-endings, all three German glossary locales |
+| Komparativ | de | comparative or greater degree | G8 adjective-comparison, all three German glossary locales |
+| Superlativ | de | superlative or greatest degree | G8 adjective-comparison, all three German glossary locales |
+| Kompositum | de | compound | G8 compound-nouns, all three German glossary locales |
+| Verbpartikel | de | separable verb particle | G8 particle-verbs, all three German glossary locales |
 
 
 ## School terms per meta language (R-13)

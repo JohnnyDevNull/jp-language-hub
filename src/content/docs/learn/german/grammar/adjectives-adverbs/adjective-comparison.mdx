@@ -3,6 +3,7 @@ title: "Adjective comparison"
 description: "Form German comparative and superlative adjectives and adverbs."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -16,71 +17,67 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Comparative usually adds -er; superlative uses am ... -sten or article plus -ste/-sten.
-- Use größer, am größten, der größte. Some common adjectives change vowel or irregularly.
-- Use the attributive or adverbial superlative that matches the sentence slot.
+Use <em lang="de">so … wie</em> for equality and a comparative with <em lang="de">als</em> for a difference. Use the superlative for the greatest degree.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Form German comparative and superlative adjectives and adverbs.
+<span lang="de">Der Bus ist so schnell wie das Auto</span> says they are equally fast. <span lang="de">Der Zug ist schneller als der Bus</span> compares two different speeds.
 
-## Use this now
+## Choose what you are comparing
 
-Use <span lang="de">größer</span>, <span lang="de">am größten</span>, <span lang="de">der größte</span>. Some common adjectives change vowel or irregularly.
-
-## Core rule
-
-Comparison works for adjectives and many adverbs. The comparative usually uses
-<span lang="de">-er</span>, while the superlative uses
-<span lang="de">am ...-sten</span> adverbially or an article plus
-<span lang="de">-ste/-sten</span> attributively.
-
-| Function | Example |
+| Meaning | Example |
 | --- | --- |
-| positive | <span lang="de">schnell</span> |
-| comparative | <span lang="de">schneller als</span> |
-| superlative, adverbial | <span lang="de">am schnellsten</span> |
-| superlative, attributive | <span lang="de">der schnellste Zug</span> |
+| The same degree | <span lang="de">Der Bus ist so schnell wie das Auto.</span> |
+| A greater degree | <span lang="de">Der Zug ist schneller als der Bus.</span> |
+| Highest degree after a verb | <span lang="de">Der Zug ist am schnellsten.</span> |
+| Highest degree before a noun | <span lang="de">Wir nehmen den schnellsten Zug.</span> |
 
-Common irregular forms include <span lang="de">gut – besser – am besten</span>,
-<span lang="de">viel – mehr – am meisten</span>, and
-<span lang="de">gern – lieber – am liebsten</span>.
+The [comparative](../../../glossary/#komparativ) normally adds <span lang="de">-er</span>. The [superlative](../../../glossary/#superlativ) adds <span lang="de">-st-</span> or <span lang="de">-est-</span>. After <span lang="de">am</span>, the result is <span lang="de">am schnellsten</span> or <span lang="de">am lautesten</span>. Before a noun, use the usual adjective ending, as in <span lang="de">der lauteste Zug</span> and <span lang="de">den lautesten Zug</span>.
 
+## Learn common changes
 
+| Base | Comparative | Superlative |
+| --- | --- | --- |
+| <span lang="de">groß</span> | <span lang="de">größer</span> | <span lang="de">am größten</span> |
+| <span lang="de">gut</span> | <span lang="de">besser</span> | <span lang="de">am besten</span> |
+| <span lang="de">viel</span> | <span lang="de">mehr</span> | <span lang="de">am meisten</span> |
+| <span lang="de">gern</span> | <span lang="de">lieber</span> | <span lang="de">am liebsten</span> |
 
-<MistakeBox
-	incorrect="mehr gut"
-	correct="besser"
-	lang="de"
->
-	<span lang="de">Gut</span> is irregular: <span lang="de">gut, besser, am besten</span>.
-</MistakeBox>
+<span lang="de">Ich fahre am liebsten mit dem Zug.</span> For <span lang="de">ein besserer Plan</span>, also add the adjective ending for the noun phrase.
 
-<MemoryTip>
-Most comparisons add endings; a few high-frequency words are irregular.
-</MemoryTip>
+## Direct comparison
+
+<LanguageComparison title="A comparison between two vehicles">
+	<p slot="de">Der Zug ist schneller als der Bus.</p>
+	<p slot="en">The train is faster than the bus.</p>
+	<p slot="sv">Tåget är snabbare än bussen.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Choosing the fastest train">
+	<p slot="de">Wir nehmen den schnellsten Zug.</p>
+	<p slot="en">We’re taking the fastest train.</p>
+	<p slot="sv">Vi tar det snabbaste tåget.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'bigger', answer: 'größer' },
-		{ prompt: 'the best (attributive, masculine)', answer: 'der beste' },
-		{ prompt: 'more interesting', answer: 'interessanter' },
+		{ prompt: "The two are equally fast: Der Bus ist so schnell ___ das Auto.", answer: "Der Bus ist so schnell wie das Auto." },
+		{ prompt: "Say The train is faster than the bus.", answer: "Der Zug ist schneller als der Bus." },
+		{ prompt: "Complete in the superlative: Der Zug ist ___ (laut).", answer: "Der Zug ist am lautesten." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../adjective-endings/', label: 'Adjective Endings' },
-		{ href: '../adverbs/', label: 'Adverbs' },
-		{ href: '../adjectives-vs-adverbs/', label: 'Adjectives vs Adverbs' },
+		{ href: '../adjective-endings/', label: "Adjective endings" },
+		{ href: '../adjectives-vs-adverbs/', label: "Adjectives vs adverbs" },
 	]}
 />

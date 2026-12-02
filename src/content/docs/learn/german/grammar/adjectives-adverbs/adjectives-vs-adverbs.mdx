@@ -3,6 +3,7 @@ title: "Adjectives vs adverbs"
 description: "Decide whether a German describing word needs an ending."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -16,63 +17,63 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Attributive adjectives before nouns need endings; adverbs and predicate adjectives do not.
-- Use endings before nouns: ein gutes Buch. No ending after sein or with verbs: Das Buch ist gut, Sie liest schnell.
-- First identify whether the word describes a noun, a predicate, or an action.
+An adjective in front of a noun normally takes an ending. The same adjective stays uninflected when it follows <em lang="de">sein</em> or describes how an action happens.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Decide whether a German describing word needs an ending.
+<span lang="de">Ein schnelles Auto</span> describes a car. <span lang="de">Das Auto ist schnell</span> makes a statement about it. <span lang="de">Sie fährt schnell</span> describes the way she drives.
 
-## Use this now
+## Check what the word describes
 
-Use endings before nouns: <span lang="de">ein gutes Buch</span>. No ending after <span lang="de">sein</span> or with verbs: <span lang="de">Das Buch ist gut</span>, <span lang="de">Sie liest schnell</span>.
+| Use | Example |
+| --- | --- |
+| Adjective before a noun | <span lang="de">ein schnelles Auto</span> |
+| Adjective after <span lang="de">sein</span> | <span lang="de">Die Autos sind schnell.</span> |
+| The same adjective describing how an action happens | <span lang="de">Sie fährt schnell.</span> |
+| An adverb that says when | <span lang="de">Sie fährt heute.</span> |
 
-## Core rule
+<span lang="de">Schnell</span> is an adjective and can be used adverbially. A word like <span lang="de">heute</span> is a time adverb. The agreement ending in <span lang="de">schnelles</span> is used inside the noun phrase.
 
-The position and function decide the ending, not the English translation.
+## Direct comparison
 
-Attributive adjectives agree inside the noun phrase
-(<span lang="de">ein schnelles Auto</span>). Predicate adjectives after
-<span lang="de">sein</span> and adverbs modifying actions stay uninflected:
-<span lang="de">Das Auto ist schnell</span>,
-<span lang="de">Sie fährt schnell</span>.
+<LanguageComparison title="Before a noun">
+	<p slot="de">ein schnelles Auto</p>
+	<p slot="en">a fast car</p>
+	<p slot="sv">en snabb bil</p>
+</LanguageComparison>
 
+<LanguageComparison title="After a verb">
+	<p slot="de">Die Autos sind schnell.</p>
+	<p slot="en">The cars are fast.</p>
+	<p slot="sv">Bilarna är snabba.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Das ist ein gut Buch."
-	correct="Das ist ein gutes Buch."
-	lang="de"
->
-	Before a noun, the adjective needs an ending.
-</MistakeBox>
-
-<MemoryTip>
-Before noun: ending. After sein or modifying a verb: no agreement ending.
-</MemoryTip>
+<LanguageComparison title="How someone drives">
+	<p slot="de">Sie fährt schnell.</p>
+	<p slot="en">She drives fast.</p>
+	<p slot="sv">Hon kör snabbt.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'a fast car', answer: 'ein schnelles Auto' },
-		{ prompt: 'The car is fast.', answer: 'Das Auto ist schnell.' },
-		{ prompt: 'She drives fast.', answer: 'Sie fährt schnell.' },
+		{ prompt: "Use schnell with the right form: ein ___ Auto.", answer: "ein schnelles Auto" },
+		{ prompt: "Use schnell with the right form: Die Autos sind ___.", answer: "Die Autos sind schnell." },
+		{ prompt: "Which word names the time in Sie fährt heute?", answer: "heute" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../adjective-endings/', label: 'Adjective Endings' },
-		{ href: '../adjective-comparison/', label: 'Adjective Comparison' },
-		{ href: '../adverbs/', label: 'Adverbs' },
+		{ href: '../adjective-endings/', label: "Adjective endings" },
+		{ href: '../adverbs/', label: "Adverbs" },
+		{ href: '../adjective-comparison/', label: "Adjective comparison" },
 	]}
 />

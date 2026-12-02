@@ -3,6 +3,7 @@ title: "Separable verbs"
 description: "Place separable prefixes at the rechte Satzklammer in main clauses."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -16,71 +17,65 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Separable prefixes split in finite main clauses.
-- Use the finite verb in the <span lang="de">linke Satzklammer</span> and the particle in the <span lang="de">rechte Satzklammer</span>: <span lang="de">Ich rufe dich an.</span>
-- Keep the prefix attached in infinitives, participles, and subordinate clauses.
+A separable verb splits when its conjugated part moves to the start or second position. You keep the pieces together in an infinitive, participle and the verb-final forms shown here.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Place separable prefixes at the right bracket in main clauses.
+<span lang="de">Ich rufe dich an.</span> The conjugated part <span lang="de">rufe</span> is in the left verb bracket and <span lang="de">an</span> is in the right bracket. In <span lang="de">weil ich dich anrufe</span> the verb is together.
 
-## Use this now
-
-Use the finite verb in the <span lang="de">linke Satzklammer</span> and the particle in the <span lang="de">rechte Satzklammer</span>: <span lang="de">Ich rufe dich an</span>.
-
-## Core rule
-
-The finite main clause separates; infinitives, participles, and subordinate
-clauses keep the verb together.
+## Read the pattern
 
 <SentenceSchema
-	caption="One separable verb in four clause forms"
-	columns={["Vorfeld", "linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
-	rows={[
-		{ label: "Main clause", lang: "de", cells: ["Ich", "rufe", "dich", "an"] },
-		{ label: "Yes/no question", lang: "de", cells: ["", "Rufst", "du mich", "an?"] },
-		{ label: "Perfect", lang: "de", cells: ["Ich", "habe", "dich", "angerufen"] },
-		{ label: "Subordinate", lang: "de", cells: ["..., weil ich", "", "dich", "anrufe"] },
-	]}
+ caption="Anrufen in four clause patterns"
+ lang="de"
+ columns={["Vorfeld", "linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
+ rows={[
+  { label: "Statement", cells: ["Ich", "rufe", "dich", "an"] },
+  { label: "Yes/no question", cells: ["", "Rufst", "du mich", "an?"] },
+  { label: "Perfect", cells: ["Ich", "habe", "dich", "angerufen"] },
+  { label: "Subordinate clause", cells: ["", "weil", "ich dich", "anrufe"] },
+ ]}
 />
 
+With an infinitive, the particle remains attached: <span lang="de">Ich möchte dich anrufen.</span> In a <span lang="de">zu</span> form, it goes before <span lang="de">zu</span>: <span lang="de">Ich versuche, dich anzurufen.</span> In the participle <span lang="de">angerufen</span>, it goes before <span lang="de">ge-</span>.
 
+The verb <span lang="de">aufstehen</span> follows the same word pattern, with <span lang="de">sein</span> in the perfect: <span lang="de">Ich stehe auf. / Weil ich aufstehe. / Ich bin aufgestanden.</span>
 
-<MistakeBox
-	incorrect="Ich anrufe dich."
-	correct="Ich rufe dich an."
-	lang="de"
->
-	The finite verb goes second; the particle goes to the <span lang="de">rechte Satzklammer</span>.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Separable means “two positions in main clauses,” not two meanings.
-</MemoryTip>
+<LanguageComparison title="A present habit">
+	<p slot="de">Ich stehe um sieben auf.</p>
+	<p slot="en">I get up at seven.</p>
+	<p slot="sv">Jag går upp klockan sju.</p>
+</LanguageComparison>
+
+<LanguageComparison title="An action already completed">
+	<p slot="de">Ich bin um sieben aufgestanden.</p>
+	<p slot="en">I got up at seven.</p>
+	<p slot="sv">Jag gick upp klockan sju.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'I get up.', answer: 'Ich stehe auf.' },
-		{ prompt: 'because I get up', answer: 'weil ich aufstehe' },
-		{ prompt: 'I got up.', answer: 'Ich bin aufgestanden.' },
+		{ prompt: "Complete with anrufen: weil ich dich ___.", answer: "weil ich dich anrufe" },
+		{ prompt: "Give the infinitive of anrufen with zu.", answer: "anzurufen" },
+		{ prompt: "Complete the perfect: Ich bin ___. (aufstehen)", answer: "Ich bin aufgestanden." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../particle-verbs/', label: 'Particle Verbs' },
-		{ href: '../inseparable-prefix-verbs/', label: 'Inseparable Prefix Verbs' },
-		{ href: '../particle-verbs-vs-plain-verbs/', label: 'Particle Verbs vs Plain Verbs' },
-		{ href: '../../sentence-structure/verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../particle-verbs/', label: "Particle verbs" },
+		{ href: '../inseparable-prefix-verbs/', label: "Inseparable prefix verbs" },
+		{ href: '../../sentence-structure/verb-bracket/', label: "Verb bracket" },
 	]}
 />

@@ -3,6 +3,7 @@ title: "Adverbs"
 description: "Use German adverbs to modify verbs, adjectives, whole clauses, time, manner, place, and frequency."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -16,62 +17,62 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- German adverbs do not take adjective agreement endings when they modify verbs or clauses.
-- Use the same base form in many adverbial uses: Sie singt schön.
-- Keep the base form when the word modifies a verb, adjective, or whole clause.
+Adverbs can tell you when, where, how often or how something happens. They have no adjective agreement ending.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German adverbs to modify verbs, adjectives, whole clauses, time, manner, place, and frequency.
+<span lang="de">Die Kinder spielen oft draußen.</span> <span lang="de">Oft</span> tells you how often they play, and <span lang="de">draußen</span> tells you where.
 
-## Use this now
+## Choose what the word adds
 
-Use the same base form in many adverbial uses: <span lang="de">Sie singt schön</span>.
+| Meaning | Example |
+| --- | --- |
+| When | <span lang="de">Sie kommt heute.</span> |
+| Where | <span lang="de">Wir warten dort.</span> |
+| How often | <span lang="de">Ich koche oft.</span> |
+| How | <span lang="de">Sie singt schön.</span> |
+| How much | <span lang="de">Das ist sehr gut.</span> |
+| Comment on the statement | <span lang="de">Vielleicht fährt der Bus heute nicht.</span> |
 
-## Core rule
+A word such as <span lang="de">schnell</span> can change degree without agreeing with a noun: <span lang="de">Sie fährt schnell</span>, <span lang="de">Sie fährt schneller</span>.
 
-Adverb placement depends on sentence structure and emphasis, but the finite verb position remains stable.
+## Put an adverb first
 
-Adverbs can express manner (<span lang="de">schnell</span>), time
-(<span lang="de">heute</span>), place (<span lang="de">dort</span>), or frequency
-(<span lang="de">oft</span>). They do not agree with the subject or object:
-<span lang="de">Die Kinder spielen oft draußen</span>.
+Compare <span lang="de">Wir warten heute hier</span> with <span lang="de">Heute warten wir hier</span>. In the second statement, the adverb fills the first slot and the conjugated verb still comes second.
 
+## Direct comparison
 
+<LanguageComparison title="An adverb at the start">
+	<p slot="de">Heute warten wir hier.</p>
+	<p slot="en">Today we’re waiting here.</p>
+	<p slot="sv">I dag väntar vi här.</p>
+</LanguageComparison>
 
-<MistakeBox
-	incorrect="Sie singt schöne."
-	correct="Sie singt schön."
-	lang="de"
->
-	An adverb modifying a verb does not take adjective endings.
-</MistakeBox>
-
-<MemoryTip>
-Adverbs describe how, when, where, or how often; they do not agree.
-</MemoryTip>
+<LanguageComparison title="Describing how someone sings">
+	<p slot="de">Sie singt schön.</p>
+	<p slot="en">She sings beautifully.</p>
+	<p slot="sv">Hon sjunger vackert.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'She speaks slowly.', answer: 'Sie spricht langsam.' },
-		{ prompt: 'very good', answer: 'sehr gut' },
-		{ prompt: 'often at home', answer: 'oft zu Hause' },
+		{ prompt: "Start with Heute: Wir warten heute hier.", answer: "Heute warten wir hier." },
+		{ prompt: "Which word gives the degree in Das ist sehr gut?", answer: "sehr" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../adjective-endings/', label: 'Adjective Endings' },
-		{ href: '../adjective-comparison/', label: 'Adjective Comparison' },
-		{ href: '../adjectives-vs-adverbs/', label: 'Adjectives vs Adverbs' },
+		{ href: '../adjectives-vs-adverbs/', label: "Adjectives vs adverbs" },
+		{ href: '../adjective-comparison/', label: "Adjective comparison" },
+		{ href: '../../sentence-structure/verb-bracket/', label: "Verb bracket" },
 	]}
 />
