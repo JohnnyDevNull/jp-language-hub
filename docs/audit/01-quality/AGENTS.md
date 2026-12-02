@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — D8 aligned German vocabulary explanations and exercises with S8.
+  Quality, build and length checks passed. Next: V8.
+
 - 2026-12-02 — S8 corrected vocabulary explanations for family words, date
   ordinals and clock readings, added usable ordering and shopping examples,
   and fixed card language markup in all three locale builds (B-06).

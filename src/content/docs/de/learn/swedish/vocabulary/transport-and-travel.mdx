@@ -21,11 +21,10 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Benutze <span lang="sv">till</span> für das Ziel und <span lang="sv">mot</span> für die Strecke oder das
-  Schild.
+- Benutze <span lang="sv">till</span> für das Ziel und <span lang="sv">mot</span> für die Richtung, etwa auf einem Schild.
 - Öffentliche Verkehrsmittel nutzen oft <span lang="sv">på</span>: <span lang="sv">på bussen</span>,
   <span lang="sv">på tåget</span>.
-- Speichere Fahrkartenwörter zusammen mit der Reiseart: <span lang="sv">en enkelbiljett</span>,
+- Wähle die passende Fahrkarte: <span lang="sv">en enkelbiljett</span>,
   <span lang="sv">en tur och retur</span>.
 </KeyTakeaway>
 
@@ -34,7 +33,7 @@ import TagList from '~/components/TagList.astro';
 Diese Seite gibt dir die Wörter, um eine Strecke zu finden, eine Fahrkarte zu
 kaufen oder zu erwähnen, und zu fragen, wann etwas abfährt.
 
-## Verkehrswörter
+## Verkehrsmittel, Haltestellen und Fahrkarten
 
 | Bereich | Schwedisch | Deutsch |
 | --- | --- | --- |
@@ -45,9 +44,11 @@ kaufen oder zu erwähnen, und zu fragen, wann etwas abfährt.
 | Ort | <span lang="sv">en hållplats, hållplatser</span> | Haltestelle |
 | Ort | <span lang="sv">en station, stationer</span> | Bahnhof |
 | Fahrkarte | <span lang="sv">en biljett, biljetter</span> | Fahrkarte |
+| Fahrkarte | <span lang="sv">en enkelbiljett, enkelbiljetter</span> | Einzelfahrkarte |
+| Fahrkarte | <span lang="sv">tur och retur</span> | Hin- und Rückfahrt |
 | Zeit | <span lang="sv">en avgång, avgångar</span> | Abfahrt |
 
-## Reisemuster
+## Nach dem Bus fragen oder eine Fahrkarte kaufen
 
 | Bedarf | Schwedisches Muster |
 | --- | --- |
@@ -70,7 +71,11 @@ kaufen oder zu erwähnen, und zu fragen, wann etwas abfährt.
 | <span lang="sv">här</span> | hier |
 | <span lang="sv">där</span> | dort |
 
-## Kurze Route
+Auf einem Schild kann <span lang="sv">mot centrum</span> (Richtung Zentrum)
+stehen. Frag mit <span lang="sv">Går den här bussen till centrum?</span>, ob der
+Bus bis ins Zentrum fährt.
+
+## Den richtigen Bus finden
 
 <p lang="sv">A: Ursäkta, går den här bussen till stationen?</p>
 <p lang="sv">B: Nej, ta buss 5 mot centrum.</p>
@@ -88,7 +93,7 @@ kaufen oder zu erwähnen, und zu fragen, wann etwas abfährt.
 			answer: 'En biljett till Lund, tack.',
 		},
 		{
-			prompt: 'Welches Wort markiert ein Richtungsschild: till oder mot?',
+			prompt: 'Welches Wort bedeutet hier „in Richtung“: bussen ___ centrum?',
 			answer: 'mot',
 		},
 	]}
