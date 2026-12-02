@@ -98,6 +98,12 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — V3 brought the Swedish explanations of sentence structure,
+  questions and negation in line with S3. Quality, build and length
+  checks passed, and the examples, sentence tables and self-check
+  answers match the English source. Three sample tasks await native
+  Swedish review. Next: S4.
+
 - 2026-12-02 — D3 brought the German explanations of sentence structure,
   questions and negation in line with S3. Quality, build and length
   checks passed, and the examples, sentence tables and self-check

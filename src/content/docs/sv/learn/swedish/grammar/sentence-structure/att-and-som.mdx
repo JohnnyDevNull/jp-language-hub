@@ -1,6 +1,6 @@
 ---
 title: att och som
-description: Avgör om en bisats behöver att eller som, och känn igen att som infinitivmärke.
+description: Så använder du som för att beskriva något och att för att återge vad någon säger eller före en grundform.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,18 +31,20 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- som introducerar en bisats som beskriver substantivet direkt framför den.
-- att introducerar en bisats som anger vad någon säger, tänker eller vet.
-- att framför en ren verbform är ingen bisats alls: det är
-  infinitivmärket.
+- <span lang="sv">Som</span> beskriver något eller någon, till exempel
+  <span lang="sv">en vän som bor här</span>.
+- <span lang="sv">Att</span> kan inleda det någon säger, tänker eller vet:
+  <span lang="sv">Hon säger att hon kommer</span>.
+- <span lang="sv">Att</span> kan också stå före grundformen av ett verb:
+  <span lang="sv">att spela</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Engelskan låter ett enda ord, *that*, sköta tre olika uppgifter. Svenskan
-delar upp dem mellan att och som, och tyskan gör samma uppdelning mellan
-*dass* och *der*/*die*/*das*. Skillnaden är alltså redan bekant; det är bara
-etiketterna som är nya.
+Jämför <span lang="sv">en vän som bor här</span> med
+<span lang="sv">hon säger att hon kommer</span>. Delen med
+<span lang="sv">som</span> beskriver vännen. Delen med
+<span lang="sv">att</span> berättar vad hon säger.
 
 ## Använd detta nu
 
@@ -52,10 +54,12 @@ etiketterna som är nya.
 | anger en tanke, ett påstående eller ett faktum | att | Jag tycker att huset är för dyrt. |
 | lägger till en ren verbform utan nytt subjekt | att + infinitiv | Vi planerar att flytta. |
 
-## Kärnregel
+## Grundregel
 
-att och som konkurrerar bara i de första två raderna, eftersom bara de två
-öppnar en riktig bisats med eget subjekt och finit verb:
+<span lang="sv">Att</span> och <span lang="sv">som</span> kan inleda en
+bisats som har ett eget böjt verb. Här är de böjda verben
+<span lang="sv">kommer</span>, <span lang="sv">bor</span> och
+<span lang="sv">läste</span>.
 
 <SentenceSchema
 	caption="Två satstyper, ett gemensamt öppningsfält"
@@ -68,27 +72,30 @@ att och som konkurrerar bara i de första två raderna, eftersom bara de två
 	]}
 />
 
-Titta på den tomma subjekt-cellen i rad två: som är subjektet i sin egen
-bisats, så inget annat fyller det fältet. att tar aldrig en roll inne i
-bisatsen, så ett subjekt följer alltid efter den.
+På andra raden står <span lang="sv">som</span> för personen som bor här
+och fungerar som subjekt. På första raden inleder
+<span lang="sv">att</span> bisatsen och <span lang="sv">han</span> är
+subjektet. I <span lang="sv">att göra</span> står verbet i grundform.
+Där finns inget nytt böjt verb.
 
-Den tredje användningen har medvetet ingen egen rad här. att göra har varken
-subjekt eller finit verb, så det är en infinitivfras, inte en bisats.
+## Att före en grundform
 
-## att framför en infinitiv
-
-Infinitivmärket förekommer efter de flesta vanliga verb, efter adjektiv,
-efter substantiv och efter prepositioner:
+Ett [infinitivmärke](../../../glossary/#infinitivmärke) är ordet
+<span lang="sv">att</span> före grundformen av ett verb.
+Det står ofta efter verb, adjektiv, substantiv och prepositioner:
 
 - Jag gillar **att spela** gitarr.
 - Det är roligt **att resa**.
 - Vi har tid **att äta** först.
 - Han gick ut utan **att säga** något.
 
-Modala verb är det systematiska undantaget: de tar en ren infinitiv.
-[Modala verb](../../verb-patterns-voice/modal-verbs/) äger det mönstret, och
-[Futurumformer](../../verbs-time-forms/future-forms/) äger varför
-kommer att behåller märket medan ska släpper det.
+Hjälpverb som <span lang="sv">kan</span> och
+<span lang="sv">ska</span> följs oftast av en grundform utan
+<span lang="sv">att</span>: <span lang="sv">Jag kan spela</span>.
+I <span lang="sv">Hon började (att) läsa</span> och
+<span lang="sv">Det kommer (att) regna</span> fungerar båda formerna.
+Läs mer om [modala verb](../../verb-patterns-voice/modal-verbs/)
+och [futurumformer](../../verbs-time-forms/future-forms/).
 
 ## att framför en bisats
 
@@ -98,9 +105,8 @@ uttrycker att säga, tänka eller veta:
 - Hon berättade **att läraren var sjuk**.
 - Jag vet **att tåget är sent**.
 
-[Indirekt tal](../../mood-politeness-reports/reported-speech/) äger
-återgivningsramen omkring den, och [Bisatser](../subordinate-clauses/) äger
-ordföljden inuti den.
+Läs mer om [indirekt tal](../../mood-politeness-reports/reported-speech/)
+och om ordföljden i [bisatser](../subordinate-clauses/).
 
 ## som efter ett substantiv
 
@@ -111,28 +117,23 @@ lägger till information om det ordet:
 - Huset **som vi ska köpa** är gammalt.
 
 Det är oböjligt: inget genus, inget numerus, inget kasus.
-[Relativa pronomen](../../pronouns-roles/relative-pronouns/) äger hela
-uppsättningen med vilket, vars och prepositionens placering.
+Se [Relativa pronomen](../../pronouns-roles/relative-pronouns/) för fler
+exempel, bland annat med <span lang="sv">vilket</span> och <span lang="sv">vars</span>.
 
-## Där valet är verkligt
+## Beskrivning eller innehåll?
 
-Efter ett substantiv eller ett obestämt pronomen som något passar båda orden
-in i luckan, och det är bara betydelsen som avgör:
+Jämför <span lang="sv">nyheten som jag hörde</span> med
+<span lang="sv">nyheten att skolan ska stänga</span>. I det första
+exemplet får du veta vilken nyhet det gäller. I det andra får du veta
+vad nyheten var.
 
-- Det är något **som** min man verkligen vill göra. — bisatsen beskriver
-  något.
-- Jag tycker **att** det blir bra. — bisatsen är innehållet i tycker.
+## När ordet kan utelämnas
 
-Testa genom ersättning. Går ordet att byta mot vilken, vilket eller vilka i
-formellt skriftspråk, är det som. Annars är det att.
-
-## När ordet försvinner
-
-| Ord | Kan det utelämnas? |
+| Användning | Exempel |
 | --- | --- |
-| att som bisatsinledare | Ofta, i vardagligt tal: Jag tror (att) han kommer. |
-| att som infinitivmärke | Nej, förutom några få verb där det är valfritt: Hon började (att) läsa. |
-| som | Bara som objekt i sin bisats, aldrig som subjekt. |
+| <span lang="sv">att</span> före en bisats kan ofta utelämnas i tal | <span lang="sv">Jag tror (att) han kommer.</span> |
+| <span lang="sv">att</span> före grundformen går ibland att utelämna | <span lang="sv">Hon började (att) läsa.</span> |
+| <span lang="sv">som</span> kan ofta utelämnas om bisatsen visar vem eller vad som menas och har ett eget subjekt | <span lang="sv">boken (som) jag läste</span> |
 
 ## Direkt jämförelse
 
@@ -154,9 +155,11 @@ formellt skriftspråk, är det som. Annars är det att.
 	<p slot="sv">Jag är intresserad av att lära mig svenska.</p>
 </LanguageComparison>
 
-Tyskan markerar alla tre på samma sätt som svenskan. Engelskan är den udda:
-den slår ihop de två första under *that* och byter till en *-ing*-form i den
-tredje.
+I de två första engelska exemplen går det också att använda
+<span lang="en">that</span>. Det tredje har en
+<span lang="en">-ing</span>-form. I tyskan står här
+<span lang="de">der</span>, <span lang="de">dass</span> och
+<span lang="de">zu</span>.
 
 <MistakeBox
 	incorrect="Jag har en vän att bor i Stockholm."
@@ -183,8 +186,8 @@ att. Ren verbform → att.
 			answer: 'Hon sa att hon var trött.',
 		},
 		{
-			prompt: 'Fyll i: Vi hoppas … kunna resa i juni.',
-			answer: 'Vi hoppas att kunna resa i juni.',
+			prompt: 'Fyll i: Vi planerar … resa i juni.',
+			answer: 'Vi planerar att resa i juni.',
 		},
 		{
 			prompt: 'Rätta: Det finns något att jag vill fråga dig.',

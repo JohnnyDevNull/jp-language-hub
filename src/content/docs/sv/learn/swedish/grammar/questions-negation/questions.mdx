@@ -1,6 +1,6 @@
 ---
 title: Frågor
-description: Bygg svenska ja/nej-frågor och känn igen den gemensamma ramen bakom direkta frågor.
+description: Så ställer du frågor med eller utan frågeord på svenska.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,18 +31,20 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- En ja/nej-fråga börjar normalt med finit verb, följt av subjekt: <span lang="sv">Kommer du?</span>
-- Svenskan flyttar det befintliga finita verbet; den har ingen motsvarighet
-  till engelskans *do*.
-- I en direkt fråga med ett frågeord som inte är subjekt kommer det uttrycket
-  först, och samma verb–subjekt-ram följer efteråt.
+- En ja/nej-fråga börjar med det böjda verbet:
+  <span lang="sv">Kommer du?</span>
+- Med två verb flyttar bara det verb som visar tempus:
+  <span lang="sv">Har hon köpt biljetten?</span>
+- Om frågan ingår i en mening börjar den med
+  <span lang="sv">om</span>: <span lang="sv">Jag undrar om du kommer</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Använd en ja/nej-fråga när svaret kan vara en bekräftelse eller ett nekande.
-Finit verb flyttas fram före subjektet; tonfallet stödjer frågan, men
-ordföljden markerar den redan.
+Jämför <span lang="sv">Du bor här</span> med
+<span lang="sv">Bor du här?</span>. Om du vill ställa en fråga
+som går att besvara med ja eller nej flyttar du det böjda verbet först.
+I exemplet är det <span lang="sv">bor</span>.
 
 ## Använd detta nu
 
@@ -67,11 +69,12 @@ verb till första plats:
 	]}
 />
 
-Bara finit verb flyttas. Ett supinum eller en infinitiv stannar kvar längre
-bak i satsen. Om placeringen och den pragmatiska tonen hos <span lang="sv">inte</span>, se
-[Placering av *inte*](../../sentence-structure/inte-placement/).
+På sista raden är det <span lang="sv">har</span> som flyttar längst
+fram. <span lang="sv">Köpt</span> står kvar efter subjektet.
+Läs om frågor med <span lang="sv">inte</span> under
+[Placering av inte](../../sentence-structure/inte-placement/).
 
-## Den gemensamma direkta frågeramen
+## Direkta frågor med och utan frågeord
 
 En direkt fråga kan inledas på två sätt:
 
@@ -85,9 +88,8 @@ En direkt fråga kan inledas på två sätt:
 	]}
 />
 
-Andra raden visar bara den gemensamma ramen. [Frågeord](../question-words/)
-äger vilket ord som väljs, kongruens med substantiv, subjektsfrågor och den
-avvikande ordföljden i indirekta frågor.
+Välj ett [frågeord](../question-words/) om du vill veta till exempel
+var, när eller varför något händer.
 
 ## Indirekta ja/nej-frågor med *om*
 
@@ -118,7 +120,7 @@ När en ja/nej-fråga blir en del av en större mening inleder du den med
 - <span lang="sv">Jag vet inte om du kommer imorgon.</span>
 
 Se [Bisatser](../../sentence-structure/subordinate-clauses/) för den
-fullständiga bisatsramen.
+ordföljden i andra bisatser.
 
 ## Korta svar
 
@@ -147,7 +149,7 @@ vanligen till *do* i enkel presens och preteritum om inget hjälpverb eller
 	correct="Bor du här?"
 	lang="sv"
 >
-Kopiera inte engelskans *do*-stöd till svenskan. Flytta det finita verb som
+Kopiera inte engelskans *do*-stöd till svenskan. Flytta det böjda verb som
 påståendet redan innehåller.
 </MistakeBox>
 
@@ -167,8 +169,12 @@ resten**.
 			answer: 'Har hon köpt biljetten?',
 		},
 		{
-			prompt: 'Rätta den engelskpåverkade frågan: Gör ni kommer imorgon?',
+			prompt: 'Skriv frågan med vanlig svensk ordföljd: Gör ni kommer imorgon?',
 			answer: 'Kommer ni imorgon?',
+		},
+		{
+			prompt: 'Sätt in frågan Kommer du imorgon? i meningen: Jag undrar …',
+			answer: 'Jag undrar om du kommer imorgon.',
 		},
 	]}
 />

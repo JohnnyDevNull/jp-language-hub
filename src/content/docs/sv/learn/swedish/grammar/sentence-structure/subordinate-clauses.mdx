@@ -1,6 +1,6 @@
 ---
 title: Bisatser
-description: Känn igen och bygg svenska bisatser med subjekt, satsadverbial och verb i rätt ordning.
+description: Så lägger du till en bisats med eftersom, att eller om och placerar inte och verbet rätt.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,18 +31,20 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- En bisats är del av en större mening och börjar ofta med en subjunktion som
-  <span lang="sv">att</span>, <span lang="sv">eftersom</span>, <span lang="sv">om</span> eller <span lang="sv">när</span>.
-- Den praktiska grundramen är **bisatsinledare + subjekt + satsadverbial + finit
-  verb + adverbial**.
-- Om hela bisatsen kommer först använder följande huvudsats inversion.
+- Med <span lang="sv">eftersom</span> kan du lägga till en orsak:
+  <span lang="sv">Jag stannar hemma eftersom jag är trött</span>.
+- I den delen står <span lang="sv">inte</span> före det böjda verbet:
+  <span lang="sv">eftersom jag inte kan komma</span>.
+- Om hela bisatsen står först kommer det böjda verbet i huvudsatsen
+  direkt efter den.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-En bisats lägger till innehåll som vad någon säger, varför något händer, ett
-villkor eller en tidpunkt. Den kan vanligtvis inte stå ensam med samma
-funktion: <span lang="sv">eftersom jag är trött</span> behöver en huvudsats omkring sig.
+En bisats är en del av en mening som oftast inte kan stå för sig själv.
+Den kan till exempel berätta varför något händer. Lägg
+<span lang="sv">eftersom jag är trött</span> till
+<span lang="sv">Jag stannar hemma</span> för att ange en orsak.
 
 ## Använd detta nu
 
@@ -54,13 +56,17 @@ funktion: <span lang="sv">eftersom jag är trött</span> behöver en huvudsats o
 | tidpunkt | <span lang="sv">när</span> | <span lang="sv">Ring mig när du är klar.</span> |
 | före | <span lang="sv">innan</span> | <span lang="sv">Ät innan du går.</span> |
 
-## Kärnregel
+## Grundregel
 
-Använd det här pålitliga mönstret när bisatsen innehåller ett satsadverbial
-som <span lang="sv">inte</span>:
+I tabellen inleder <span lang="sv">eftersom</span> bisatsen och
+<span lang="sv">jag</span> är subjektet. Ett
+[satsadverbial](../../../glossary/#satsadverbial) som
+<span lang="sv">inte</span> eller <span lang="sv">redan</span> står oftast
+före det böjda verbet. Finns det ett andra verb kommer det senare, som
+<span lang="sv">komma</span> i <span lang="sv">kan komma</span>.
 
 <SentenceSchema
-	caption="Den svenska bisatsramen"
+	caption="Ordföljden i en bisats"
 	rowHeader="Betydelse"
 	columns={['bisatsinledare', 'subjekt', 'satsadverbial', 'finit verb', 'infinit verb', 'objekt / predikativ', 'adverbial']}
 	rows={[
@@ -70,13 +76,14 @@ som <span lang="sv">inte</span>:
 	]}
 />
 
-Utan satsadverbial följer det finita verbet direkt på subjektet:
+Om satsadverbialet saknas står det böjda verbet oftast direkt efter subjektet:
 
 - <span lang="sv">Jag vet **att hon kommer**.</span>
 - <span lang="sv">Ring mig **när du är klar**.</span>
 
-[BIFF-regeln](../biff/) tar upp den snävare frågan om varför <span lang="sv">inte</span> och
-andra satsadverbial står före det finita verbet här.
+På andra raden är <span lang="sv">biljetten</span> objekt och står efter
+<span lang="sv">köpt</span>. Fler exempel med <span lang="sv">inte</span>
+finns under [Nekning i bisatser (BIFF)](../biff/).
 
 ## När bisatsen kommer först
 
@@ -95,7 +102,7 @@ finita verb före subjektet:
 	]}
 />
 
-Den förskjutningen i huvudsatsen hör till [Inversion](../inversion/), inte
+Den förskjutningen i huvudsatsen hör till [subjektet efter verbet (inversion)](../inversion/), inte
 till bisatsens egen ordföljd.
 
 ## Indirekta frågor
@@ -117,7 +124,7 @@ mönstret för direkta jämfört med indirekta frågor.
 </LanguageComparison>
 
 Tyskan markerar också bisatser med särskild ordföljd men skickar det finita
-verbet till slutet. Svenskan behåller det finita verbet efter satsadverbialet
+verbet till slutet. Svenskan behåller det böjda verbet efter satsadverbialet
 och före ett eventuellt icke-finit verb.
 
 <MistakeBox
@@ -129,8 +136,8 @@ För inte in huvudsatsens satsadverbialplacering i en bisats.
 </MistakeBox>
 
 <MemoryTip>
-Bygg det beroende blocket från vänster till höger: **bisatsinledare → subjekt →
-satsadverbial → finit verb → adverbial**.
+Tänk ”eftersom + vem + inte + verb”:
+<span lang="sv">eftersom jag inte kan komma</span>.
 </MemoryTip>
 
 <QuickCheck

@@ -1,6 +1,6 @@
 ---
 title: Grundläggande ordföljd
-description: Bygg en neutral svensk huvudsats från ett pålitligt subjektinitialt mönster.
+description: Så skriver du svenska påståenden där subjektet står först.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,26 +31,28 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- I den neutrala huvudsatsen är ordningen subjekt, finit verb, satsadverbial,
-  infinit verb, objekt, adverbial.
-- En satsposition innehåller ett **led**, som kan bestå av flera ord.
-- Svenska verb böjs inte efter person; ordföljden visar hur satsen är organiserad.
+- I <span lang="sv">Jag köper bilen idag</span> står subjektet först
+  och verbet på andra plats.
+- <span lang="sv">Inte</span> kommer efter det böjda verbet:
+  <span lang="sv">Jag köper inte bilen idag</span>.
+- Ett subjekt kan bestå av flera ord:
+  <span lang="sv">Min nya kollega börjar idag</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svensk ordföljd bär grammatisk betydelse. Den mest användbara startpunkten är
-den neutrala subjektinitiala huvudsatsen; egna sidor behandlar framförställning,
-frågor och bisatser.
+Börja med ett påstående där subjektet kommer först. I
+<span lang="sv">Jag köper bilen idag</span> är <span lang="sv">jag</span>
+subjekt, <span lang="sv">köper</span> verb och
+<span lang="sv">bilen</span> objekt.
 
-## Kärnregel
+## Grundregel
 
-I en neutral påståendesats följer svenska vanligtvis denna ordning:
-
-> **subjekt + finit verb + satsadverbial + infinit verb + objekt / predikativ + adverbial**
-
-Läs satsen som en rad fält. Det här är det neutrala schemat bakom
-[V2-regeln](../v2/):
+En huvudsats kan stå som en egen mening. Börja med subjektet och
+[det böjda verbet](../../../glossary/#finit-verb), alltså verbet som
+visar när något händer. I <span lang="sv">Jag har inte köpt bilen</span>
+är det <span lang="sv">har</span>. Det andra verbet,
+<span lang="sv">köpt</span>, kommer efter <span lang="sv">inte</span>.
 
 <SentenceSchema
 	caption="Det neutrala huvudsatsschemat"
@@ -82,33 +84,23 @@ Läs satsen som en rad fält. Det här är det neutrala schemat bakom
 	]}
 />
 
-I en neutral sats fyller subjektet själv position ett, så position tre förblir
-tom. Den tyska raden fyller samma inledande fält, och därför känns det neutrala
-mönstret bekant; tyska skiljer sig senare i satsen, där icke-finita verbformer
-hamnar allra sist.
+I tabellen står subjektet redan i första rutan och därför är den senare
+rutan tom. Ord som <span lang="sv">inte</span> står i rutan för
+[satsadverbial](../../../glossary/#satsadverbial), alltså små ord som
+påverkar hela satsen.
 
-- <span lang="sv">Jag</span> — subjekt
-- <span lang="sv">köper</span> — finit verb
-- <span lang="sv">inte</span> — satsadverbial
-- <span lang="sv">bilen</span> — objekt
-- <span lang="sv">idag</span> — tidsadverbial
+Verbet har samma form oavsett vem som gör något:
+<span lang="sv">Jag arbetar</span> och <span lang="sv">Vi arbetar</span>.
 
-Det finita verbet markerar tempus och förankrar satsstrukturen. Svenska verb böjs
-inte efter person:
-
-- <span lang="sv">Jag arbetar.</span> — samma verbform med <span lang="sv">jag</span>.
-- <span lang="sv">Vi arbetar.</span> — samma verbform med <span lang="sv">vi</span>.
-
-## Ett led kan innehålla flera ord
-
-En satsposition fylls av ett **led**, inte nödvändigtvis av ett ord.
+## Ett satsled kan innehålla flera ord
 
 <p lang="sv">Min nya kollega börjar idag.</p>
 
-Hela nominalfrasen <span lang="sv">min nya kollega</span> är subjekt och fyller första
-positionen. Det finita verbet <span lang="sv">börjar</span> är därför tvåa.
+De tre orden <span lang="sv">min nya kollega</span> bildar subjektet
+och står tillsammans på första plats. Verbet
+<span lang="sv">börjar</span> står på andra plats.
 
-## Välj nästa mönster
+## Andra sätt att börja en mening
 
 - Om något annat än subjektet står först, använd
   [inversion](../inversion/).
@@ -136,7 +128,8 @@ placera senare verbdelar annorlunda.
 	correct="Jag köper inte bilen idag."
 	lang="sv"
 >
-Placera det finita verbet före satsadverbialet i en neutral huvudsats.
+I ett påstående där subjektet kommer först står <span lang="sv">inte</span>
+efter det böjda verbet.
 </MistakeBox>
 
 <MemoryTip>
@@ -147,16 +140,16 @@ verbdelar, objekt och annan information.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Sätt orden i en neutral huvudsats: idag / bilen / jag / köper / inte',
+			prompt: 'Sätt subjektet först och tiden sist: idag / bilen / jag / köper / inte',
 			answer: 'Jag köper inte bilen idag.',
 		},
 		{
-			prompt: 'Bygg en neutral sats: hon / vill / inte / gå / hem',
+			prompt: 'Skriv ett påstående med subjektet först: hon / vill / inte / gå / hem',
 			answer: 'Hon vill inte gå hem.',
 		},
 		{
-			prompt: 'Vilken position fyller "min nya kollega" i "Min nya kollega börjar idag"?',
-			answer: 'Position ett, som ett enda led.',
+			prompt: 'Skriv en mening med hela subjektet först: börjar / idag / min nya kollega.',
+			answer: 'Min nya kollega börjar idag.',
 		},
 	]}
 />

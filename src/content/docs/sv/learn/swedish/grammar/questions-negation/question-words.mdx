@@ -34,19 +34,22 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- I en direkt fråga kommer frågeordet först och det finita verbet på andra
-  plats: <span lang="sv">Var bor du?</span>
-- En indirekt fråga är en bisats, så subjektet kommer tillbaka före verbet:
-  <span lang="sv">Jag vet inte var hon bor.</span>
-- I en indirekt fråga får <span lang="sv">vem</span> och <span lang="sv">vad</span> tillägget
-  <span lang="sv">som</span> när de är subjekt i sin egen sats.
+- I <span lang="sv">Var bor du?</span> står verbet efter frågeordet
+  och före subjektet.
+- När frågan ingår i en mening står subjektet före verbet:
+  <span lang="sv">Jag vet inte var hon bor</span>.
+- Om frågeordet står för subjektet lägger du till
+  <span lang="sv">som</span> i den indirekta frågan:
+  <span lang="sv">Jag vet inte vem som ringde</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Svenska frågeord börjar nästan alla på <span lang="sv">v-</span>, vilket gör dem lätta att
-känna igen. Det svåra är ordföljden, som skiljer sig mellan direkta och
-indirekta frågor.
+Du kan fråga efter en person med <span lang="sv">vem</span> och
+efter en plats med <span lang="sv">var</span>. Frågan
+<span lang="sv">Var bor hon?</span> kan stå för sig själv. När den
+ingår i en annan mening ändras ordföljden:
+<span lang="sv">Jag vet inte var hon bor</span>.
 
 ## Använd detta nu
 
@@ -63,14 +66,15 @@ indirekta frågor.
 | <span lang="sv">varför</span> | en orsak |
 | <span lang="sv">hur mycket / hur många</span> | en mängd eller ett antal |
 
-<span lang="sv">Vem</span> böjs inte — det finns ingen egen objektsform, så
-<span lang="sv">Vem såg du?</span> och <span lang="sv">Vem såg dig?</span> skiljs bara åt av
-ordföljden, inte av pronomenet.
+<span lang="sv">Vem</span> har samma form i
+<span lang="sv">Vem såg du?</span> och <span lang="sv">Vem såg dig?</span>.
+I den första frågan är det du som såg någon. I den andra är det någon
+som såg dig.
 
 ## Kärnregel: direkta frågor
 
-När frågeordet inte är subjekt fyller det den första platsen, och det finita
-verbet följer direkt efter. Jämför den ramen med en ja/nej-fråga:
+När frågeordet inte är subjekt fyller det den första platsen, och det böjda
+verbet följer direkt efter. Jämför med en ja/nej-fråga:
 
 <SentenceSchema
 	caption="Ramar för direkta frågor"
@@ -92,7 +96,7 @@ subjekt följer: <span lang="sv">Vem ringde?</span> och <span lang="sv">Vad hän
 	he say?* Verbet flyttar sig självt; inget hjälpverb läggs till.
 </RuleBox>
 
-Se [Frågor](../questions/) för den gemensamma ja/nej-ramen och
+Se [Frågor](../questions/) för frågor som kan besvaras med ja eller nej. Se
 [V2](../../sentence-structure/v2/) för påståendesatser i huvudsats.
 
 ## Var eller vart
@@ -119,9 +123,9 @@ För att fråga vilken sort använder svenskan <span lang="sv">vad för</span> e
 
 Se [en / ett](../../nouns-articles/en-ett/) för genuset bakom valet.
 
-## Indirekta frågor: ingen inversion
+## Indirekta frågor
 
-En indirekt fråga är en bisats. Subjektet kommer därför före det finita
+En indirekt fråga är en bisats. Subjektet kommer därför före det böjda
 verbet, och ett satsadverbial som <span lang="sv">inte</span> kommer också före det
 verbet:
 
@@ -148,25 +152,23 @@ verbet:
 - <span lang="sv">Varför kommer hon?</span> → <span lang="sv">Jag förstår inte varför hon kommer.</span>
 
 Se [Bisatser](../../sentence-structure/subordinate-clauses/) för den
-allmänna ramen för bisatser. [Frågor](../questions/#indirect-yesno-questions-with-om)
+ordföljden i andra bisatser. [Frågor](../questions/)
 tar upp indirekta ja/nej-frågor med <span lang="sv">om</span>.
 
-## Lägg till som när frågeordet är subjekt
+## Som när frågan gäller subjektet
 
-I en indirekt fråga får <span lang="sv">vem</span> och <span lang="sv">vad</span> tillägget
-<span lang="sv">som</span> när de är subjekt i sin egen sats:
+I en indirekt fråga lägger du till <span lang="sv">som</span> om
+frågeordet eller frasen står för subjektet:
 
-- <span lang="sv">Jag vet inte vem som ringde.</span> — frågeordet är subjekt i bisatsen.
-- <span lang="sv">Berätta vad som hände!</span> — samma mönster i en uppmaning.
+- <span lang="sv">Jag vet inte vem som ringde.</span>
+- <span lang="sv">Berätta vad som hände!</span>
+- <span lang="sv">Jag undrar vilken bok som ligger på bordet.</span>
 
-När de i stället är objekt, uteblir <span lang="sv">som</span>:
+Om den indirekta frågan redan har ett annat subjekt, utelämnar du
+<span lang="sv">som</span>:
 
-- <span lang="sv">Jag vet inte vem hon ringde.</span> — frågeordet är objekt, inte
-  subjekt.
-- <span lang="sv">Berätta vad du gjorde!</span> — objektet i uppmaningen.
-
-Direkta frågor behöver det inte: <span lang="sv">Vem ringde?</span>,
-<span lang="sv">Vad hände?</span>
+- <span lang="sv">Jag vet inte vem hon ringde.</span>
+- <span lang="sv">Berätta vad du gjorde!</span>
 
 ## Direkt jämförelse
 
@@ -205,7 +207,7 @@ Det extra <span lang="sv">som</span> markerar subjektet.
 <QuickCheck
 	items={[
 		{
-			prompt: 'var eller vart: ___ går du?',
+			prompt: 'Fråga efter målet för promenaden: ___ går du?',
 			answer: 'Vart går du?',
 		},
 		{
@@ -213,11 +215,11 @@ Det extra <span lang="sv">som</span> markerar subjektet.
 			answer: 'Jag vet inte var hon bor.',
 		},
 		{
-			prompt: 'Rätta: Jag vet inte vem ringde.',
+			prompt: 'Fyll i den indirekta frågan om personen som ringde: Jag vet inte vem ___ ringde.',
 			answer: 'Jag vet inte vem som ringde.',
 		},
 		{
-			prompt: 'Fråga vilket hus som är ditt, med hus som ett-ord.',
+			prompt: 'Du vill veta vilket av husen som den andra personen äger. Börja frågan med rätt form av vilken.',
 			answer: 'Vilket hus är ditt?',
 		},
 	]}

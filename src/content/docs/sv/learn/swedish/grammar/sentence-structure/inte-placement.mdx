@@ -30,99 +30,81 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">inte</span> följer det finita verbet i en huvudsats och står före det i en
-  bisats.
-- Om ett subjekt följer det finita verbet kommer <span lang="sv">inte</span> efter det
-  subjektet.
-- Med två verb står <span lang="sv">inte</span> mellan det finita och det icke-finita
-  verbet.
+- I ett påstående står <span lang="sv">inte</span> efter det böjda verbet:
+  <span lang="sv">Hon arbetar inte</span>.
+- I en bisats med <span lang="sv">eftersom</span> står <span lang="sv">inte</span>
+  oftast före det böjda verbet: <span lang="sv">eftersom hon inte arbetar</span>.
+- Om ett kort pronomen står efter verbet som subjekt placeras
+  <span lang="sv">inte</span> efter pronomenet:
+  <span lang="sv">Idag arbetar hon inte</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Placeringen av svenska <span lang="sv">inte</span> beror på satstypen. Den centrala
-skillnaden är enkel: i en huvudsats kommer det normalt efter det finita
-verbet, i en bisats kommer det före. Måste du först välja mellan <span lang="sv">inte</span>
-och ett annat nekande uttryck, börja med
-[Negation](../../questions-negation/negation/).
+Jämför <span lang="sv">Hon arbetar inte</span> med
+<span lang="sv">eftersom hon inte arbetar</span>.
+Se hur <span lang="sv">inte</span> hamnar på olika sidor om verbet.
+Om du vill välja ett annat ord än <span lang="sv">inte</span>, läs om
+[negation](../../questions-negation/negation/).
 
-## Kärnregel
+## Grundregel
 
-Ett och samma fält täcker båda satstyperna. <span lang="sv">inte</span> ligger alltid i
-samma satsadverbial-fält; det som flyttas är det finita verbet. I huvudsatsen
-upptar det position två, i bisatsen är position två tom och verbet kommer
-efter <span lang="sv">inte</span>:
+Leta upp [det böjda verbet](../../../glossary/#finit-verb).
+I exemplen är det <span lang="sv">arbetar</span> eller
+<span lang="sv">vill</span>. <span lang="sv">Inte</span> står i kolumnen för
+[satsadverbial](../../../glossary/#satsadverbial), små ord som påverkar hela satsen.
 
 <SentenceSchema
-	caption="inte i huvudsats och i bisats"
-	rowHeader="Sats"
-	columns={[
-		'1 fundament',
-		'2 finit verb',
-		'3 subjekt',
-		'satsadverbial',
-		'infinit verb',
-		'adverbial',
-	]}
+	caption="Inte i en huvudsats"
+	rowHeader="Påstående"
+	columns={['1 fundament', '2 finit verb', '3 subjekt', 'satsadverbial', 'infinit verb', 'adverbial']}
 	rows={[
-		{ label: 'Huvudsats', cells: ['Hon', 'arbetar', '', 'inte', '', 'idag.'] },
-		{
-			label: 'Huvudsats, framflyttad',
-			cells: ['Idag', 'arbetar', 'hon', 'inte.', '', ''],
-		},
-		{
-			label: 'Huvudsats, två verb',
-			cells: ['Hon', 'vill', '', 'inte', 'gå', 'hem.'],
-		},
-		{
-			label: 'Bisats',
-			cells: ['eftersom', '', 'hon', 'inte', 'arbetar', 'idag.'],
-		},
-		{
-			label: 'Tyska, huvudsats',
-			lang: 'de',
-			cells: ['Sie', 'arbeitet', '', 'heute', '', 'nicht.'],
-		},
-		{
-			label: 'Tyska, bisats',
-			lang: 'de',
-			cells: ['weil', '', 'sie', 'heute nicht', 'arbeitet.', ''],
-		},
+		{ label: 'Subjektet först', cells: ['Hon', 'arbetar', '', 'inte', '', 'idag.'] },
+		{ label: 'Tiden först', cells: ['Idag', 'arbetar', 'hon', 'inte.', '', ''] },
+		{ label: 'Två verb', cells: ['Hon', 'vill', '', 'inte', 'gå', 'hem.'] },
 	]}
 />
 
-De två tyska raderna visar båda sidorna av parallellen. Tyskan delar upp
-huvud- och bisats precis som svenskan gör, men flyttar det finita verbet ända
-till slutet av bisatsen, medan svenskan bara flyttar det förbi
-satsadverbialet.
+<SentenceSchema
+	caption="Inte i en bisats"
+	rowHeader="Bisats"
+	columns={['bisatsinledare', 'subjekt', 'satsadverbial', 'finit verb', 'infinit verb', 'adverbial']}
+	rows={[
+		{ label: 'Orsak', cells: ['eftersom', 'hon', 'inte', 'arbetar', '', 'idag'] },
+		{ label: 'Två verb', cells: ['eftersom', 'hon', 'inte', 'vill', 'gå', 'hem'] },
+	]}
+/>
 
 ## Huvudsatser
 
-I en huvudsats kommer <span lang="sv">inte</span> normalt efter det finita verbet och efter
-ett subjekt som följer det verbet:
+I ett påstående kommer <span lang="sv">inte</span> efter det böjda
+verbet. Om ett kort obetonat pronomen som <span lang="sv">jag</span>
+står efter verbet som subjekt kommer <span lang="sv">inte</span>
+efter pronomenet:
 
-- <span lang="sv">Jag <strong>kommer inte</strong> idag.</span>
-- <span lang="sv">Idag <strong>kommer jag inte</strong>.</span>
-- <span lang="sv">Jag <strong>har inte</strong> köpt bilen.</span>
+- <span lang="sv">Jag kommer inte idag.</span>
+- <span lang="sv">Idag kommer jag inte.</span>
 
-Med en sammansatt verbfras kommer <span lang="sv">inte</span> efter det finita hjälpverbet
-och före det icke-finita verbet:
+Om subjektet är ett substantiv eller ett namn kan ordningen variera:
+<span lang="sv">Idag kommer tåget inte</span> och
+<span lang="sv">Idag kommer inte tåget</span> är båda möjliga.
 
-<p lang="sv">Hon <strong>vill inte gå</strong> hem.</p>
+Med två verb kommer <span lang="sv">inte</span> normalt före det andra
+verbet: <span lang="sv">Hon vill inte gå hem.</span>
 
 ## Bisatser
 
-I en bisats kommer <span lang="sv">inte</span> normalt före det finita verbet:
+I en bisats kommer <span lang="sv">inte</span> normalt före det böjda verbet:
 
 - <span lang="sv">… eftersom jag <strong>inte kommer</strong> idag.</span>
 - <span lang="sv">… att hon <strong>inte har</strong> köpt bilen.</span>
 - <span lang="sv">… om vi <strong>inte kan</strong> träffas.</span>
 
-Den här skillnaden sammanfattas i [BIFF](../biff/).
+Den här skillnaden sammanfattas i [Nekning i bisatser (BIFF)](../biff/).
 
 ## Frågor
 
-I en ja/nej-fråga kommer det finita verbet först, sedan subjektet och sedan
+I en ja/nej-fråga kommer det böjda verbet först, sedan subjektet och sedan
 <span lang="sv">inte</span>:
 
 <p lang="sv">Kommer du inte imorgon?</p>
@@ -134,7 +116,7 @@ Med ett frågeord:
 Betoningen och sammanhanget kan få en nekande fråga att låta förvånad, eller
 som om den talande hade väntat sig ett jakande svar.
 
-Se [Frågor](../../questions-negation/questions/) för hela frågeramen.
+Se [Frågor](../../questions-negation/questions/) för fler exempel på frågor.
 
 ## Imperativ och infinitiv
 
@@ -165,13 +147,13 @@ När själva infinitiven nekas kommer <span lang="sv">inte</span> normalt före 
 	correct="Jag vet att hon inte arbetar idag."
 	lang="sv"
 >
-Placera inte <span lang="sv">inte</span> efter det finita verbet bara för att satsen har ett
+Placera inte <span lang="sv">inte</span> efter det böjda verbet bara för att satsen har ett
 uttryckt subjekt. Avgör först om satsen är en huvudsats eller en bisats.
 </MistakeBox>
 
 <MemoryTip>
-**Huvudsats:** finit verb först, sedan <span lang="sv">inte</span>.  
-**Bisats:** <span lang="sv">inte</span> först, sedan finit verb.
+Jämför <span lang="sv">hon arbetar inte</span> med
+<span lang="sv">eftersom hon inte arbetar</span>.
 </MemoryTip>
 
 <QuickCheck
@@ -181,15 +163,15 @@ uttryckt subjekt. Avgör först om satsen är en huvudsats eller en bisats.
 			answer: 'Hon arbetar inte idag.',
 		},
 		{
-			prompt: 'Neka samma sats efter eftersom: … eftersom hon arbetar idag.',
+			prompt: 'Lägg till inte efter eftersom: … eftersom hon arbetar idag.',
 			answer: '… eftersom hon inte arbetar idag.',
 		},
 		{
-			prompt: 'Neka den sammansatta verbfrasen: Hon vill gå hem.',
+			prompt: 'Lägg till inte: Hon vill gå hem.',
 			answer: 'Hon vill inte gå hem.',
 		},
 		{
-			prompt: 'Neka ja/nej-frågan: Kommer du imorgon?',
+			prompt: 'Lägg till inte i frågan: Kommer du imorgon?',
 			answer: 'Kommer du inte imorgon?',
 		},
 	]}

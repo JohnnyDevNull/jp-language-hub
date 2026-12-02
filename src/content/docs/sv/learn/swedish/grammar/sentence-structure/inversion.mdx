@@ -1,5 +1,5 @@
 ---
-title: Inversion
+title: Subjektet efter verbet (inversion)
 description: Placera subjektet rätt när en svensk huvudsats börjar med tid, plats, objekt eller en annan satsdel.
 metaLanguage: sv
 grammarLanguage: sv
@@ -31,26 +31,26 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Så snart något annat än subjektet inleder en huvudsats flyttas subjektet
-  efter det finita verbet.
-- Bara det finita verbet flyttar; infinitiv och supinum står kvar senare i
-  satsen.
-- Tyskan använder samma verb-före-subjekt-mönster i jämförbara huvudsatser,
-  engelskan gör det normalt inte.
+- Jämför <span lang="sv">Jag jobbar hemma idag</span> med
+  <span lang="sv">Idag jobbar jag hemma</span>.
+- Efter den första delen kommer det böjda verbet och sedan subjektet.
+- I <span lang="sv">Imorgon ska vi träffa Anna</span> kommer
+  <span lang="sv">ska</span> före <span lang="sv">vi</span>, medan
+  <span lang="sv">träffa</span> står kvar längre bak.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Inversion uppstår när en svensk påståendesats börjar med något annat än
-subjektet. Det finita verbet står kvar på andra plats, och subjektet följer
-det.
+Utgå från <span lang="sv">Jag jobbar hemma idag</span>. Om du börjar
+med <span lang="sv">idag</span> säger du i stället
+<span lang="sv">Idag jobbar jag hemma</span>. Subjektet
+<span lang="sv">jag</span> kommer efter verbet. Det kallas inversion.
 
-## Kärnregel
+## Grundregel
 
-> **fundament + finit verb + subjekt + adverbial**
-
-Den neutrala ordföljden och dess framflyttade varianter skiljer sig bara åt i
-vad som fyller den första positionen. Subjektet hamnar då på tredje plats:
+Ett påstående kan börja med en tid, en plats eller ett objekt. På andra
+plats står det böjda verbet, alltså verbet som visar tempus. Därefter
+kommer subjektet.
 
 <SentenceSchema
 	caption="Framflyttade satsdelar jämfört med neutral ordföljd"
@@ -83,37 +83,36 @@ vad som fyller den första positionen. Subjektet hamnar då på tredje plats:
 	]}
 />
 
-Detta är den synliga följden av [V2-regeln](../v2/): oavsett vad det
-inledande fältet innehåller är det en enda satsdel, och det finita verbet tar
-nästa plats.
+Hela den inledande delen räknas som en plats, även om den består av
+flera ord. Läs mer om [verbet på andra plats (V2)](../v2/).
 
 ## Med fler än ett verb
 
-Bara det finita verbet flyttar före subjektet:
+Bara det böjda verbet står före subjektet:
 
-- <span lang="sv">Imorgon <strong>ska</strong> vi träffa Anna.</span>
-- <span lang="sv">I går <strong>hade</strong> jag inte ätit frukost.</span>
+- <span lang="sv">Imorgon **ska** vi träffa Anna.</span>
+- <span lang="sv">Igår **hade** jag inte ätit frukost.</span>
 
-Infinitiven <span lang="sv">träffa</span> och supinum <span lang="sv">ätit</span> står kvar längre bak i
-satsen.
+Det andra verbet står kvar längre bak. Här är det
+<span lang="sv">träffa</span> eller <span lang="sv">ätit</span>.
 
 ## Efter en inledande bisats
 
-En hel bisats kan också inta den första positionen. Huvudsatsen som följer
-använder då inversion:
+En hel bisats kan stå först. Då kommer det böjda verbet i huvudsatsen
+direkt efter den:
 
 <p lang="sv"><strong>När mötet är slut</strong> <strong>går</strong> vi hem.</p>
 
 ## Inversion och frågor
 
-Även ja/nej-frågor har det finita verbet före subjektet:
+Även ja/nej-frågor har det böjda verbet före subjektet:
 
 <p lang="sv">Kommer du imorgon?</p>
 
 Ändå är det värt att skilja på de två mönstren:
 
 - ett påstående behåller verbet på andra plats efter en framflyttad satsdel;
-- en ja/nej-fråga börjar normalt med det finita verbet, så att den första
+- en ja/nej-fråga börjar normalt med det böjda verbet, så att den första
   positionen blir tom.
 
 Se [Frågor](../../questions-negation/questions/) för hela ja/nej-mönstret.
@@ -152,7 +151,7 @@ paret **verb + subjekt**: <span lang="sv">Idag <strong>kommer jag</strong> …</
 <QuickCheck
 	items={[
 		{
-			prompt: 'Sätt platsuttrycket först: Jag jobbar hemma idag.',
+			prompt: 'Skriv meningen med hemma först: Jag jobbar hemma idag.',
 			answer: 'Hemma jobbar jag idag.',
 		},
 		{
