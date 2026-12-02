@@ -27,19 +27,17 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Svenska håller igång ett samtal med mycket korta frågor:
-  <span lang="sv">Hur så?</span>, <span lang="sv">Och sen då?</span>, <span lang="sv">Hur menar du?</span>
-- <span lang="sv">Förresten</span> och <span lang="sv">apropå</span> är de två vanliga sätten att öppna
-  ett ämnesbyte; <span lang="sv">apropå</span> knyter an till det som just sagts,
-  <span lang="sv">förresten</span> behöver inte göra det.
-- Ett avbrott aviseras, det bara startas inte:
-  <span lang="sv">Förlåt att jag avbryter, men …</span>
+- Fråga <span lang="sv">Hur menar du?</span> när du vill förstå vad någon menar.
+- Med <span lang="sv">Förresten</span> kan du ta upp något nytt. Med
+  <span lang="sv">apropå det</span> knyter du an till det ni just pratade om.
+- När du behöver avbryta kan du säga
+  <span lang="sv">Förlåt att jag avbryter, men …</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Det här är fraserna som får ett samtal att kännas dubbelriktat. Ingen av dem
-bär på innehåll, och just därför kan de läras in som fasta enheter.
+När någon berättar en historia kan du fråga <span lang="sv">Vad hände sen?</span>.
+Om något är oklart, prova <span lang="sv">Hur menar du?</span>.
 
 ## Ställa en följdfråga
 
@@ -90,17 +88,17 @@ bär på innehåll, och just därför kan de läras in som fasta enheter.
 	<p slot="sv">Förresten, jag träffade Anna.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Avisera ett avbrott">
+<LanguageComparison title="Avbryta artigt">
 	<p slot="de">Entschuldige, dass ich unterbreche, aber …</p>
 	<p slot="en">Sorry to interrupt, but …</p>
 	<p slot="sv">Förlåt att jag avbryter, men …</p>
 </LanguageComparison>
 
-<span lang="sv">Förlåt</span> ber om ursäkt för något du själv gör; <span lang="sv">ursäkta</span> ber om
-uppmärksamhet. Båda fungerar här, och <span lang="sv">att</span>-satsen är obligatorisk i
-det första mönstret.
+Med <span lang="sv">Förlåt att jag avbryter</span> ber du om ursäkt för
+att du avbryter. <span lang="sv">Ursäkta, men …</span> är ett kortare sätt
+att be om ordet.
 
-<LanguageComparison title="Spela tillbaka en poäng">
+<LanguageComparison title="Kontrollera att du har förstått">
 	<p slot="de">Du sagst also, dass es zu teuer ist.</p>
 	<p slot="en">So what you're saying is that it's too expensive.</p>
 	<p slot="sv">Så det du säger är att det är för dyrt.</p>
@@ -109,19 +107,19 @@ det första mönstret.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fråga vad någon menar, med två ord.',
+			prompt: 'Fråga hur någon menar.',
 			answer: 'Hur menar du?',
 		},
 		{
-			prompt: 'Fyll i ämnesbytaren: ___, jag träffade Anna igår.',
+			prompt: 'Börja med Förresten och säg att du träffade Anna igår.',
 			answer: 'Förresten, jag träffade Anna igår.',
 		},
 		{
-			prompt: 'Fyll i: ___, det var för dyrt.',
+			prompt: 'Börja med Kort sagt och säg att det var för dyrt.',
 			answer: 'Kort sagt, det var för dyrt.',
 		},
 		{
-			prompt: 'Avisera ett avbrott artigt.',
+			prompt: 'Be om ursäkt för att du avbryter.',
 			answer: 'Förlåt att jag avbryter, men …',
 		},
 	]}

@@ -29,8 +29,8 @@ import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
 - <span lang="sv">Eftersom</span> är det neutrala sättet att inleda en hel mening med en
-  orsak; <span lang="sv">därför att</span> är markerat där, men normalt efter en huvudsats
-  och som ett kort svarsfragment.
+  orsak; <span lang="sv">därför att</span> är vanligare efter en huvudsats
+  och som ett kort svar.
 - <span lang="sv">därför</span> är *konsekvens*-adverbet och tar det finita verbet direkt
   efter sig: <span lang="sv">Därför stannar jag hemma.</span>
 - Orsakssatser är bisatser, så <span lang="sv">inte</span> står före det finita verbet i
@@ -80,7 +80,7 @@ här sidan behåller de färdiga skäl- och exempelramarna.
 
 ## Direkt jämförelse
 
-<LanguageComparison title="Orsakssats i andra position">
+<LanguageComparison title="Orsaken efter huvudsatsen">
 	<p slot="de">Ich bleibe zu Hause, weil es regnet.</p>
 	<p slot="en">I'm staying home because it's raining.</p>
 	<p slot="sv">Jag stannar hemma eftersom det regnar.</p>
@@ -105,28 +105,28 @@ kort svar: <span lang="sv">Varför stannar du hemma? Därför att det regnar.</s
 	<p slot="sv">Det regnar, därför stannar jag hemma.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Två språk i kontrast">
-	<p slot="de">Im Gegensatz zum Deutschen hat Schwedisch hier keine Dativform.</p>
-	<p slot="en">Unlike German, Swedish uses no dative form here.</p>
-	<p slot="sv">Till skillnad från tyska använder svenska ingen dativform här.</p>
+<LanguageComparison title="Jämför två tågförbindelser">
+	<p slot="de">Im Gegensatz zum Zug nach Malmö fährt der Zug nach Lund jede Stunde.</p>
+	<p slot="en">Unlike the train to Malmö, the train to Lund runs every hour.</p>
+	<p slot="sv">Till skillnad från tåget till Malmö går tåget till Lund varje timme.</p>
 </LanguageComparison>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Bind ihop med en orsakssats och flytta fram den: "Det regnar." + "Jag stannar hemma."',
+			prompt: 'Bind ihop ”Det regnar” och ”Jag stannar hemma”. Börja med eftersom.',
 			answer: 'Eftersom det regnar stannar jag hemma.',
 		},
 		{
-			prompt: 'Fyll i rätt ord: "Det regnar, ___ stannar jag hemma." (därför / för)',
-			answer: 'därför',
+			prompt: 'Skriv hela meningen och välj därför eller för: ”Det regnar, ___ stannar jag hemma.”',
+			answer: 'Det regnar, därför stannar jag hemma.',
 		},
 		{
-			prompt: 'Fyll i rätt ord: "___ är att jag inte har tid." (Anledningen / Det leder till)',
-			answer: 'Anledningen',
+			prompt: 'Förklara varför du inte kan komma. Börja med Anledningen är och säg att du inte har tid.',
+			answer: 'Anledningen är att jag inte har tid.',
 		},
 		{
-			prompt: 'Vilken är den neutrala konnektorn för en framflyttad hel orsakssats: eftersom eller därför att?',
+			prompt: 'Vilket ord eller uttryck passar bäst när en hel mening börjar med orsaken: eftersom eller därför att?',
 			answer: 'eftersom',
 		},
 	]}

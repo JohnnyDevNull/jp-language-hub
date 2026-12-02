@@ -29,7 +29,7 @@ import TagList from '~/components/TagList.astro';
 <KeyTakeaway>
 - Använd <span lang="sv">Jag vill åka till …</span> för resmålet och
   <span lang="sv">Vilken buss går till …?</span> för att hitta rätt linje.
-- Använd <span lang="sv">När går …?</span> för tidtabellsenliga avgångar och
+- Använd <span lang="sv">När går …?</span> för att fråga om en avgång och
   <span lang="sv">Är tåget försenat?</span> för förseningar.
 - Resesvenska använder <span lang="sv">till</span> för resmålet men ofta <span lang="sv">på</span> för att
   vara på en buss, ett tåg eller en perrong.
@@ -37,8 +37,8 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-De användbara resefraserna är korta eftersom situationen är stökig. Bygg
-meningen kring resmålet, avgångstiden och om något har ändrats.
+På stationen eller hållplatsen behöver du ofta fråga vart bussen går,
+när tåget går och om du måste byta.
 
 ## Hitta rätt förbindelse
 
@@ -48,7 +48,7 @@ meningen kring resmålet, avgångstiden och om något har ändrats.
 | <span lang="sv">Vilken buss går till …?</span> | du frågar vilken buss som går dit | neutral |
 | <span lang="sv">Går den här bussen till …?</span> | du kontrollerar den här bussen | neutral |
 | <span lang="sv">Varifrån går tåget?</span> | du frågar varifrån tåget går | neutral |
-| <span lang="sv">Vilken perrong?</span> | du frågar om perrongen | talspråk |
+| <span lang="sv">Vilket spår går tåget från?</span> | du frågar vilket spår du ska gå till | neutralt |
 | <span lang="sv">Måste jag byta?</span> | du frågar om du måste byta | neutral |
 
 <span lang="sv">åka</span> är det allmänna verbet för att resa med ett fordon. Använd
@@ -74,8 +74,13 @@ meningen kring resmålet, avgångstiden och om något har ändrats.
 	<br />
 	A: Enkel, tack. När går nästa tåg?
 	<br />
-	B: Det går klockan halv tre från perrong fyra.
+	B: Det går klockan halv tre från spår fyra.
 </p>
+
+<span lang="sv">Halv tre</span> är 2.30, eller 14.30 på eftermiddagen.
+På avgångstavlan anger <span lang="sv">spår</span> vilket spår tåget går från.
+En <span lang="sv">perrong</span> eller <span lang="sv">plattform</span> kan ligga
+mellan två spår, med ett spår på varje sida.
 
 ## Direkt jämförelse
 
@@ -89,7 +94,7 @@ Svenska använder inte ett enda verb för alla sorters ”gå”. <span lang="sv
 betyder att förflytta sig med ett fordon; <span lang="sv">gå</span> kan betyda att promenera
 eller en tidtabellsenlig avgång.
 
-<LanguageComparison title="Tidtabellsenlig avgång">
+<LanguageComparison title="När nästa tåg går">
 	<p slot="de">Wann fährt der nächste Zug?</p>
 	<p slot="en">When does the next train leave?</p>
 	<p slot="sv">När går nästa tåg?</p>

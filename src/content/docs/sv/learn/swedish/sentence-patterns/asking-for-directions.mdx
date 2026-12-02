@@ -30,17 +30,17 @@ import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
 - Börja med <span lang="sv">Ursäkta, var ligger …?</span> för platser och
-  <span lang="sv">Hur kommer jag till …?</span> för vägar.
+  <span lang="sv">Hur kommer jag till …?</span> för att fråga hur du kommer dit.
 - Använd <span lang="sv">till</span> för målet, <span lang="sv">mot</span> för riktningen och
   <span lang="sv">förbi</span> för att passera något.
-- Riktningssvar är ofta imperativ:
+- I en vägbeskrivning hör du ofta imperativ, alltså uppmaningar:
   <span lang="sv">Gå rakt fram</span>, <span lang="sv">sväng vänster</span>, <span lang="sv">ta höger</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Den här sidan är till för gatuögonblicket: du behöver stoppa någon, fråga
-enkelt och känna igen orden som säger vart du ska ta vägen härnäst.
+Börja med <span lang="sv">Ursäkta</span> när du vill fråga någon på gatan.
+Lyssna efter var du ska svänga, till exempel <span lang="sv">vid torget</span>.
 
 För själva imperativformen, se
 [Imperativ](../../grammar/verb-patterns-voice/imperative/). Den här sidan
@@ -55,7 +55,7 @@ håller sig till vägbeskrivningsskriptet.
 | <span lang="sv">Hur kommer jag till …?</span> | fråga hur man tar sig dit | neutral |
 | <span lang="sv">Är det långt härifrån?</span> | fråga om det är långt härifrån | neutral |
 | <span lang="sv">Är det åt rätt håll?</span> | kontrollera om det är åt rätt håll | neutral |
-| <span lang="sv">Kan du visa på kartan?</span> | be någon visa på kartan | neutral |
+| <span lang="sv">Kan du visa mig på kartan var biblioteket ligger?</span> | be någon visa var biblioteket ligger på kartan | neutral |
 
 En vanlig svensk platsfråga är <span lang="sv">Var ligger stationen?</span> För hela
 frågeordsmönstret, se
@@ -67,6 +67,7 @@ använd <span lang="sv">till</span>: <span lang="sv">Hur kommer jag till station
 | Mönster | Betydelse |
 | --- | --- |
 | <span lang="sv">Gå rakt fram.</span> | fortsätt utan att svänga |
+| <span lang="sv">Gå mot torget.</span> | fortsätt i riktning mot torget |
 | <span lang="sv">Sväng vänster.</span> / <span lang="sv">Ta vänster.</span> | vänd åt vänster |
 | <span lang="sv">Sväng höger.</span> / <span lang="sv">Ta höger.</span> | vänd åt höger |
 | <span lang="sv">Gå förbi kyrkan.</span> | passera kyrkan till fots |
@@ -74,7 +75,7 @@ använd <span lang="sv">till</span>: <span lang="sv">Hur kommer jag till station
 | <span lang="sv">Det ligger mittemot stationen.</span> | det finns snett emot stationen, på andra sidan |
 | <span lang="sv">Det är på vänster sida.</span> | det befinner sig till vänster |
 
-## Minisamtal på gatan
+## Ett samtal på gatan
 
 <p lang="sv">
 	A: Ursäkta, var ligger biblioteket?
@@ -115,7 +116,7 @@ enkelt det vanliga verbet för plats.
 			answer: 'Hur kommer jag till stationen?',
 		},
 		{
-			prompt: 'Fyll i imperativformerna: ___ rakt fram och ___ vänster.',
+			prompt: 'Ge hela vägbeskrivningen och använd gå och sväng: ___ rakt fram och ___ vänster.',
 			answer: 'Gå rakt fram och sväng vänster.',
 		},
 		{

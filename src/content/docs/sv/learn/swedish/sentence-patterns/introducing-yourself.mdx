@@ -27,17 +27,17 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Använd <span lang="sv">Jag heter ...</span> som den normala första meningen; den betyder
-  "jag kallas", inte bokstavligen "jag namnger".
-- Använd <span lang="sv">kommer från</span> för ursprung och <span lang="sv">bor i</span> för var du bor nu.
-- Fråga tillbaka med samma ram: <span lang="sv">Vad heter du?</span>,
-  <span lang="sv">Var kommer du ifrån?</span>, <span lang="sv">Vad gör du?</span>
+- Säg vad du heter: <span lang="sv">Jag heter …</span>
+- Säg varifrån du kommer med <span lang="sv">kommer från</span> och var du bor
+  med <span lang="sv">bor i</span>.
+- Fråga tillbaka: <span lang="sv">Vad heter du?</span> eller
+  <span lang="sv">Var kommer du ifrån?</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Det här är den minsta användbara självpresentationen: namn, ursprung, plats, ett
-skäl till att du är här och en fråga tillbaka.
+När du träffar någon för första gången kan du säga vad du heter,
+berätta något om dig själv och ställa en fråga.
 
 ## Grundmönster för att presentera dig
 
@@ -48,7 +48,7 @@ skäl till att du är här och en fråga tillbaka.
 | <span lang="sv">Jag bor i ...</span> | var du bor nu | <span lang="sv">Jag bor i Stockholm.</span> |
 | <span lang="sv">Jag jobbar som ...</span> | yrkesroll | <span lang="sv">Jag jobbar som utvecklare.</span> |
 | <span lang="sv">Jag pluggar ...</span> | ämne du studerar | <span lang="sv">Jag pluggar svenska.</span> |
-| <span lang="sv">Jag lär mig svenska.</span> | varför du talar långsamt | <span lang="sv">Jag lär mig svenska.</span> |
+| <span lang="sv">Jag lär mig svenska.</span> | berätta att du lär dig svenska | <span lang="sv">Jag lär mig svenska.</span> |
 | <span lang="sv">Trevligt att träffas.</span> | hälsningsfras vid en första träff | <span lang="sv">Trevligt att träffas!</span> |
 
 ## Fråga tillbaka
@@ -61,12 +61,12 @@ skäl till att du är här och en fråga tillbaka.
 | <span lang="sv">Vad gör du?</span> | arbete eller studier, i kontext | <span lang="sv">Jag pluggar.</span> |
 | <span lang="sv">Hur länge har du bott här?</span> | hur länge du har bott här | <span lang="sv">I två år.</span> |
 
-Med städer och länder är <span lang="sv">i</span> det säkra tidiga mönstret:
-<span lang="sv">i Sverige</span>, <span lang="sv">i Stockholm</span>, <span lang="sv">i Tyskland</span>. Gatunamn och
-vissa institutioner använder ofta <span lang="sv">på</span>, men spara det till
-prepositionssidan.
+Använd <span lang="sv">i</span> i <span lang="sv">i Sverige</span>,
+<span lang="sv">i Stockholm</span> och <span lang="sv">i Tyskland</span>.
+På sidan om [prepositioner](../../grammar/prepositions-function-words/prepositions/)
+finns fler exempel, bland annat med gatunamn.
 
-## Minisekvens
+## När du träffar någon för första gången
 
 | Talare | Svenska |
 | --- | --- |
@@ -85,9 +85,8 @@ prepositionssidan.
 	<p slot="sv">Jag heter Philipp.</p>
 </LanguageComparison>
 
-Tyska är den bättre bron här: <span lang="de">heißen</span> och <span lang="sv">heta</span>
-beter sig båda som "kallas". Engelska lockar dig mot en nominalfras, men den
-vardagliga svenska meningen är verbmönstret.
+<span lang="sv">Jag heter</span> fungerar som tyskans <span lang="de">ich heiße</span>.
+På engelska använder du ofta <span lang="en">My name is</span>.
 
 <LanguageComparison title="Ursprung och nuvarande hem">
 	<p slot="de">Ich komme aus Deutschland, aber ich wohne in Stockholm.</p>
@@ -99,7 +98,7 @@ vardagliga svenska meningen är verbmönstret.
 	items={[
 		{
 			prompt: 'Presentera dig med ditt namn.',
-			answer: 'Hej, jag heter ...',
+			answer: 'Hej, jag heter Anna.',
 		},
 		{
 			prompt: 'Säg att du kommer från Tyskland men bor i Stockholm.',

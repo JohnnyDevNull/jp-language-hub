@@ -30,23 +30,20 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">tycker</span> uttrycker ett personligt omdöme, <span lang="sv">tror</span> en
-  föreställning om fakta, <span lang="sv">vet</span> säker kunskap. Tyskans
-  <span lang="de">glauben</span> och <span lang="de">finden</span> går inte
-  att översätta rakt av.
-- De flesta åsiktsramar tar en <span lang="sv">att</span>-sats, och <span lang="sv">att</span> utelämnas
-  mycket mer sällan än engelskans *that*.
-- Nekar du ramen, inte innehållet: <span lang="sv">Jag tror inte att han kommer.</span>
+- Med <span lang="sv">tycker</span> säger du vad du tycker. Med
+  <span lang="sv">tror</span> säger du vad du tror är sant, och med
+  <span lang="sv">vet</span> säger du vad du vet.
+- Lär dig <span lang="sv">Jag tror att …</span> som en hel fras. Du kan också
+  höra <span lang="sv">Jag tror han kommer</span> utan <span lang="sv">att</span>.
+- I <span lang="sv">Jag tror inte att han kommer</span> hör <span lang="sv">inte</span>
+  ihop med <span lang="sv">tror</span>. I <span lang="sv">Jag tror att han inte kommer</span>
+  säger du att det du tror är att han uteblir.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-De här ramarna bär meningen medan du tänker ut resten av den. Lär dig dem
-som hela enheter, inklusive <span lang="sv">att</span> som följer efter. För grammatiken
-bakom <span lang="sv">borde</span> och andra modala val, använd
-[Modala verb](../../grammar/verb-patterns-voice/modal-verbs/). För att
-återge vad någon annan har sagt i stället för din egen ståndpunkt, använd
-[Indirekt tal](../../grammar/mood-politeness-reports/reported-speech/).
+Tyckte du om filmen? Prova <span lang="sv">Jag tycker att filmen är bra</span>.
+Om du tror att någon kommer, säg <span lang="sv">Jag tror att han kommer</span>.
 
 ## Uttrycka en åsikt
 
@@ -79,9 +76,8 @@ bakom <span lang="sv">borde</span> och andra modala val, använd
 | <span lang="sv">Förmodligen …</span> / <span lang="sv">Troligen …</span> | anger hög sannolikhet | neutral till formell |
 | <span lang="sv">Det borde vara …</span> | en slutsats dragen från tillgängliga tecken | neutral |
 
-<span lang="sv">Förmodligen</span>, <span lang="sv">troligen</span> och <span lang="sv">så vitt jag vet</span> är
-adverbial. Sätt dem först, och det finita verbet följer ändå direkt efter —
-V2 bryr sig inte om att frasen är tre ord lång.
+Om du börjar med <span lang="sv">så vitt jag vet</span> kommer verbet direkt
+efter hela frasen: <span lang="sv">Så vitt jag vet är affären stängd</span>.
 
 ## Direkt jämförelse
 
@@ -91,7 +87,7 @@ V2 bryr sig inte om att frasen är tre ord lång.
 	<p slot="sv">Jag tycker att filmen är bra.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Föreställning om ett faktum: tror">
+<LanguageComparison title="Något du tror är sant: tror">
 	<p slot="de">Ich glaube, dass er kommt.</p>
 	<p slot="en">I think he is coming.</p>
 	<p slot="sv">Jag tror att han kommer.</p>
@@ -102,26 +98,26 @@ Tyskans <span lang="de">finden</span> motsvarar <span lang="sv">tycker</span> oc
 <span lang="de">glauben</span> motsvarar <span lang="sv">tror</span>, vilket gör tyskan
 till den säkrare bron här.
 
-<LanguageComparison title="Mildra ett påstående">
+<LanguageComparison title="Säga att du är osäker">
 	<p slot="de">Ich bin mir nicht sicher, ob das stimmt.</p>
 	<p slot="en">I'm not sure if that's right.</p>
 	<p slot="sv">Jag är inte säker på om det stämmer.</p>
 </LanguageComparison>
 
-Prepositionen hör till mönstret: <span lang="sv">säker på</span>, aldrig <span lang="sv">säker om</span>.
+Lär dig frasen <span lang="sv">säker på om …</span>.
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Ge ditt eget omdöme om en film du tyckte var tråkig.',
+			prompt: 'Säg vad du tycker om en film som du tyckte var tråkig.',
 			answer: 'Jag tycker att filmen är tråkig.',
 		},
 		{
-			prompt: 'Säg att du inte tror att han är hemma — nekar ramen, inte att-satsen.',
+			prompt: 'Säg att du inte tror att han är hemma. Sätt inte direkt efter tror.',
 			answer: 'Jag tror inte att han är hemma.',
 		},
 		{
-			prompt: 'Ställ mildringen först: "Affären är stängd" + "så vitt jag vet".',
+			prompt: 'Börja med ”så vitt jag vet” och lägg till ”Affären är stängd”.',
 			answer: 'Så vitt jag vet är affären stängd.',
 		},
 		{

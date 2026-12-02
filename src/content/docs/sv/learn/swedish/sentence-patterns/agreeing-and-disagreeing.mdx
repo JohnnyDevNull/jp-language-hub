@@ -27,19 +27,18 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Ett positivt svar på en negativ fråga är <span lang="sv">jo</span>, inte <span lang="sv">ja</span> —
-  precis som tyskans <span lang="de">doch</span>, till skillnad från
-  engelskans *yes*.
-- Instämmande verb tar en preposition: <span lang="sv">hålla med</span> någon,
-  <span lang="sv">hålla med om</span> något.
-- Korta svar upprepar hjälpverbet med <span lang="sv">det</span>:
+- Om någon frågar <span lang="sv">Kommer du inte med?</span> och du ska följa
+  med, svarar du <span lang="sv">Jo, jag kommer.</span>
+- Du kan <span lang="sv">hålla med</span> någon och <span lang="sv">hålla med om</span> något.
+- I ett kort svar kan du upprepa ett hjälpverb från frågan:
+  <span lang="sv">Jo, det har jag.</span> Annars passar ofta <span lang="sv">gör</span>:
   <span lang="sv">Jo, det gör jag.</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Att hålla med och vara oense är nästan helt formelbundet. Den enda delen som
-kräver riktig grammatik är kortsvaret, som återanvänder verbet från frågan.
+Säg <span lang="sv">Jag håller med dig</span> när du vill instämma.
+Säg <span lang="sv">Det håller jag inte med om</span> när du invänder mot något.
 
 ## Hålla med
 
@@ -64,15 +63,14 @@ kräver riktig grammatik är kortsvaret, som återanvänder verbet från frågan
 | <span lang="sv">Jag förstår vad du menar, men …</span> | medge en poäng och invända ändå | neutral, artigt |
 | <span lang="sv">Tvärtom.</span> | markera motsatsen | neutral, rakt på sak |
 
-<span lang="sv">Nja</span> saknar motsvarighet som ett enda ord på tyska eller engelska. Det
-signalerar "inte riktigt" innan invändningen är formulerad, och det är det som
-gör en invändning svensk snarare än konfrontativ.
+<span lang="sv">Nja</span> visar att du tvekar eller bara delvis håller med.
+Sedan kan du säga vad du är tveksam till.
 
 ## Svara på en negativ fråga
 
-En negativ fråga — <span lang="sv">Kommer du inte med?</span> — har två olika positiva svar
-beroende på vilket språk man utgår från. Svenska använder <span lang="sv">jo</span> för att
-motsäga negationen och <span lang="sv">nej</span> för att bekräfta den.
+På frågan <span lang="sv">Kommer du inte med?</span> svarar du
+<span lang="sv">jo</span> om du ska följa med. Med <span lang="sv">nej</span>
+bekräftar du att du stannar hemma.
 
 | Fråga | Motsäger den | Bekräftar den |
 | --- | --- | --- |
@@ -80,8 +78,10 @@ motsäga negationen och <span lang="sv">nej</span> för att bekräfta den.
 | <span lang="sv">Har du inte läst boken?</span> | <span lang="sv">Jo, det har jag.</span> | <span lang="sv">Nej, det har jag inte.</span> |
 | <span lang="sv">Tycker du inte om kaffe?</span> | <span lang="sv">Jo, det gör jag.</span> | <span lang="sv">Nej, det gör jag inte.</span> |
 
-Kortsvaret plockar upp frågans finita verb, eller <span lang="sv">gör</span> när frågan
-saknade hjälpverb, och sätter <span lang="sv">det</span> framför det.
+I <span lang="sv">Jo, det har jag</span> tar du hjälpverbet
+<span lang="sv">har</span> från frågan. I kaffefrågan är <span lang="sv">tycker</span>
+huvudverb. Då använder du <span lang="sv">gör</span> i det korta svaret:
+<span lang="sv">Jo, det gör jag.</span>
 
 ## Direkt jämförelse
 
@@ -113,19 +113,19 @@ sätter det finita verbet på andra plats, så subjektet kommer efter.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Svara jakande: ”Tycker du inte om kaffe?”',
+			prompt: 'Svara att du tycker om kaffe: ”Tycker du inte om kaffe?”',
 			answer: 'Jo, det gör jag.',
 		},
 		{
-			prompt: 'Svara nekande: ”Har du inte läst boken?”',
+			prompt: 'Svara att du inte har läst boken: ”Har du inte läst boken?”',
 			answer: 'Nej, det har jag inte.',
 		},
 		{
-			prompt: 'Fyll i prepositionen: Jag håller inte ___ honom.',
+			prompt: 'Säg att du inte håller med honom.',
 			answer: 'Jag håller inte med honom.',
 		},
 		{
-			prompt: 'Vilket idiom används för att medge att någon har en poäng?',
+			prompt: 'Svara att den andra har rätt i det som just sades. Börja med det.',
 			answer: 'Det har du rätt i.',
 		},
 	]}

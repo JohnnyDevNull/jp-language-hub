@@ -31,15 +31,14 @@ import TagList from '~/components/TagList.astro';
   <span lang="sv">Jag är hemma</span>, <span lang="sv">Jag går hem</span>.
 - Använd <span lang="sv">Var är …?</span> för saker som saknas och <span lang="sv">Den ligger …</span> /
   <span lang="sv">Det står …</span> för var saker befinner sig.
-- Rutiner hemma börjar ofta med tiden:
+- Du kan börja med att säga när du brukar göra något:
   <span lang="sv">På morgonen dricker jag kaffe.</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Den här sidan handlar om situationen hemma: att hitta saker, säga vad man gör
-där och göra enkla gäst- eller hushållsbegäranden utan att bygga en lång
-mening.
+Hittar du inte nycklarna? Fråga <span lang="sv">Var är nycklarna?</span>.
+Här finns också fraser för vardagen hemma och när du hälsar på någon.
 
 ## Att hitta saker
 
@@ -48,7 +47,7 @@ mening.
 | <span lang="sv">Var är …?</span> | du frågar var något är | neutral |
 | <span lang="sv">Har du sett …?</span> | du frågar om någon har sett det | neutral |
 | <span lang="sv">Den ligger på bordet.</span> | du säger var ett föremål ligger | neutral |
-| <span lang="sv">Det står i köket.</span> | du säger var något står eller är placerat | neutral |
+| <span lang="sv">Var är glaset? Det står i köket.</span> | du säger var något står | neutral |
 | <span lang="sv">Jag hittar inte …</span> | du säger att du inte kan hitta något | neutral |
 | <span lang="sv">Kan du lägga den på bordet?</span> | du ber någon lägga det på bordet | neutral |
 
@@ -66,7 +65,7 @@ står upprätt, är parkerade eller är fast placerade någonstans.
 | <span lang="sv">Kan du hjälpa mig?</span> | du ber om hjälp | neutral |
 | <span lang="sv">Det är slut på kaffe.</span> | du säger att något har tagit slut | talspråk |
 
-## Gästfraser
+## När du har besök eller är på besök
 
 | Mönster | Använd det när … | Register |
 | --- | --- | --- |
@@ -83,9 +82,9 @@ står upprätt, är parkerade eller är fast placerade någonstans.
 	<br />
 	B: De ligger på bordet.
 	<br />
-	A: Tack. Jag går hem nu.
+	A: Tack! Kan du lägga dem i hallen?
 	<br />
-	B: Okej, vi ses imorgon!
+	B: Absolut.
 </p>
 
 ## Direkt jämförelse
@@ -111,11 +110,11 @@ Den svenska frasen är opersonlig: bokstavligen "det är slut på kaffe". Lär d
 <QuickCheck
 	items={[
 		{
-			prompt: 'hem eller hemma? Fyll i: Jag är ___ idag.',
+			prompt: 'Säg att du är hemma idag. Välj mellan hem och hemma.',
 			answer: 'Jag är hemma idag.',
 		},
 		{
-			prompt: 'hem eller hemma? Fyll i: Jag går ___ nu.',
+			prompt: 'Säg att du går hem nu. Välj mellan hem och hemma.',
 			answer: 'Jag går hem nu.',
 		},
 		{
@@ -123,7 +122,7 @@ Den svenska frasen är opersonlig: bokstavligen "det är slut på kaffe". Lär d
 			answer: 'Var är nycklarna?',
 		},
 		{
-			prompt: 'Fyll i det opersonliga mönstret: Det är ___ på kaffe.',
+			prompt: 'Säg att kaffet har tagit slut. Börja med Det är.',
 			answer: 'Det är slut på kaffe.',
 		},
 	]}

@@ -27,8 +27,7 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Använd <span lang="sv">Jag skulle vilja ha ...</span> som den säkra, artiga
-  beställningsramen.
+- Använd <span lang="sv">Jag skulle vilja ha ...</span> när du vill beställa artigt.
 - Använd <span lang="sv">Kan jag få ...?</span> när du frågar efter en sak, en meny, vatten
   eller notan.
 - Justera beställningen med <span lang="sv">med</span>, <span lang="sv">utan</span>, <span lang="sv">extra</span> och
@@ -37,8 +36,8 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Den här sidan ger dig ett användbart restaurang- eller kaféskript: fråga vad
-som finns, beställa, justera, svara på en fråga och betala.
+Så här kan du beställa på kafé eller restaurang, be att få något på ett
+visst sätt och be om notan.
 
 ## Beställa
 
@@ -59,7 +58,7 @@ som finns, beställa, justera, svara på en fråga och betala.
 | <span lang="sv">utan ...</span> | utan något | <span lang="sv">utan lök</span> |
 | <span lang="sv">extra ...</span> | extra | <span lang="sv">extra sås</span> |
 | <span lang="sv">vid sidan av</span> | separat | <span lang="sv">Kan jag få såsen vid sidan av?</span> |
-| <span lang="sv">att dricka</span> | avsett att drickas på plats | <span lang="sv">En kaffe att dricka här.</span> |
+| <span lang="sv">här</span> | dricka på kaféet | <span lang="sv">En kaffe, tack. Jag dricker här.</span> |
 | <span lang="sv">att ta med</span> | avsett att tas med | <span lang="sv">En kaffe att ta med, tack.</span> |
 
 ## Betala och avsluta
@@ -90,9 +89,8 @@ som finns, beställa, justera, svara på en fråga och betala.
 	<p slot="sv">Jag skulle vilja ha en kaffe.</p>
 </LanguageComparison>
 
-Det här är den säkraste fullständiga ramen eftersom den innehåller
-konditionalisen <span lang="sv">skulle</span>, önskeverbet <span lang="sv">vilja</span> och mottagarverbet
-<span lang="sv">ha</span>.
+<span lang="sv">Skulle vilja ha</span> passar när du vill beställa artigt.
+Med <span lang="sv">en kaffe</span> beställer du en kopp eller en portion kaffe.
 
 <LanguageComparison title="Att ta med">
 	<p slot="de">Einen Kaffee zum Mitnehmen, bitte.</p>

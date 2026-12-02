@@ -27,18 +27,18 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">Hur är läget?</span> är den vardagliga sociala hälsningsfrågan; använd
-  <span lang="sv">Hur mår du?</span> när du verkligen frågar hur någon känner sig.
-- Småprat bygger ofta på korta frågor: <span lang="sv">Vad gör du i helgen?</span>,
-  <span lang="sv">Har du haft en bra dag?</span>, <span lang="sv">Ska du göra något kul?</span>
-- Svara kort och fråga sedan tillbaka med <span lang="sv">själv då?</span> eller
-  <span lang="sv">och du?</span>
+- <span lang="sv">Hur är läget?</span> är ett ledigt sätt att fråga hur det går.
+  Med <span lang="sv">Hur mår du?</span> frågar du mer direkt hur personen mår.
+- Prata om något enkelt. Fråga till exempel <span lang="sv">Vad gör du i helgen?</span>
+  eller <span lang="sv">Har du haft en bra dag?</span>.
+- Efter ett kort svar kan du fråga tillbaka med <span lang="sv">Själv då?</span>
+  eller <span lang="sv">Och du?</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Småprat handlar inte om att säga mycket. Det handlar om att ge den andra
-personen ett enkelt nästa drag.
+När du småpratar kan en enkel fråga om helgen eller hur dagen har varit räcka
+för att få igång samtalet.
 
 ## Öppna och svara
 
@@ -54,7 +54,7 @@ personen ett enkelt nästa drag.
 att du har svarat på en fråga om dig själv. <span lang="sv">Och du?</span> är enklare och
 alltid en säker väg.
 
-## Säkra vardagsämnen
+## Saker att prata om
 
 | Mönster | Använd det för | Exempelsvar |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ alltid en säker väg.
 | <span lang="sv">Vill du ta en kaffe?</span> | bjuda in någon | <span lang="sv">Gärna!</span> |
 | <span lang="sv">Hur går det med svenskan?</span> | språkinlärningen | <span lang="sv">Det går långsamt men bra.</span> |
 
-## Kort utbyte
+## Ett kort samtal
 
 | Talare | Svenska |
 | --- | --- |
@@ -75,6 +75,11 @@ alltid en säker väg.
 | B | <span lang="sv">Jag ska träffa en kompis. Och du?</span> |
 | A | <span lang="sv">Inte så mycket. Kanske ta en kaffe.</span> |
 
+## Säga hej då
+
+Prova <span lang="sv">Jag måste gå nu. Vi ses!</span>.
+Den andra kan svara <span lang="sv">Ha det bra!</span>.
+
 ## Direkt jämförelse
 
 <LanguageComparison title="Vardaglig hälsningsfråga">
@@ -83,8 +88,8 @@ alltid en säker väg.
 	<p slot="sv">Hur är läget?</p>
 </LanguageComparison>
 
-<span lang="sv">Hur är läget?</span> frågar mer om situationen än om kroppen. Vid en fråga
-om hälsa eller känslor byter du till <span lang="sv">Hur mår du?</span>.
+Båda frågorna passar som hälsning. <span lang="sv">Hur mår du?</span> passar
+också när du vet att någon har varit sjuk och vill höra hur det går.
 
 <LanguageComparison title="Helgplaner">
 	<p slot="de">Was machst du am Wochenende?</p>
@@ -98,11 +103,11 @@ tidsuttrycket gör betydelsen tydlig.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fråga den vardagliga sociala frågan "Hur är läget?".',
+			prompt: 'Ställ en avslappnad fråga om läget.',
 			answer: 'Hur är läget?',
 		},
 		{
-			prompt: 'Svara kort på "Bra, tack. Och du?".',
+			prompt: 'Säg att du mår bra, tacka och fråga hur den andra har det. Använd själv då.',
 			answer: 'Bra, tack. Själv då?',
 		},
 		{

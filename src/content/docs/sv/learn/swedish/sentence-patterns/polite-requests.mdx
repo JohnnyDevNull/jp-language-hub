@@ -32,7 +32,7 @@ import TagList from '~/components/TagList.astro';
 - <span lang="sv">Kan jag få ...?</span> är standardmönstret när du ber om att få en sak.
 - <span lang="sv">Kan du ...?</span> ber någon göra något; <span lang="sv">Skulle du kunna ...?</span> gör
   samma begäran mjukare.
-- Sätt <span lang="sv">tack</span> sist i korta servicebegäranden:
+- Sätt <span lang="sv">tack</span> sist i korta beställningar eller frågor:
   <span lang="sv">En kaffe, tack.</span>
 </KeyTakeaway>
 
@@ -48,7 +48,7 @@ Artig svenska är oftast direkt men mjukas upp av rätt ram, ton och
 | <span lang="sv">Kan jag få ...?</span> | att få eller begära en sak | <span lang="sv">Kan jag få ett kvitto?</span> |
 | <span lang="sv">Jag skulle vilja ha ...</span> | jag skulle vilja ha; artig standardform | <span lang="sv">Jag skulle vilja ha en kaffe.</span> |
 | <span lang="sv">En ..., tack.</span> | kort beställning i disken | <span lang="sv">En bulle, tack.</span> |
-| <span lang="sv">Har ni ...?</span> | fråga om de har något | <span lang="sv">Har ni havremjölk?</span> |
+| <span lang="sv">Har ni ...?</span> | fråga om de har något (i en butik eller på ett kafé) | <span lang="sv">Har ni havremjölk?</span> |
 | <span lang="sv">Finns det ...?</span> | fråga om något finns | <span lang="sv">Finns det en toalett här?</span> |
 
 ## Be någon göra något
@@ -71,14 +71,14 @@ Artig svenska är oftast direkt men mjukas upp av rätt ram, ton och
 | <span lang="sv">Tack så mycket.</span> | tacka mycket | <span lang="sv">Tack så mycket!</span> |
 | <span lang="sv">Ingen fara.</span> | inget problem | <span lang="sv">Ingen fara.</span> |
 
-## Minisekvens
+## Be om en vägbeskrivning
 
 | Talare | Svenska |
 | --- | --- |
-| A | <span lang="sv">Ursäkta, kan du hjälpa mig?</span> |
-| B | <span lang="sv">Ja, absolut.</span> |
+| A | <span lang="sv">Ursäkta, kan du hjälpa mig? Var ligger stationen?</span> |
+| B | <span lang="sv">Ja, absolut. Sväng vänster vid torget.</span> |
 | A | <span lang="sv">Kan du säga det igen, lite långsammare?</span> |
-| B | <span lang="sv">Självklart.</span> |
+| B | <span lang="sv">Sväng vänster vid torget.</span> |
 | A | <span lang="sv">Tack så mycket.</span> |
 
 ## Direkt jämförelse
@@ -113,11 +113,11 @@ ungefär som tyskan och engelskan använder ett konditionalt modalverb.
 			answer: 'Kan du prata lite långsammare?',
 		},
 		{
-			prompt: 'Fyll i den mjukare formen: ___ du kunna skriva ner det?',
+			prompt: 'Be någon skriva ner det. Börja med Skulle du kunna.',
 			answer: 'Skulle du kunna skriva ner det?',
 		},
 		{
-			prompt: 'Få uppmärksamhet innan du ber om hjälp.',
+			prompt: 'Säg ursäkta och fråga någon om hjälp.',
 			answer: 'Ursäkta, kan du hjälpa mig?',
 		},
 	]}

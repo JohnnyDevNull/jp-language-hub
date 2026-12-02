@@ -98,6 +98,10 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — V7 revised the Swedish explanations for Swedish sentence
+  patterns and checked that examples, dialogues and answers match the revised
+  source. Quality, build and length checks passed. Next: S8.
+
 - 2026-12-02 — D7 revised the German explanations for Swedish sentence
   patterns and checked that examples, dialogues and answers match the revised
   source. Quality, build and length checks passed. Next: V7.
