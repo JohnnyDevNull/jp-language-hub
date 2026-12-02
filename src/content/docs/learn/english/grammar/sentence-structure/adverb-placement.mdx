@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -30,16 +31,18 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Put frequency adverbs before a main verb, after <span lang="en">be</span>, and after the first auxiliary.
+- The usual places for words like “often” are before the main verb and after
+  <span lang="en">be</span>: “I often walk” and “We are often late”.
 - In a neutral clause, manner usually comes before place, and place before time.
-- Put one adverbial first only when it is the focus; keep the subject--verb frame after it.
+- You can put a time expression first to set the scene: “Yesterday, we ate at home”.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-English has two useful placement decisions: adverbs near the verb, and longer
-adverbials after the verb phrase. This page covers frequency, manner, place,
-time, and the usual order when more than one appears.
+“I often work at home” puts frequency before the main verb. “I work at
+home on Fridays” puts place and time at the end. An [adverbial](../../../glossary/#adverbial)
+is a word or phrase like these that tells how, where, when or how often
+something happens.
 
 ## Use this now
 
@@ -47,34 +50,54 @@ time, and the usual order when more than one appears.
 2. Is it how, where, or when something happens? Put it after the verb phrase.
 3. Do you have several? Use **manner + place + time** as the neutral default.
 
-For the basic subject--verb--object frame, see [sentence order](../sentence-order/).
+For basic statement order, see [sentence order](../sentence-order/).
 
 ## Core rule
 
 <SentenceSchema
-	caption="English adverb positions"
+	caption="Frequency before an ordinary main verb"
 	rowHeader="Pattern"
 	lang="en"
-	columns={['subject', 'auxiliary', 'frequency', 'main verb', 'manner', 'place', 'time']}
+	columns={['subject', 'frequency', 'verb', 'object / complement']}
 	rows={[
-		{ label: 'Main verb', cells: ['I', '', 'often', 'work', '', 'from home', 'on Fridays.'] },
-		{ label: 'Be', cells: ['She', 'is', 'usually', 'late', '', '', ''] },
-		{ label: 'Auxiliary', cells: ['They', 'have', 'already', 'finished', '', '', ''] },
-		{ label: 'Several adverbials', cells: ['We', '', '', 'met', 'quietly', 'at the station', 'yesterday.'] },
+		{ label: 'Main verb', cells: ['I', 'often', 'take', 'the bus.'] },
 	]}
 />
 
-Frequency adverbs sit inside the verb phrase. Manner, place, and time normally
-come after the main verb and its object or complement.
+<SentenceSchema
+	caption="Frequency after be"
+	rowHeader="Pattern"
+	lang="en"
+	columns={['subject', 'verb', 'frequency', 'object / complement']}
+	rows={[
+		{ label: 'Be', cells: ['She', 'is', 'usually', 'late.'] },
+	]}
+/>
+
+<SentenceSchema
+	caption="Frequency after a helping verb"
+	rowHeader="Pattern"
+	lang="en"
+	columns={['subject', 'auxiliary', 'frequency', 'main verb', 'object / complement']}
+	rows={[
+		{ label: 'Helping verb', cells: ['I', 'have', 'never', 'missed', 'the bus.'] },
+	]}
+/>
+
+Manner, place and time normally come after the main verb and its object
+or complement.
 
 ## Frequency near the verb
 
-With one main verb, put *always*, *usually*, *often*, *sometimes*, *rarely*,
-or *never* before it: <span lang="en">I often take the bus.</span>
+With one main verb, the usual place for *always*, *usually*, *often*,
+*sometimes*, *rarely*, or *never* is before it: <span lang="en">I often take the bus.</span>
 
 With <span lang="en">be</span>, put the adverb after it:
-<span lang="en">The bus is often late.</span> With an auxiliary, put it after
-the first auxiliary: <span lang="en">I have never missed it.</span>
+<span lang="en">The bus is often late.</span> After a [helping verb](../../../glossary/#auxiliary) such as <span lang="en">have</span>,
+it usually follows the first helping verb: <span lang="en">I have never missed it.</span>
+
+Some frequency adverbs can move. For example, “Sometimes I take the bus”
+and “I take the bus quite often” are natural too.
 
 *Already* usually follows the first auxiliary or comes before a main verb;
 *yet* usually ends a question or negative: <span lang="en">Have you finished yet?</span>
@@ -94,13 +117,15 @@ German-style inversion; see [sentence order](../sentence-order/).
 
 ## Direct comparison
 
-<LanguageComparison title="Frequency with a main verb" languages={['de', 'en']}>
+<LanguageComparison title="Frequency with a main verb" >
 	<p slot="de">Ich gehe oft zu Fuß zur Arbeit.</p>
 	<p slot="en">I often walk to work.</p>
+	<p slot="sv">Jag går ofta till jobbet.</p>
 </LanguageComparison>
 
-German allows <span lang="de">oft</span> later in the clause. In neutral
-English, put <span lang="en">often</span> before the main verb.
+German and Swedish can put the frequency word after the main verb in
+these statements. In English, <span lang="en">often</span> usually comes
+before it.
 
 <MistakeBox
 	incorrect="I drink often tea in the evening."

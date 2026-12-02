@@ -353,6 +353,7 @@ export default defineConfig({
 
 				// English learning tree.
 				{ label: 'Overview', slug: 'learn/english' },
+				{ label: 'Glossary', slug: 'learn/english/glossary' },
 				{
 					label: 'Grammar',
 					items: [

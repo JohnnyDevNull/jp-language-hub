@@ -1,8 +1,9 @@
 # Audit State
 
 **Phase:** 2 — canonical audit
-**Next:** audit E1. Native German review is pending for F0, D1–D9. Native
-Swedish review remains unconfirmed for F0, V1–V9.
+**Next:** audit E2. Native German review is pending for F0, D1–D9. Native
+Swedish review remains unconfirmed for F0, V1–V9. Both glossary mirror
+reader checks from E1 are also pending.
 **Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
 `rule-proposals.md` as `proposed` and wait for Phase 5.
 
@@ -46,7 +47,7 @@ Sidebar labels are not in U1; they are backlog B-05 with their own task.
 | S8 | `learn/swedish/vocabulary/` | 9 | done@5619417 | done |
 | S9 | `learn/swedish/cheat-sheets/` | 11 | done@6a69838 | done |
 | X1 | `{index.mdx,false-friends.mdx,direct-translation-errors.mdx,practice/}` | 4 | done@1d97a5f | done |
-| E1 | `learn/english/{index.md,common-mistakes/,grammar/index.mdx,grammar/sentence-structure/}` | 10 | open | open |
+| E1 | `learn/english/{index.md,common-mistakes/,grammar/index.mdx,grammar/sentence-structure/}`, three English glossary locales | 10 + 3 | done@afa6026 | done |
 | E2 | `learn/english/grammar/verbs-time-forms/` | 15 | open | open |
 | E3 | `learn/english/grammar/{verb-patterns-voice,mood-politeness-reports}/` | 11 | open | open |
 | E4 | `learn/english/grammar/{pronouns-roles,questions-negation}/` | 11 | open | open |
@@ -60,6 +61,12 @@ Sidebar labels are not in U1; they are backlog B-05 with their own task.
 | G6 | `learn/german/grammar/prepositions/` | 8 | open | open |
 | G7 | `learn/german/grammar/{pronouns-roles,nouns-articles}/` | 12 | open | open |
 | G8 | `learn/german/grammar/{adjectives-adverbs,word-formation-particles}/` | 11 | open | open |
+
+The glossary decision applies to all learning languages. English and German
+lessons remain in the root locale. Their glossaries have `en`, `de` and
+`sv` explanations, with the same target-language headings and anchors.
+Review of the glossary mirrors is recorded in their corresponding canonical
+batch ledgers.
 
 ## Translations
 

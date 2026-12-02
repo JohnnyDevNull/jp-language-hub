@@ -5,18 +5,18 @@ metaLanguage: en
 grammarLanguage: en
 ---
 
-This tree starts with English patterns that learners with German or Swedish
-transfer habits need most often: stable sentence order, question structure, time-form choices,
-noun phrases, pronoun roles, and common transfer mistakes.
+Start with everyday sentences such as “We met yesterday”. Here you can look
+up sentence order, questions, verb forms and common mistakes speakers of
+German or Swedish make when writing or speaking English.
 
 ## Start here
 
 | When you need... | Open |
 | --- | --- |
-| the whole grammar map | [Grammar overview](./grammar/) |
+| an overview of the grammar topics | [Grammar overview](./grammar/) |
 | a first word-order rule | [Sentence order](./grammar/sentence-structure/sentence-order/) |
 | English questions | [Questions and do-support](./grammar/questions-negation/questions-and-do-support/) |
-| a noun phrase with the right article, number, or owner | [Nouns and articles](./grammar/nouns-articles/) |
+| a word for one object, several objects, or who owns it | [Nouns and articles](./grammar/nouns-articles/) |
 | *I/me*, *she/her*, or another pronoun form | [Pronouns and roles](./grammar/pronouns-roles/) |
 | a quick tense decision | [Choosing time form](./grammar/verbs-time-forms/choosing-time-form/) |
 | describe, compare, or choose an adjective/adverb form | [Adjectives and adverbs](./grammar/adjectives-adverbs/) |
@@ -24,8 +24,9 @@ noun phrases, pronoun roles, and common transfer mistakes.
 | a helper verb, a modal, a command, or passive form | [Verb patterns and voice](./grammar/verb-patterns-voice/) |
 | a polite request, condition, or reported message | [Mood, politeness and reports](./grammar/mood-politeness-reports/) |
 | a particle verb or related word form | [Word formation and particles](./grammar/word-formation-particles/) |
-| German-transfer diagnosis | [German to English mistakes](./common-mistakes/from-german/) |
-| Swedish-transfer diagnosis | [Swedish to English mistakes](./common-mistakes/from-swedish/) |
+| an English sentence that follows a German pattern | [German to English mistakes](./common-mistakes/from-german/) |
+| an English sentence that follows a Swedish pattern | [Swedish to English mistakes](./common-mistakes/from-swedish/) |
+| the meaning of a grammar term | [Glossary](./glossary/) |
 
 ## Time forms
 

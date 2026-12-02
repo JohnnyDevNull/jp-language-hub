@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - B1
   - B2
@@ -34,9 +35,10 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-A relative clause follows a noun and gives more information about it. English
-uses normal subject--verb order inside the clause, so it is a focused kind of
-[subordinate clause](../subordinate-clauses/).
+“The colleague who called” uses “who called” to say which colleague is
+meant. This part is called a [relative clause](../../../glossary/#relative-clause).
+It can identify someone or something, or add a detail about someone or something
+you already know.
 
 ## Use this now
 
@@ -44,7 +46,7 @@ uses normal subject--verb order inside the clause, so it is a focused kind of
 | --- | --- | --- |
 | a person | *who* | <span lang="en">the colleague who called</span> |
 | a thing | *which* or *that* | <span lang="en">the report that arrived</span> |
-| a possessor | *whose* | <span lang="en">the student whose bag is missing</span> |
+| who or what something belongs to | *whose* | <span lang="en">the student whose bag is missing</span> |
 | a place | *where* | <span lang="en">the café where we met</span> |
 
 ## Core rule
@@ -64,10 +66,13 @@ uses normal subject--verb order inside the clause, so it is a focused kind of
 When the relative pronoun is the subject, no second subject appears:
 <span lang="en">the colleague who called</span>. When it is the object, the
 clause needs its own subject: <span lang="en">the colleague who I called</span>.
+In a clause that identifies the noun, you can often leave out an object
+relative word: “the colleague I called”. Keep the relative word when it is
+the subject, as in “the colleague who called me”.
 
 ## Identifying information or extra information
 
-Use a **defining** clause without commas when it identifies the noun:
+A defining clause says exactly who or what you mean. It has no commas:
 <span lang="en">The files that are on the desk are urgent.</span>
 
 Use a **non-defining** clause with commas when the listener already knows the
@@ -77,13 +82,15 @@ Do not use <span lang="en">that</span> in this comma pair; use
 
 ## Direct comparison
 
-<LanguageComparison title="A person as the relative-clause subject" languages={['de', 'en']}>
+<LanguageComparison title="A person as the relative-clause subject" >
 	<p slot="de">Die Kollegin, die mich angerufen hat, arbeitet heute nicht.</p>
 	<p slot="en">The colleague who called me is not working today.</p>
+	<p slot="sv">Kollegan som ringde mig jobbar inte idag.</p>
 </LanguageComparison>
 
 German relative pronouns change with gender and case. English usually chooses
-the relative pronoun by meaning and clause role, not by the gender of the noun.
+its relative word by meaning and role. Swedish <span lang="sv">som</span> is
+the same for people and things.
 
 <MistakeBox
 	incorrect="My laptop, that is five years old, still works well."
@@ -101,7 +108,7 @@ No commas means “which one?” Commas mean “by the way.”
 <QuickCheck
 	items={[
 		{ prompt: 'Join: I know a woman. She works at the hospital.', answer: 'I know a woman who works at the hospital.' },
-		{ prompt: 'Choose the relative pronoun: The book ___ I bought is useful.', answer: 'The book that I bought is useful.' },
+		{ prompt: 'Fill in the gap with that: The book ___ I bought is useful.', answer: 'The book that I bought is useful.' },
 		{ prompt: 'Add commas for extra information: My only brother who lives in Malmö is visiting.', answer: 'My only brother, who lives in Malmö, is visiting.' },
 		{ prompt: 'Correct: The office, that is near the station, opens at nine.', answer: 'The office, which is near the station, opens at nine.' },
 	]}

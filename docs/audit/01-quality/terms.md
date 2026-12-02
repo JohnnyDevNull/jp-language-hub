@@ -10,7 +10,13 @@ belongs in; a term used in several trees is listed once per tree.
 | finite verb (`finit verb`) | sv, de | school term in prose: "conjugated verb" / "konjugiertes Verb" (R-13) | P0 perfect, biff, from-german |
 | infinitive marker (`infinitivmärke`) | sv | the word `att` that often goes with the basic form of a verb | S3 att-and-som |
 | non-finite verb (`infinit verb`) | sv | verb form without tense | P0 biff |
-| auxiliary | sv, en | helper verb, e.g. `har`, `have` | P0 perfect, present-perfect |
+| auxiliary | sv, en | helper verb, e.g. `har`, `have` | P0 perfect, present-perfect, E1 adverb-placement |
+| adverbial | en | word or phrase telling how, where, when or how often | E1 adverb-placement |
+| complement | en | an expression completing a meaning, such as `late` after `was` | E1 sentence-order |
+| finite verb | en | conjugated verb that carries the tense | E1 sentence-order |
+| relative clause | en | part of a sentence that identifies or adds information about someone or something | E1 relative-clauses |
+| subordinate clause | en | part of a sentence that depends on another part | E1 subordinate-clauses |
+| subordinator | en | word that starts a dependent part of a sentence | E1 subordinate-clauses |
 | past participle | en | form after `have`: `seen`, `worked` | P0 present-perfect |
 | past participle (`perfekt particip`) | sv | verb form used like an adjective, changing to match the thing described | P0 verb-forms, S5 passive |
 | preterite (`preteritum`) | sv | simple past form: `köpte` | P0, S4 preterite, verb-forms |

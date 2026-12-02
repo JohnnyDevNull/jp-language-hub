@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -34,9 +35,9 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- A finished action with a finished time expression takes the past simple, not
-  the present perfect: *I saw him yesterday.*
-- An ongoing situation that started in the past takes the present perfect:
+- For a completed event that you place at a definite past time, use the
+  simple past: *I saw him yesterday.*
+- To say how long an ongoing situation has lasted up to now, use a perfect form:
   *I have lived here for three years.*
 - English keeps the subject before the verb after a fronted element, and puts
   a frequency adverb before the main verb.
@@ -44,8 +45,10 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-German and English share enough structure that the differences hide well.
-These are the ones that persist into fluent speech.
+You might say <span lang="en">I work here since 2021</span> by following
+a German sentence. English uses <span lang="en">I’ve worked here since 2021</span>
+when you still work there. Use the examples below to check which part of
+your sentence needs to change.
 
 ## Start with the pattern
 
@@ -54,35 +57,36 @@ These are the ones that persist into fluent speech.
 | time or place at the front | [Sentence order](../../grammar/sentence-structure/sentence-order/) |
 | question word order | [Questions and do-support](../../grammar/questions-negation/questions-and-do-support/) |
 | *always*, *often*, *never* position | [Adverb placement](../../grammar/sentence-structure/adverb-placement/) |
-| German *Perfekt* with a finished time | [Simple past vs present perfect](../../grammar/verbs-time-forms/simple-past-vs-present-perfect/) |
+| German <span lang="de">Perfekt</span> with a finished time | [Simple past vs present perfect](../../grammar/verbs-time-forms/simple-past-vs-present-perfect/) |
 | <span lang="en">a/an</span>, <span lang="en">the</span>, or no article | [Articles](../../grammar/nouns-articles/articles/) |
 | plural nouns like <span lang="en">informations</span> | [Countable and uncountable nouns](../../grammar/nouns-articles/countable-and-uncountable-nouns/) |
 
 ## since and for
 
-<LanguageComparison title="Duration up to now" languages={['de', 'en']}>
+<LanguageComparison title="Duration up to now" >
 	<p slot="de">Ich wohne seit drei Jahren hier.</p>
 	<p slot="en">I have lived here for three years.</p>
+	<p slot="sv">Jag har bott här i tre år.</p>
 </LanguageComparison>
 
-German uses the present tense with *seit* for both a duration and a starting
+German uses the present tense with <span lang="de">seit</span> for both a duration and a starting
 point. English needs the present perfect, plus *for* for a stretch of time and
 *since* for a point in time: *since 2020*, *for three years*.
 
 ## become and get
 
 <MistakeBox incorrect="I become 30 next month." correct="I turn 30 next month." lang="en">
-	German *bekommen* means **get** or **receive**, and *werden* means
+	German <span lang="de">bekommen</span> means **get** or **receive**, and <span lang="de">werden</span> means
 	**become**. *Become* is only for changing into something else: *she became a
 	doctor*. For ages, use *turn* or *be*; for receiving, use *get*.
 </MistakeBox>
 
 ## Words that only look English
 
-For *Handy*, say *mobile phone* or *cell phone*; for *Beamer*, say *projector*;
-and for a workplace *Chef*, say *boss*. *Eventuell* is usually *possibly* or
-*maybe*, while *eventually* means “in the end”; *aktuell* is *current* or *up
-to date*, while *actually* means “in fact.” These are lexical diagnoses; use
+For <span lang="de">Handy</span>, say *mobile phone* or *cell phone*; for <span lang="de">Beamer</span>, say *projector*;
+and for a workplace <span lang="de">Chef</span>, say *boss*. <span lang="de">Eventuell</span> is usually *possibly* or
+*maybe*, while *eventually* means “in the end”; <span lang="de">aktuell</span> is *current* or *up
+to date*, while *actually* means “in fact.” For more pairs, use
 [False friends](../../../../false-friends/) for the shared lookup.
 
 ## information and other uncountables
@@ -107,7 +111,7 @@ If you are unsure whether a noun can be pluralized, quantified, or used with
 
 ## make and do
 
-Learn common chunks rather than translating *machen*: *take a photo*, *do your
+Learn common chunks rather than translating <span lang="de">machen</span>: *take a photo*, *do your
 homework*, *take a course*, *exercise* or *do sport*, and *make a mistake*.
 For reusable word-for-word traps, use [Direct translation errors](../../../../direct-translation-errors/).
 
@@ -126,21 +130,22 @@ For reusable word-for-word traps, use [Direct translation errors](../../../../di
 	correct="I got to know her last year."
 	lang="en"
 >
-	Two errors at once: *kennenlernen* is *get to know* or *meet*, and *last
+	Two errors at once: <span lang="de">kennenlernen</span> is *get to know* or *meet*, and *last
 	year* is a finished time, so the past simple is required. *I have got to* on
 	its own means *I must*.
 </MistakeBox>
 
 ## Present perfect for a finished past
 
-<LanguageComparison title="Finished action, finished time" languages={['de', 'en']}>
+<LanguageComparison title="Finished action, finished time" >
 	<p slot="de">Ich habe ihn gestern gesehen.</p>
 	<p slot="en">I saw him yesterday.</p>
+	<p slot="sv">Jag såg honom igår.</p>
 </LanguageComparison>
 
-German uses the *Perfekt* for the spoken past regardless of the time
-expression. English blocks the present perfect as soon as the time is over:
-*yesterday*, *last week*, *in 2019*, *when I was a child*.
+In conversation, German often uses <span lang="de">Perfekt</span> for a
+specific past event, including with <span lang="de">gestern</span> (yesterday).
+Swedish and English use the simple past in the matched sentences here.
 
 <QuickCheck
 	items={[

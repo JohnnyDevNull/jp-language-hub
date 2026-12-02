@@ -33,23 +33,24 @@ import TagList from '~/components/TagList.astro';
 <KeyTakeaway>
 - A neutral English statement normally follows **subject + verb + object + place
   + time**.
-- English main clauses are stricter than German: a fronted time or place phrase
-  does not normally move the verb before the subject.
-- This page is the neutral statement frame; questions and special inversion
-  patterns belong elsewhere.
+- After an opening time or place phrase, English usually keeps the subject
+  before the verb: “Yesterday, I met Sarah”.
+- Some verbs can finish a sentence on their own: “The baby slept”.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-English sounds natural when the main sentence frame stays stable. German lets
-you move a time or place phrase to the front and then put the verb second;
-English normally keeps the subject before the verb.
+Compare “I met Sarah yesterday” and “Yesterday, I met Sarah”. Moving the
+time tells the listener when to picture the event. In both sentences, “I”
+still comes before “met”.
 
 ## Use this now
 
 1. Start with the person or thing the sentence is about.
-2. Add the finite verb.
-3. Add the object or complement.
+2. Add the [conjugated verb](../../../glossary/#finite-verb), the form that carries the tense.
+3. If the verb needs more to complete the idea, add the object or
+   [complement](../../../glossary/#complement), such as “Sarah” in “I met Sarah”
+   or “late” in “She was late”.
 4. Put place before time when both are simple adverbials.
 5. If time or place goes first, keep **subject + verb** after it.
 
@@ -63,7 +64,7 @@ another clause.
 
 The default English statement pattern is:
 
-> **subject + finite verb + object/complement + place + time**
+> **subject + verb + object or complement + place + time**
 
 <SentenceSchema
 	caption="Default English statement order"
@@ -80,7 +81,7 @@ The default English statement pattern is:
 The fronted adverbial is optional. When it is filled, it adds emphasis or
 orientation, but it normally does not change the order of subject and verb.
 
-## What changes from German
+## What changes from German and Swedish
 
 German main clauses use V2: the finite verb stays in the second constituent
 position. English statements do not follow that rule.
@@ -129,8 +130,8 @@ next, then the verb.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Correct: Tomorrow go we to London.',
-			answer: 'Tomorrow, we are going to London.',
+			prompt: 'Fix the subject and verb order: Yesterday met we in London.',
+			answer: 'Yesterday, we met in London.',
 		},
 		{
 			prompt: 'Put place and time in the default order: I met him / yesterday / at the office.',

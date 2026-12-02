@@ -6,6 +6,7 @@ grammarLanguage: en
 comparisonLanguages:
   - de
   - en
+  - sv
 levels:
   - A2
   - B1
@@ -28,16 +29,17 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- A subordinating conjunction introduces a clause that depends on another clause.
+- A word such as “because” can attach a reason to a sentence: “We stayed
+  inside because it was raining”.
 - English keeps normal subject--verb order after *because*, *when*, *if*, and *although*.
 - Put a comma after a subordinate clause when it comes first.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use a subordinate clause to give a reason, time, condition, or contrast. The
-subordinator signals the relationship; it does not send the English verb to the
-end as German does.
+A [subordinate clause](../../../glossary/#subordinate-clause) is a part
+of a sentence that depends on another part. In “We stayed inside because
+it was raining”, “because it was raining” explains why.
 
 ## Use this now
 
@@ -46,7 +48,8 @@ end as German does.
 - condition: <span lang="en">if</span>, <span lang="en">unless</span>
 - contrast: <span lang="en">although</span>
 
-Choose the subordinator by meaning before choosing its position in the clause.
+A [subordinator](../../../glossary/#subordinator) is a linking word that
+starts a dependent part, such as “because” or “when” in these examples.
 
 ## Core rule
 
@@ -56,9 +59,9 @@ Choose the subordinator by meaning before choosing its position in the clause.
 	lang="en"
 	columns={['subordinator', 'subject', 'verb', 'object / complement', 'main clause']}
 	rows={[
-		{ label: 'Reason', cells: ['because', 'it', 'was raining,', '', 'we stayed inside.'] },
+		{ label: 'Reason', cells: ['Because', 'it', 'was raining,', '', 'we stayed inside.'] },
 		{ label: 'Time', cells: ['When', 'the train', 'arrives,', '', 'we will leave.'] },
-		{ label: 'Condition', cells: ['if', 'you', 'need', 'help,', 'call me.'] },
+		{ label: 'Condition', cells: ['If', 'you', 'need', 'help,', 'call me.'] },
 	]}
 />
 
@@ -66,31 +69,31 @@ The subordinate clause still follows **subject + verb**. When it comes first,
 separate it from the main clause with a comma. When it follows the main clause,
 do not normally use a comma: <span lang="en">We stayed inside because it was raining.</span>
 
-## Do not copy German verb-final order
+## Where the verb goes
 
-<LanguageComparison title="Reason clause" languages={['de', 'en']}>
-	<p slot="de">Wir bleiben drinnen, weil es regnet.</p>
-	<p slot="en">We are staying inside because it is raining.</p>
+<LanguageComparison title="Reason clause" >
+	<p slot="de">Wir gehen nach Hause, weil wir nicht bleiben können.</p>
+	<p slot="en">We’re going home because we can’t stay.</p>
+	<p slot="sv">Vi går hem eftersom vi inte kan stanna.</p>
 </LanguageComparison>
 
-German puts the finite verb late after <span lang="de">weil</span>. English
-keeps it after the subject: <span lang="en">because it is raining</span>, not
-*because it raining is*.
+German puts <span lang="de">können</span> at the end in this example.
+Swedish puts <span lang="sv">inte</span> before <span lang="sv">kan</span>.
+English keeps the subject and verb group together in “we can’t stay”.
 
 ## Future meaning after time and condition words
 
 After <span lang="en">when</span>, <span lang="en">if</span>, <span lang="en">before</span>,
 and <span lang="en">after</span>, English often uses a present form for future
-meaning: <span lang="en">When she arrives, we will start.</span> The future
-form belongs in the main clause, not in the time or condition clause.
+meaning: <span lang="en">When she arrives, we will start.</span> In “I wonder when she will arrive”, “when”
+starts an indirect question, and “will” is natural there.
 
 <MistakeBox
 	incorrect="When she will arrive, we will start."
 	correct="When she arrives, we will start."
 	lang="en"
 >
-	For a future event introduced by a time or condition word, use a present form
-	in the subordinate clause and put <span lang="en">will</span> in the main clause.
+	Use a present form after “when” to give the time of this future event.
 </MistakeBox>
 
 <MemoryTip>

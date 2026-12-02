@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — E1 corrected English sentence-order lessons, added three-language comparisons and opened the English glossary in en, de and sv. This follows the glossary exception to the root-only lesson scope.
+  Quality, build and length checks passed. Next: E2.
+
 - 2026-12-02 — X1 clarified cross-language examples and gave learners a short practice routine.
   Quality, build and length checks passed. Next: E1.
 
