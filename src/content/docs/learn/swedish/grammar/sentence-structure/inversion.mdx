@@ -1,5 +1,5 @@
 ---
-title: Inversion
+title: Subject after the verb (inversion)
 description: Place the subject correctly when a Swedish main clause begins with time, place, an object, or another constituent.
 metaLanguage: en
 grammarLanguage: sv
@@ -31,25 +31,27 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- As soon as something other than the <span lang="sv">subjekt</span> opens a main clause, the <span lang="sv">subjekt</span>
-  moves behind the <span lang="sv">finit verb</span>.
-- Only the <span lang="sv">finit verb</span> moves; infinitives and supines stay later in the clause.
-- German uses the same verb-before-subject pattern in comparable main clauses;
-  English normally does not.
+- Compare <span lang="sv">Jag jobbar hemma idag</span> (I work at home today)
+  and <span lang="sv">Idag jobbar jag hemma</span> (Today I work at home).
+- After the opening part, put the conjugated verb and then the subject.
+- In <span lang="sv">Imorgon ska vi träffa Anna</span> (Tomorrow we'll meet
+  Anna), <span lang="sv">ska</span> comes before <span lang="sv">vi</span>
+  and <span lang="sv">träffa</span> stays later.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Inversion occurs when a Swedish declarative main clause begins with something
-other than the <span lang="sv">subjekt</span>. The <span lang="sv">finit verb</span> remains in the second position, so the
-<span lang="sv">subjekt</span> follows the verb.
+Start with <span lang="sv">Jag jobbar hemma idag</span> (I work at home
+today). When you start with <span lang="sv">idag</span> instead, say
+<span lang="sv">Idag jobbar jag hemma</span>. The subject
+<span lang="sv">jag</span> comes after the verb. This change in order is
+called inversion.
 
 ## Core rule
 
-> **<span lang="sv">fundament + finit verb + subjekt + adverbial</span>**
-
-The neutral clause and its fronted variants only differ in what fills position
-one. The <span lang="sv">subjekt</span> then appears in position three instead:
+In an ordinary statement, the opening part can be a time, a place or
+an object. The next spot belongs to the conjugated verb, the verb that
+shows the tense. The subject comes next.
 
 <SentenceSchema
 	caption="Fronted constituents against the neutral order"
@@ -82,40 +84,40 @@ one. The <span lang="sv">subjekt</span> then appears in position three instead:
 	]}
 />
 
-This is the visible consequence of the [V2 rule](../v2/): whatever the opening
-field contains, it is one constituent, and the <span lang="sv">finit verb</span> owns the next field.
+The whole opening part counts as one spot, even when it contains
+several words. See [Verb in second position (V2)](../v2/).
 
 ## With more than one verb
 
-Only the <span lang="sv">finit verb</span> moves before the <span lang="sv">subjekt</span>:
+Only the conjugated verb goes before the subject:
 
 - <span lang="sv">Imorgon <strong>ska</strong> vi träffa Anna.</span>
-- <span lang="sv">I går <strong>hade</strong> jag inte ätit frukost.</span>
+- <span lang="sv">Igår <strong>hade</strong> jag inte ätit frukost.</span>
 
-The infinitive <span lang="sv">träffa</span> and the supine <span lang="sv">ätit</span> remain later in the
-clause.
+The second verb stays later. Here that is <span lang="sv">träffa</span>
+or <span lang="sv">ätit</span>.
 
 ## After an initial subordinate clause
 
-An entire subordinate clause can occupy the first position. The following main
-clause then uses inversion:
+A whole part such as “when the meeting is over” can fill the first spot.
+Put the conjugated verb of the main clause next:
 
 <p lang="sv"><strong>När mötet är slut</strong> <strong>går</strong> vi hem.</p>
 
 ## Inversion and questions
 
-Yes/no questions also place the <span lang="sv">finit verb</span> before the <span lang="sv">subjekt</span>:
+Yes/no questions also place the conjugated verb before the subject:
 
 <p lang="sv">Kommer du imorgon?</p>
 
 However, it is useful to distinguish the two patterns:
 
-- a statement keeps the verb in position two after a fronted constituent;
-- a yes/no question normally starts with the <span lang="sv">finit verb</span>, leaving position one
+- a statement keeps the verb in the second spot after the opening part;
+- a yes/no question normally starts with the conjugated verb, leaving position one
   empty.
 
 See [Questions](../../questions-negation/questions/) for the complete yes/no
-frame.
+order.
 
 ## Direct comparison
 
@@ -131,7 +133,7 @@ frame.
 	<p slot="sv">När mötet är slut går vi hem.</p>
 </LanguageComparison>
 
-Swedish and German place the main-clause <span lang="sv">finit verb</span> before the <span lang="sv">subjekt</span> here.
+Swedish and German place the main-clause conjugated verb before the subject here.
 English normally does not.
 
 <MistakeBox
@@ -139,19 +141,18 @@ English normally does not.
 	correct="Efter jobbet ska jag handla."
 	lang="sv"
 >
-Fronting an expression does not create an extra position before the ordinary
-sentence. It changes the order of the main clause.
+After “after work”, place the conjugated verb before the subject.
 </MistakeBox>
 
 <MemoryTip>
-If the <span lang="sv">subjekt</span> is not first, listen for the pair **verb + <span lang="sv">subjekt</span>** immediately
+If the subject is not first, listen for the pair **verb + subject** immediately
 after the opening block: <span lang="sv">Idag <strong>kommer jag</strong> …</span>
 </MemoryTip>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Front the place expression: Jag jobbar hemma idag.',
+			prompt: 'Rewrite the sentence with hemma first: Jag jobbar hemma idag.',
 			answer: 'Hemma jobbar jag idag.',
 		},
 		{
@@ -159,7 +160,7 @@ after the opening block: <span lang="sv">Idag <strong>kommer jag</strong> …</s
 			answer: 'Imorgon ska vi träffa Anna.',
 		},
 		{
-			prompt: 'Add the main clause “vi går hem” after “När mötet är slut”.',
+			prompt: 'Start with När mötet är slut and add vi går hem.',
 			answer: 'När mötet är slut går vi hem.',
 		},
 	]}

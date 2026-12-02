@@ -98,6 +98,12 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — S3 audited and fixed ten Swedish sentence structure,
+  question and negation pages. It corrected the `inte` sentence tables,
+  clarified `som` in questions inside other sentences, added bare
+  `inget`, and updated the glossary. Quality, build and length checks
+  passed. Next: D3.
+
 - 2026-12-02 — V2 brought the Swedish explanations of grammar and pronouns
   in line with S2. Quality, build and length checks passed, and the
   comparison examples and self-check answers match the English source.

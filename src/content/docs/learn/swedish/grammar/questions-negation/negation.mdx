@@ -29,18 +29,21 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use <span lang="sv">inte</span> to negate a clause: <span lang="sv">Jag kommer inte.</span>
-- Use one negative noun or adverb expression when it carries the negative
-  meaning itself: <span lang="sv">Ingen kom.</span>, <span lang="sv">Jag såg ingenting.</span>
-- In ordinary standard Swedish, do not add <span lang="sv">inte</span> when another negative
-  expression already negates the same clause.
+- Use <span lang="sv">inte</span> for “not”:
+  <span lang="sv">Jag kommer inte</span> (I'm not coming).
+- For “nobody” use <span lang="sv">ingen</span>; for “nothing” use
+  <span lang="sv">ingenting</span> or <span lang="sv">inget</span>.
+- Usually one such word is enough:
+  <span lang="sv">Ingen kom</span> means “Nobody came”.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Negation is first a choice of meaning and form. This page helps you choose the
-negative expression; [Placement of *inte*](../../sentence-structure/inte-placement/)
-owns where <span lang="sv">inte</span> goes in each clause type.
+Sometimes “not” is enough, as in <span lang="sv">Jag kommer inte</span>
+(I'm not coming). Other times you need a word such as “nobody” or “never”.
+The examples below show which word to use. To check where
+<span lang="sv">inte</span> goes, see
+[Placement of inte](../../sentence-structure/inte-placement/).
 
 ## Use this now
 
@@ -48,18 +51,19 @@ owns where <span lang="sv">inte</span> goes in each clause type.
 | --- | --- | --- |
 | not | <span lang="sv">inte</span> | <span lang="sv">Jag arbetar inte idag.</span> |
 | nobody / no one | <span lang="sv">ingen</span> | <span lang="sv">Ingen ringde.</span> |
-| nothing | <span lang="sv">ingenting</span> or <span lang="sv">inget</span> + noun | <span lang="sv">Jag hörde ingenting.</span> / <span lang="sv">Jag hörde inget ljud.</span> |
+| nothing | <span lang="sv">ingenting</span> or <span lang="sv">inget</span> | <span lang="sv">Jag hörde ingenting.</span> / <span lang="sv">Jag hörde inget.</span> |
+| no + noun | <span lang="sv">ingen</span>, <span lang="sv">inget</span> or <span lang="sv">inga</span> | <span lang="sv">Jag hörde inget ljud.</span> |
 | never | <span lang="sv">aldrig</span> | <span lang="sv">Hon röker aldrig.</span> |
 | nowhere | <span lang="sv">ingenstans</span> | <span lang="sv">Jag hittar den ingenstans.</span> |
 | not … either | <span lang="sv">inte … heller</span> | <span lang="sv">Jag kommer inte heller.</span> |
 
 ## Core rule
 
-Use <span lang="sv">inte</span> when you negate the clause as a whole or reject one part in
-context:
+Use <span lang="sv">inte</span> to say that the whole statement is false
+or to rule out one detail:
 
 - <span lang="sv">Jag **kommer inte** imorgon.</span>
-- <span lang="sv">Hon köpte **inte den röda** bilen.</span>
+- <span lang="sv">Hon köpte **inte den röda** bilen utan den blå.</span>
 
 Use a negative expression when the missing person, thing, time, or place itself
 is negative:
@@ -69,27 +73,23 @@ is negative:
 - <span lang="sv">Vi går **aldrig** dit.</span>
 - <span lang="sv">Nyckeln finns **ingenstans**.</span>
 
-## Indefinite under clause negation
+## Two ways of saying there is none
 
-When <span lang="sv">inte</span> negates the clause, Swedish normally uses a non-negative
-indefinite expression inside its scope:
+After <span lang="sv">inte</span>, you can use the forms for “any”:
 
 - <span lang="sv">Jag har **inte någon** bil.</span>
 - <span lang="sv">Jag såg **inte något** problem.</span>
 - <span lang="sv">Vi har **inte några** frågor.</span>
 
-The compact negative noun phrase often gives the same real-world result:
+You can often say the same thing with one negative word before the noun:
 
 - <span lang="sv">Jag har **ingen** bil.</span>
 - <span lang="sv">Jag såg **inget** problem.</span>
 - <span lang="sv">Vi har **inga** frågor.</span>
 
-The two patterns are not mechanically interchangeable in every context.
-<span lang="sv">Ingen / inget / inga</span> packages the absence inside the noun phrase;
-<span lang="sv">inte någon / något / några</span> keeps clause negation visible and can carry
-different focus or contrast.
-
-The full agreement and noun-phrase choice belongs to
+If you are correcting a specific detail, keep <span lang="sv">inte</span>,
+as in <span lang="sv">inte den röda bilen</span> (not the red car).
+More examples of the forms before nouns are on
 [*någon, något, ingen, inget*](../../pronouns-roles/nagon-nagot-ingen-inget/).
 
 ## Direct comparison
@@ -108,7 +108,7 @@ The full agreement and noun-phrase choice belongs to
 
 English often combines *not* with an indefinite form such as *anything*.
 Swedish can use either <span lang="sv">inte</span> + an indefinite expression or one negative
-expression, but the choice can shift focus and scope.
+expression, as these examples show.
 
 <MistakeBox
 	title="Avoid ordinary double negation"
@@ -122,8 +122,8 @@ changes or obscures the intended meaning instead of strengthening it.
 </MistakeBox>
 
 <MemoryTip>
-Choose **one carrier of the negative meaning** first: clause-wide <span lang="sv">inte</span>,
-or a negative person, thing, time, or place expression.
+Ask whether you need “not” or a more specific word such as “nobody”,
+“nothing”, “never” or “nowhere”.
 </MemoryTip>
 
 <QuickCheck
@@ -137,11 +137,11 @@ or a negative person, thing, time, or place expression.
 			answer: 'Ingen ringde.',
 		},
 		{
-			prompt: 'Complete with an indefinite form: Jag har inte ___ frågor.',
+			prompt: 'Complete with the Swedish word for “any”: Jag har inte ___ frågor.',
 			answer: 'Jag har inte några frågor.',
 		},
 		{
-			prompt: 'Correct the ordinary standard sentence: Ingen kom inte.',
+			prompt: 'You mean “Nobody came”. Correct: Ingen kom inte.',
 			answer: 'Ingen kom.',
 		},
 	]}

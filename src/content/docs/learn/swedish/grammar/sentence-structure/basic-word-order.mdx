@@ -31,28 +31,29 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- The neutral main clause runs <span lang="sv">subjekt</span>, <span lang="sv">finit verb</span>,
-  <span lang="sv">satsadverbial</span>, <span lang="sv">infinit verb</span>, <span lang="sv">objekt</span>,
-  <span lang="sv">adverbial</span>.
-- A sentence position holds one **constituent**, which may be several words.
-- Swedish verbs do not change according to person; word order shows how the
-  clause is organized.
+- In <span lang="sv">Jag köper bilen idag</span> (I am buying the car today),
+  the subject comes first and the verb second.
+- Put <span lang="sv">inte</span> after the conjugated verb:
+  <span lang="sv">Jag köper inte bilen idag</span>.
+- Several words can fill one spot, as in <span lang="sv">Min nya kollega börjar idag</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish word order carries grammatical meaning. The most useful starting point
-is the neutral subject-first main clause; other pages handle fronting,
-questions, and subordinate clauses.
+Start with a statement whose subject comes first. In
+<span lang="sv">Jag köper bilen idag</span>, <span lang="sv">jag</span> is the
+subject, <span lang="sv">köper</span> is the verb and
+<span lang="sv">bilen</span> is the object. This order is a good starting point
+when you want to say what someone does.
 
 ## Core rule
 
-In a neutral declarative main clause, Swedish usually follows this order:
-
-> **<span lang="sv">subjekt + finit verb + satsadverbial + infinit verb + objekt / predikativ + adverbial</span>**
-
-Read the clause as a row of fields. This is the neutral schema behind the
-[V2 rule](../v2/):
+A main clause can stand as a sentence on its own. In a simple statement,
+start with the subject and the verb that shows the tense, the
+[conjugated verb](../../../glossary/#finit-verb).
+In <span lang="sv">Jag har inte köpt bilen</span> (I haven't bought the car),
+<span lang="sv">har</span> is the conjugated verb and the second verb,
+<span lang="sv">köpt</span>, follows <span lang="sv">inte</span>.
 
 <SentenceSchema
 	caption="The neutral main-clause schema"
@@ -84,36 +85,27 @@ Read the clause as a row of fields. This is the neutral schema behind the
 	]}
 />
 
-In a neutral clause the <span lang="sv">subjekt</span> fills position one itself, so
-position three stays empty. The German row fills the same opening fields, which
-is why the neutral pattern feels familiar; German differs later in the clause,
-where it sends non-finite verb forms to the very end.
+In these examples the subject already fills the first position, so its
+later column is empty. A word like <span lang="sv">inte</span> (not) fills the
+column for [words that comment on the whole sentence](../../../glossary/#satsadverbial)
+(<span lang="sv">satsadverbial</span>).
 
-- <span lang="sv">Jag</span> — <span lang="sv">subjekt</span>
-- <span lang="sv">köper</span> — <span lang="sv">finit verb</span>
-- <span lang="sv">inte</span> — <span lang="sv">satsadverbial</span>
-- <span lang="sv">bilen</span> — <span lang="sv">objekt</span>
-- <span lang="sv">idag</span> — time adverbial
+The verb has the same form no matter who acts:
+<span lang="sv">Jag arbetar</span> (I work) and
+<span lang="sv">Vi arbetar</span> (We work).
 
-The <span lang="sv">finit verb</span> carries tense and anchors the clause structure. Swedish verbs
-do not change according to person:
-
-- <span lang="sv">Jag arbetar.</span> — I work.
-- <span lang="sv">Vi arbetar.</span> — We work.
-
-## A constituent can contain several words
-
-A sentence position is occupied by a **constituent**, not necessarily one word.
+## A sentence part can contain several words
 
 <p lang="sv">Min nya kollega börjar idag.</p>
 
-The entire noun phrase <span lang="sv">min nya kollega</span> is the <span lang="sv">subjekt</span> and
-occupies the first position. The <span lang="sv">finit verb</span> <span lang="sv">börjar</span> is therefore second.
+In “My new colleague starts today”, all three words of
+<span lang="sv">min nya kollega</span> are the subject and fill the first spot.
+The verb <span lang="sv">börjar</span> comes second.
 
 ## Choose the next pattern
 
 - If something other than the subject comes first, use
-  [Inversion](../inversion/).
+  [Subject after the verb (inversion)](../inversion/).
 - If the sentence asks for confirmation or missing information, use
   [Questions](../../questions-negation/questions/).
 - If the clause depends on another clause, use
@@ -129,36 +121,35 @@ occupies the first position. The <span lang="sv">finit verb</span> <span lang="s
 	<p slot="sv">Jag köper en bil idag.</p>
 </LanguageComparison>
 
-The three languages can look similar in a neutral sentence. Swedish keeps one
-finite form across persons, while English may use an auxiliary and German may
-place later verb parts differently.
+The three languages can look similar in a neutral sentence. Notice that English uses “am buying” in this example. In the German sentence,
+the time comes before the object.
 
 <MistakeBox
 	incorrect="Jag inte köper bilen idag."
 	correct="Jag köper inte bilen idag."
 	lang="sv"
 >
-Keep the <span lang="sv">finit verb</span> before the <span lang="sv">satsadverbial</span> in a neutral main clause.
+In a subject-first statement, put <span lang="sv">inte</span> after the conjugated verb.
 </MistakeBox>
 
 <MemoryTip>
-Start with **who + <span lang="sv">finit verb</span>**, then add the <span lang="sv">satsadverbial</span>, remaining verb
-parts, <span lang="sv">objekt</span>, and other information.
+Start with the subject and its conjugated verb, then add
+<span lang="sv">inte</span> if needed, any later verb, the object and other details.
 </MemoryTip>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Put the words into a neutral main clause: idag / bilen / jag / köper / inte',
+			prompt: 'Build a statement with the subject first and the time last: idag / bilen / jag / köper / inte',
 			answer: 'Jag köper inte bilen idag.',
 		},
 		{
-			prompt: 'Build a neutral clause: hon / vill / inte / gå / hem',
+			prompt: 'Build a statement with the subject first: hon / vill / inte / gå / hem',
 			answer: 'Hon vill inte gå hem.',
 		},
 		{
-			prompt: 'Which position does “min nya kollega” occupy in “Min nya kollega börjar idag”?',
-			answer: 'Position one, as a single constituent.',
+			prompt: 'Write a statement with the whole subject first: börjar / idag / min nya kollega.',
+			answer: 'Min nya kollega börjar idag.',
 		},
 	]}
 />

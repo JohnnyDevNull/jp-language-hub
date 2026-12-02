@@ -31,19 +31,21 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- A subordinate clause is part of a larger sentence and often begins with a
-  subordinator such as <span lang="sv">att</span>, <span lang="sv">eftersom</span>, <span lang="sv">om</span>, or <span lang="sv">när</span>.
-- Its practical core frame is **<span lang="sv">bisatsinledare + subjekt + satsadverbial +
-  finit verb + adverbial</span>**.
-- If the whole subordinate clause comes first, the following main clause uses
-  inversion.
+- Use <span lang="sv">eftersom</span> to add a reason:
+  <span lang="sv">Jag stannar hemma eftersom jag är trött</span>
+  (I'm staying home because I'm tired).
+- Put <span lang="sv">inte</span> before the conjugated verb in that part:
+  <span lang="sv">eftersom jag inte kan komma</span> (because I can't come).
+- When the whole “because”, “if” or “when” part comes first, put the
+  conjugated verb of the main clause straight after it.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-A subordinate clause adds content such as what someone says, why something
-happens, a condition, or a time. It cannot normally stand alone with that same
-function: <span lang="sv">eftersom jag är trött</span> needs a main clause around it.
+A subordinate clause is a part of a sentence that usually cannot stand
+on its own. It can say why something happens: <span lang="sv">eftersom jag
+är trött</span> (because I'm tired). Add that part to a main clause such as
+<span lang="sv">Jag stannar hemma</span> (I'm staying home).
 
 ## Use this now
 
@@ -57,8 +59,12 @@ function: <span lang="sv">eftersom jag är trött</span> needs a main clause aro
 
 ## Core rule
 
-Use this reliable frame when the subordinate clause contains a
-<span lang="sv">satsadverbial</span> such as <span lang="sv">inte</span>:
+In the table, <span lang="sv">eftersom</span> starts the clause and
+<span lang="sv">jag</span> is the subject. A
+[sentence adverb](../../../glossary/#satsadverbial) such as
+<span lang="sv">inte</span> (not) or <span lang="sv">redan</span> (already)
+usually comes before the conjugated verb. A second verb, if there is one,
+comes later: <span lang="sv">kan komma</span> (can come).
 
 <SentenceSchema
 	caption="The Swedish subordinate-clause frame"
@@ -71,20 +77,20 @@ Use this reliable frame when the subordinate clause contains a
 	]}
 />
 
-Without a <span lang="sv">satsadverbial</span>, the <span lang="sv">subjekt</span> is followed
-directly by the <span lang="sv">finit verb</span>:
+Without such a word, the subject is normally followed by the conjugated verb:
 
 - <span lang="sv">Jag vet **att hon kommer**.</span>
 - <span lang="sv">Ring mig **när du är klar**.</span>
 
-The [BIFF rule](../biff/) owns the narrower question of why <span lang="sv">inte</span> and
-other <span lang="sv">satsadverbial</span> precede the <span lang="sv">finit verb</span> here.
+In the second row, <span lang="sv">biljetten</span> (the ticket) is the
+object and follows <span lang="sv">köpt</span> (bought). See
+[Negation in subordinate clauses (BIFF)](../biff/) for more examples with
+<span lang="sv">inte</span>.
 
 ## When the subordinate clause comes first
 
-The whole subordinate clause can fill the first field of a following main
-clause. The main clause then places its <span lang="sv">finit verb</span> before its
-<span lang="sv">subjekt</span>:
+The whole “when the meeting is over” part can fill the first spot.
+The main clause starts after it with the conjugated verb, followed by its subject:
 
 <SentenceSchema
 	caption="A subordinate clause before a main clause"
@@ -98,8 +104,7 @@ clause. The main clause then places its <span lang="sv">finit verb</span> before
 	]}
 />
 
-That main-clause shift belongs to [Inversion](../inversion/), not to the internal
-order of the subordinate clause itself.
+Read more about [the subject after the verb (inversion)](../inversion/).
 
 ## Indirect questions
 
@@ -108,8 +113,8 @@ An indirect question also behaves as a subordinate clause:
 - <span lang="sv">Jag vet inte **var hon bor**.</span>
 - <span lang="sv">Han frågade **om tåget var sent**.</span>
 
-[Question words](../../questions-negation/question-words/) owns the lexical choices
-and the direct-versus-indirect question pattern.
+For more examples of questions inside a sentence, see
+[Question words](../../questions-negation/question-words/).
 
 ## Direct comparison
 
@@ -119,22 +124,22 @@ and the direct-versus-indirect question pattern.
 	<p slot="sv">… eftersom jag inte kan komma idag.</p>
 </LanguageComparison>
 
-German also marks subordinate clauses with special word order, but sends the
-finite verb to the end. Swedish keeps the <span lang="sv">finit verb</span> after the
-<span lang="sv">satsadverbial</span> and before any non-finite verb.
+In this German example, the conjugated verb <span lang="de">kann</span>
+ends the clause. In Swedish, <span lang="sv">kan</span> comes immediately
+after <span lang="sv">inte</span> and before <span lang="sv">komma</span>.
 
 <MistakeBox
 	incorrect="Jag stannar hemma eftersom jag kan inte komma."
 	correct="Jag stannar hemma eftersom jag inte kan komma."
 	lang="sv"
 >
-Do not carry main-clause <span lang="sv">satsadverbial</span> placement into a subordinate
-clause.
+After <span lang="sv">eftersom jag</span>, put <span lang="sv">inte</span>
+before <span lang="sv">kan</span>.
 </MistakeBox>
 
 <MemoryTip>
-Build the dependent block from left to right: **<span lang="sv">bisatsinledare → subjekt →
-satsadverbial → finit verb → adverbial</span>**.
+Think “because + who + not + verb”: <span lang="sv">eftersom jag inte kan
+komma</span>.
 </MemoryTip>
 
 <QuickCheck

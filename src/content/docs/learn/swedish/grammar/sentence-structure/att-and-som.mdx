@@ -31,19 +31,20 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">som</span> introduces a clause that describes the noun right before it.
-- <span lang="sv">att</span> introduces a clause that states what someone says, thinks, or
-  knows.
-- <span lang="sv">att</span> before a bare verb form is not a clause at all: it is the
-  <span lang="sv">infinitivmärke</span>.
+- <span lang="sv">Som</span> adds a description: <span lang="sv">en vän som bor här</span>
+  (a friend who lives here).
+- <span lang="sv">Att</span> can introduce what someone says, thinks or knows:
+  <span lang="sv">Hon säger att hon kommer</span> (She says that she is coming).
+- <span lang="sv">Att</span> also marks the basic form of a verb in phrases such as
+  <span lang="sv">att spela</span> (to play).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-English hands one word, *that*, to three different jobs. Swedish splits them
-between <span lang="sv">att</span> and <span lang="sv">som</span>, and German splits them the
-same way into *dass* and *der*/*die*/*das*. The distinction is therefore
-familiar; only the labels are new.
+In English you can say “a friend that lives here” or “she says that
+she is coming”. In Swedish those two jobs go to different words.
+Use <span lang="sv">som</span> to describe the friend and
+<span lang="sv">att</span> to report what she says.
 
 ## Use this now
 
@@ -51,13 +52,13 @@ familiar; only the labels are new.
 | --- | --- | --- |
 | describes the noun before it | <span lang="sv">som</span> | <span lang="sv">Jag har en kompis som bor i Malmö.</span> |
 | states a thought, a statement, or a fact | <span lang="sv">att</span> | <span lang="sv">Jag tycker att huset är för dyrt.</span> |
-| adds a bare verb with no new subject | <span lang="sv">att</span> + infinitive | <span lang="sv">Vi planerar att flytta.</span> |
+| adds the basic form of a verb | <span lang="sv">att</span> + infinitive | <span lang="sv">Vi planerar att flytta.</span> |
 
 ## Core rule
 
-<span lang="sv">att</span> and <span lang="sv">som</span> compete only in the first two rows,
-because only those two open a real clause with its own
-<span lang="sv">subjekt</span> and <span lang="sv">finit verb</span>:
+<span lang="sv">Att</span> and <span lang="sv">som</span> can introduce parts of
+a sentence with their own conjugated verb, such as <span lang="sv">kommer</span>
+or <span lang="sv">bor</span>.
 
 <SentenceSchema
 	caption="Two clause types, one opening field"
@@ -70,74 +71,70 @@ because only those two open a real clause with its own
 	]}
 />
 
-Read the empty <span lang="sv">subjekt</span> cell in row two: <span lang="sv">som</span> is
-the subject of its own clause, so nothing else fills that field.
-<span lang="sv">att</span> never takes a role inside the clause, so a subject always
-follows it.
-
-The third use has no row here on purpose. <span lang="sv">att göra</span> has no subject
-and no <span lang="sv">finit verb</span>, so it is an infinitive phrase, not a clause.
+In the second row, <span lang="sv">som</span> stands for the person who lives
+here. It does the job of the subject. In the first row
+<span lang="sv">att</span> introduces the clause, and
+<span lang="sv">han</span> is the separate subject. In
+<span lang="sv">att göra</span>, the verb is in its basic form. There is no
+new conjugated verb.
 
 ## att before an infinitive
 
-The <span lang="sv">infinitivmärke</span> appears after most ordinary verbs, after
-adjectives, after nouns, and after prepositions:
+The [infinitive marker](../../../glossary/#infinitivmärke)
+(<span lang="sv">infinitivmärke</span>) is the <span lang="sv">att</span>
+that comes with a verb's basic form. It often follows a verb, an
+adjective, a noun or a preposition:
 
 - <span lang="sv">Jag gillar **att spela** gitarr.</span>
 - <span lang="sv">Det är roligt **att resa**.</span>
 - <span lang="sv">Vi har tid **att äta** först.</span>
 - <span lang="sv">Han gick ut utan **att säga** något.</span>
 
-Modal verbs are the systematic exception: they take a bare infinitive.
-[Modal verbs](../../verb-patterns-voice/modal-verbs/) owns that pattern, and
-[Future forms](../../verbs-time-forms/future-forms/) owns why
-<span lang="sv">kommer att</span> keeps the marker while <span lang="sv">ska</span> drops it.
+Helper verbs like <span lang="sv">kan</span> and <span lang="sv">ska</span>
+usually take the basic form without <span lang="sv">att</span>:
+<span lang="sv">Jag kan spela</span> (I can play).
+With some verbs, both versions work, for example
+<span lang="sv">Hon började (att) läsa</span> (She started reading) and
+<span lang="sv">Det kommer (att) regna</span> (It is going to rain).
+See [Modal verbs](../../verb-patterns-voice/modal-verbs/) and
+[Future forms](../../verbs-time-forms/future-forms/).
 
 ## att before a clause
 
-Here <span lang="sv">att</span> is a <span lang="sv">bisatsinledare</span>. The clause answers
-*what* after a verb of saying, thinking, or knowing:
+<span lang="sv">Att</span> here starts a part of the sentence that tells you
+what someone said, thought or knew:
 
 - <span lang="sv">Hon berättade **att läraren var sjuk**.</span>
 - <span lang="sv">Jag vet **att tåget är sent**.</span>
 
-[Reported speech](../../mood-politeness-reports/reported-speech/) owns the
-reporting frame around it, and [Subordinate clauses](../subordinate-clauses/)
-owns the word order inside it.
+Read more about [reported speech](../../mood-politeness-reports/reported-speech/)
+and the word order of [subordinate clauses](../subordinate-clauses/).
 
 ## som after a noun
 
-<span lang="sv">som</span> is a <span lang="sv">relativpronomen</span>. It points back at the
-word in front of it and adds information about that word:
+<span lang="sv">Som</span> adds a detail about the noun before it:
 
 - <span lang="sv">Jag har en kompis **som bor i Malmö**.</span>
 - <span lang="sv">Huset **som vi ska köpa** är gammalt.</span>
 
-It is invariable: no gender, no number, no case.
-[Relative pronouns](../../pronouns-roles/relative-pronouns/) owns the full set
-with <span lang="sv">vilket</span>, <span lang="sv">vars</span>, and preposition placement.
+The form <span lang="sv">som</span> stays the same for people and things.
+See [Relative pronouns](../../pronouns-roles/relative-pronouns/) for <span lang="sv">vilket</span>, <span lang="sv">vars</span>, and preposition placement.
 
-## Where the choice is real
+## A description or what someone said?
 
-After a noun or an indefinite pronoun such as <span lang="sv">något</span>, both words
-fit the slot and only the meaning decides:
-
-- <span lang="sv">Det är något **som** min man verkligen vill göra.</span> — the clause
-  describes <span lang="sv">något</span>.
-- <span lang="sv">Jag tycker **att** det blir bra.</span> — the clause is the content of
-  <span lang="sv">tycker</span>.
-
-Test it by replacement. If *which* or *who* fits the English version, use
-<span lang="sv">som</span>. If only *that* fits and you could drop it, use
-<span lang="sv">att</span>.
+Compare <span lang="sv">nyheten som jag hörde</span> (the news that I heard)
+with <span lang="sv">nyheten att skolan ska stänga</span> (the news that the
+school will close). In the first phrase, <span lang="sv">som jag hörde</span>
+tells you which news. In the second, <span lang="sv">att skolan ska
+stänga</span> tells you what the news was.
 
 ## When the word disappears
 
 | Word | May be dropped? |
 | --- | --- |
-| <span lang="sv">att</span> as <span lang="sv">bisatsinledare</span> | Often, in everyday speech: <span lang="sv">Jag tror (att) han kommer.</span> |
-| <span lang="sv">att</span> as <span lang="sv">infinitivmärke</span> | No, apart from a few verbs where it is optional: <span lang="sv">Hon började (att) läsa.</span> |
-| <span lang="sv">som</span> | Only as the object of its clause, never as its subject. |
+| <span lang="sv">att</span> before a new part with a conjugated verb | Often, in everyday speech: <span lang="sv">Jag tror (att) han kommer.</span> |
+| <span lang="sv">att</span> before a verb in its basic form | It depends on the expression. Sometimes both versions work: <span lang="sv">Hon började (att) läsa.</span> |
+| <span lang="sv">som</span> | Usually when the clause identifies the noun and has another subject: <span lang="sv">boken (som) jag läste</span>. |
 
 ## Direct comparison
 
@@ -159,21 +156,23 @@ Test it by replacement. If *which* or *who* fits the English version, use
 	<p slot="sv">Jag är intresserad av att lära mig svenska.</p>
 </LanguageComparison>
 
-German marks all three the same way Swedish does. English is the odd one: it
-merges the first two under *that* and switches to an *-ing* form in the third.
+English can use “that” in both the first and second rows, and uses an
+<span lang="en">-ing</span> form in the third. German uses three different
+forms in these examples: <span lang="de">der</span>, <span lang="de">dass</span>
+and <span lang="de">zu</span>.
 
 <MistakeBox
 	incorrect="Jag har en vän att bor i Stockholm."
 	correct="Jag har en vän som bor i Stockholm."
 	lang="sv"
 >
-English *that* covers a describing clause too, so it pulls
-<span lang="sv">att</span> into a slot that belongs to <span lang="sv">som</span>.
+<span lang="sv">Som bor i Stockholm</span> describes the friend, so it
+starts with <span lang="sv">som</span>.
 </MistakeBox>
 
 <MemoryTip>
-Describe a thing → <span lang="sv">som</span>. Report a thought →
-<span lang="sv">att</span>. Bare verb → <span lang="sv">att</span>.
+Use <span lang="sv">som</span> to describe a noun. Use <span lang="sv">att</span>
+to report a thought or form phrases like <span lang="sv">att spela</span>.
 </MemoryTip>
 
 <QuickCheck
@@ -187,8 +186,8 @@ Describe a thing → <span lang="sv">som</span>. Report a thought →
 			answer: 'Hon sa att hon var trött.',
 		},
 		{
-			prompt: 'Fill in: Vi hoppas … kunna resa i juni.',
-			answer: 'Vi hoppas att kunna resa i juni.',
+			prompt: 'Fill in: Vi planerar … resa i juni.',
+			answer: 'Vi planerar att resa i juni.',
 		},
 		{
 			prompt: 'Correct: Det finns något att jag vill fråga dig.',

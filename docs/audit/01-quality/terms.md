@@ -8,6 +8,7 @@ belongs in; a term used in several trees is listed once per tree.
 | --- | --- | --- | --- |
 | supine (`supinum`) | sv | verb form used after `har`/`hade` | P0 perfect, verb-forms |
 | finite verb (`finit verb`) | sv, de | school term in prose: "conjugated verb" / "konjugiertes Verb" (R-13) | P0 perfect, biff, from-german |
+| infinitive marker (`infinitivmärke`) | sv | the word `att` that often goes with the basic form of a verb | S3 att-and-som |
 | non-finite verb (`infinit verb`) | sv | verb form without tense | P0 biff |
 | auxiliary | sv, en | helper verb, e.g. `har`, `have` | P0 perfect, present-perfect |
 | past participle | en | form after `have`: `seen`, `worked` | P0 present-perfect |
@@ -15,10 +16,10 @@ belongs in; a term used in several trees is listed once per tree.
 | preterite (`preteritum`) | sv | simple past form: `köpte` | P0 perfect, verb-forms |
 | imperative | sv | command form: `köp!` | P0 verb-forms |
 | infinitive | sv | basic form: `(att) köpa` | P0 verb-forms |
-| subordinate clause (`bisats`) | sv | part-sentence that cannot stand alone | P0 biff, perfect |
+| subordinate clause (`bisats`) | sv | part of a sentence that usually cannot stand on its own | P0 biff, perfect |
 | sentence adverb (`satsadverbial`) | sv | word like `inte`, `aldrig`, `kanske` | P0 biff |
 | `fundament` | sv | first position before the verb | P0 biff |
-| V2 | sv | verb always in second position | P0 perfect |
+| V2 | sv | conjugated verb in second position in ordinary main-clause statements | P0 perfect |
 | BIFF | sv | memory rule for `inte` in subordinate clauses | P0 perfect |
 | predicative adjective | sv | adjective after `är`: `Huset är stort` | P0 from-german |
 | inflect | sv | change a word's ending | P0 from-german |
