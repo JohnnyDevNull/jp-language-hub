@@ -39,11 +39,8 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Das Paar <span lang="sv">därför</span> und <span lang="sv">därför att</span> ist die einzelne
-nützlichste Unterscheidung auf dieser Seite, und diejenige, die deutsche
-Sprecher am häufigsten falsch machen. Für das breitere Konnektorensystem,
-nutze [Konnektoren](../../grammar/prepositions-function-words/connectors/);
-diese Seite behält die einsatzbereiten Grund- und Beispielrahmen.
+<span lang="sv">Därför att</span> bedeutet „weil“ und leitet den Grund ein.
+<span lang="sv">Därför</span> bedeutet „deshalb“ und leitet die Folge ein.
 
 ## Einen Grund angeben
 
@@ -80,7 +77,7 @@ diese Seite behält die einsatzbereiten Grund- und Beispielrahmen.
 
 ## Direkter Vergleich
 
-<LanguageComparison title="Begründungssatz in zweiter Position">
+<LanguageComparison title="Begründung nach dem Hauptsatz">
 	<p slot="de">Ich bleibe zu Hause, weil es regnet.</p>
 	<p slot="en">I'm staying home because it's raining.</p>
 	<p slot="sv">Jag stannar hemma eftersom det regnar.</p>
@@ -106,10 +103,10 @@ regnar.</span>
 	<p slot="sv">Det regnar, därför stannar jag hemma.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Zwei Sprachen im Kontrast">
-	<p slot="de">Im Gegensatz zum Deutschen hat Schwedisch hier keine Dativform.</p>
-	<p slot="en">Unlike German, Swedish uses no dative form here.</p>
-	<p slot="sv">Till skillnad från tyska använder svenska ingen dativform här.</p>
+<LanguageComparison title="Zwei Zugverbindungen vergleichen">
+	<p slot="de">Im Gegensatz zum Zug nach Malmö fährt der Zug nach Lund jede Stunde.</p>
+	<p slot="en">Unlike the train to Malmö, the train to Lund runs every hour.</p>
+	<p slot="sv">Till skillnad från tåget till Malmö går tåget till Lund varje timme.</p>
 </LanguageComparison>
 
 <QuickCheck
@@ -127,7 +124,7 @@ regnar.</span>
 			answer: 'Anledningen är att jag inte har tid.',
 		},
 		{
-			prompt: 'Welches ist der neutrale Konnektor für einen vorangestellten vollständigen Begründungssatz: eftersom oder därför att?',
+			prompt: 'Womit leitest du am Satzanfang am einfachsten einen Grund ein: eftersom oder därför att?',
 			answer: 'eftersom',
 		},
 	]}

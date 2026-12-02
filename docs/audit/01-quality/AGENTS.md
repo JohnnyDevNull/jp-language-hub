@@ -98,6 +98,10 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — D7 revised the German explanations for Swedish sentence
+  patterns and checked that examples, dialogues and answers match the revised
+  source. Quality, build and length checks passed. Next: V7.
+
 - 2026-12-02 — S7 revised model phrases, dialogues and self-checks
   for 14 Swedish sentence-pattern pages, including negative questions,
   expressing opinions and numbered train tracks. Quality, build and

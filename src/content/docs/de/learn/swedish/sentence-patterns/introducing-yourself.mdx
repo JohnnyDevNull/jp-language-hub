@@ -27,18 +27,17 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Nutze <span lang="sv">Jag heter ...</span> als normalen ersten Satz; es bedeutet "ich
-  heiße", nicht wörtlich "ich nenne".
-- Nutze <span lang="sv">kommer från</span> für Herkunft und <span lang="sv">bor i</span> für den Ort, an
-  dem du jetzt wohnst.
-- Frag mit demselben Rahmen zurück: <span lang="sv">Vad heter du?</span>,
-  <span lang="sv">Var kommer du ifrån?</span>, <span lang="sv">Vad gör du?</span>
+- Deinen Namen sagst du mit <span lang="sv">Jag heter …</span>.
+- Mit <span lang="sv">kommer från</span> sagst du, woher du kommst. Mit
+  <span lang="sv">bor i</span> sagst du, wo du wohnst.
+- Frag zurück: <span lang="sv">Vad heter du?</span> oder
+  <span lang="sv">Var kommer du ifrån?</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Das ist die kleinste nützliche Selbstvorstellung: Name, Herkunft, Ort, ein
-Grund, warum du hier bist, und eine Rückfrage.
+Wenn du jemanden kennenlernst, kannst du deinen Namen nennen, etwas über
+dich erzählen und dann eine Frage stellen.
 
 ## Grundmuster zum Vorstellen
 
@@ -62,12 +61,12 @@ Grund, warum du hier bist, und eine Rückfrage.
 | <span lang="sv">Vad gör du?</span> | Arbeit oder Studium, im Kontext | <span lang="sv">Jag pluggar.</span> |
 | <span lang="sv">Hur länge har du bott här?</span> | wie lange jemand hier wohnt | <span lang="sv">I två år.</span> |
 
-Bei Städten und Ländern ist <span lang="sv">i</span> das sichere frühe Muster:
-<span lang="sv">i Sverige</span>, <span lang="sv">i Stockholm</span>, <span lang="sv">i Tyskland</span>. Straßennamen und
-manche Institutionen nutzen oft <span lang="sv">på</span>, aber heb dir das für die
-Präpositionsseite auf.
+In <span lang="sv">i Sverige</span>, <span lang="sv">i Stockholm</span> und
+<span lang="sv">i Tyskland</span> verwendest du <span lang="sv">i</span>. Beispiele mit
+Straßennamen findest du bei den
+[Präpositionen](../../grammar/prepositions-function-words/prepositions/).
 
-## Mini-Sequenz
+## Beim Kennenlernen
 
 | Sprecher | Schwedisch |
 | --- | --- |
@@ -86,9 +85,8 @@ Präpositionsseite auf.
 	<p slot="sv">Jag heter Philipp.</p>
 </LanguageComparison>
 
-Deutsch ist hier die bessere Brücke: <span lang="de">heißen</span> und
-<span lang="sv">heta</span> funktionieren beide wie "genannt werden". Englisch zieht dich zu
-einer Nominalphrase, aber der alltägliche schwedische Satz ist der Verb-Rahmen.
+<span lang="sv">Jag heter</span> funktioniert wie „ich heiße“. Auf Englisch
+stellst du dich meist mit *My name is* vor.
 
 <LanguageComparison title="Herkunft und aktueller Wohnort">
 	<p slot="de">Ich komme aus Deutschland, aber ich wohne in Stockholm.</p>
@@ -100,7 +98,7 @@ einer Nominalphrase, aber der alltägliche schwedische Satz ist der Verb-Rahmen.
 	items={[
 		{
 			prompt: 'Stell dich mit deinem Namen vor.',
-			answer: 'Hej, jag heter ...',
+			answer: 'Hej, jag heter Anna.',
 		},
 		{
 			prompt: 'Sag, dass du aus Deutschland kommst, aber in Stockholm wohnst.',

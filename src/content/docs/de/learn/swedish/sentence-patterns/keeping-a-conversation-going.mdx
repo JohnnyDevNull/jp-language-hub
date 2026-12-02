@@ -27,20 +27,20 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Schwedisch hält ein Gespräch mit sehr kurzen Fragen am Laufen:
-  <span lang="sv">Hur så?</span>, <span lang="sv">Och sen då?</span>, <span lang="sv">Hur menar du?</span>
-- <span lang="sv">Förresten</span> und <span lang="sv">apropå</span> sind die zwei Standard-Eröffner für
-  einen Themenwechsel; <span lang="sv">apropå</span> knüpft an das gerade Gesagte an,
-  <span lang="sv">förresten</span> muss das nicht.
-- Eine Unterbrechung wird angekündigt, nicht einfach begonnen:
-  <span lang="sv">Förlåt att jag avbryter, men …</span>
+- Frag mit <span lang="sv">Hur menar du?</span> nach, wenn du etwas nicht
+  verstanden hast.
+- Beide Ausdrücke leiten ein neues Thema ein: <span lang="sv">Förresten</span>
+  heißt „übrigens“. Mit <span lang="sv">apropå det</span> knüpfst du an das an,
+  was gerade gesagt wurde.
+- Wenn du kurz unterbrechen möchtest, sag
+  <span lang="sv">Förlåt att jag avbryter, men …</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Das sind die Wendungen, die ein Gespräch zweiseitig wirken lassen. Keine von
-ihnen trägt Inhalt, und genau deshalb lassen sie sich als feste Einheiten
-lernen.
+Erzählt dir jemand eine Geschichte, kannst du mit <span lang="sv">Vad hände
+sen?</span> fragen, was danach passiert ist. Möchtest du wissen, wie etwas
+gemeint ist, frag <span lang="sv">Hur menar du?</span>.
 
 ## Eine Rückfrage stellen
 
@@ -97,9 +97,8 @@ lernen.
 	<p slot="sv">Förlåt att jag avbryter, men …</p>
 </LanguageComparison>
 
-<span lang="sv">Förlåt</span> entschuldigt sich für etwas, das du gerade tust; <span lang="sv">ursäkta</span>
-bittet um Aufmerksamkeit. Beide funktionieren hier, und der <span lang="sv">att</span>-Satz
-ist im ersten Muster obligatorisch.
+Mit <span lang="sv">Förlåt att jag avbryter</span> entschuldigst du dich für
+die Unterbrechung. Kürzer geht es mit <span lang="sv">Ursäkta, men …</span>.
 
 <LanguageComparison title="Einen Punkt zurückspielen">
 	<p slot="de">Du sagst also, dass es zu teuer ist.</p>
@@ -110,7 +109,7 @@ ist im ersten Muster obligatorisch.
 <QuickCheck
 	items={[
 		{
-			prompt: 'Frag in zwei Wörtern, was jemand meint.',
+			prompt: 'Frag nach, wie jemand das meint.',
 			answer: 'Hur menar du?',
 		},
 		{

@@ -27,17 +27,16 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Nutze <span lang="sv">Jag skulle vilja ha ...</span> als sicheren höflichen Bestellrahmen.
-- Nutze <span lang="sv">Kan jag få ...?</span>, wenn du nach einer Sache, einer Speisekarte,
-  Wasser oder der Rechnung fragst.
+- Nutze <span lang="sv">Jag skulle vilja ha ...</span> wenn du höflich bestellen möchtest.
+- Nutze <span lang="sv">Kan jag få ...?</span>, wenn du um die Speisekarte, Wasser oder die Rechnung bittest.
 - Passe die Bestellung an mit <span lang="sv">med</span>, <span lang="sv">utan</span>, <span lang="sv">extra</span> und
   <span lang="sv">vid sidan av</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Diese Seite gibt dir ein brauchbares Restaurant- oder Café-Skript: fragen, was
-es gibt, bestellen, anpassen, auf eine Frage antworten und bezahlen.
+Im Café oder Restaurant kannst du etwas bestellen, Wünsche äußern und
+später um die Rechnung bitten.
 
 ## Bestellen
 
@@ -58,7 +57,7 @@ es gibt, bestellen, anpassen, auf eine Frage antworten und bezahlen.
 | <span lang="sv">utan ...</span> | ohne etwas | <span lang="sv">utan lök</span> |
 | <span lang="sv">extra ...</span> | extra | <span lang="sv">extra sås</span> |
 | <span lang="sv">vid sidan av</span> | separat serviert | <span lang="sv">Kan jag få såsen vid sidan av?</span> |
-| <span lang="sv">att dricka</span> | zum Hiertrinken | <span lang="sv">En kaffe att dricka här.</span> |
+| <span lang="sv">här</span> | zum Hiertrinken | <span lang="sv">En kaffe, tack. Jag dricker här.</span> |
 | <span lang="sv">att ta med</span> | zum Mitnehmen | <span lang="sv">En kaffe att ta med, tack.</span> |
 
 ## Bezahlen und abschließen
@@ -89,9 +88,8 @@ es gibt, bestellen, anpassen, auf eine Frage antworten und bezahlen.
 	<p slot="sv">Jag skulle vilja ha en kaffe.</p>
 </LanguageComparison>
 
-Das ist der sicherste vollständige Rahmen, weil er den Konditional
-<span lang="sv">skulle</span>, das Wunschverb <span lang="sv">vilja</span> und das Erhalten-Verb
-<span lang="sv">ha</span> enthält.
+<span lang="sv">Skulle vilja ha</span> ist eine höfliche Art, „hätte gern“ zu sagen.
+Mit <span lang="sv">en kaffe</span> bestellst du eine Portion Kaffee.
 
 <LanguageComparison title="Zum Mitnehmen">
 	<p slot="de">Einen Kaffee zum Mitnehmen, bitte.</p>
@@ -113,7 +111,7 @@ Lern <span lang="sv">att ta med</span> als eine feste Café-Einheit.
 			answer: 'Har ni något vegetariskt?',
 		},
 		{
-			prompt: 'Bitte um die Soße extra dazu.',
+			prompt: 'Bitte darum, die Soße separat zu servieren.',
 			answer: 'Kan jag få såsen vid sidan av?',
 		},
 		{

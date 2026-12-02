@@ -31,9 +31,8 @@ import TagList from '~/components/TagList.astro';
   <span lang="sv">om … inte</span> für das direkteste "wenn nicht" oder viele alltägliche
   "es sei denn"-Aussagen.
 - Nutze <span lang="sv">i så fall</span> für "in dem Fall" und <span lang="sv">annars</span> für "sonst."
-- Diese Seite liefert Produktionsmuster; Konditionalsätze besitzt das
-  Form-und-Bedeutungs-System, und die Wortstellungsseiten besitzen die
-  Satzgliedstellung.
+- Steht die Bedingung vorn, folgt das Verb vor dem Subjekt:
+  <span lang="sv">Om det regnar stannar jag hemma.</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -67,12 +66,17 @@ hypothetischen oder vergangenen Irrealis-Formen zu wählen, nutze
 | <span lang="sv">Det innebär att …</span> | das bedeutet, das beinhaltet | formell |
 | <span lang="sv">vilket betyder att …</span> | was bedeutet, dass | neutral |
 | <span lang="sv">Det leder till att …</span> | das führt dazu, dass | neutral bis formell |
-| <span lang="sv">… så att …</span> | sodass, markiert das Ergebnis | neutral |
+| <span lang="sv">… så att …</span> | sodass (Folge) oder damit (Zweck) | neutral |
 
 Wenn <span lang="sv">därför</span> oder <span lang="sv">annars</span> die erste Position besetzt, nutzt das
 Schwedische das V2-Muster: <span lang="sv">annars kommer vi för sent</span>. Siehe
 [Inversion](../../grammar/sentence-structure/inversion/) für die
 Positionsregel.
+
+<span lang="sv">Det regnade hela dagen så att marken blev genomblöt</span>
+zeigt eine Folge: Es regnete den ganzen Tag, sodass der Boden völlig durchnässt
+war. <span lang="sv">Tala högre så att alla hör</span> nennt einen Zweck: Sprich
+lauter, damit alle dich hören.
 
 ## Direkter Vergleich
 
@@ -82,9 +86,9 @@ Positionsregel.
 	<p slot="sv">Om det regnar stannar jag hemma.</p>
 </LanguageComparison>
 
-Das Deutsche verhält sich genauso — der vorangestellte Nebensatz zwingt das
-Verb in die zweite Position —, also ist Deutsch hier das richtige Modell und
-Englisch das irreführende.
+Nach der vorangestellten Bedingung steht im Schwedischen <span lang="sv">stannar
+jag</span> wie im Deutschen „bleibe ich“. Im Englischen bleibt das Subjekt im
+Hauptsatz vor dem Verb: *I’ll stay*.
 
 <LanguageComparison title="Es sei denn">
 	<p slot="de">Wir gehen raus, wenn es nicht regnet.</p>

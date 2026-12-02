@@ -30,23 +30,20 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">tycker</span> drückt ein persönliches Urteil aus, <span lang="sv">tror</span> einen
-  Glauben über Fakten, <span lang="sv">vet</span> Wissen. Deutsches
-  <span lang="de">glauben</span> und <span lang="de">finden</span> lassen
-  sich nicht eins zu eins übertragen.
-- Die meisten Meinungs-Rahmen nehmen einen <span lang="sv">att</span>-Satz, und <span lang="sv">att</span>
-  wird viel seltener weggelassen als das englische *that*.
-- Verneine den Rahmen, nicht den Inhalt: <span lang="sv">Jag tror inte att han kommer.</span>
+- Mit <span lang="sv">tycker</span> äußerst du eine Meinung, mit <span lang="sv">tror</span>
+  eine Vermutung und mit <span lang="sv">vet</span> sagst du, was du weißt.
+- Lerne <span lang="sv">Jag tror att …</span> am Stück. Du hörst auch
+  <span lang="sv">Jag tror han kommer</span> ohne <span lang="sv">att</span>.
+- <span lang="sv">Jag tror inte att han kommer</span> heißt „Ich glaube nicht,
+  dass er kommt“. Mit <span lang="sv">Jag tror att han inte kommer</span> sagst
+  du „Ich glaube, dass er nicht kommt“.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Diese Rahmen tragen den Satz, während du über den Rest nachdenkst. Lerne sie
-als ganze Einheiten, einschließlich des <span lang="sv">att</span>, das darauf folgt.
-Für die Grammatik hinter <span lang="sv">borde</span> und anderen Modalentscheidungen, nutze
-[Modalverben](../../grammar/verb-patterns-voice/modal-verbs/). Um die Aussage
-einer anderen Person wiederzugeben statt deine eigene Sicht zu äußern, nutze
-[Indirekte Rede](../../grammar/mood-politeness-reports/reported-speech/).
+Wie hat dir der Film gefallen? Sag <span lang="sv">Jag tycker att filmen är bra</span>,
+wenn du ihn gut findest. Glaubst du, dass jemand kommt, sag
+<span lang="sv">Jag tror att han kommer</span>.
 
 ## Eine Meinung äußern
 
@@ -79,9 +76,8 @@ einer anderen Person wiederzugeben statt deine eigene Sicht zu äußern, nutze
 | <span lang="sv">Förmodligen …</span> / <span lang="sv">Troligen …</span> | wahrscheinlich | neutral bis formell |
 | <span lang="sv">Det borde vara …</span> | Schlussfolgerung aus Anzeichen | neutral |
 
-<span lang="sv">Förmodligen</span>, <span lang="sv">troligen</span> und <span lang="sv">så vitt jag vet</span> sind
-<span lang="sv">adverbial</span>. Stelle sie an den Anfang, und das <span lang="sv">finit verb</span> folgt trotzdem
-sofort — V2 kümmert sich nicht darum, dass die Phrase drei Wörter lang ist.
+Steht eine Ergänzung wie <span lang="sv">så vitt jag vet</span> (soweit ich weiß)
+am Anfang, folgt das Verb: <span lang="sv">Så vitt jag vet är affären stängd</span>.
 
 ## Direkter Vergleich
 
@@ -108,7 +104,7 @@ sichereren Brücke macht.
 	<p slot="sv">Jag är inte säker på om det stämmer.</p>
 </LanguageComparison>
 
-Die Präposition gehört zum Muster: <span lang="sv">säker på</span>, nie <span lang="sv">säker om</span>.
+Merk dir <span lang="sv">säker på om …</span> für „sicher, ob …“.
 
 <QuickCheck
 	items={[
@@ -117,11 +113,11 @@ Die Präposition gehört zum Muster: <span lang="sv">säker på</span>, nie <spa
 			answer: 'Jag tycker att filmen är tråkig.',
 		},
 		{
-			prompt: 'Sag, dass du nicht glaubst, dass er zu Hause ist — verneine den Rahmen, nicht den att-Satz.',
+			prompt: 'Sag: Ich glaube nicht, dass er zu Hause ist. Setze inte direkt nach tror.',
 			answer: 'Jag tror inte att han är hemma.',
 		},
 		{
-			prompt: 'Stelle die Abschwächung voran: "Affären är stängd" + "så vitt jag vet".',
+			prompt: 'Beginne mit „så vitt jag vet“ und ergänze „Affären är stängd“.',
 			answer: 'Så vitt jag vet är affären stängd.',
 		},
 		{
