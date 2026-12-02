@@ -3,6 +3,8 @@ title: "Dative"
 description: "Use dative for recipients, beneficiaries, locations, and many fixed German patterns."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
+
 levels:
   - A1
   - A2
@@ -18,65 +20,78 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- The dative often marks the receiver or beneficiary.
-- Many common prepositions always take dative: mit, nach, bei, seit, von, zu, aus.
-- Two-way prepositions use dative for location.
+- Use the dative for many recipients, as in <span lang="de">Ich gebe dem Kind
+  das Buch.</span>
+- Some verbs take the dative even without the idea of giving, such as
+  <span lang="de">helfen</span>.
+- Some prepositions always choose the dative, including
+  <span lang="de">mit</span>, <span lang="de">bei</span> and <span lang="de">zu</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Dative is the case of “to/for someone” and of many everyday prepositional phrases.
+In <span lang="de">Ich gebe dem Kind das Buch</span>, the child
+receives the book. Its phrase is in the [dative](../../../glossary/#dativ).
+The book itself is what I’m giving and takes the accusative.
 
-## Use this now
+## The forms
 
-Check for a receiver, a fixed dative preposition, or a static location: <span lang="de">dem Kind</span>, <span lang="de">mit dem Zug</span>, <span lang="de">auf dem Tisch</span>.
+| Gender or number | With a definite article | With an indefinite article |
+| --- | --- | --- |
+| masculine | <span lang="de">dem Mann</span> | <span lang="de">einem Mann</span> |
+| feminine | <span lang="de">der Frau</span> | <span lang="de">einer Frau</span> |
+| neuter | <span lang="de">dem Kind</span> | <span lang="de">einem Kind</span> |
+| plural | <span lang="de">den Kindern</span> | <span lang="de">Kindern</span> |
 
-## Core rule
+In the plural, add <span lang="de">-n</span> when the plural form accepts
+it and does not already end in <span lang="de">-n</span> or
+<span lang="de">-s</span>: <span lang="de">Kinder → den Kindern</span>.
+<span lang="de">Den Frauen</span> and <span lang="de">den Autos</span>
+keep their plural endings.
 
-Dative answers “to whom?”, “for whom?”, and often “where?” after a two-way preposition.
+## Which words take the dative?
 
-Some verbs select dative without an English “to” phrase, especially
-<span lang="de">helfen</span>, <span lang="de">danken</span>,
-<span lang="de">gefallen</span>, and <span lang="de">gehören</span>:
-<span lang="de">Das Buch gefällt der Frau.</span> The static-location meaning
-applies to two-way prepositions only; fixed dative prepositions such as
-<span lang="de">mit</span> and <span lang="de">bei</span> always stay dative.
+- <span lang="de">Ich helfe dem Kind.</span> The verb
+  <span lang="de">helfen</span> chooses the dative.
+- <span lang="de">Ich fahre mit dem Zug.</span> The preposition
+  <span lang="de">mit</span> chooses the dative even when you are moving.
+- <span lang="de">Ich laufe im Park.</span> With <span lang="de">in</span>,
+  the dative names the place where you run. Compare
+  <span lang="de">in den Park</span> (into the park).
 
+## Direct comparison
 
+<LanguageComparison title="The recipient of an object">
+	<p slot="de">Ich gebe dem Kind das Buch.</p>
+	<p slot="en">I give the child the book.</p>
+	<p slot="sv">Jag ger barnet boken.</p>
+</LanguageComparison>
 
-<MistakeBox
-	incorrect="Ich fahre mit den Zug."
-	correct="Ich fahre mit dem Zug."
-	lang="de"
->
-	The preposition <span lang="de">mit</span> always takes dative.
-</MistakeBox>
-
-<MemoryTip>
-Dative is the giving-and-location case.
-</MemoryTip>
+<LanguageComparison title="The place where movement happens">
+	<p slot="de">Ich laufe im Park.</p>
+	<p slot="en">I run in the park.</p>
+	<p slot="sv">Jag springer i parken.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Fill: Ich gebe ___ Frau das Buch.', answer: 'der Frau' },
-		{ prompt: 'Case after mit?', answer: 'Dativ' },
-		{ prompt: 'Location: Das Buch liegt auf ___ Tisch.', answer: 'dem Tisch' },
+		{ prompt: "Complete the recipient with the definite article: Ich gebe ___ Frau das Buch. (die Frau)", answer: "Ich gebe der Frau das Buch." },
+		{ prompt: "Use the definite plural of Kind after helfen: Ich helfe ___.", answer: "Ich helfe den Kindern." },
+		{ prompt: "Show location: Das Buch liegt auf ___ Tisch. (der Tisch)", answer: "Das Buch liegt auf dem Tisch." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../cases-as-roles/', label: 'Cases As Roles' },
-		{ href: '../../prepositions/dative-prepositions/', label: 'Dative Prepositions' },
-		{ href: '../../prepositions/two-way-prepositions/', label: 'Two Way Prepositions' },
-		{ href: '../../pronouns-roles/pronoun-case-choice/', label: 'Pronoun Case Choice' },
+		{ href: '../cases-as-roles/', label: "Cases as roles" },
+		{ href: '../../prepositions/dative-prepositions/', label: "Dative prepositions" },
+		{ href: '../../prepositions/two-way-prepositions/', label: "Two-way prepositions" },
 	]}
 />

@@ -3,9 +3,7 @@ title: "Swedish to German mistakes"
 description: "Fix common German mistakes caused by Swedish word order, definiteness, tense, and particle habits."
 metaLanguage: en
 grammarLanguage: de
-comparisonLanguages:
-  - de
-  - sv
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -40,16 +38,22 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Fix common German mistakes caused by Swedish word order, definiteness, tense, and particle habits.
+Swedish <span lang="sv">Igår ringde jag</span> and German
+<span lang="de">Gestern habe ich angerufen</span> both put the conjugated
+verb second. In a clause with “because”, German and Swedish follow
+different patterns.
 
 ## Use this now
 
-Use Swedish as a V2 bridge, then re-check German case, article gender,
-particle meaning, past-time choice, and subordinate verb-final order.
+In <span lang="de">weil ich müde bin</span> (because I’m tired), the
+conjugated verb <span lang="de">bin</span> goes last. Swedish uses
+<span lang="sv">eftersom jag är trött</span>.
 
 ## Core rule
 
-Swedish and German share some Germanic structure, but German exposes more morphology in articles, pronouns, cases, and adjective endings.
+Learn the article with the German word, as in <span lang="de">das Haus</span>.
+Swedish attaches its definite marker in <span lang="sv">huset</span>. The
+article and its case can change in German.
 
 ## Diagnostic map
 
@@ -61,12 +65,13 @@ Swedish and German share some Germanic structure, but German exposes more morpho
 | using <span lang="de">Ich rufe dich auf</span> to mean “I phone you” | learn <span lang="de">anrufen</span> as the phone-call verb; separability is a separate form question | [Particle verbs](../../grammar/word-formation-particles/particle-verbs/) |
 | letting Swedish hide object roles | decide nominative, accusative, or dative before choosing forms | [Cases as roles](../../grammar/cases/cases-as-roles/) |
 | skipping adjective agreement after the article | share the signal between article and adjective | [Adjective endings](../../grammar/adjectives-adverbs/adjective-endings/) |
-| copying Swedish spoken preterite straight into German conversation | German often prefers perfect; compare the high-frequency German preterite exceptions | [Present vs perfect vs preterite](../../grammar/verbs-time-forms/present-vs-perfect-vs-preterite/) |
+| copying Swedish spoken preterite straight into German conversation | German often prefers perfect; compare the common forms such as was/were and had | [Present vs perfect vs preterite](../../grammar/verbs-time-forms/present-vs-perfect-vs-preterite/) |
 
 ## Direct comparison
 
-<LanguageComparison title="Calling by phone: a familiar particle, a different German verb" languages={["de", "sv"]}>
+<LanguageComparison title="Calling by phone: a familiar particle, a different German verb">
 	<p slot="de"><span lang="de">Ich rufe dich an.</span></p>
+	<p slot="en">I’ll call you.</p>
 	<p slot="sv">Jag ringer upp dig.</p>
 </LanguageComparison>
 
@@ -87,19 +92,19 @@ Swedish and German share some Germanic structure, but German exposes more morpho
 	answerLang="de"
 	items={[
 		{ prompt: 'because I am tired', answer: 'weil ich müde bin' },
-		{ prompt: 'the house', answer: 'das Haus' },
-		{ prompt: 'I call you', answer: 'Ich rufe dich an' },
+		{ prompt: 'Give the definite singular: Haus', answer: 'das Haus' },
+		{ prompt: 'Translate the phone meaning: I’ll call you.', answer: 'Ich rufe dich an.' },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../../grammar/sentence-structure/main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../../grammar/sentence-structure/subordinate-clauses/', label: 'Subordinate Clauses' },
-		{ href: '../../grammar/word-formation-particles/particle-verbs/', label: 'Particle Verbs' },
-		{ href: '../../grammar/nouns-articles/articles-and-gender/', label: 'Articles And Gender' },
-		{ href: '../../grammar/adjectives-adverbs/adjective-endings/', label: 'Adjective Endings' },
-		{ href: '../../grammar/cases/cases-as-roles/', label: 'Cases as Roles' },
-		{ href: '../../grammar/verbs-time-forms/present-vs-perfect-vs-preterite/', label: 'Present vs Perfect vs Preterite' },
+		{ href: '../../grammar/sentence-structure/main-clause-verb-second/', label: 'Verb second in statements' },
+		{ href: '../../grammar/sentence-structure/subordinate-clauses/', label: 'Subordinate clauses' },
+		{ href: '../../grammar/word-formation-particles/particle-verbs/', label: 'Particle verbs' },
+		{ href: '../../grammar/nouns-articles/articles-and-gender/', label: 'Articles and gender' },
+		{ href: '../../grammar/adjectives-adverbs/adjective-endings/', label: 'Adjective endings' },
+		{ href: '../../grammar/cases/cases-as-roles/', label: 'Cases as roles' },
+		{ href: '../../grammar/verbs-time-forms/present-vs-perfect-vs-preterite/', label: 'Present, perfect or preterite' },
 	]}
 />

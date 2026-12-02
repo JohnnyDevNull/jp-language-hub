@@ -3,6 +3,8 @@ title: "Accusative"
 description: "Use accusative for direct objects and direction into a target."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
+
 levels:
   - A1
   - A2
@@ -16,70 +18,77 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- The accusative marks the directly affected object.
-- Masculine singular shows the clearest article change: der becomes den.
-- Two-way prepositions use accusative for motion toward a target.
+- Many verbs use an accusative object, such as <span lang="de">Ich sehe den Hund.</span>
+- In the masculine singular, <span lang="de">der</span> changes to
+  <span lang="de">den</span> and <span lang="de">ein</span> to
+  <span lang="de">einen</span>.
+- With <span lang="de">in</span>, an accusative phrase can name the
+  destination: <span lang="de">in den Park</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The accusative is the case learners notice first because masculine articles visibly change.
+In <span lang="de">Ich sehe den Film</span>, the film is what I see.
+Its phrase uses the [accusative](../../../glossary/#akkusativ).
+The article changes from <span lang="de">der</span> to <span lang="de">den</span>.
 
-## Use this now
+## The forms
 
-Use accusative when something is seen, bought, read, opened, or moved into a target: <span lang="de">Ich kaufe den Kaffee</span>, <span lang="de">Ich gehe in den Park</span>.
+| Gender or number | With a definite article | With an indefinite article |
+| --- | --- | --- |
+| masculine | <span lang="de">den Hund</span> | <span lang="de">einen Hund</span> |
+| feminine | <span lang="de">die Tasche</span> | <span lang="de">eine Tasche</span> |
+| neuter | <span lang="de">das Kind</span> | <span lang="de">ein Kind</span> |
+| plural | <span lang="de">die Kinder</span> | <span lang="de">Kinder</span> |
 
-## Core rule
+Use the accusative with verbs such as <span lang="de">sehen</span>,
+<span lang="de">kaufen</span> and <span lang="de">fragen</span>.
+For example, <span lang="de">Ich frage den Lehrer</span> means “I ask the
+teacher”.
 
-Accusative answers “who or what is directly affected?” With two-way prepositions it answers “where to?”
+## With a preposition
 
-Frequent accusative verbs include <span lang="de">sehen</span>,
-<span lang="de">haben</span>, <span lang="de">kaufen</span>,
-<span lang="de">lesen</span>, and <span lang="de">fragen</span>:
-<span lang="de">Ich frage den Lehrer.</span> The case belongs to the object,
-not to its position in the sentence.
+<span lang="de">Durch</span> takes the accusative:
+<span lang="de">Wir gehen durch den Park.</span> With a
+[two-way preposition](../../../glossary/#wechselpräposition), the
+meaning can decide the case. Compare <span lang="de">Ich laufe in den
+Park</span> (I run into the park) and <span lang="de">Ich laufe im Park</span>
+(I run within the park). Both involve movement. Only the first gives the
+park as the destination.
 
-| Noun phrase | Accusative form |
-| --- | --- |
-| masculine definite | <span lang="de">den Mann</span> |
-| feminine definite | <span lang="de">die Frau</span> |
-| neuter definite | <span lang="de">das Kind</span> |
-| plural definite | <span lang="de">die Kinder</span> |
+## Direct comparison
 
+<LanguageComparison title="An object belonging with sehen">
+	<p slot="de">Ich sehe den Hund.</p>
+	<p slot="en">I see the dog.</p>
+	<p slot="sv">Jag ser hunden.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Ich sehe der Film."
-	correct="Ich sehe den Film."
-	lang="de"
->
-	A direct object takes accusative; masculine singular changes to <span lang="de">den</span>.
-</MistakeBox>
-
-<MemoryTip>
-Accusative is the target case: affected object or movement into a target.
-</MemoryTip>
+<LanguageComparison title="Running into the park">
+	<p slot="de">Ich laufe in den Park.</p>
+	<p slot="en">I run into the park.</p>
+	<p slot="sv">Jag springer in i parken.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Fill: Ich lese ___ Brief.', answer: 'den Brief' },
-		{ prompt: 'Direction: Wir gehen in ___ Stadt.', answer: 'die Stadt' },
-		{ prompt: 'Case after durch?', answer: 'Akkusativ' },
+		{ prompt: "Use the definite article: Ich lese ___ Brief. (der Brief)", answer: "Ich lese den Brief." },
+		{ prompt: "Use the park as a destination: Ich laufe in ___ Park. (der Park)", answer: "Ich laufe in den Park." },
+		{ prompt: "Complete with the definite article: Wir gehen durch ___ Wald. (der Wald)", answer: "Wir gehen durch den Wald." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../cases-as-roles/', label: 'Cases As Roles' },
-		{ href: '../../prepositions/accusative-prepositions/', label: 'Accusative Prepositions' },
-		{ href: '../../prepositions/two-way-prepositions/', label: 'Two Way Prepositions' },
+		{ href: '../dative/', label: "Dative" },
+		{ href: '../../prepositions/accusative-prepositions/', label: "Accusative prepositions" },
+		{ href: '../../prepositions/two-way-prepositions/', label: "Two-way prepositions" },
 	]}
 />

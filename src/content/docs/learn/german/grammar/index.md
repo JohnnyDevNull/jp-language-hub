@@ -13,12 +13,12 @@ related:
   - /learn/german/grammar/verbs-time-forms/
 ---
 
-German grammar is easiest when the pages answer a decision, not when they
-throw endings at you first. Start with the sentence role, then choose the
-visible signal, the verb position, the scope, the time form, the voice, and the
-mood.
+In <span lang="de">Der Hund schläft</span>, the dog is the subject.
+In <span lang="de">Ich sehe den Hund</span>, the dog is what I see.
+Start with a sentence and use the links to find its forms and word order.
+The [glossary](../glossary/) explains grammar terms with examples.
 
-## Start by problem
+## Find a grammar topic
 
 | If you are trying to... | Open |
 | --- | --- |
@@ -33,7 +33,7 @@ mood.
 | add endings, compare qualities, or use adverbs | [Adjectives and adverbs](./adjectives-adverbs/) |
 | express a condition or hypothetical situation | [Subordinating conjunctions](./sentence-structure/subordinating-conjunctions/) and [Konjunktiv II](./mood-politeness-reports/konjunktiv-ii/) |
 
-## Decision chain
+## Suggested order
 
 1. [Cases](./cases/) names the role.
 2. [Prepositions](./prepositions/) and [pronouns](./pronouns-roles/) apply that role
@@ -64,13 +64,9 @@ then choose <span lang="de">nicht</span> or <span lang="de">kein</span> and plac
 
 For a condition, [Subordinating conjunctions](./sentence-structure/subordinating-conjunctions/)
 shows the clause-order choice. For an unreal or hypothetical meaning, continue
-to [Konjunktiv II](./mood-politeness-reports/konjunktiv-ii/); these are decision routes, not a
-separate German conditionals topic.
+to [Konjunktiv II](./mood-politeness-reports/konjunktiv-ii/); which shows the verb forms used in imagined situations.
 
-## Repair routes
+## Common mistakes
 
-- [English to German mistakes](../common-mistakes/from-english/) is the fast
-  route when English word order, tense, passive, or articles are leaking in.
-- [Swedish to German mistakes](../common-mistakes/from-swedish/) is the fast
-  route when Swedish V2, spoken-past, definiteness, particles, or adjective habits are
-  close but not quite German.
+- [English to German mistakes](../common-mistakes/from-english/) covers patterns such as English word order after an opening time phrase.
+- [Swedish to German mistakes](../common-mistakes/from-swedish/) covers German articles, spoken past forms and particles that differ from Swedish.

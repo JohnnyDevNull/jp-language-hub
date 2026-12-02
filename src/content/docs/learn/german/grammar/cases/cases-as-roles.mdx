@@ -3,6 +3,8 @@ title: "Cases as sentence roles"
 description: "Choose German cases from sentence role before memorizing endings."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
+
 levels:
   - A1
   - A2
@@ -19,71 +21,72 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Nominative names the subject: who or what does the action.
-- Accusative marks the directly affected object or direction with two-way prepositions.
-- Dative often marks the recipient, beneficiary, location, or fixed preposition pattern.
+- Look at the job of the phrase: <span lang="de">der Hund</span> is the
+  subject in <span lang="de">Der Hund schläft</span>.
+- The verb or a preposition can tell you which case to use. For example,
+  <span lang="de">helfen</span> takes a dative object.
+- A case can change the form of an article, adjective, noun or pronoun.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-German cases are not decorative endings. They show what job a noun phrase is doing in the sentence.
+<span lang="de">Der Hund</span>, <span lang="de">den Hund</span> and
+<span lang="de">dem Hund</span> refer to the same dog in different
+sentences. The change in form is called [case](../../../glossary/#kasus).
+The form can help you see the dog’s role.
 
-## Use this now
+## Four forms in context
 
-| Ask | Choose | Example |
+| Case | Example | What the phrase does |
 | --- | --- | --- |
-| Who does it? | nominative | <span lang="de">Der Hund schläft.</span> |
-| Who or what is affected? | accusative | <span lang="de">Ich sehe den Hund.</span> |
-| To whom or for whom? | dative | <span lang="de">Ich gebe dem Hund Wasser.</span> |
-| Whose? | genitive | <span lang="de">Das ist das Haus des Mannes.</span> |
+| [Nominative](../nominative/) | <span lang="de">**Der Hund** schläft.</span> | subject |
+| [Accusative](../accusative/) | <span lang="de">Ich sehe **den Hund**.</span> | what I see |
+| [Dative](../dative/) | <span lang="de">Ich gebe **dem Hund** Wasser.</span> | who gets the water |
+| [Genitive](../genitive/) | <span lang="de">Die Leine **des Hundes** ist rot.</span> | whose leash it is |
 
-## Core rule
+## What decides the case?
 
-First decide the role, then choose the article or pronoun form that signals that role. Case is the sentence job; endings are the visible clue.
+1. Look for the subject. It generally takes the nominative.
+2. Check the verb. In <span lang="de">Ich helfe dem Mann</span> (I help the man),
+   <span lang="de">helfen</span> takes the dative.
+3. Check any preposition. <span lang="de">Mit</span> takes the dative, as in
+   <span lang="de">mit dem Hund</span> (with the dog).
+4. Check whether a phrase tells whose something is. The genitive is one
+   way to show that relationship.
 
-The role can come from the verb, a preposition, or a noun relationship. For
-example, <span lang="de">helfen</span> selects dative:
-<span lang="de">Ich helfe dem Mann.</span> A two-way preposition selects by
-meaning: <span lang="de">in den Park</span> is a destination, while
-<span lang="de">im Park</span> is a location. Do not choose a case from an
-English “to” or “for” alone.
+Sometimes a form fits more than one case. In
+<span lang="de">Die Frau sieht das Kind</span>, <span lang="de">die Frau</span>
+and <span lang="de">das Kind</span> have article forms that can also appear in
+other roles. Use the context, verb and word order to work out who sees whom.
 
+## Direct comparison
 
-
-<MistakeBox
-	incorrect="Ich helfe den Mann."
-	correct="Ich helfe dem Mann."
-	lang="de"
->
-	Some verbs, including <span lang="de">helfen</span>, require dative even when English uses a direct object.
-</MistakeBox>
-
-<MemoryTip>
-Ask the role question first: doer, affected thing, receiver/location, or owner.
-</MemoryTip>
+<LanguageComparison title="The verb selects a different form">
+	<p slot="de">Ich helfe dem Mann.</p>
+	<p slot="en">I help the man.</p>
+	<p slot="sv">Jag hjälper mannen.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Which case marks the subject in “Der Mann kommt”?', answer: 'Nominativ' },
-		{ prompt: 'Choose the case after helfen: Ich helfe ___ Kind.', answer: 'dem Kind' },
-		{ prompt: 'Which case in “Ich sehe den Film”?', answer: 'Akkusativ' },
+		{ prompt: "Give the subject form of der Hund in “___ schläft”.", answer: "Der Hund schläft." },
+		{ prompt: "Use the dative after helfen: Ich helfe ___ Kind.", answer: "Ich helfe dem Kind." },
+		{ prompt: "Rewrite with the same dog as an object: Der Hund schläft. Ich sehe ___.", answer: "Ich sehe den Hund." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../nominative/', label: 'Nominative' },
-		{ href: '../accusative/', label: 'Accusative' },
-		{ href: '../dative/', label: 'Dative' },
-		{ href: '../genitive/', label: 'Genitive' },
-		{ href: '../../nouns-articles/articles-and-gender/', label: 'Articles And Gender' },
+		{ href: '../nominative/', label: "Nominative" },
+		{ href: '../accusative/', label: "Accusative" },
+		{ href: '../dative/', label: "Dative" },
+		{ href: '../genitive/', label: "Genitive" },
 	]}
 />

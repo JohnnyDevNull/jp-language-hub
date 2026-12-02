@@ -204,6 +204,7 @@ export default defineConfig({
 
 				// German learning tree.
 				{ label: 'Overview', slug: 'learn/german' },
+				{ label: 'Glossary', slug: 'learn/german/glossary' },
 				{
 					label: 'Grammar',
 					items: [

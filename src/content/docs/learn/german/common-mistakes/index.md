@@ -12,9 +12,10 @@ related:
   - /learn/german/grammar/
 ---
 
-Use these pages when the sentence feels plausible because English or Swedish
-made it plausible. The goal is diagnosis: spot the source-language habit, then
-open the German rule that fixes that exact pattern.
+You might write <span lang="de">Heute ich kaufe Brot</span> by following
+English word order. German puts the verb second:
+<span lang="de">Heute kaufe ich Brot</span>. The two guides show mistakes
+that can arise from patterns you already know.
 
 ## Choose by source language
 
@@ -23,5 +24,4 @@ open the German rule that fixes that exact pattern.
 | English tense, passive, articles, prepositions, modal meanings, or stable subject-verb order | [English to German mistakes](./from-english/) |
 | Swedish V2, spoken-past habits, definiteness, particles, adjective agreement, or similar-looking Germanic patterns | [Swedish to German mistakes](./from-swedish/) |
 
-Each diagnostic is a trigger, not a second grammar lesson. Follow its repair
-link when you recognize the source-language habit in your own sentence.
+Open the linked grammar topic if you want to practise the same pattern in another sentence.

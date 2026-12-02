@@ -3,9 +3,7 @@ title: "English to German mistakes"
 description: "Fix common German mistakes caused by English tense, word order, article, and preposition habits."
 metaLanguage: en
 grammarLanguage: de
-comparisonLanguages:
-  - de
-  - en
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -40,15 +38,20 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Fix common German mistakes caused by English tense, word order, article, and preposition habits.
+English says “I am working now”. An ordinary German sentence is
+<span lang="de">Ich arbeite gerade</span>. Other differences show up in the
+order of words and in the forms of German articles.
 
-## Use this now
+## Where English patterns can cause trouble
 
-Check for these English exports first: progressive forms, no case on articles, fixed subject-verb order, and one-to-one preposition translation.
+German keeps the conjugated verb second when a time phrase comes first:
+<span lang="de">Heute kaufe ich Brot</span> (Today I’m buying bread).
 
 ## Core rule
 
-English hides many grammatical roles that German marks overtly. When German sounds wrong, ask whether English made you ignore case, verb position, or article signals.
+Learn the preposition with the verb. “I’m waiting for the bus” is
+<span lang="de">Ich warte auf den Bus</span>. In this expression
+<span lang="de">auf</span> takes the accusative.
 
 ## Diagnostic map
 
@@ -64,41 +67,43 @@ English hides many grammatical roles that German marks overtly. When German soun
 
 ## Direct comparison
 
-<LanguageComparison title="Ordinary present, not an English progressive" languages={["de", "en"]}>
-	<p slot="de"><span lang="de">Ich arbeite jetzt.</span></p>
+<LanguageComparison title="An activity happening now">
+	<p slot="de"><span lang="de">Ich arbeite gerade.</span></p>
 	<p slot="en">I am working now.</p>
+	<p slot="sv">Jag jobbar just nu.</p>
 </LanguageComparison>
 
 
 <MistakeBox
 	incorrect="Ich bin arbeiten jetzt."
-	correct="Ich arbeite jetzt."
+	correct="Ich arbeite gerade."
 	lang="de"
 >
-	This is a transfer mistake: the source-language pattern is useful to notice, but German chooses a different structure.
+	The ordinary present with <span lang="de">gerade</span> shows that the
+	action is happening now.
 </MistakeBox>
 
 <MemoryTip>
-English is helpful for vocabulary, dangerous for German sentence mechanics.
+After an opening time phrase, keep the conjugated verb second.
 </MemoryTip>
 
 <QuickCheck
 	answerLang="de"
 	items={[
 		{ prompt: 'I am waiting now.', answer: 'Ich warte jetzt.' },
-		{ prompt: 'Today I buy bread.', answer: 'Heute kaufe ich Brot.' },
+		{ prompt: 'Translate with the time first: Today I’m buying bread.', answer: 'Heute kaufe ich Brot.' },
 		{ prompt: 'I am waiting for the bus.', answer: 'Ich warte auf den Bus.' },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../../grammar/verbs-time-forms/present-tense/', label: 'Present Tense' },
-		{ href: '../../grammar/sentence-structure/main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../../grammar/prepositions/prepositions-and-case/', label: 'Prepositions And Case' },
-		{ href: '../../grammar/prepositions/dependent-prepositions/', label: 'Dependent Prepositions' },
-		{ href: '../../grammar/nouns-articles/articles-and-gender/', label: 'Articles And Gender' },
+		{ href: '../../grammar/verbs-time-forms/present-tense/', label: 'Present tense' },
+		{ href: '../../grammar/sentence-structure/main-clause-verb-second/', label: 'Verb second in statements' },
+		{ href: '../../grammar/prepositions/prepositions-and-case/', label: 'Prepositions and case' },
+		{ href: '../../grammar/prepositions/dependent-prepositions/', label: 'Dependent prepositions' },
+		{ href: '../../grammar/nouns-articles/articles-and-gender/', label: 'Articles and gender' },
 		{ href: '../../grammar/mood-politeness-reports/konjunktiv-ii/', label: 'Konjunktiv II' },
-		{ href: '../../grammar/verb-patterns-voice/active-vs-passive/', label: 'Active vs Passive' },
+		{ href: '../../grammar/verb-patterns-voice/active-vs-passive/', label: 'Active vs passive' },
 	]}
 />

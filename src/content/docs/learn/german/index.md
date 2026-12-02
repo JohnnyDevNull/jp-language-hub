@@ -11,12 +11,12 @@ related:
   - /learn/german/common-mistakes/
 ---
 
-German is built around a few reusable decisions: what role a phrase has, how
-the noun phrase shows that role, where the verb goes, what is negated or
-embedded, which time form fits, and whether the actor or affected thing should
-be foregrounded.
+Compare <span lang="de">Der Hund schläft</span> (the dog is sleeping)
+and <span lang="de">Ich sehe den Hund</span> (I see the dog).
+This guide shows when German changes the article, moves a verb,
+or chooses a different form from English or Swedish.
 
-## Start by problem
+## Find a grammar topic
 
 | If you are trying to... | Open |
 | --- | --- |
@@ -28,14 +28,15 @@ be foregrounded.
 | understand separable verbs and late verb pieces | [Verb bracket](./grammar/sentence-structure/verb-bracket/) |
 | choose a present, past, or future form | [Choosing time form](./grammar/verbs-time-forms/choosing-time-form/) |
 | choose active, passive, or an impersonal construction | [Active vs passive](./grammar/verb-patterns-voice/active-vs-passive/) |
-| diagnose English or Swedish transfer | [Common mistakes](./common-mistakes/) |
+| fix a sentence influenced by English or Swedish | [Common mistakes](./common-mistakes/) |
+| look up a grammar term | [Glossary](./glossary/) |
 
 ## Main route
 
 1. Start with [cases](./grammar/cases/) so sentence roles are clear.
 2. Use [prepositions](./grammar/prepositions/), [nouns and articles](./grammar/nouns-articles/), and [pronouns](./grammar/pronouns-roles/) to make those roles visible.
 3. Move to [sentence structure](./grammar/sentence-structure/) for V2, subordinate clauses, relative clauses, and verb brackets.
-4. Use [verbs and time forms](./grammar/verbs-time-forms/) for present, past, and future choices, then use the pattern, mood, and particle shelves.
+4. Use [verbs and time forms](./grammar/verbs-time-forms/) for present, past, and future choices, then see how German builds requests and combines verbs with particles.
 5. Finish the noun phrase with [adjectives and adverbs](./grammar/adjectives-adverbs/).
 
 ## Transfer checks

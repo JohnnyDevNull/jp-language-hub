@@ -3,6 +3,8 @@ title: "Genitive"
 description: "Recognize genitive possession, formal style, and fixed genitive prepositions."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
+
 levels:
   - A2
   - B1
@@ -16,65 +18,77 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- The genitive often means “of” or possession.
-- It is common in formal writing and fixed phrases, less central in everyday speech.
-- Some prepositions require genitive in standard written German.
+- Use the genitive to show a relationship such as whose car it is:
+  <span lang="de">das Auto des Mannes</span>.
+- Masculine and neuter singular normally use <span lang="de">des</span>
+  and a noun ending such as <span lang="de">-s</span> or <span lang="de">-es</span>.
+- A formal phrase with <span lang="de">wegen</span> can also take
+  the genitive: <span lang="de">wegen des Wetters</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Genitive is less frequent than the other cases in conversation, but a grammar reference needs it for reading and formal style.
+In <span lang="de">das Ende des Films</span> (the end of the film),
+<span lang="de">des Films</span> tells you which film the end belongs to.
+That form is the [genitive](../../../glossary/#genitiv). It is common in
+writing, and you also hear it in some everyday expressions.
 
-## Use this now
+## The forms
 
-Recognize <span lang="de">des Mannes</span>, <span lang="de">der Frau</span>, <span lang="de">wegen des Wetters</span>, and similar formal patterns.
+| Gender or number | Example |
+| --- | --- |
+| masculine | <span lang="de">der Mann → des Mannes</span> |
+| feminine | <span lang="de">die Frau → der Frau</span> |
+| neuter | <span lang="de">das Kind → des Kindes</span> |
+| plural | <span lang="de">die Kinder → der Kinder</span> |
 
-## Core rule
+Some masculine nouns use a different ending, as in
+<span lang="de">der Junge → des Jungen</span>. For a name,
+<span lang="de">Annas Tasche</span> shows possession with
+<span lang="de">-s</span> before the thing owned.
 
-Genitive links a noun phrase to another noun phrase as owner, source, or relation. Masculine and neuter singular often add -(e)s to the noun.
+## With a preposition or with von
 
-Use <span lang="de">des</span> for masculine and neuter singular and add
-<span lang="de">-s</span> or <span lang="de">-es</span> to the noun:
-<span lang="de">des Autos</span>, <span lang="de">des Kindes</span>.
-Feminine and plural use <span lang="de">der</span> without a noun ending:
-<span lang="de">der Frau</span>, <span lang="de">der Kinder</span>.
-In everyday speech, a phrase with <span lang="de">von</span> often replaces
-genitive possession, but genitive remains common in writing and fixed phrases.
+In careful writing you can say <span lang="de">wegen des Wetters</span>
+(because of the weather) and <span lang="de">trotz des Wetters</span>
+(despite the weather). The dative is also common after
+<span lang="de">wegen</span> in conversation and varies by region.
+For ownership, everyday speech often uses <span lang="de">von</span>:
+<span lang="de">das Auto von meinem Bruder</span>.
 
+## Direct comparison
 
+<LanguageComparison title="Whose car it is">
+	<p slot="de">Das Auto des Mannes ist blau.</p>
+	<p slot="en">The man’s car is blue.</p>
+	<p slot="sv">Mannens bil är blå.</p>
+</LanguageComparison>
 
-<MistakeBox
-	incorrect="wegen dem Wetter"
-	correct="wegen des Wetters"
-	lang="de"
->
-	In careful standard German, <span lang="de">wegen</span> takes genitive, though dative is common informally.
-</MistakeBox>
-
-<MemoryTip>
-Genitive is the “of the” case: formal, compact, and very visible in writing.
-</MemoryTip>
+<LanguageComparison title="A reason expressed with a preposition">
+	<p slot="de">Wegen des Wetters bleiben wir zu Hause.</p>
+	<p slot="en">We’re staying home because of the weather.</p>
+	<p slot="sv">Vi stannar hemma på grund av vädret.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Translate the idea “the man’s car” formally.', answer: 'das Auto des Mannes' },
-		{ prompt: 'Case after trotz in standard writing?', answer: 'Genitiv' },
-		{ prompt: 'Genitive of das Kind?', answer: 'des Kindes' },
+		{ prompt: "Write “the man’s car” using the genitive after the noun.", answer: "das Auto des Mannes" },
+		{ prompt: "Use the genitive after trotz: trotz ___ Wetter. (das Wetter)", answer: "trotz des Wetters" },
+		{ prompt: "Give the genitive form of das Kind.", answer: "des Kindes" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../cases-as-roles/', label: 'Cases As Roles' },
-		{ href: '../../prepositions/genitive-prepositions/', label: 'Genitive Prepositions' },
-		{ href: '../../nouns-articles/der-die-das/', label: 'Der Die Das' },
+		{ href: '../cases-as-roles/', label: "Cases as roles" },
+		{ href: '../../prepositions/genitive-prepositions/', label: "Genitive prepositions" },
+		{ href: '../../nouns-articles/der-die-das/', label: "Der, die, das" },
 	]}
 />

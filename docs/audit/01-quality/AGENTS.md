@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — G1 rewrote the five German case lessons, added direct comparisons and opened the German glossary in en, de and sv.
+  Quality, build and length checks passed. Next: G2.
+
 - 2026-12-02 — E6 improved English prepositions, connectors and word formation. Verification across E1–E6 closes the English comparison gap (SYS-06).
   Quality, build and length checks passed. Next: G1.
 

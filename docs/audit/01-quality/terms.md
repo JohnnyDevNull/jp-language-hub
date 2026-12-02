@@ -63,9 +63,12 @@ belongs in; a term used in several trees is listed once per tree.
 | phrasal verb | en | verb that combines with a particle, as in `wake up` | E6 phrasal-verbs |
 | suffix | en | ending added to a word or stem, as in `clearly` | E6 word-families |
 | CEFR levels | all | language levels from A1 (beginner) to C1 | reader feedback, learning path |
-| case | de | form that shows a word's role | P0 dative |
-| dative | de | case for receivers and many prepositions | P0 dative |
-| two-way preposition (`Wechselpräposition`) | de | preposition taking dative or accusative | P0 dative |
+| case (`Kasus`) | de | form that can show a phrase’s job or what word selects it | P0 dative, G1 cases-as-roles |
+| accusative (`Akkusativ`) | de | case used for many objects and after prepositions such as `durch` | G1 accusative |
+| dative (`Dativ`) | de | case for many recipients and certain verbs or prepositions | P0 dative, G1 dative |
+| genitive (`Genitiv`) | de | case showing whose something is or following a preposition like `wegen` | G1 genitive |
+| nominative (`Nominativ`) | de | case of the subject or the phrase identifying the subject after `sein` | G1 nominative |
+| two-way preposition (`Wechselpräposition`) | de | preposition taking dative for a place or accusative for a destination | P0 dative, G1 accusative |
 
 ## School terms per meta language (R-13)
 

@@ -3,6 +3,8 @@ title: "Nominative"
 description: "Use nominative for the subject and predicate noun after sein, werden, and bleiben."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
+
 levels:
   - A1
 tags:
@@ -15,64 +17,73 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- The nominative names the subject of the clause.
-- After sein, werden, and bleiben, a second noun phrase also stays nominative.
-- The nominative is the dictionary-like case for article tables.
+- Use the nominative for the subject: <span lang="de">Der Mann liest.</span>
+- The subject can also be the thing affected, as in <span lang="de">Der Kuchen
+  wurde gegessen.</span>
+- A noun phrase after <span lang="de">sein</span>, <span lang="de">werden</span>
+  or <span lang="de">bleiben</span> can also be nominative when it identifies the subject.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use the nominative when a noun phrase does the action or is identified as something.
+In <span lang="de">Der Mann liest</span>, the man is the subject.
+In <span lang="de">Der Kuchen wurde gegessen</span>, the cake is the
+subject even though someone else ate it. Both use the
+[nominative](../../../glossary/#nominativ).
 
-## Use this now
+## The subject forms
 
-Choose nominative for <span lang="de">der Mann</span> in <span lang="de">Der Mann liest</span> and for <span lang="de">ein Arzt</span> in <span lang="de">Er ist ein Arzt</span>.
+| Gender or number | With a definite article | With an indefinite article |
+| --- | --- | --- |
+| masculine | <span lang="de">der Mann</span> | <span lang="de">ein Mann</span> |
+| feminine | <span lang="de">die Frau</span> | <span lang="de">eine Frau</span> |
+| neuter | <span lang="de">das Kind</span> | <span lang="de">ein Kind</span> |
+| plural | <span lang="de">die Kinder</span> | <span lang="de">Kinder</span> |
 
-## Core rule
+The subject usually tells you whether the verb uses a singular or plural
+form: <span lang="de">Das Kind spielt</span> and
+<span lang="de">Die Kinder spielen</span>.
 
-The nominative answers “who or what is this sentence about?” It does not become accusative just because it appears after <span lang="de">sein</span>.
+## Identifying someone after the verb
 
-After the copular verbs <span lang="de">sein</span>,
-<span lang="de">werden</span>, and <span lang="de">bleiben</span>, the second
-noun phrase identifies the subject and stays nominative:
-<span lang="de">Er wird ein guter Arzt.</span> This is different from a verb
-such as <span lang="de">sehen</span>, which takes an accusative object:
-<span lang="de">Ich sehe einen guten Arzt.</span>
+In <span lang="de">Er wird ein guter Arzt</span>, “a good doctor” identifies
+the subject. The phrase is nominative. In
+<span lang="de">Ich sehe einen guten Arzt</span>, the doctor is whom I see,
+so the phrase is accusative.
 
+## Direct comparison
 
+<LanguageComparison title="Identifying the subject">
+	<p slot="de">Er ist ein guter Arzt.</p>
+	<p slot="en">He is a good doctor.</p>
+	<p slot="sv">Han är en bra läkare.</p>
+</LanguageComparison>
 
-<MistakeBox
-	incorrect="Er ist einen Lehrer."
-	correct="Er ist ein Lehrer."
-	lang="de"
->
-	Identification after <span lang="de">sein</span> uses nominative, not accusative.
-</MistakeBox>
-
-<MemoryTip>
-Nominative names; it does not receive or suffer the action.
-</MemoryTip>
+<LanguageComparison title="A subject that receives the action">
+	<p slot="de">Der Kuchen wurde gegessen.</p>
+	<p slot="en">The cake was eaten.</p>
+	<p slot="sv">Kakan åts upp.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct: Sie ist eine gute Freundin / einen guten Freund?', answer: 'Sie ist eine gute Freundin.' },
-		{ prompt: 'Case of “Die Kinder spielen”?', answer: 'Nominativ' },
-		{ prompt: 'Article: ___ Tisch ist neu.', answer: 'Der Tisch ist neu.' },
+		{ prompt: "Complete with the definite article: ___ Tisch ist neu. (der Tisch)", answer: "Der Tisch ist neu." },
+		{ prompt: "Use ein guter Arzt after sein: Er ist ___.", answer: "Er ist ein guter Arzt." },
+		{ prompt: "Switch to the plural subject die Kinder: Das Kind spielt.", answer: "Die Kinder spielen." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../cases-as-roles/', label: 'Cases As Roles' },
-		{ href: '../accusative/', label: 'Accusative' },
-		{ href: '../../nouns-articles/der-die-das/', label: 'Der Die Das' },
+		{ href: '../cases-as-roles/', label: "Cases as roles" },
+		{ href: '../accusative/', label: "Accusative" },
+		{ href: '../../nouns-articles/der-die-das/', label: "Der, die, das" },
 	]}
 />
