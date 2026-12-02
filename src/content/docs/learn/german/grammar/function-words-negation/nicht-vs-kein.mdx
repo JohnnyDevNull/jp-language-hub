@@ -3,6 +3,7 @@ title: "Nicht vs kein"
 description: "Use nicht for verbs, adjectives, adverbs, and definite nouns; use kein for no/not a."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,66 +16,60 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="de">Kein</span> is the negative ein-word.
-- If English could say “no” or “not a/an”, German usually uses kein. Otherwise use nicht.
-- Use kein for an indefinite noun phrase and nicht for other targets of negation.
+Use <em lang="de">kein</em> with an indefinite noun when the meaning is “no” or “not any”. Use <em lang="de">nicht</em> to negate a definite phrase, an action or a description.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use nicht for verbs, adjectives, adverbs, and definite nouns; use kein for no/not a.
+<span lang="de">Ich kaufe kein Auto</span> means you are not buying a car. <span lang="de">Ich kaufe das Auto nicht</span> is about a particular car.
 
-## Use this now
+## Match the noun and case
 
-If English could say “no” or “not a/an”, German usually uses <span lang="de">kein</span>. Otherwise use <span lang="de">nicht</span>.
+The forms of <span lang="de">kein</span> follow the pattern of <span lang="de">ein</span> in the singular. They also work with plurals and nouns introduced without an article.
 
-## Core rule
+| If you start with | Negative phrase |
+| --- | --- |
+| <span lang="de">Das ist ein Fehler.</span> | <span lang="de">Das ist kein Fehler.</span> |
+| <span lang="de">Ich sehe einen Hund.</span> | <span lang="de">Ich sehe keinen Hund.</span> |
+| <span lang="de">Wir kaufen Bücher.</span> | <span lang="de">Wir kaufen keine Bücher.</span> |
+| <span lang="de">Sie trinkt Kaffee.</span> | <span lang="de">Sie trinkt keinen Kaffee.</span> |
 
-<span lang="de">Kein</span> declines like an ein-word; <span lang="de">nicht</span> does not decline.
+## Use nicht for contrast
 
-Replace an indefinite article or an unmarked noun with the matching
-<span lang="de">kein</span> form: <span lang="de">ein Problem → kein Problem</span>,
-<span lang="de">eine Idee → keine Idee</span>. Keep
-<span lang="de">nicht</span> with definite noun phrases and with non-noun
-targets: <span lang="de">nicht der Bus</span>, <span lang="de">nicht heute</span>,
-<span lang="de">nicht kommen</span>.
+<span lang="de">Ich habe keinen Hund</span> says that I have no dog. To contrast the number, say <span lang="de">Ich habe nicht einen, sondern zwei Hunde.</span> Here the focus is on one rather than two.
 
+## Direct comparison
 
+<LanguageComparison title="A pet">
+	<p slot="de">Ich habe keinen Hund.</p>
+	<p slot="en">I don’t have a dog.</p>
+	<p slot="sv">Jag har ingen hund.</p>
+</LanguageComparison>
 
-<MistakeBox
-	incorrect="Ich habe nicht einen Hund. (mit der neutralen Bedeutung: Ich habe keinen Hund)"
-	correct="Ich habe keinen Hund."
-	lang="de"
->
-	For the neutral meaning “no dog / not a dog”, German normally uses
-	<span lang="de">kein</span>. Contrastive <span lang="de">nicht einen</span>
-	is grammatical when the numeral is focused, for example:
-	<span lang="de">Ich habe nicht einen, sondern zwei Hunde.</span>
-</MistakeBox>
-
-<MemoryTip>
-Kein negates a noun slot; nicht negates almost everything else.
-</MemoryTip>
+<LanguageComparison title="A particular item">
+	<p slot="de">Ich kaufe das Auto nicht.</p>
+	<p slot="en">I’m not buying the car.</p>
+	<p slot="sv">Jag köper inte bilen.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'not good', answer: 'nicht gut' },
-		{ prompt: 'no time', answer: 'keine Zeit' },
-		{ prompt: 'I do not buy the car.', answer: 'Ich kaufe das Auto nicht.' },
+		{ prompt: "Negate Ich sehe einen Hund without contrasting numbers.", answer: "Ich sehe keinen Hund." },
+		{ prompt: "Negate Wir kaufen Bücher.", answer: "Wir kaufen keine Bücher." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../negation/', label: 'Negation' },
-		{ href: '../../nouns-articles/ein-words/', label: 'Ein Words' },
+		{ href: '../negation/', label: "Negation" },
+		{ href: '../nicht-placement/', label: "Nicht placement" },
+		{ href: '../../cases/accusative/', label: "Accusative" },
 	]}
 />

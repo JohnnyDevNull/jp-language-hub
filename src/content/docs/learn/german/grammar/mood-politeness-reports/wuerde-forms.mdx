@@ -3,6 +3,7 @@ title: "Würde forms"
 description: "Use würde plus infinitive for productive Konjunktiv II forms."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -16,60 +17,50 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="de">Würde</span> is the most flexible Konjunktiv II helper.
-- Use würde plus infinitive when the one-word Konjunktiv II form is rare, awkward, or too literary.
-- Keep <span lang="de">würde</span> finite and put the lexical infinitive at the end.
+Build many [Konjunktiv II](../../../glossary/#konjunktiv-ii) forms with <em lang="de">würde</em> and another verb in the infinitive.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use würde plus infinitive for productive Konjunktiv II forms.
+<span lang="de">Wenn ich einen freien Tag hätte, würde ich morgen zu Hause bleiben.</span> The speaker imagines what they would do with a day off.
 
-## Use this now
+## Place the two verbs
 
-Use <span lang="de">würde</span> plus infinitive when the one-word Konjunktiv II form is rare, awkward, or too literary.
+| Clause | Example |
+| --- | --- |
+| Main clause | <span lang="de">Ich würde morgen zu Hause bleiben.</span> |
+| Subordinate clause with <span lang="de">wenn</span> | <span lang="de">Wenn ich morgen zu Hause bleiben würde, könnten wir telefonieren.</span> |
 
-## Core rule
+Use <span lang="de">würde</span>, <span lang="de">würdest</span>, <span lang="de">würden</span> or <span lang="de">würdet</span> to match the subject. In the main clause, the infinitive goes in the right verb bracket. In the <span lang="de">wenn</span> clause here, the form of <span lang="de">würde</span> follows the infinitive.
 
-Use <span lang="de">würde</span> as the finite verb and the lexical infinitive
-in the right bracket: <span lang="de">Ich würde morgen arbeiten</span>. Do not
-overuse it for <span lang="de">sein</span>, <span lang="de">haben</span>, and
-common modals, where one-word forms are normally better.
+For common verbs, a one-word form is often the natural choice. Compare <span lang="de">Ich wäre lieber zu Hause</span> and <span lang="de">Ich hätte morgen Zeit</span>.
 
+## Direct comparison
 
-
-<MistakeBox
-		incorrect="Ich würde sein zu Hause."
-		correct="Ich wäre zu Hause."
-	lang="de"
->
-		For <span lang="de">sein</span>, German normally uses the one-word form <span lang="de">wäre</span>.
-</MistakeBox>
-
-<MemoryTip>
-Würde is the fallback, not the only tool.
-</MemoryTip>
+<LanguageComparison title="An imagined action">
+	<p slot="de">Ich würde zu Hause bleiben.</p>
+	<p slot="en">I’d stay at home.</p>
+	<p slot="sv">Jag skulle stanna hemma.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'I would work.', answer: 'Ich würde arbeiten.' },
-		{ prompt: 'I would be.', answer: 'Ich wäre.' },
-		{ prompt: 'I would have.', answer: 'Ich hätte.' },
+		{ prompt: "Build a main clause with ich, morgen, zu Hause bleiben and würde.", answer: "Ich würde morgen zu Hause bleiben." },
+		{ prompt: "Place würde and bleiben: Wenn ich zu Hause ___ ___, könnten wir telefonieren.", answer: "Wenn ich zu Hause bleiben würde, könnten wir telefonieren." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../konjunktiv-ii/', label: 'Konjunktiv II' },
-		{ href: '../haette-waere-koennte/', label: 'Hätte, wäre, könnte' },
-		{ href: '../polite-requests/', label: 'Polite Requests' },
+		{ href: '../konjunktiv-ii/', label: "Konjunktiv II" },
+		{ href: '../haette-waere-koennte/', label: "Hätte, wäre, könnte" },
+		{ href: '../../sentence-structure/verb-bracket/', label: "Verb bracket" },
 	]}
 />

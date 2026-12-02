@@ -3,6 +3,7 @@ title: "Konjunktiv II"
 description: "Use Konjunktiv II for hypothetical meaning, wishes, and polite distance."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,70 +18,56 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Konjunktiv II marks unreality or distance from direct fact.
-- Use it for conditions, wishes, polite requests, and cautious suggestions.
-- Use the form to show distance from a direct fact; the conjunction page separately owns clause order.
+Use <em lang="de">Konjunktiv II</em> for a situation you are imagining, for wishes and for many polite requests.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use Konjunktiv II for hypothetical meaning, wishes, and polite distance.
+<span lang="de">Wenn ich Zeit habe, komme ich mit</span> keeps the possibility open. <span lang="de">Wenn ich Zeit hätte, würde ich mitkommen</span> imagines having time.
 
-## Use this now
+## Pick a form
 
-Use Konjunktiv II when the sentence steps away from direct fact:
+| Meaning | Example |
+| --- | --- |
+| A present or future situation you imagine | <span lang="de">Wenn ich Zeit hätte, würde ich mitkommen.</span> |
+| A wish | <span lang="de">Wenn ich doch mehr Zeit hätte!</span> |
+| A polite request | <span lang="de">Könnten Sie mir helfen?</span> |
+| A past situation that did not happen | <span lang="de">Wenn ich Zeit gehabt hätte, wäre ich mitgekommen.</span> |
 
-| Meaning | Common form | Example |
-| --- | --- | --- |
-| hypothetical condition | special forms such as <span lang="de">hätte</span>, <span lang="de">wäre</span> | <span lang="de">Wenn ich Zeit hätte...</span> |
-| broad conditional action | <span lang="de">würde</span> + infinitive | <span lang="de">Ich würde kommen.</span> |
-| polite request | modal Konjunktiv II | <span lang="de">Könnten Sie mir helfen?</span> |
-| wish | often <span lang="de">wäre</span> or <span lang="de">hätte</span> | <span lang="de">Wenn ich doch mehr Zeit hätte!</span> |
+Common one-word [Konjunktiv II](../../../glossary/#konjunktiv-ii) forms include <span lang="de">hätte</span>, <span lang="de">wäre</span>, <span lang="de">könnte</span> and <span lang="de">müsste</span>. For many other verbs, <span lang="de">würde</span> plus the infinitive is the everyday choice, as in <span lang="de">Ich würde mitkommen.</span> In the past example, <span lang="de">gehabt hätte</span> and <span lang="de">wäre mitgekommen</span> each use a past participle.
 
-## Core rule
+## Direct comparison
 
-Common high-value forms are <span lang="de">wäre</span>, <span lang="de">hätte</span>, <span lang="de">könnte</span>, <span lang="de">würde</span>.
+<LanguageComparison title="An imagined plan">
+	<p slot="de">Wenn ich Zeit hätte, würde ich mitkommen.</p>
+	<p slot="en">If I had time, I’d come along.</p>
+	<p slot="sv">Om jag hade tid skulle jag följa med.</p>
+</LanguageComparison>
 
-For many verbs, modern German uses <span lang="de">würde</span> plus infinitive because older one-word Konjunktiv forms sound formal, literary, or ambiguous. For the highest-frequency verbs and modals, the one-word forms are still normal: <span lang="de">wäre</span>, <span lang="de">hätte</span>, <span lang="de">könnte</span>, <span lang="de">müsste</span>, <span lang="de">sollte</span>, <span lang="de">wollte</span>.
-
-## English transfer
-
-English "would" is not a one-to-one signal. German may use <span lang="de">würde</span>, but it may also use a one-word form, especially with <span lang="de">sein</span>, <span lang="de">haben</span>, and modal verbs.
-
-<MistakeBox
-	incorrect="Wenn ich Zeit habe, würde ich kommen."
-	correct="Wenn ich Zeit hätte, würde ich kommen."
-	lang="de"
->
-	A hypothetical condition normally uses Konjunktiv II too.
-</MistakeBox>
-
-<MemoryTip>
-Konjunktiv II creates distance: not real, not direct, or more polite.
-</MemoryTip>
+<LanguageComparison title="A missed chance">
+	<p slot="de">Wenn ich Zeit gehabt hätte, wäre ich mitgekommen.</p>
+	<p slot="en">If I’d had time, I would have come along.</p>
+	<p slot="sv">Om jag hade haft tid skulle jag ha följt med.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'I would come.', answer: 'Ich würde kommen.' },
-		{ prompt: 'If I had time.', answer: 'Wenn ich Zeit hätte.' },
-		{ prompt: 'Could you help me?', answer: 'Könnten Sie mir helfen?' },
+		{ prompt: "Imagine you had time. Complete: Wenn ich Zeit ___, würde ich mitkommen.", answer: "Wenn ich Zeit hätte, würde ich mitkommen." },
+		{ prompt: "Which example describes a chance that has already passed?", answer: "Wenn ich Zeit gehabt hätte, wäre ich mitgekommen." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../../verb-patterns-voice/modal-verbs/', label: 'Modal Verbs' },
-		{ href: '../wuerde-forms/', label: 'Würde Forms' },
-		{ href: '../haette-waere-koennte/', label: 'Hätte, wäre, könnte' },
-		{ href: '../polite-requests/', label: 'Polite Requests' },
-		{ href: '../../sentence-structure/subordinating-conjunctions/', label: 'Subordinating Conjunctions' },
+		{ href: '../haette-waere-koennte/', label: "Hätte, wäre, könnte" },
+		{ href: '../wuerde-forms/', label: "Würde forms" },
+		{ href: '../polite-requests/', label: "Polite requests" },
 	]}
 />

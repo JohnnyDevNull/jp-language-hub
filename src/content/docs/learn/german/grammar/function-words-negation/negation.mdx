@@ -3,6 +3,7 @@ title: "Negation"
 description: "Choose German negation from what you are negating: noun phrase, verb, phrase, or clause."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,65 +16,58 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- German uses <span lang="de">nicht</span> and <span lang="de">kein</span> differently.
-- Use kein for a negated indefinite noun phrase and nicht for most other negation.
-- Decide scope first; then choose between the noun negator kein and the broader nicht.
+Use <em lang="de">kein</em> if an indefinite thing is missing and <em lang="de">nicht</em> to deny an action or description. Words such as <em lang="de">niemand</em> can supply the negative meaning themselves.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose German negation from what you are negating: noun phrase, verb, phrase, or clause.
+<span lang="de">Ich habe kein Auto</span> says what you lack. <span lang="de">Ich fahre heute nicht</span> denies that you are driving today.
 
-## Use this now
+## What are you denying?
 
-Use <span lang="de">kein</span> for a negated indefinite noun phrase and <span lang="de">nicht</span> for most other negation.
+The German word for negation is [Verneinung](../../../glossary/#verneinung).
 
-## Core rule
+| What you mean | Example |
+| --- | --- |
+| No car | <span lang="de">Ich habe kein Auto.</span> |
+| An action does not happen | <span lang="de">Ich fahre heute nicht.</span> |
+| A description does not apply | <span lang="de">Das ist nicht teuer.</span> |
+| No person comes | <span lang="de">Niemand kommt.</span> |
 
-Negation is about scope: decide exactly what is denied, then choose and place the negative word.
+In <span lang="de">nicht teuer</span>, the negative word stands before the adjective. In the short sentence <span lang="de">Ich fahre nicht</span>, it comes after the verb. See the [placement of nicht](../nicht-placement/) for patterns with more words.
 
-| What is denied? | Typical form | Example |
-| --- | --- | --- |
-| an indefinite noun phrase | <span lang="de">kein</span> | <span lang="de">Ich habe kein Auto.</span> |
-| an adjective, adverb, or verb phrase | <span lang="de">nicht</span> | <span lang="de">Das ist nicht teuer.</span> |
-| a person, thing, time, or place | negative pronoun/adverb | <span lang="de">Niemand kommt.</span> |
+## Direct comparison
 
-Use the focused pages for the form choice and for the exact position of
-<span lang="de">nicht</span>; this overview keeps the decision layers separate.
+<LanguageComparison title="No car">
+	<p slot="de">Ich habe kein Auto.</p>
+	<p slot="en">I don’t have a car.</p>
+	<p slot="sv">Jag har ingen bil.</p>
+</LanguageComparison>
 
-
-
-<MistakeBox
-	incorrect="Ich habe nicht Auto."
-	correct="Ich habe kein Auto."
-	lang="de"
->
-	A negated indefinite noun phrase takes <span lang="de">kein</span>.
-</MistakeBox>
-
-<MemoryTip>
-Negation asks two questions: what is denied, and where does that denial attach?
-</MemoryTip>
+<LanguageComparison title="Denying a description">
+	<p slot="de">Das ist nicht teuer.</p>
+	<p slot="en">That isn’t expensive.</p>
+	<p slot="sv">Det är inte dyrt.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'I do not know.', answer: 'Ich weiß nicht.' },
-		{ prompt: 'no car', answer: 'kein Auto' },
-		{ prompt: 'not today', answer: 'nicht heute' },
+		{ prompt: "Say you have no car. Choose kein or nicht.", answer: "Ich habe kein Auto." },
+		{ prompt: "Say it is not expensive.", answer: "Das ist nicht teuer." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../nicht-vs-kein/', label: 'Nicht vs Kein' },
-		{ href: '../nicht-placement/', label: 'Nicht Placement' },
+		{ href: '../nicht-vs-kein/', label: "Nicht vs kein" },
+		{ href: '../nicht-placement/', label: "Nicht placement" },
+		{ href: '../negative-pronouns-and-adverbs/', label: "Negative pronouns and adverbs" },
 	]}
 />

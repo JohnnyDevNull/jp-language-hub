@@ -3,6 +3,7 @@ title: "Nicht placement"
 description: "Place nicht near the word or phrase it negates, or late for whole-clause negation."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,61 +16,59 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="de">Nicht</span> placement follows scope.
-- Put nicht before what it specifically negates; for whole-clause negation it often comes late but before final verb parts.
-- Move nicht with the scope: before a focused phrase, or before the right bracket for clause negation.
+Place <em lang="de">nicht</em> before a word or phrase you contrast. For a neutral denial, it often comes late, before the final verb parts or closely connected complements.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Place nicht near the word or phrase it negates, or late for whole-clause negation.
+<span lang="de">Ich komme heute nicht</span> says I am not coming today. <span lang="de">Ich komme nicht heute, sondern morgen</span> contrasts today with tomorrow.
 
-## Use this now
+## Compare common positions
 
-Put <span lang="de">nicht</span> before what it specifically negates; for whole-clause negation it often comes late but before final verb parts.
+| Situation | Example |
+| --- | --- |
+| Simple verb with a direct object | <span lang="de">Ich kaufe das Auto nicht.</span> |
+| Separable verb | <span lang="de">Ich rufe dich heute nicht an.</span> |
+| Infinitive at the end | <span lang="de">Ich kann heute nicht kommen.</span> |
+| Adjective after <span lang="de">sein</span> | <span lang="de">Das ist nicht teuer.</span> |
+| Direction that goes with a verb | <span lang="de">Ich fahre nicht nach Berlin.</span> |
 
-## Core rule
+## Place the contrast
 
-In a verb bracket, <span lang="de">nicht</span> usually stands before the right bracket: <span lang="de">Ich kann heute nicht kommen</span>.
+Put <span lang="de">nicht</span> immediately before the words you correct. <span lang="de">Ich fahre nicht heute, sondern morgen.</span> Put it before the destination if that is what you correct. <span lang="de">Ich fahre heute nicht nach Berlin, sondern nach Hamburg.</span> The context tells you whether a late <span lang="de">nicht</span> denies the whole plan or contrasts a destination.
 
-When <span lang="de">nicht</span> negates a particular phrase, place it directly
-before that phrase: <span lang="de">Nicht heute, sondern morgen</span>.
-For broad clause negation, place it late in the middle field, before a final
-participle, infinitive, or separable particle.
+## Direct comparison
 
+<LanguageComparison title="A neutral denial">
+	<p slot="de">Ich komme heute nicht.</p>
+	<p slot="en">I’m not coming today.</p>
+	<p slot="sv">Jag kommer inte i dag.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Ich kann heute kommen nicht."
-	correct="Ich kann heute nicht kommen."
-	lang="de"
->
-	The infinitive forms the right bracket, and <span lang="de">nicht</span> stands before it.
-</MistakeBox>
-
-<MemoryTip>
-Nicht usually stands just before the thing it cancels.
-</MemoryTip>
+<LanguageComparison title="Today or tomorrow">
+	<p slot="de">Ich komme nicht heute, sondern morgen.</p>
+	<p slot="en">I’m coming tomorrow, not today.</p>
+	<p slot="sv">Jag kommer inte i dag utan i morgon.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'not today', answer: 'nicht heute' },
-		{ prompt: 'I am not coming.', answer: 'Ich komme nicht.' },
-		{ prompt: 'I cannot come.', answer: 'Ich kann nicht kommen.' },
+		{ prompt: "Add nicht in a neutral statement: Ich rufe dich heute an.", answer: "Ich rufe dich heute nicht an." },
+		{ prompt: "Contrast today with tomorrow using sondern: Ich komme …", answer: "Ich komme nicht heute, sondern morgen." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../negation/', label: 'Negation' },
-		{ href: '../../sentence-structure/verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../negation/', label: "Negation" },
+		{ href: '../nicht-vs-kein/', label: "Nicht vs kein" },
+		{ href: '../../sentence-structure/verb-bracket/', label: "Verb bracket" },
 	]}
 />

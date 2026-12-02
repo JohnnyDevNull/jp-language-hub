@@ -3,6 +3,7 @@ title: "Negative pronouns and adverbs"
 description: "Use niemand, nichts, nie, and nirgends for one clear negative reference."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,68 +16,58 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- For one neutral negation, German normally uses one negative word.
-- Choose the negative word that matches the missing person, thing, time, or place.
-- Negative pronouns and adverbs already carry the scope; do not add a second negative word for the same neutral meaning.
+Use one negative word when it already expresses the intended meaning: <em lang="de">niemand</em>, <em lang="de">nichts</em>, <em lang="de">nie</em> or <em lang="de">nirgends</em>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use <span lang="de">niemand</span>, <span lang="de">nichts</span>,
-<span lang="de">nie</span>, and <span lang="de">nirgends</span> when the
-negative word itself names the missing person, thing, time, or place.
+<span lang="de">Ich habe niemanden gesehen</span> means that I saw nobody. <span lang="de">Niemanden</span> already provides the negative meaning.
 
-## Use this now
+## Choose by meaning
 
-Choose the negative word that matches the missing person, thing, time, or place.
+| What is missing? | Example |
+| --- | --- |
+| A person | <span lang="de">Niemand kommt.</span> |
+| A thing | <span lang="de">Ich sehe nichts.</span> |
+| Any time | <span lang="de">Sie war nie dort.</span> |
+| Any place | <span lang="de">Ich finde meinen Schlüssel nirgends.</span> |
 
-## Core rule
+## Use the case of niemand
 
-For one neutral negation, do not add a second negative word when the negative
-pronoun or adverb already expresses the scope. Contrastive or idiomatic
-multiple negatives are a separate advanced topic; this page covers the clear
-everyday choice.
+As a subject use <span lang="de">niemand</span>. As a direct object, <span lang="de">niemanden</span> is a standard choice. After <span lang="de">mit</span>, use <span lang="de">niemandem</span>. <span lang="de">Ich habe mit niemandem gesprochen.</span> You may also hear the unchanged form in object positions.
 
-Use <span lang="de">niemand</span> for a person, <span lang="de">nichts</span>
-for a thing, <span lang="de">nie</span> for time, and
-<span lang="de">nirgends</span> for place. These words already carry negative
-meaning, so the verb normally stays without an additional
-<span lang="de">nicht</span>: <span lang="de">Niemand kommt</span>,
-<span lang="de">Ich sehe nichts</span>, <span lang="de">Sie war nie dort</span>.
+## Direct comparison
 
+<LanguageComparison title="No person was seen">
+	<p slot="de">Ich habe niemanden gesehen.</p>
+	<p slot="en">I didn’t see anyone.</p>
+	<p slot="sv">Jag såg ingen.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Ich habe niemanden nicht gesehen."
-	correct="Ich habe niemanden gesehen."
-	lang="de"
->
-	One negative pronoun already carries the negation.
-</MistakeBox>
-
-<MemoryTip>
-Pick the negative word that names the missing slot.
-</MemoryTip>
+<LanguageComparison title="Nowhere to be found">
+	<p slot="de">Ich finde meinen Schlüssel nirgends.</p>
+	<p slot="en">I can’t find my key anywhere.</p>
+	<p slot="sv">Jag hittar inte min nyckel någonstans.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'no one', answer: 'niemand' },
-		{ prompt: 'nothing', answer: 'nichts' },
-		{ prompt: 'never', answer: 'nie' },
+		{ prompt: "Use a form of niemand: Ich habe mit ___ gesprochen.", answer: "Ich habe mit niemandem gesprochen." },
+		{ prompt: "What word means nowhere in Ich finde meinen Schlüssel nirgends?", answer: "nirgends" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../negation/', label: 'Negation' },
-		{ href: '../../pronouns-roles/indefinite-pronouns/', label: 'Indefinite Pronouns' },
+		{ href: '../negation/', label: "Negation" },
+		{ href: '../nicht-vs-kein/', label: "Nicht vs kein" },
+		{ href: '../nicht-placement/', label: "Nicht placement" },
 	]}
 />

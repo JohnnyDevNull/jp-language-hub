@@ -95,6 +95,10 @@ belongs in; a term used in several trees is listed once per tree.
 | zu-Infinitiv | de | infinitive with zu | G4 infinitive-with-zu, all three German glossary locales |
 | Modalverb | de | modal verb | G4 modal-verbs, all three German glossary locales |
 | Ersatzinfinitiv | de | infinitive in place of a participle | G4 modal-verbs, all three German glossary locales |
+| Konjunktiv I | de | reporting form used in formal writing | G5 konjunktiv-i, all three German glossary locales |
+| Konjunktiv II | de | forms for imagined situations, wishes and requests | G5 konjunktiv-ii, all three German glossary locales |
+| indirekte Rede | de | reported speech | G5 reported-speech, all three German glossary locales |
+| Verneinung | de | negation | G5 negation, all three German glossary locales |
 
 
 ## School terms per meta language (R-13)

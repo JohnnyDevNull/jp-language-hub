@@ -3,6 +3,7 @@ title: "Polite requests"
 description: "Use Konjunktiv II, bitte, and word order to make German requests polite."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -16,63 +17,55 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Politeness often uses distance rather than extra words.
-- Use könnten, würden, or hätten for polite requests.
-- Address, modal choice, and <span lang="de">bitte</span> work together; one polite marker rarely fixes an abrupt command.
+Use a question with <em lang="de">könnten</em> or <em lang="de">würden</em> to ask politely. <em lang="de">Ich hätte gern …</em> is useful when ordering.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use Konjunktiv II, bitte, and word order to make German requests polite.
+<span lang="de">Könnten Sie mir bitte helfen?</span> gives the person room to respond. To a friend you can say <span lang="de">Könntest du mir bitte helfen?</span>
 
-## Use this now
+## Choose for the situation
 
-Use <span lang="de">könnten</span>, <span lang="de">würden</span>, or <span lang="de">hätten</span> for polite requests.
+| Situation | Example |
+| --- | --- |
+| Ask for help with <span lang="de">Sie</span> | <span lang="de">Könnten Sie mir bitte helfen?</span> |
+| Ask a friend to send a message | <span lang="de">Würdest du mir bitte die Adresse schicken?</span> |
+| Order a coffee | <span lang="de">Ich hätte gern einen Kaffee.</span> |
 
-## Core rule
+[Konjunktiv II](../../../glossary/#konjunktiv-ii) makes the request less direct. A direct form can also sound friendly. <span lang="de">Warten Sie bitte hier</span> is a standard instruction at a reception desk. The address, wording and tone all contribute.
 
-<span lang="de">Bitte</span> helps, but grammar often carries the politeness.
+## Direct comparison
 
-| Situation | Direct | Polite everyday option |
-| --- | --- | --- |
-| ask for help | <span lang="de">Helfen Sie mir.</span> | <span lang="de">Könnten Sie mir bitte helfen?</span> |
-| ask for an item | <span lang="de">Geben Sie mir Wasser.</span> | <span lang="de">Könnte ich bitte Wasser bekommen?</span> |
-| state a wish | <span lang="de">Ich will einen Kaffee.</span> | <span lang="de">Ich hätte gern einen Kaffee.</span> |
+<LanguageComparison title="A request for help">
+	<p slot="de">Könnten Sie mir bitte helfen?</p>
+	<p slot="en">Could you help me, please?</p>
+	<p slot="sv">Skulle du kunna hjälpa mig?</p>
+</LanguageComparison>
 
-
-
-<MistakeBox
-	incorrect="Gib mir Kaffee."
-	correct="Könnten Sie mir bitte einen Kaffee geben?"
-	lang="de"
->
-	The second version uses Konjunktiv II and polite address.
-</MistakeBox>
-
-<MemoryTip>
-Polite German often asks through possibility, not command.
-</MemoryTip>
+<LanguageComparison title="An order at a café">
+	<p slot="de">Ich hätte gern einen Kaffee.</p>
+	<p slot="en">I’d like a coffee, please.</p>
+	<p slot="sv">Jag skulle vilja ha en kaffe.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Could you help me?', answer: 'Könnten Sie mir helfen?' },
-		{ prompt: 'I would like a coffee.', answer: 'Ich hätte gern einen Kaffee.' },
-		{ prompt: 'Would you send that?', answer: 'Würden Sie das schicken?' },
+		{ prompt: "Ask someone you address as Sie to help you. Use könnten and bitte.", answer: "Könnten Sie mir bitte helfen?" },
+		{ prompt: "Order a coffee using hätte gern.", answer: "Ich hätte gern einen Kaffee." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../konjunktiv-ii/', label: 'Konjunktiv II' },
-		{ href: '../haette-waere-koennte/', label: 'Hätte, wäre, könnte' },
-		{ href: '../../verb-patterns-voice/modal-verbs-meaning/', label: 'Modal Verb Meanings' },
+		{ href: '../konjunktiv-ii/', label: "Konjunktiv II" },
+		{ href: '../haette-waere-koennte/', label: "Hätte, wäre, könnte" },
+		{ href: '../../verb-patterns-voice/imperative/', label: "Imperative" },
 	]}
 />

@@ -3,6 +3,7 @@ title: "Konjunktiv I"
 description: "Recognize Konjunktiv I in formal reported speech."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -15,66 +16,52 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Konjunktiv I is mainly a reading and formal-writing tool.
-- Look for forms such as sei, habe, gehe, and plural forms that may switch to Konjunktiv II when ambiguous.
-- In everyday conversation, prefer the reported-speech page; this page is for formal recognition and deliberate distancing.
+In careful reports, forms such as <em lang="de">sei</em> and <em lang="de">habe</em> can signal that you are repeating someone else’s statement.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Recognize Konjunktiv I in formal reported speech.
+<span lang="de">Die Zeugin sagt, sie sei zu Hause gewesen.</span> The writer tells you what the witness said. The form <span lang="de">sei</span> helps mark the source. It leaves whether the claim is true open.
 
-## Use this now
-
-Look for forms such as <span lang="de">sei</span>, <span lang="de">habe</span>, <span lang="de">gehe</span>, and plural forms that may switch to Konjunktiv II when ambiguous.
-
-## Core rule
-
-You do not need it constantly in conversation, but you need to recognize it in
-news and formal texts. Formal reporting can keep the source at a distance:
+## Recognize the forms in reports
 
 | Direct statement | Formal report |
 | --- | --- |
-| <span lang="de">Er ist zufrieden.</span> | <span lang="de">Er sei zufrieden.</span> |
-| <span lang="de">Sie hat Zeit.</span> | <span lang="de">Sie habe Zeit.</span> |
+| <span lang="de">„Ich bin zufrieden.“</span> | <span lang="de">Er sagt, er sei zufrieden.</span> |
+| <span lang="de">„Ich habe Zeit.“</span> | <span lang="de">Sie sagt, sie habe Zeit.</span> |
+| <span lang="de">„Ich gehe zu Fuß.“</span> | <span lang="de">Er sagt, er gehe zu Fuß.</span> |
 
-If a Konjunktiv I form looks identical to the indicative, formal German may use
-Konjunktiv II instead to make the distance visible.
+The [Konjunktiv I](../../../glossary/#konjunktiv-i) form for <span lang="de">er/sie/es</span> often ends in <span lang="de">-e</span>. Learn <span lang="de">sei</span> as a frequent special form of <span lang="de">sein</span>.
 
+## Keep the reporting form visible
 
+In <span lang="de">Sie sagen, sie haben Zeit</span>, the ordinary present and the Konjunktiv I forms look alike. A formal report can use the distinguishable Konjunktiv II form <span lang="de">Sie sagen, sie hätten Zeit.</span> In conversation, <span lang="de">Er sagt, er ist zufrieden</span> is also natural.
 
-<MistakeBox
-	incorrect="Der Minister sagt, er ist zufrieden."
-	correct="Der Minister sagt, er sei zufrieden."
-	lang="de"
->
-	Formal reported speech often uses Konjunktiv I.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Konjunktiv I puts quotation marks into the grammar.
-</MemoryTip>
+<LanguageComparison title="Reporting a claim">
+	<p slot="de">Er sagt, er sei zufrieden.</p>
+	<p slot="en">He says he is satisfied.</p>
+	<p slot="sv">Han säger att han är nöjd.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'he reportedly is', answer: 'er sei' },
-		{ prompt: 'she reportedly has', answer: 'sie habe' },
-		{ prompt: 'he reportedly goes', answer: 'er gehe' },
+		{ prompt: "Choose the formal reporting form: Sie sagt, sie hat/habe Zeit.", answer: "Sie sagt, sie habe Zeit." },
+		{ prompt: "Rewrite Sie sagen, sie haben Zeit with a distinct reporting form.", answer: "Sie sagen, sie hätten Zeit." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../reported-speech/', label: 'Reported Speech' },
-		{ href: '../konjunktiv-ii/', label: 'Konjunktiv II' },
-		{ href: '../', label: 'Mood, Politeness, and Reports' },
+		{ href: '../reported-speech/', label: "Reported speech" },
+		{ href: '../konjunktiv-ii/', label: "Konjunktiv II" },
 	]}
 />

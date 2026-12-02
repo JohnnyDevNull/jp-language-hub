@@ -3,6 +3,7 @@ title: "Reported speech"
 description: "Use reported speech to mark that information comes from someone else."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -15,64 +16,52 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Reported speech separates your voice from another source.
-- In careful writing, German often uses Konjunktiv I for reported statements. In everyday speech, indicative or Konjunktiv II may appear.
-- In everyday conversation, indicative is normal; use Konjunktiv I when formal source distance matters.
+Name the speaker and adjust pronouns and time expressions to fit the reporting situation.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use reported speech to mark that information comes from someone else.
+<span lang="de">Paul sagt: „Ich habe keine Zeit.“</span> You can tell a friend <span lang="de">Paul sagt, er hat keine Zeit.</span> Both <span lang="de">ich</span> in the quote and <span lang="de">er</span> in the report refer to Paul.
 
-## Use this now
+## Choose the wording for your situation
 
-Start by making the source clear. In everyday speech, indicative is normal; in
-careful reporting, Konjunktiv I can make the distance explicit.
+The German term for reported speech is [indirekte Rede](../../../glossary/#indirekte-rede).
 
-## Core rule
-
-The main task is source marking, not automatic tense backshifting.
-
-| Context | Natural report |
+| Situation | Version |
 | --- | --- |
-| everyday conversation | <span lang="de">Er sagt, er hat keine Zeit.</span> |
-| formal report | <span lang="de">Er sagt, er habe keine Zeit.</span> |
-| distance from a source when Konjunktiv I is unclear | <span lang="de">Sie sagte, sie käme später.</span> |
+| Everyday report without <span lang="de">dass</span> | <span lang="de">Paul sagt, er hat keine Zeit.</span> |
+| Everyday report with <span lang="de">dass</span> | <span lang="de">Paul sagt, dass er keine Zeit hat.</span> |
+| Formal report marking the source with [Konjunktiv I](../../../glossary/#konjunktiv-i) | <span lang="de">Paul sagt, er habe keine Zeit.</span> |
 
+## Check the time and the speaker
 
+On Monday, Mia says <span lang="de">„Ich komme morgen.“</span> A same-day report can say <span lang="de">Mia sagt, sie kommt morgen.</span> Report it on Wednesday with a fixed date or weekday, for example <span lang="de">Mia hat am Montag gesagt, dass sie am Dienstag kommen würde.</span> Choose the clause tense and time expression according to what remains true when you speak. A German report does not automatically shift a tense back after a past reporting verb.
 
-<MistakeBox
-		incorrect="Er sagt, ich habe keine Zeit."
-		correct="Er sagt, er hat keine Zeit."
-	lang="de"
->
-		Change the pronoun when you report another person's statement. The indicative is natural in ordinary speech; formal writing may use <span lang="de">er habe</span> instead.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Reported speech answers “whose claim is this?”
-</MemoryTip>
+<LanguageComparison title="Everyday indirect speech">
+	<p slot="de">Paul sagt, dass er keine Zeit hat.</p>
+	<p slot="en">Paul says he doesn’t have time.</p>
+	<p slot="sv">Paul säger att han inte har tid.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Everyday: He says he is sick.', answer: 'Er sagt, er ist krank.' },
-		{ prompt: 'Formal: She says she has time.', answer: 'Sie sagt, sie habe Zeit.' },
-		{ prompt: 'They say they are coming.', answer: 'Sie sagen, sie kommen.' },
+		{ prompt: "Paul says Ich habe keine Zeit. Report it with dass.", answer: "Paul sagt, dass er keine Zeit hat." },
+		{ prompt: "Mia says morgen on Monday. Which day does she mean?", answer: "Dienstag" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../konjunktiv-i/', label: 'Konjunktiv I' },
-		{ href: '../konjunktiv-ii/', label: 'Konjunktiv II' },
-		{ href: '../', label: 'Mood, Politeness, and Reports' },
+		{ href: '../konjunktiv-i/', label: "Konjunktiv I" },
+		{ href: '../../sentence-structure/subordinate-clauses/', label: "Subordinate clauses" },
 	]}
 />
