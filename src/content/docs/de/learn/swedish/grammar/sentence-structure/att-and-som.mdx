@@ -1,6 +1,6 @@
 ---
 title: att und som
-description: Entscheide, ob ein Nebensatz att oder som braucht, und erkenne att als Infinitivmarker.
+description: So verwendest du som für eine Beschreibung und att zur Wiedergabe einer Aussage oder vor einem Verb.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,20 +31,19 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">som</span> leitet einen Nebensatz ein, der das Substantiv direkt davor beschreibt.
-- <span lang="sv">att</span> leitet einen Nebensatz ein, der wiedergibt, was jemand sagt, denkt
-  oder weiß.
-- <span lang="sv">att</span> vor einer bloßen Verbform ist gar kein Nebensatz: es ist das
-  <span lang="sv">infinitivmärke</span>.
+- <span lang="sv">Som</span> ergänzt eine Beschreibung:
+  <span lang="sv">en vän som bor här</span> (ein Freund, der hier wohnt).
+- <span lang="sv">Att</span> kann einleiten, was jemand sagt, denkt oder weiß:
+  <span lang="sv">Hon säger att hon kommer</span> (Sie sagt, dass sie kommt).
+- <span lang="sv">Att</span> steht auch vor der Grundform eines Verbs, etwa
+  in <span lang="sv">att spela</span> (zu spielen).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Im Englischen erledigt ein einziges Wort, <span lang="en">that</span>, drei
-verschiedene Aufgaben. Das Schwedische verteilt sie auf <span lang="sv">att</span> und
-<span lang="sv">som</span>, und das Deutsche verteilt sie auf die gleiche Weise auf
-<span lang="de">dass</span> und <span lang="de">der</span>/<span lang="de">die</span>/<span lang="de">das</span>. Die Unterscheidung ist dir daher vertraut; nur die
-Bezeichnungen sind neu.
+Vergleiche „ein Freund, der hier wohnt“ mit „sie sagt, dass sie
+kommt“. Im Schwedischen beschreibt <span lang="sv">som</span> den
+Freund. <span lang="sv">Att</span> leitet ein, was sie sagt.
 
 ## Jetzt anwenden
 
@@ -56,9 +55,8 @@ Bezeichnungen sind neu.
 
 ## Kernregel
 
-<span lang="sv">att</span> und <span lang="sv">som</span> konkurrieren nur in den ersten
-beiden Zeilen, denn nur diese beiden eröffnen einen echten Nebensatz mit eigenem
-<span lang="sv">subjekt</span> und <span lang="sv">finit verb</span>:
+<span lang="sv">Att</span> und <span lang="sv">som</span> können einen
+Nebensatz mit einem eigenen konjugierten Verb einleiten.
 
 <SentenceSchema
 	caption="Zwei Nebensatztypen, ein Eröffnungsfeld"
@@ -71,30 +69,31 @@ beiden Zeilen, denn nur diese beiden eröffnen einen echten Nebensatz mit eigene
 	]}
 />
 
-Beachte die leere <span lang="sv">subjekt</span>-Zelle in Zeile zwei:
-<span lang="sv">som</span> ist selbst das Subjekt seines Nebensatzes, deshalb füllt nichts
-anderes dieses Feld. <span lang="sv">att</span> übernimmt nie eine Rolle im Nebensatz,
-deshalb folgt immer ein Subjekt danach.
+In der zweiten Zeile steht <span lang="sv">som</span> für die Person,
+die hier wohnt, und ist das Subjekt. In der ersten Zeile leitet
+<span lang="sv">att</span> den Nebensatz ein, dessen Subjekt
+<span lang="sv">han</span> ist. In <span lang="sv">att göra</span>
+steht das Verb in der Grundform. Es kommt kein weiteres konjugiertes Verb hinzu.
 
-Die dritte Verwendung hat hier absichtlich keine eigene Zeile.
-<span lang="sv">att göra</span> hat weder ein Subjekt noch ein
-<span lang="sv">finit verb</span>, es ist also eine Infinitivphrase, kein Nebensatz.
+## Att vor der Grundform
 
-## att vor einem Infinitiv
-
-Das <span lang="sv">infinitivmärke</span> steht nach den meisten gewöhnlichen Verben,
-nach Adjektiven, nach Substantiven und nach Präpositionen:
+Der [Infinitivmarker](../../../glossary/#infinitivmärke)
+(<span lang="sv">infinitivmärke</span>) ist das Wort <span lang="sv">att</span>
+vor der Grundform eines Verbs. Du findest diese Kombination nach Verben,
+Adjektiven, Nomen und Präpositionen:
 
 - <span lang="sv">Jag gillar **att spela** gitarr.</span>
 - <span lang="sv">Det är roligt **att resa**.</span>
 - <span lang="sv">Vi har tid **att äta** först.</span>
 - <span lang="sv">Han gick ut utan **att säga** något.</span>
 
-Modalverben sind die systematische Ausnahme: Sie nehmen einen bloßen
-Infinitiv. [Modalverben](../../verb-patterns-voice/modal-verbs/) behandelt
-dieses Muster, und [Futurformen](../../verbs-time-forms/future-forms/)
-behandelt, warum <span lang="sv">kommer att</span> den Marker behält, während
-<span lang="sv">ska</span> ihn weglässt.
+Nach Hilfsverben wie <span lang="sv">kan</span> und
+<span lang="sv">ska</span> steht meist kein <span lang="sv">att</span>:
+<span lang="sv">Jag kan spela</span> (Ich kann spielen).
+In <span lang="sv">Hon började (att) läsa</span> (Sie fing an zu lesen) und
+<span lang="sv">Det kommer (att) regna</span> (Es wird regnen) sind beide
+Formen möglich. Lies auch [Modalverben](../../verb-patterns-voice/modal-verbs/)
+und [Zukunftsformen](../../verbs-time-forms/future-forms/).
 
 ## att vor einem Nebensatz
 
@@ -121,29 +120,21 @@ Es ist unveränderlich: kein Genus, kein Numerus, kein Kasus.
 vollständige Übersicht mit <span lang="sv">vilket</span>, <span lang="sv">vars</span>
 und der Stellung der Präposition.
 
-## Wo die Wahl wirklich zählt
+## Beschreibung oder Inhalt?
 
-Nach einem Substantiv oder einem unbestimmten Pronomen wie
-<span lang="sv">något</span> passen beide Wörter in die Lücke, und nur die
-Bedeutung entscheidet:
+Vergleiche <span lang="sv">nyheten som jag hörde</span> (die Nachricht,
+die ich gehört habe) mit <span lang="sv">nyheten att skolan ska
+stänga</span> (die Nachricht, dass die Schule schließen wird).
+Im ersten Beispiel erfährst du, welche Nachricht gemeint ist. Im zweiten
+erfährst du, was die Nachricht war.
 
-- <span lang="sv">Det är något **som** min man verkligen vill göra.</span> — der
-  Nebensatz beschreibt <span lang="sv">något</span>.
-- <span lang="sv">Jag tycker **att** det blir bra.</span> — der Nebensatz ist der
-  Inhalt von <span lang="sv">tycker</span>.
+## Wann das Wort wegfallen kann
 
-Teste es durch Ersetzen: Passt im Deutschen <span lang="de">der</span>,
-<span lang="de">die</span> oder <span lang="de">das</span>, verwende
-<span lang="sv">som</span>. Passt nur <span lang="de">dass</span> und du könntest
-es weglassen, verwende <span lang="sv">att</span>.
-
-## Wann das Wort wegfällt
-
-| Wort | Kann wegfallen? |
+| Form | Beispiel |
 | --- | --- |
-| <span lang="sv">att</span> als <span lang="sv">bisatsinledare</span> | Oft, in der Alltagssprache: <span lang="sv">Jag tror (att) han kommer.</span> |
-| <span lang="sv">att</span> als <span lang="sv">infinitivmärke</span> | Nein, außer bei einigen Verben, wo es optional ist: <span lang="sv">Hon började (att) läsa.</span> |
-| <span lang="sv">som</span> | Nur als Objekt seines Nebensatzes, nie als sein Subjekt. |
+| <span lang="sv">att</span> vor einem Nebensatz kann in alltäglicher Sprache oft wegfallen | <span lang="sv">Jag tror (att) han kommer.</span> |
+| <span lang="sv">att</span> vor der Grundform hängt vom jeweiligen Ausdruck ab | <span lang="sv">Hon började (att) läsa.</span> |
+| <span lang="sv">som</span> kann oft wegfallen, wenn der Satzteil sagt, wer oder was gemeint ist, und ein eigenes Subjekt hat | <span lang="sv">boken (som) jag läste</span> |
 
 ## Direkter Vergleich
 
@@ -165,10 +156,9 @@ es weglassen, verwende <span lang="sv">att</span>.
 	<p slot="sv">Jag är intresserad av att lära mig svenska.</p>
 </LanguageComparison>
 
-Das Deutsche markiert alle drei auf die gleiche Weise wie das Schwedische.
-Das Englische ist der Sonderfall: Es fasst die ersten beiden unter
-<span lang="en">that</span> zusammen und wechselt bei der dritten zu einer
-<span lang="en">-ing</span>-Form.
+Im Englischen sind in den ersten beiden Beispielen Formen mit
+<span lang="en">that</span> möglich. Im dritten steht die Form auf
+<span lang="en">-ing</span>. Im Deutschen stehen hier „der“, „dass“ und „zu“.
 
 <MistakeBox
 	incorrect="Jag har en vän att bor i Stockholm."
@@ -196,8 +186,8 @@ Eine Sache beschreiben → <span lang="sv">som</span>. Gedanken wiedergeben →
 			answer: 'Hon sa att hon var trött.',
 		},
 		{
-			prompt: 'Ergänze: Vi hoppas … kunna resa i juni.',
-			answer: 'Vi hoppas att kunna resa i juni.',
+			prompt: 'Ergänze: Vi planerar … resa i juni.',
+			answer: 'Vi planerar att resa i juni.',
 		},
 		{
 			prompt: 'Korrigiere: Det finns något att jag vill fråga dig.',

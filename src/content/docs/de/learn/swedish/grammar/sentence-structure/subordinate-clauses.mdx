@@ -1,6 +1,6 @@
 ---
 title: Nebensätze
-description: Erkenne und bilde schwedische Nebensätze mit Subjekt, Satzadverbial und Verben in der richtigen Reihenfolge.
+description: So fügst du mit eftersom, att oder om einen Nebensatz an und stellst inte und das Verb richtig.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,19 +31,22 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Ein Nebensatz ist Teil eines größeren Satzes und beginnt oft mit einer
-  Subjunktion wie <span lang="sv">att</span>, <span lang="sv">eftersom</span>, <span lang="sv">om</span> oder <span lang="sv">när</span>.
-- Sein praktisches Grundmuster lautet **<span lang="sv">bisatsinledare + subjekt + satsadverbial +
-  finit verb + adverbial</span>**.
-- Steht der ganze Nebensatz zuerst, verwendet der folgende Hauptsatz Inversion.
+- Mit <span lang="sv">eftersom</span> ergänzt du einen Grund:
+  <span lang="sv">Jag stannar hemma eftersom jag är trött</span>
+  (Ich bleibe zu Hause, weil ich müde bin).
+- In diesem Nebensatz steht <span lang="sv">inte</span> vor dem konjugierten Verb:
+  <span lang="sv">eftersom jag inte kan komma</span> (weil ich nicht kommen kann).
+- Steht der ganze Nebensatz am Anfang, folgt direkt danach das konjugierte
+  Verb des Hauptsatzes.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Ein Nebensatz ergänzt Inhalt wie das, was jemand sagt, warum etwas passiert,
-eine Bedingung oder eine Zeitangabe. Er kann normalerweise nicht allein mit
-dieser Funktion stehen: <span lang="sv">eftersom jag är trött</span> braucht einen Hauptsatz
-drumherum.
+Ein Nebensatz ist ein Teil eines Satzes, der meist nicht für sich allein
+stehen kann. Er kann zum Beispiel einen Grund nennen:
+<span lang="sv">eftersom jag är trött</span> (weil ich müde bin).
+Davor kann der Hauptsatz <span lang="sv">Jag stannar hemma</span> stehen
+(Ich bleibe zu Hause).
 
 ## Jetzt anwenden
 
@@ -55,10 +58,15 @@ drumherum.
 | wenn / als | <span lang="sv">när</span> | <span lang="sv">Ring mig när du är klar.</span> |
 | bevor | <span lang="sv">innan</span> | <span lang="sv">Ät innan du går.</span> |
 
-## Kernregel
+## Grundregel
 
-Verwende dieses zuverlässige Muster, wenn der Nebensatz ein
-<span lang="sv">satsadverbial</span> wie <span lang="sv">inte</span> enthält:
+In der Tabelle leitet <span lang="sv">eftersom</span> den Nebensatz ein,
+und <span lang="sv">jag</span> ist das Subjekt. Ein
+[Satzadverb](../../../glossary/#satsadverbial) wie
+<span lang="sv">inte</span> (nicht) oder <span lang="sv">redan</span>
+(schon) steht gewöhnlich vor dem konjugierten Verb. Ein zweites Verb
+steht weiter hinten, etwa <span lang="sv">komma</span> in
+<span lang="sv">kan komma</span> (kommen können).
 
 <SentenceSchema
 	caption="Das schwedische Nebensatzmuster"
@@ -71,20 +79,21 @@ Verwende dieses zuverlässige Muster, wenn der Nebensatz ein
 	]}
 />
 
-Ohne <span lang="sv">satsadverbial</span> folgt das <span lang="sv">finit verb</span> direkt auf
-das <span lang="sv">subjekt</span>:
+Ohne ein solches Wort folgt das konjugierte Verb meist direkt auf das Subjekt:
 
 - <span lang="sv">Jag vet **att hon kommer**.</span>
 - <span lang="sv">Ring mig **när du är klar**.</span>
 
-Die [BIFF-Regel](../biff/) behandelt die engere Frage, warum <span lang="sv">inte</span> und
-andere <span lang="sv">satsadverbial</span> hier vor dem <span lang="sv">finit verb</span> stehen.
+In der zweiten Zeile ist <span lang="sv">biljetten</span> (die Fahrkarte)
+das Objekt und steht nach <span lang="sv">köpt</span> (gekauft).
+Weitere Beispiele findest du unter
+[Verneinung im Nebensatz (BIFF)](../biff/).
 
 ## Wenn der Nebensatz zuerst kommt
 
 Der ganze Nebensatz kann das erste Feld eines folgenden Hauptsatzes besetzen.
-Der Hauptsatz stellt sein <span lang="sv">finit verb</span> dann vor sein
-<span lang="sv">subjekt</span>:
+Der Hauptsatz stellt sein konjugiertes Verb dann vor sein
+Subjekt:
 
 <SentenceSchema
 	caption="Ein Nebensatz vor einem Hauptsatz"
@@ -98,7 +107,7 @@ Der Hauptsatz stellt sein <span lang="sv">finit verb</span> dann vor sein
 	]}
 />
 
-Diese Verschiebung im Hauptsatz gehört zur [Inversion](../inversion/), nicht
+Diese Verschiebung im Hauptsatz gehört zur [das Subjekt nach dem Verb (Inversion)](../inversion/), nicht
 zur inneren Wortstellung des Nebensatzes selbst.
 
 ## Indirekte Fragen
@@ -120,21 +129,21 @@ Wortwahl und das Muster direkter gegenüber indirekter Fragen.
 </LanguageComparison>
 
 Auch das Deutsche markiert Nebensätze mit besonderer Wortstellung, schickt das
-finite Verb dabei aber ans Ende. Das Schwedische hält das <span lang="sv">finit verb</span>
-nach dem <span lang="sv">satsadverbial</span> und vor einem eventuellen nicht-finiten Verb.
+finite Verb dabei aber ans Ende. Das Schwedische hält das konjugierte Verb
+nach dem Satzadverb und vor einem eventuellen nicht-finiten Verb.
 
 <MistakeBox
 	incorrect="Jag stannar hemma eftersom jag kan inte komma."
 	correct="Jag stannar hemma eftersom jag inte kan komma."
 	lang="sv"
 >
-Übernimm nicht die <span lang="sv">satsadverbial</span>-Stellung des Hauptsatzes in einen
+Übernimm nicht die Satzadverb-Stellung des Hauptsatzes in einen
 Nebensatz.
 </MistakeBox>
 
 <MemoryTip>
-Baue den abhängigen Block von links nach rechts: **<span lang="sv">bisatsinledare → subjekt →
-satsadverbial → finit verb → adverbial</span>**.
+Denk an „weil + wer + nicht + Verb“:
+<span lang="sv">eftersom jag inte kan komma</span>.
 </MemoryTip>
 
 <QuickCheck

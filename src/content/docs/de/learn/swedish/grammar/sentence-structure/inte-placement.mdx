@@ -1,6 +1,6 @@
 ---
 title: Stellung von inte
-description: Platziere schwedisches inte richtig in Hauptsätzen, Nebensätzen, Fragen, Imperativen und Infinitivgruppen.
+description: Hier siehst du, wo inte in Hauptsätzen, Nebensätzen, Fragen und Aufforderungen steht.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -30,97 +30,80 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Im Hauptsatz folgt <span lang="sv">inte</span> auf das <span lang="sv">finit verb</span> und steht im Nebensatz
-  davor.
-- Folgt ein <span lang="sv">subjekt</span> auf das <span lang="sv">finit verb</span>, steht <span lang="sv">inte</span> nach diesem
-  <span lang="sv">subjekt</span>.
-- Bei zwei Verben steht <span lang="sv">inte</span> zwischen dem <span lang="sv">finit verb</span> und dem nicht-finiten Verb.
+- In einem Hauptsatz steht <span lang="sv">inte</span> hinter dem
+  konjugierten Verb: <span lang="sv">Hon arbetar inte</span>.
+- Nach <span lang="sv">eftersom</span> (weil) steht <span lang="sv">inte</span>
+  meist vor dem konjugierten Verb: <span lang="sv">eftersom hon inte arbetar</span>.
+- Steht ein kurzes Subjektpronomen nach dem Verb, kommt
+  <span lang="sv">inte</span> danach: <span lang="sv">Idag arbetar hon inte</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Die Stellung von schwedischem <span lang="sv">inte</span> hängt vom Satztyp ab. Der zentrale
-Unterschied ist einfach: Im Hauptsatz folgt es normalerweise auf das <span lang="sv">finit verb</span>, im Nebensatz steht es davor. Musst du zunächst zwischen <span lang="sv">inte</span>
-und einem anderen negativen Ausdruck wählen, beginne bei
-[Negation](../../questions-negation/negation/).
+<span lang="sv">Inte</span> bedeutet „nicht“. Vergleiche
+<span lang="sv">Hon arbetar inte</span> (Sie arbeitet nicht) mit
+<span lang="sv">eftersom hon inte arbetar</span> (weil sie nicht arbeitet).
+Andere Wörter für die [Verneinung](../../questions-negation/negation/)
+findest du auf der Übersichtsseite.
 
-## Kernregel
+## Grundregel
 
-Ein einziges Feld deckt beide Satztypen ab. <span lang="sv">inte</span> steht immer im
-selben <span lang="sv">satsadverbial</span>-Feld; was sich verschiebt, ist das <span lang="sv">finit verb</span>. Im
-Hauptsatz besetzt es Position zwei, im Nebensatz bleibt Position zwei leer und
-das Verb folgt auf <span lang="sv">inte</span>:
+Suche das [konjugierte Verb](../../../glossary/#finit-verb), also das
+Verb, das die Zeitform zeigt. In den Beispielen ist das
+<span lang="sv">arbetar</span> oder <span lang="sv">vill</span>.
+<span lang="sv">Inte</span> steht in der Spalte für
+[Satzadverbien](../../../glossary/#satsadverbial).
 
 <SentenceSchema
-	caption="inte im Hauptsatz und im Nebensatz"
-	rowHeader="Satz"
-	columns={[
-		'1 fundament',
-		'2 finit verb',
-		'3 subjekt',
-		'satsadverbial',
-		'infinit verb',
-		'adverbial',
-	]}
+	caption="Inte im Hauptsatz"
+	rowHeader="Aussagesatz"
+	columns={['1 fundament', '2 finit verb', '3 subjekt', 'satsadverbial', 'infinit verb', 'adverbial']}
 	rows={[
-		{ label: 'Hauptsatz', cells: ['Hon', 'arbetar', '', 'inte', '', 'idag.'] },
-		{
-			label: 'Hauptsatz, vorangestellt',
-			cells: ['Idag', 'arbetar', 'hon', 'inte.', '', ''],
-		},
-		{
-			label: 'Hauptsatz, zwei Verben',
-			cells: ['Hon', 'vill', '', 'inte', 'gå', 'hem.'],
-		},
-		{
-			label: 'Nebensatz',
-			cells: ['eftersom', '', 'hon', 'inte', 'arbetar', 'idag.'],
-		},
-		{
-			label: 'Deutsch, Hauptsatz',
-			lang: 'de',
-			cells: ['Sie', 'arbeitet', '', 'heute', '', 'nicht.'],
-		},
-		{
-			label: 'Deutsch, Nebensatz',
-			lang: 'de',
-			cells: ['weil', '', 'sie', 'heute nicht', 'arbeitet.', ''],
-		},
+		{ label: 'Subjekt am Anfang', cells: ['Hon', 'arbetar', '', 'inte', '', 'idag.'] },
+		{ label: 'Zeitangabe am Anfang', cells: ['Idag', 'arbetar', 'hon', 'inte.', '', ''] },
+		{ label: 'Zwei Verben', cells: ['Hon', 'vill', '', 'inte', 'gå', 'hem.'] },
 	]}
 />
 
-Die beiden deutschen Zeilen zeigen beide Seiten der Parallele. Deutsch teilt
-Haupt- und Nebensatz genau wie Schwedisch, schiebt das finite Verb im
-Nebensatz aber ganz ans Ende, während Schwedisch es nur hinter das
-<span lang="sv">satsadverbial</span> verschiebt.
+<SentenceSchema
+	caption="Inte im Nebensatz"
+	rowHeader="Nebensatz"
+	columns={['bisatsinledare', 'subjekt', 'satsadverbial', 'finit verb', 'infinit verb', 'adverbial']}
+	rows={[
+		{ label: 'Grund', cells: ['eftersom', 'hon', 'inte', 'arbetar', '', 'idag'] },
+		{ label: 'Zwei Verben', cells: ['eftersom', 'hon', 'inte', 'vill', 'gå', 'hem'] },
+	]}
+/>
 
 ## Hauptsätze
 
-Im Hauptsatz steht <span lang="sv">inte</span> normalerweise nach dem <span lang="sv">finit verb</span> und nach
-einem <span lang="sv">subjekt</span>, das diesem Verb folgt:
+Im Aussagesatz kommt <span lang="sv">inte</span> nach dem konjugierten
+Verb. Wenn ein unbetontes Subjektpronomen wie <span lang="sv">jag</span>
+hinter dem Verb steht, folgt <span lang="sv">inte</span> auf dieses Pronomen:
 
-- <span lang="sv">Jag <strong>kommer inte</strong> idag.</span>
-- <span lang="sv">Idag <strong>kommer jag inte</strong>.</span>
-- <span lang="sv">Jag <strong>har inte</strong> köpt bilen.</span>
+- <span lang="sv">Jag kommer inte idag.</span>
+- <span lang="sv">Idag kommer jag inte.</span>
 
-Bei einer mehrteiligen Verbgruppe folgt <span lang="sv">inte</span> auf das finite
-Hilfsverb und steht vor dem nicht-finiten Verb:
+Bei einem Subjekt mit Nomen oder Namen sind beide Stellungen möglich:
+<span lang="sv">Idag kommer tåget inte</span> oder
+<span lang="sv">Idag kommer inte tåget</span>.
 
-<p lang="sv">Hon <strong>vill inte gå</strong> hem.</p>
+Bei zwei Verben steht <span lang="sv">inte</span> im üblichen Muster
+vor dem zweiten Verb: <span lang="sv">Hon vill inte gå hem.</span>
 
 ## Nebensätze
 
-Im Nebensatz steht <span lang="sv">inte</span> normalerweise vor dem <span lang="sv">finit verb</span>:
+Im Nebensatz steht <span lang="sv">inte</span> normalerweise vor dem konjugierten Verb:
 
 - <span lang="sv">… eftersom jag <strong>inte kommer</strong> idag.</span>
 - <span lang="sv">… att hon <strong>inte har</strong> köpt bilen.</span>
 - <span lang="sv">… om vi <strong>inte kan</strong> träffas.</span>
 
-Dieser Gegensatz wird in [BIFF](../biff/) zusammengefasst.
+Dieser Gegensatz wird in [Verneinung im Nebensatz (BIFF)](../biff/) zusammengefasst.
 
 ## Fragen
 
-In einer Ja-/Nein-Frage steht zuerst das <span lang="sv">finit verb</span>, dann das <span lang="sv">subjekt</span> und
+In einer Ja-/Nein-Frage steht zuerst das konjugierte Verb, dann das Subjekt und
 dann <span lang="sv">inte</span>:
 
 <p lang="sv">Kommer du inte imorgon?</p>
@@ -164,14 +147,14 @@ Wird der Infinitiv selbst verneint, steht <span lang="sv">inte</span> normalerwe
 	correct="Jag vet att hon inte arbetar idag."
 	lang="sv"
 >
-Setze <span lang="sv">inte</span> nicht allein deshalb nach dem <span lang="sv">finit verb</span>, weil der Satz
-ein ausdrückliches <span lang="sv">subjekt</span> enthält. Entscheide zuerst, ob es sich um einen
+Setze <span lang="sv">inte</span> nicht allein deshalb nach dem konjugierten Verb, weil der Satz
+ein ausdrückliches Subjekt enthält. Entscheide zuerst, ob es sich um einen
 Hauptsatz oder einen Nebensatz handelt.
 </MistakeBox>
 
 <MemoryTip>
-**Hauptsatz:** zuerst <span lang="sv">finit verb</span>, dann <span lang="sv">inte</span>.  
-**Nebensatz:** zuerst <span lang="sv">inte</span>, dann <span lang="sv">finit verb</span>.
+Vergleiche <span lang="sv">hon arbetar inte</span> (sie arbeitet nicht)
+mit <span lang="sv">eftersom hon inte arbetar</span> (weil sie nicht arbeitet).
 </MemoryTip>
 
 <QuickCheck
@@ -185,11 +168,11 @@ Hauptsatz oder einen Nebensatz handelt.
 			answer: '… eftersom hon inte arbetar idag.',
 		},
 		{
-			prompt: 'Verneine die mehrteilige Verbgruppe: Hon vill gå hem.',
+			prompt: 'Füge inte in diesen Satz ein: Hon vill gå hem.',
 			answer: 'Hon vill inte gå hem.',
 		},
 		{
-			prompt: 'Verneine die Ja-/Nein-Frage: Kommer du imorgon?',
+			prompt: 'Füge inte in diese Ja-/Nein-Frage ein: Kommer du imorgon?',
 			answer: 'Kommer du inte imorgon?',
 		},
 	]}

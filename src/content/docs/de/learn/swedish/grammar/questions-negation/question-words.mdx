@@ -34,19 +34,22 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- In einer direkten Frage steht das Fragewort an erster und das
-  <span lang="sv">finit verb</span> an zweiter Stelle: <span lang="sv">Var bor du?</span>
-- Eine indirekte Frage ist ein Nebensatz, daher steht das <span lang="sv">subjekt</span>
-  wieder vor dem Verb: <span lang="sv">Jag vet inte var hon bor.</span>
-- In einer indirekten Frage erhalten <span lang="sv">vem</span> und <span lang="sv">vad</span> ein
-  <span lang="sv">som</span>, wenn sie <span lang="sv">subjekt</span> ihres eigenen Nebensatzes sind.
+- In <span lang="sv">Var bor du?</span> (Wo wohnst du?) steht das Verb
+  nach dem Fragewort und vor dem Subjekt.
+- Innerhalb eines anderen Satzes steht das Subjekt vor dem Verb:
+  <span lang="sv">Jag vet inte var hon bor</span> (Ich weiß nicht, wo sie wohnt).
+- Wenn das Fragewort für das Subjekt steht, folgt in der indirekten
+  Frage <span lang="sv">som</span>: <span lang="sv">Jag vet inte vem som ringde</span>
+  (Ich weiß nicht, wer angerufen hat).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedische Fragewörter beginnen fast alle mit <span lang="sv">v-</span>, was
-sie leicht erkennbar macht. Schwieriger ist die Wortstellung, die sich
-zwischen direkten und indirekten Fragen unterscheidet.
+Mit <span lang="sv">vem</span> fragst du „wer“, mit
+<span lang="sv">var</span> fragst du „wo“. <span lang="sv">Var bor hon?</span>
+heißt „Wo wohnt sie?“. Innerhalb eines anderen Satzes ändert sich die
+Wortstellung: <span lang="sv">Jag vet inte var hon bor</span>
+(Ich weiß nicht, wo sie wohnt).
 
 ## Jetzt anwenden
 
@@ -63,14 +66,16 @@ zwischen direkten und indirekten Fragen unterscheidet.
 | <span lang="sv">varför</span> | einem Grund |
 | <span lang="sv">hur mycket / hur många</span> | Menge oder Anzahl |
 
-<span lang="sv">Vem</span> ist unveränderlich — es gibt keine eigene Objektform,
-sodass sich <span lang="sv">Vem såg du?</span> und <span lang="sv">Vem såg dig?</span>
-nur in der Wortstellung unterscheiden, nicht im Pronomen.
+<span lang="sv">Vem</span> hat in <span lang="sv">Vem såg du?</span>
+(Wen hast du gesehen?) und <span lang="sv">Vem såg dig?</span>
+(Wer hat dich gesehen?) dieselbe Form. In der ersten Frage ist
+<span lang="sv">du</span> das Subjekt. In der zweiten Frage ist
+<span lang="sv">dig</span> das Objekt. Du fragst also, wer dich gesehen hat.
 
 ## Kernregel: direkte Fragen
 
-Steht das Fragewort nicht als <span lang="sv">subjekt</span>, besetzt es das erste
-Satzglied, und das <span lang="sv">finit verb</span> folgt direkt darauf. Vergleiche diesen
+Steht das Fragewort nicht als Subjekt, besetzt es das erste
+Satzglied, und das konjugierte Verb folgt direkt darauf. Vergleiche diesen
 Rahmen mit einer Ja/Nein-Frage:
 
 <SentenceSchema
@@ -84,8 +89,8 @@ Rahmen mit einer Ja/Nein-Frage:
 	]}
 />
 
-Ist das Fragewort selbst das <span lang="sv">subjekt</span>, übernimmt es die
-<span lang="sv">subjekt</span>rolle, und es folgt kein separates <span lang="sv">subjekt</span>:
+Ist das Fragewort selbst das Subjekt, übernimmt es die
+Subjektrolle, und es folgt kein separates Subjekt:
 <span lang="sv">Vem ringde?</span> und <span lang="sv">Vad hände?</span>
 
 <RuleBox title="Kein do-support">
@@ -122,10 +127,10 @@ Für „was für ein/eine" verwendet das Schwedische <span lang="sv">vad för</s
 Siehe [en / ett](../../nouns-articles/en-ett/) für das Genus hinter dieser
 Wahl.
 
-## Indirekte Fragen: keine Inversion
+## Indirekte Fragen
 
-Eine indirekte Frage ist ein Nebensatz. Das <span lang="sv">subjekt</span> steht daher vor
-dem <span lang="sv">finit verb</span>, und ein <span lang="sv">satsadverbial</span> wie <span lang="sv">inte</span> steht
+Eine indirekte Frage ist ein Nebensatz. Das Subjekt steht daher vor
+dem konjugierten Verb, und ein Satzadverb wie <span lang="sv">inte</span> steht
 ebenfalls vor diesem Verb:
 
 <SentenceSchema
@@ -151,25 +156,26 @@ ebenfalls vor diesem Verb:
 - <span lang="sv">Varför kommer hon?</span> → <span lang="sv">Jag förstår inte varför hon kommer.</span>
 
 Siehe [Nebensätze](../../sentence-structure/subordinate-clauses/) für den
-allgemeinen Rahmen von Nebensätzen. [Fragen](../questions/#indirect-yesno-questions-with-om)
+allgemeinen Rahmen von Nebensätzen. [Fragen](../questions/)
 behandelt indirekte Ja/Nein-Fragen mit <span lang="sv">om</span>.
 
-## som einfügen, wenn das Fragewort <span lang="sv">subjekt</span> ist
+## Som nach einem Fragewort für das Subjekt
 
-In einer indirekten Frage erhalten <span lang="sv">vem</span> und <span lang="sv">vad</span> ein
-<span lang="sv">som</span>, wenn sie das <span lang="sv">subjekt</span> ihres eigenen Nebensatzes sind:
+In einer indirekten Frage folgt <span lang="sv">som</span> auf ein
+Fragewort oder eine Frageformulierung, die für das Subjekt steht:
 
-- <span lang="sv">Jag vet inte vem som ringde.</span> — *Ich weiß nicht, wer angerufen
-  hat.*
-- <span lang="sv">Berätta vad som hände!</span> — *Erzähl, was passiert ist!*
+- <span lang="sv">Jag vet inte vem som ringde.</span> — Ich weiß nicht,
+  wer angerufen hat.
+- <span lang="sv">Berätta vad som hände!</span> — Erzähl, was passiert ist!
+- <span lang="sv">Jag undrar vilken bok som ligger på bordet.</span> —
+  Ich frage mich, welches Buch auf dem Tisch liegt.
 
-Sind sie das <span lang="sv">objekt</span>, erscheint kein <span lang="sv">som</span>:
+Hat die indirekte Frage ein anderes Subjekt, entfällt
+<span lang="sv">som</span>:
 
-- <span lang="sv">Jag vet inte vem hon ringde.</span> — *…wen sie angerufen hat.*
-- <span lang="sv">Berätta vad du gjorde!</span> — *…was du getan hast.*
-
-Direkte Fragen brauchen es nicht: <span lang="sv">Vem ringde?</span>,
-<span lang="sv">Vad hände?</span>
+- <span lang="sv">Jag vet inte vem hon ringde.</span> — Ich weiß nicht,
+  wen sie angerufen hat.
+- <span lang="sv">Berätta vad du gjorde!</span> — Erzähl, was du gemacht hast!
 
 ## Direkter Vergleich
 
@@ -201,14 +207,14 @@ Direkte Fragen brauchen es nicht: <span lang="sv">Vem ringde?</span>,
 <MemoryTip>
 Kontrastiere ein Paar, bis es automatisch sitzt:
 <span lang="sv"><strong>Vem som ringde</strong></span> — der Anrufer ist das
-<span lang="sv">subjekt</span>. <span lang="sv"><strong>Vem hon ringde</strong></span> — der Anrufer ist
-jemand anderes. Das zusätzliche <span lang="sv">som</span> markiert das <span lang="sv">subjekt</span>.
+Subjekt. <span lang="sv"><strong>Vem hon ringde</strong></span> — der Anrufer ist
+jemand anderes. Das zusätzliche <span lang="sv">som</span> markiert das Subjekt.
 </MemoryTip>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'var oder vart: ___ går du?',
+			prompt: 'Frag nach dem Ziel: ___ går du?',
 			answer: 'Vart går du?',
 		},
 		{
@@ -216,7 +222,7 @@ jemand anderes. Das zusätzliche <span lang="sv">som</span> markiert das <span l
 			answer: 'Jag vet inte var hon bor.',
 		},
 		{
-			prompt: 'Korrigiere: Jag vet inte vem ringde.',
+			prompt: 'Ergänze die indirekte Frage nach der Person, die angerufen hat: Jag vet inte vem ___ ringde.',
 			answer: 'Jag vet inte vem som ringde.',
 		},
 		{

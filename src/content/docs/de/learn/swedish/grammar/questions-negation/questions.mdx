@@ -1,6 +1,6 @@
 ---
 title: Fragen
-description: Bilde schwedische Ja-/Nein-Fragen und erkenne das gemeinsame Muster direkter Fragen.
+description: So stellst du Ja-/Nein-Fragen und Fragen mit einem Fragewort auf Schwedisch.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,22 +31,24 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Eine Ja-/Nein-Frage beginnt meist mit dem <span lang="sv">finit verb</span>, gefolgt vom <span lang="sv">subjekt</span>: <span lang="sv">Kommer du?</span>
-- Das Schwedische verschiebt das vorhandene <span lang="sv">finit verb</span>; es gibt keine
-  Entsprechung zu englischem *do*.
-- Beginnt eine direkte Frage mit einem Fragewort, das nicht <span lang="sv">subjekt</span> ist, steht
-  dieser Ausdruck zuerst, und danach folgt dasselbe Verb-<span lang="sv">subjekt</span>-Muster.
+- Bei einer Ja-/Nein-Frage steht das konjugierte Verb an erster Stelle:
+  <span lang="sv">Kommer du?</span> (Kommst du?).
+- Bei zwei Verben kommt nur das Verb nach vorne, das die Zeitform zeigt:
+  <span lang="sv">Har hon köpt biljetten?</span> (Hat sie die Fahrkarte gekauft?).
+- In einem anderen Satz beginnt die Frage mit <span lang="sv">om</span>:
+  <span lang="sv">Jag undrar om du kommer</span> (Ich frage mich, ob du kommst).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Verwende eine Ja-/Nein-Frage, wenn die Antwort Bestätigung oder Verneinung
-sein kann. Das finite Verb rückt vor das Subjekt; die Intonation unterstützt
-die Frage, aber die Wortstellung markiert sie bereits.
+Vergleiche <span lang="sv">Du bor här</span> (Du wohnst hier) mit
+<span lang="sv">Bor du här?</span> (Wohnst du hier?). Für eine Frage, die
+man mit „ja“ oder „nein“ beantworten kann, ziehst du das konjugierte Verb
+nach vorne. Hier zeigt <span lang="sv">bor</span> die Zeitform.
 
 ## Jetzt anwenden
 
-Mache aus einer neutralen Aussage eine Ja-/Nein-Frage, indem du das <span lang="sv">finit verb</span>
+Mache aus einer neutralen Aussage eine Ja-/Nein-Frage, indem du das konjugierte Verb
 an den Satzanfang stellst:
 
 - <span lang="sv">Du **bor** här.</span> → <span lang="sv">**Bor** du här?</span>
@@ -67,11 +69,12 @@ an den Satzanfang stellst:
 	]}
 />
 
-Nur das <span lang="sv">finit verb</span> verschiebt sich. Ein Supinum oder Infinitiv bleibt weiter
-hinten im Satz stehen. Zur Stellung und zum pragmatischen Ton von <span lang="sv">inte</span>
-siehe [Stellung von *inte*](../../sentence-structure/inte-placement/).
+In der letzten Zeile zeigt <span lang="sv">har</span> die Zeitform und
+rückt an den Anfang. <span lang="sv">Köpt</span> bleibt nach dem Subjekt.
+Mehr zu Fragen mit „nicht“ steht unter
+[Stellung von inte](../../sentence-structure/inte-placement/).
 
-## Das gemeinsame Muster direkter Fragen
+## Direkte Fragen mit und ohne Fragewort
 
 Eine direkte Frage kann auf zwei Arten beginnen:
 
@@ -149,12 +152,12 @@ ein Hilfsverb oder *be* vorhanden ist.
 	lang="sv"
 >
 Übernimm nicht das englische *do*-Support ins Schwedische. Verschiebe das
-<span lang="sv">finit verb</span>, das die Aussage bereits enthält.
+konjugierte Verb, das die Aussage bereits enthält.
 </MistakeBox>
 
 <MemoryTip>
-Lass bei einer Ja-/Nein-Frage das <span lang="sv">finit verb</span> zuerst fragen: **<span lang="sv">finit verb</span> →
-<span lang="sv">subjekt</span> → Rest**.
+In einer Ja-/Nein-Frage steht das konjugierte Verb am Anfang. Dann
+folgen das Subjekt und der Rest des Satzes.
 </MemoryTip>
 
 <QuickCheck
@@ -170,6 +173,10 @@ Lass bei einer Ja-/Nein-Frage das <span lang="sv">finit verb</span> zuerst frage
 		{
 			prompt: 'Korrigiere die Frage im englischen Stil: Gör ni kommer imorgon?',
 			answer: 'Kommer ni imorgon?',
+		},
+		{
+			prompt: 'Baue Kommer du imorgon? in den Satz ein: Jag undrar …',
+			answer: 'Jag undrar om du kommer imorgon.',
 		},
 	]}
 />

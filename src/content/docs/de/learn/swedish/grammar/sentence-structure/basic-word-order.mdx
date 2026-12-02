@@ -1,6 +1,6 @@
 ---
 title: Grundwortstellung
-description: Baue einen neutralen schwedischen Hauptsatz aus einem verlässlichen subjektinitialen Muster.
+description: Einfacher Satzbau auf Schwedisch am Beispiel „Ich kaufe heute das Auto“.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,29 +31,29 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Im neutralen Hauptsatz lautet die Reihenfolge: <span lang="sv">subjekt</span>,
-  <span lang="sv">finit verb</span>, <span lang="sv">satsadverbial</span>, <span lang="sv">infinit verb</span>,
-  <span lang="sv">objekt</span>, <span lang="sv">adverbial</span>.
-- Eine Satzposition enthält eine **Konstituente**, die aus mehreren Wörtern
-  bestehen kann.
-- Schwedische Verben ändern sich nicht nach Person; die Wortstellung zeigt,
-  wie der Satz organisiert ist.
+- In <span lang="sv">Jag köper bilen idag</span> (Ich kaufe heute das Auto)
+  steht das Subjekt zuerst und das Verb an zweiter Stelle.
+- <span lang="sv">Inte</span> steht nach dem konjugierten Verb:
+  <span lang="sv">Jag köper inte bilen idag</span>.
+- Mehrere Wörter können zusammen ein Satzglied bilden, etwa
+  <span lang="sv">Min nya kollega börjar idag</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedische Wortstellung trägt grammatische Bedeutung. Der nützlichste
-Startpunkt ist der neutrale subjektinitiale Hauptsatz; eigene Seiten behandeln
-Voranstellung, Fragen und Nebensätze.
+In einem einfachen Aussagesatz steht oft das Subjekt zuerst.
+In <span lang="sv">Jag köper bilen idag</span> ist
+<span lang="sv">jag</span> das Subjekt, <span lang="sv">köper</span> das
+Verb und <span lang="sv">bilen</span> das Objekt.
 
-## Kernregel
+## Grundregel
 
-In einem neutralen aussagenden Hauptsatz folgt Schwedisch meist dieser Ordnung:
-
-> **<span lang="sv">subjekt + finit verb + satsadverbial + infinit verb + objekt / predikativ + adverbial</span>**
-
-Lies den Satz als Reihe von Feldern. Das ist das neutrale Schema hinter der
-[V2-Regel](../v2/):
+Ein Hauptsatz kann für sich allein stehen. Beginne mit dem Subjekt und
+dem [konjugierten Verb](../../../glossary/#finit-verb), also dem Verb,
+das die Zeitform zeigt. In <span lang="sv">Jag har inte köpt bilen</span>
+(Ich habe das Auto nicht gekauft) ist das <span lang="sv">har</span>.
+Das zweite Verb, <span lang="sv">köpt</span>, steht nach
+<span lang="sv">inte</span>.
 
 <SentenceSchema
 	caption="Das neutrale Hauptsatzschema"
@@ -85,37 +85,28 @@ Lies den Satz als Reihe von Feldern. Das ist das neutrale Schema hinter der
 	]}
 />
 
-In einem neutralen Satz füllt das <span lang="sv">subjekt</span> selbst Position eins, deshalb
-bleibt Position drei leer. Die deutsche Zeile füllt dieselben Anfangsfelder;
-darum fühlt sich das neutrale Muster vertraut an. Deutsch unterscheidet sich
-später im Satz, wo es nicht-finite Verbformen ganz ans Ende schickt.
+In diesen Beispielen steht das Subjekt schon in der ersten Spalte, darum
+bleibt das spätere Feld frei. Ein Wort wie <span lang="sv">inte</span>
+(nicht) steht in der Spalte für
+[Satzadverbien](../../../glossary/#satsadverbial)
+(<span lang="sv">satsadverbial</span>).
 
-- <span lang="sv">Jag</span> - <span lang="sv">subjekt</span>
-- <span lang="sv">köper</span> - <span lang="sv">finit verb</span>
-- <span lang="sv">inte</span> - <span lang="sv">satsadverbial</span>
-- <span lang="sv">bilen</span> - <span lang="sv">objekt</span>
-- <span lang="sv">idag</span> - Zeitadverbial
+Das Verb ändert sich nicht danach, wer handelt:
+<span lang="sv">Jag arbetar</span> (Ich arbeite) und
+<span lang="sv">Vi arbetar</span> (Wir arbeiten).
 
-Das <span lang="sv">finit verb</span> markiert das Tempus und verankert die Satzstruktur. Schwedische
-Verben ändern sich nicht nach Person:
-
-- <span lang="sv">Jag arbetar.</span> - Ich arbeite.
-- <span lang="sv">Vi arbetar.</span> - Wir arbeiten.
-
-## Eine Konstituente kann mehrere Wörter enthalten
-
-Eine Satzposition wird von einer **Konstituente** besetzt, nicht unbedingt von
-einem einzelnen Wort.
+## Ein Satzglied kann mehrere Wörter enthalten
 
 <p lang="sv">Min nya kollega börjar idag.</p>
 
-Die ganze Nominalphrase <span lang="sv">min nya kollega</span> ist das <span lang="sv">subjekt</span> und
-besetzt die erste Position. Das <span lang="sv">finit verb</span> <span lang="sv">börjar</span> steht deshalb an zweiter Stelle.
+In „Mein neuer Kollege fängt heute an“ bilden alle drei Wörter von
+<span lang="sv">min nya kollega</span> das Subjekt. Das Verb
+<span lang="sv">börjar</span> steht daher an zweiter Stelle.
 
-## Wähle das nächste Muster
+## Andere Satzanfänge
 
 - Wenn etwas anderes als das Subjekt zuerst steht, nutze
-  [Inversion](../inversion/).
+  [Das Subjekt nach dem Verb (Inversion)](../inversion/).
 - Wenn der Satz nach Bestätigung oder fehlender Information fragt, nutze
   [Fragen](../../questions-negation/questions/).
 - Wenn der Satz von einem anderen Satz abhängt, nutze
@@ -140,27 +131,27 @@ verwenden kann und Deutsch spätere Verbteile anders platziert.
 	correct="Jag köper inte bilen idag."
 	lang="sv"
 >
-Stelle im neutralen Hauptsatz das <span lang="sv">finit verb</span> vor das <span lang="sv">satsadverbial</span>.
+Stelle im neutralen Hauptsatz das konjugierte Verb vor das Satzadverb.
 </MistakeBox>
 
 <MemoryTip>
-Beginne mit **wer + <span lang="sv">finit verb</span>** und ergänze dann <span lang="sv">satsadverbial</span>, weitere
-Verbteile, <span lang="sv">objekt</span> und andere Informationen.
+Beginne mit dem Subjekt und dem konjugierten Verb. Dann folgen bei
+Bedarf <span lang="sv">inte</span>, das zweite Verb und die übrigen Angaben.
 </MemoryTip>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Bring die Wörter in einen neutralen Hauptsatz: idag / bilen / jag / köper / inte',
+			prompt: 'Setze das Subjekt an den Anfang und die Zeitangabe ans Ende: idag / bilen / jag / köper / inte',
 			answer: 'Jag köper inte bilen idag.',
 		},
 		{
-			prompt: 'Baue einen neutralen Satz: hon / vill / inte / gå / hem',
+			prompt: 'Bilde einen Aussagesatz mit dem Subjekt am Anfang: hon / vill / inte / gå / hem',
 			answer: 'Hon vill inte gå hem.',
 		},
 		{
-			prompt: 'Welche Position besetzt "min nya kollega" in "Min nya kollega börjar idag"?',
-			answer: 'Position eins, als eine einzige Konstituente.',
+			prompt: 'Bilde einen Satz mit dem ganzen Subjekt am Anfang: börjar / idag / min nya kollega.',
+			answer: 'Min nya kollega börjar idag.',
 		},
 	]}
 />

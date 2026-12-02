@@ -98,6 +98,12 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — D3 brought the German explanations of sentence structure,
+  questions and negation in line with S3. Quality, build and length
+  checks passed, and the examples, sentence tables and self-check
+  answers match the English source. Native German review is pending.
+  Next: V3.
+
 - 2026-12-02 — S3 audited and fixed ten Swedish sentence structure,
   question and negation pages. It corrected the `inte` sentence tables,
   clarified `som` in questions inside other sentences, added bare
