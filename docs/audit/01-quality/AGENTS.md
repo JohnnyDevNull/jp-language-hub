@@ -98,6 +98,12 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — S2 audited and fixed the Swedish grammar index and nine
+  pages on pronouns. Corrected the examples of omitted nouns, plural
+  `vars`, and subject forms after the verb, and added the glossary entry
+  for relative clauses. Quality, build and length checks passed. Next:
+  D2.
+
 - 2026-12-02 — Independent review of S1, D1 and V1 corrected the German
   noun examples and clarified the pronunciation and duration checks and
   the V2 rule.

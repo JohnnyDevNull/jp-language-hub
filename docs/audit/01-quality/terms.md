@@ -26,6 +26,7 @@ belongs in; a term used in several trees is listed once per tree.
 | agent | sv | who does the action in a passive | P0 verb-forms |
 | compound | sv | word built from two words | P0 family-and-relatives |
 | verb particle (`partikel`) | sv | short word that belongs with a verb and can change what it means | S1 from-german |
+| relative clause (`relativsats`) | sv | part of a sentence that adds a detail about a person or thing | S2 relative-pronouns |
 | CEFR levels | all | language levels from A1 (beginner) to C1 | reader feedback, learning path |
 | case | de | form that shows a word's role | P0 dative |
 | dative | de | case for receivers and many prepositions | P0 dative |

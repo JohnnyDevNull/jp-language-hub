@@ -30,8 +30,9 @@ import TagList from '~/components/TagList.astro';
 <KeyTakeaway>
 - Before a noun, the form follows the noun: <span lang="sv">någon</span> for an <span lang="sv">en</span>
   noun, <span lang="sv">något</span> for an <span lang="sv">ett</span> noun, <span lang="sv">några</span> for a plural.
-- Standing alone, <span lang="sv">någon</span> is a person, <span lang="sv">något</span> is a thing, and
-  <span lang="sv">några</span> refers to a plural group.
+- When no noun is named or understood, <span lang="sv">någon</span> means
+  “someone”, <span lang="sv">något</span> means “something” and
+  <span lang="sv">några</span> means “some”.
 - <span lang="sv">ingen</span>, <span lang="sv">inget</span>, and <span lang="sv">inga</span> are the negative forms of
   the same three-way choice.
 </KeyTakeaway>
@@ -39,10 +40,10 @@ import TagList from '~/components/TagList.astro';
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
 Swedish uses <span lang="sv">någon</span>, <span lang="sv">något</span>, and
-<span lang="sv">några</span> for indefinite meaning: “some”, “any”,
-“someone”, or “something”. Their negative forms are
-<span lang="sv">ingen</span>, <span lang="sv">inget</span>, and
-<span lang="sv">inga</span>: “no”, “not any”, “nobody”, or “nothing”.
+<span lang="sv">några</span> when you mean “some” or “any”. For example, <span lang="sv">Har ni några
+lediga rum?</span> means “Do you have any rooms available?” Use
+<span lang="sv">inga</span> to answer “no rooms”: <span lang="sv">Vi har
+inga lediga rum</span>.
 
 ## Core forms
 
@@ -91,10 +92,11 @@ The German meaning is often “kein”, “keine”, or “nicht irgendein”:
 
 <span lang="de">Gibt es hier ein Meer? Nein, es gibt hier kein Meer.</span>
 
-## Standing alone
+## Use without a noun
 
 <span lang="sv">Någon</span> and <span lang="sv">något</span> can also stand
-alone. Then the choice is about person or thing:
+alone. If no particular noun comes to mind, choose by whether you mean
+a person, a thing or several:
 
 | Swedish | Meaning | Example |
 | --- | --- | --- |
@@ -105,23 +107,11 @@ alone. Then the choice is about person or thing:
 | <span lang="sv">några</span> | some / a few people or things | <span lang="sv">Några kom tidigt.</span> |
 | <span lang="sv">inga</span> | none / no people or things | <span lang="sv">Inga kom för sent.</span> |
 
-The plural forms can also replace an understood plural noun:
-<span lang="sv">Jag köpte några</span> (“I bought some”) and
-<span lang="sv">Jag hittade inga</span> (“I found none”).
-
-Compare:
-
-<LanguageComparison title="Someone, a person">
-	<p slot="de">Siehst du jemanden dort?</p>
-	<p slot="en">Do you see anyone there?</p>
-	<p slot="sv">Ser du någon där?</p>
-</LanguageComparison>
-
-<LanguageComparison title="Something, a thing">
-	<p slot="de">Möchtest du etwas zu trinken?</p>
-	<p slot="en">Would you like something to drink?</p>
-	<p slot="sv">Vill du ha något att dricka?</p>
-</LanguageComparison>
+If the noun is clear from the conversation, use its form even after you
+leave it out. To answer <span lang="sv">Hittade du någon nyckel?</span>
+(Did you find a key?), you can say <span lang="sv">Nej, jag hittade ingen</span>
+(No, I didn’t find one). <span lang="sv">Ingen</span> still goes with
+<span lang="sv">nyckel</span>, an en-word.
 
 ## Questions and statements
 
@@ -152,20 +142,33 @@ written informally as <span lang="sv">nån</span>. Likewise,
 Use the standard forms in careful writing unless the tone is intentionally
 informal.
 
-## Fast decision table
+## A summary of the forms
 
 | Context | Choose by | Use |
 | --- | --- | --- |
 | A noun follows | <span lang="sv">en</span>, <span lang="sv">ett</span>, or plural | <span lang="sv">någon</span> / <span lang="sv">något</span> / <span lang="sv">några</span> |
-| A negative noun phrase follows | <span lang="sv">en</span>, <span lang="sv">ett</span>, or plural | <span lang="sv">ingen</span> / <span lang="sv">inget</span> / <span lang="sv">inga</span> |
-| No noun follows | person, thing, or plural group | <span lang="sv">någon</span> = someone, <span lang="sv">något</span> = something, <span lang="sv">några</span> = some / a few |
-| Negative and no noun follows | person, thing, or plural group | <span lang="sv">ingen</span> = nobody, <span lang="sv">inget</span> = nothing, <span lang="sv">inga</span> = none |
+| You mean “no” before a noun | <span lang="sv">en</span>, <span lang="sv">ett</span>, or plural | <span lang="sv">ingen</span> / <span lang="sv">inget</span> / <span lang="sv">inga</span> |
+| A noun is omitted but understood | The form of that noun | <span lang="sv">ingen</span> for <span lang="sv">nyckel</span> |
+| No particular noun is understood | person, thing, or plural group | <span lang="sv">någon</span> = someone, <span lang="sv">något</span> = something, <span lang="sv">några</span> = some / a few |
+| You mean “no” and no particular noun is understood | person, thing, or plural group | <span lang="sv">ingen</span> = nobody, <span lang="sv">inget</span> = nothing, <span lang="sv">inga</span> = none |
 
-This page owns the forms and their noun-phrase agreement. For the broader
-choice between clause negation, a negative noun phrase, and a negative adverb,
-use [Negation](../../questions-negation/negation/).
+For the difference between <span lang="sv">ingen</span> and words like
+<span lang="sv">inte</span> or <span lang="sv">aldrig</span>, see
+[Negation](../../questions-negation/negation/).
 
-## Common mistakes
+## Direct comparison
+
+<LanguageComparison title="Someone, a person">
+	<p slot="de">Siehst du jemanden dort?</p>
+	<p slot="en">Do you see anyone there?</p>
+	<p slot="sv">Ser du någon där?</p>
+</LanguageComparison>
+
+<LanguageComparison title="Something, a thing">
+	<p slot="de">Möchtest du etwas zu trinken?</p>
+	<p slot="en">Would you like something to drink?</p>
+	<p slot="sv">Vill du ha något att dricka?</p>
+</LanguageComparison>
 
 <MistakeBox title="Common mistakes">
 	- ❌ <span lang="sv">något kyrka</span>
@@ -174,15 +177,13 @@ use [Negation](../../questions-negation/negation/).
 	  ✅ <span lang="sv">något hav</span>
 	- ❌ <span lang="sv">ingen lediga rum</span>
 	  ✅ <span lang="sv">inga lediga rum</span>
-	- ❌ Choosing <span lang="sv">någon</span> and <span lang="sv">något</span>
-	  by person or thing when a noun follows. Before a noun, choose by
-	  <span lang="sv">en</span>, <span lang="sv">ett</span>, or plural.
+	- Choose the form by the noun when a noun is named or understood.
 </MistakeBox>
 
 <MemoryTip title="Noun or no noun?">
 If a noun follows, check whether it is an <span lang="sv">en</span> noun, an
-<span lang="sv">ett</span> noun, or plural. If no noun follows, ask whether
-you mean a person, a thing, or a plural group.
+<span lang="sv">ett</span> noun, or plural. If the noun is left out, keep the same form when it is understood.
+Otherwise ask whether you mean a person, a thing or several.
 </MemoryTip>
 
 <QuickCheck
@@ -192,7 +193,7 @@ you mean a person, a thing, or a plural group.
 			answer: 'Finns det något hav här?',
 		},
 		{
-			prompt: 'Answer negatively: Har ni några lediga rum?',
+			prompt: 'Complete the reply to Har ni några lediga rum?: Nej, vi har ___ lediga rum.',
 			answer: 'Nej, vi har inga lediga rum.',
 		},
 		{
@@ -200,7 +201,7 @@ you mean a person, a thing, or a plural group.
 			answer: 'Jag ser någon där.',
 		},
 		{
-			prompt: 'Complete without repeating the noun: Jag köpte ___. (some)',
+			prompt: 'You bought some tomatoes. Leave out tomater: Jag köpte ___.',
 			answer: 'Jag köpte några.',
 		},
 	]}

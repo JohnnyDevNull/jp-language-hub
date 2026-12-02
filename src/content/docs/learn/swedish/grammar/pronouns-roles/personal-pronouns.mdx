@@ -1,6 +1,6 @@
 ---
 title: Personal pronouns
-description: Choose Swedish subject and object pronouns for people and things without importing a German noun-case system.
+description: Choose forms such as jag or mig, hon or henne, and de or dem for people and things.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -28,9 +28,9 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use the subject form for who performs or experiences the clause:
+- Use the subject form for who does something or is being described:
   <span lang="sv">hon kommer</span>.
-- Use the object form after a verb or preposition: <span lang="sv">jag ser henne</span>,
+- Use the object form for the person you see, call or talk to: <span lang="sv">jag ser henne</span>,
   <span lang="sv">med henne</span>.
 - Written <span lang="sv">de</span> and <span lang="sv">dem</span> are normally both pronounced
   <span lang="sv">dom</span>.
@@ -38,15 +38,16 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish personal pronouns change mainly according to subject or object role.
-This is a compact form-and-role lookup, not a Swedish version of the productive
-German nominative–accusative–dative noun system.
+Personal pronouns stand in for names and things. In <span lang="sv">Hon väntar</span>
+(she is waiting), <span lang="sv">hon</span> is the subject. In
+<span lang="sv">Jag ser henne</span> (I see her), <span lang="sv">henne</span>
+is the object.
 
 ## Use this now
 
 | Role | Ask | Example |
 | --- | --- | --- |
-| subject | Who performs or experiences the clause? | <span lang="sv">Hon väntar.</span> |
+| subject | Who does something or is being described? | <span lang="sv">Hon väntar.</span> |
 | object | Who or what does the action affect? | <span lang="sv">Jag ser henne.</span> |
 | after a preposition | Which form follows words such as <span lang="sv">med</span> or <span lang="sv">till</span>? | <span lang="sv">med henne</span> |
 
@@ -78,7 +79,11 @@ normal singular default in modern Swedish.
 - <span lang="sv">De väntar på oss.</span> — They are waiting for us.
 - <span lang="sv">Vi åker med dem.</span> — We travel with them.
 
-Prepositions take the object form: <span lang="sv">med mig</span>, <span lang="sv">till dig</span>,
+A subject keeps its form when it follows the verb: <span lang="sv">Kommer
+hon?</span> (Is she coming?) and <span lang="sv">Idag kommer hon</span>
+(She is coming today).
+
+After a preposition, use the object form: <span lang="sv">med mig</span>, <span lang="sv">till dig</span>,
 <span lang="sv">från henne</span>.
 
 ## Referring to things
@@ -97,6 +102,9 @@ This reference use is separate from demonstrative phrases such as
 In standard writing, use <span lang="sv">de</span> as subject and <span lang="sv">dem</span> as object:
 <span lang="sv">De såg oss</span>; <span lang="sv">vi såg dem</span>. In speech, both are normally
 pronounced <span lang="sv">dom</span>, and <span lang="sv">dom</span> also appears in informal writing.
+Before a part starting with <span lang="sv">som</span>, both forms can
+sometimes work. The simple subject and object examples above give you the
+basic pattern.
 
 ## Direct comparison
 
@@ -106,8 +114,9 @@ pronounced <span lang="sv">dom</span>, and <span lang="sv">dom</span> also appea
 	<p slot="sv">med henne</p>
 </LanguageComparison>
 
-German has a broader productive case system across articles, adjectives, and
-nouns. Swedish keeps the subject–object contrast mainly in personal pronouns.
+German also changes articles and other words depending on their job in
+the sentence. In Swedish the difference between subject and object forms
+shows up mainly in personal pronouns.
 
 <MistakeBox title="Common mistakes">
 - <span lang="sv">❌ med jag</span> → <span lang="sv">✅ med mig</span>
@@ -125,7 +134,7 @@ vi–oss, de–dem</strong></span>.
 		{ prompt: 'Replace Anna: Anna kommer.', answer: 'Hon kommer.' },
 		{ prompt: 'Replace Erik: Jag ser Erik.', answer: 'Jag ser honom.' },
 		{ prompt: 'Correct this: Hon reser med jag.', answer: 'Hon reser med mig.' },
-		{ prompt: 'Choose de or dem: ___ hjälper ___.', answer: 'De hjälper dem.' },
+		{ prompt: 'Use de and dem once each: ___ hjälper ___.', answer: 'De hjälper dem.' },
 	]}
 />
 

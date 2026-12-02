@@ -30,18 +30,19 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">Man</span> is the general subject, with object <span lang="sv">en</span>, genitive
-  <span lang="sv">ens</span>, and reflexive possessive <span lang="sv">sin / sitt / sina</span>.
+- <span lang="sv">Man</span> is the subject when you mean people in general. Use <span lang="sv">en</span>
+  for the object and <span lang="sv">ens</span> for “one’s”.
 - <span lang="sv">Varandra</span> means *each other*. It is never a subject, but it can be a
   verb object or follow a preposition.
-- <span lang="sv">Var sin</span> and <span lang="sv">var sitt</span> mean one each, and follow the gender of
-  the thing possessed.
+- <span lang="sv">Var sin</span> and <span lang="sv">var sitt</span> mean “one each”.
+  With a plural noun, use <span lang="sv">var sina</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-This page collects the pronouns Swedish uses to talk about people in general
-and about people in relation to each other.
+To say people are allowed to do something, you can start with
+<span lang="sv">Man får</span> (“You may” or “One may”). To say that
+two people help each other, use <span lang="sv">De hjälper varandra</span>.
 
 ## man for general statements
 
@@ -52,19 +53,17 @@ pronouns: it makes a statement about people in general without naming anyone.
 - <span lang="sv">Så säger man i Sverige.</span> — *That is what people say in
   Sweden.*
 
-English has no single equivalent, which is why English speakers tend to reach
-for a passive instead. In Swedish, <span lang="sv">man</span> is often the more
-natural choice.
+English often uses “you” or “people”. “One” works too, especially in
+formal writing.
 
-<span lang="sv">Man</span> has an object form, a genitive form, and a separate reflexive
-possessive:
+The form changes with its job in the sentence:
 
 | Function | Form | Example |
 | --- | --- | --- |
 | subject | <span lang="sv">man</span> | <span lang="sv">Man vet aldrig.</span> |
 | object | <span lang="sv">en</span> | <span lang="sv">Det gör en glad.</span> |
-| genitive / ordinary possessive | <span lang="sv">ens</span> | <span lang="sv">Det påverkar ens hälsa.</span> |
-| reflexive possessive | <span lang="sv">sin / sitt / sina</span> | <span lang="sv">Man måste ta sitt ansvar.</span> |
+| ordinary possessive (“one’s”) | <span lang="sv">ens</span> | <span lang="sv">Det påverkar ens hälsa.</span> |
+| possessive pointing back to the subject | <span lang="sv">sin / sitt / sina</span> | <span lang="sv">Man måste ta sitt ansvar.</span> |
 
 Use <span lang="sv">ens</span> for general “one's” possession when the possessor is not the
 subject owning something inside that same clause. When <span lang="sv">man</span> is the
@@ -75,14 +74,15 @@ subject and the possession points back to it, use the reflexive
 <RuleBox title="Do not confuse man with a noun">
 	<span lang="sv">Man</span> as a pronoun is unstressed and never takes an
 	article. <span lang="sv">En man</span> with an article is the noun *a man*.
-	Only the article and the stress separate them.
+	The noun also has other forms: <span lang="sv">mannen</span> (the man)
+	and <span lang="sv">män</span> (men).
 </RuleBox>
 
 ## varandra for "each other"
 
-<span lang="sv">Varandra</span> is invariable and never acts as a subject. It can be the
-object of a verb or the complement after a preposition. Its genitive is
-<span lang="sv">varandras</span>:
+<span lang="sv">Varandra</span> has the same form after a verb or
+a preposition. It cannot be the subject. Use
+<span lang="sv">varandras</span> for “each other’s”:
 
 - <span lang="sv">De hjälper varandra.</span> — *They help each other.*
 - <span lang="sv">De talar med varandra.</span> — *They talk to each other.*
@@ -96,23 +96,21 @@ instead:
   varandra varje vecka.</span>
 - <span lang="sv">Vi ses!</span>
 
-See [passive](../../verb-patterns-voice/passive/) for that
-<span lang="sv">-s</span>.
-
-Because <span lang="sv">varandra</span> is an <span lang="sv">objekt</span>, it may still be fronted under the V2
-rule: <span lang="sv">Varandra hjälper de</span> is marked but grammatical (“Each other is
-who they help”). Front position does not turn it into the <span lang="sv">subjekt</span>.
+The same <span lang="sv">-s</span> ending can have other meanings. Read
+about [verbs ending in -s](../../verb-patterns-voice/passive/).
 
 ## var sin: one each
 
 <span lang="sv">Var sin</span> and <span lang="sv">var sitt</span> — also
 written <span lang="sv">varsin</span> and <span lang="sv">varsitt</span> —
-mean that each person has one of their own. The form follows the gender of the
-thing possessed:
+mean that each person has one of their own. Use <span lang="sv">var sina</span>
+when each person has several:
 
 - <span lang="sv">De fick var sin bok.</span> — *They each got a book.*
 - <span lang="sv">Barnen har var sitt rum.</span> — *The children each have
   their own room.*
+- <span lang="sv">De packade var sina väskor.</span> — *They each packed
+  their own bags.*
 
 ## varje, var och en, and alla
 
@@ -139,8 +137,7 @@ Adding <span lang="sv">som helst</span> to a question word gives the
 | <span lang="sv">var som helst</span> | anywhere |
 | <span lang="sv">hur som helst</span> | anyhow, in any case |
 
-<span lang="sv">Hur som helst</span> is also a very common discourse marker
-meaning *anyway*.
+<span lang="sv">Hur som helst</span> can also mean “anyway” when you return to your main point.
 
 ## Direct comparison
 
@@ -156,10 +153,8 @@ meaning *anyway*.
 	<p slot="sv">De hjälper varandra.</p>
 </LanguageComparison>
 
-German has the same <span lang="de">man</span>; English has to choose between
-*you*, *people*, or a passive.
-
-## Common mistakes
+German also uses <span lang="de">man</span>. English has several choices,
+including “you”, “people” and “one”.
 
 <MistakeBox title="Common mistakes">
 	- ❌ <span lang="sv">Man måste ta hans ansvar.</span>
@@ -188,7 +183,7 @@ come free once those are secure.
 			answer: 'Man måste ta sitt ansvar.',
 		},
 		{
-			prompt: 'Say that they help each other.',
+			prompt: 'They help each other: De hjälper ___.',
 			answer: 'De hjälper varandra.',
 		},
 		{

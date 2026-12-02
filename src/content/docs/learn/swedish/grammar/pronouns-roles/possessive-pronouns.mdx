@@ -29,7 +29,7 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- The possessed noun decides the form: <span lang="sv">min bil</span>, <span lang="sv">mitt hus</span>,
+- Choose the group of forms by whose it is. With “my”, the noun tells you whether to use <span lang="sv">min bil</span>, <span lang="sv">mitt hus</span>,
   <span lang="sv">mina böcker</span>.
 - <span lang="sv">hans</span>, <span lang="sv">hennes</span>, <span lang="sv">hens</span>, and <span lang="sv">deras</span> never
   change form.
@@ -39,22 +39,22 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish possessive pronouns often change form according to what is possessed.
-For many forms, the choice is the same pattern learners already know from
-<span lang="sv">en</span> nouns, <span lang="sv">ett</span> nouns, and plural
-nouns.
+A possessive tells you whose something is. Choose <span lang="sv">min bil</span>
+for “my car” and <span lang="sv">din bil</span> for “your car”. Once you
+know whose it is, check whether you are talking about an en-word, an ett-word
+or several things.
 
 ## Use this now
 
 | What you need | Choose by | Example |
 | --- | --- | --- |
-| a form before a noun | the gender or number of the possessed noun | <span lang="sv">min bil, mitt hus, mina böcker</span> |
-| a form without a following noun | the understood thing's gender or number | <span lang="sv">Bilen är min. Huset är mitt.</span> |
-| a third-person subject's own thing | the separate subject-reflexive rule | <span lang="sv">Anna tar sin jacka.</span> |
+| a form before a noun | whether the noun is an en-word, an ett-word or plural | <span lang="sv">min bil, mitt hus, mina böcker</span> |
+| a form without a following noun | the noun you would use if you named the thing | <span lang="sv">Bilen är min. Huset är mitt.</span> |
+| someone’s own thing | whether it belongs to the subject | <span lang="sv">Anna tar sin jacka.</span> |
 
 ## Core pattern
 
-Choose the possessive form from the noun that follows:
+Choose the row by whose it is and the column by which noun follows.
 
 | Possessor | <span lang="sv">en</span> noun | <span lang="sv">ett</span> noun | Plural noun |
 | --- | --- | --- | --- |
@@ -76,21 +76,14 @@ Some Swedish possessives do not change for <span lang="sv">en</span>,
 | gender-neutral singular | <span lang="sv">hens</span> | <span lang="sv">hens bil</span>, <span lang="sv">hens hus</span>, <span lang="sv">hens böcker</span> |
 | they | <span lang="sv">deras</span> | <span lang="sv">deras bil</span>, <span lang="sv">deras hus</span>, <span lang="sv">deras böcker</span> |
 
-These forms point to a possessor, but they do not show whether the possessed
-thing is an <span lang="sv">en</span> noun, an <span lang="sv">ett</span> noun,
-or plural.
+## The noun after a possessive
 
-## Forms that change with the possessed noun
+Use the noun form you would use for “a car” or “cars”, without
+<span lang="sv">en</span> or <span lang="sv">ett</span>. For example,
+<span lang="sv">min bil</span> uses <span lang="sv">bil</span> (car),
+and <span lang="sv">mina bilar</span> uses <span lang="sv">bilar</span> (cars).
 
-The changing possessives follow the same en-word, ett-word, and plural pattern:
-
-| Noun type | My | Your | Our | Your (plural) |
-| --- | --- | --- | --- | --- |
-| <span lang="sv">en</span> noun | <span lang="sv">min jacka</span> | <span lang="sv">din jacka</span> | <span lang="sv">vår jacka</span> | <span lang="sv">er jacka</span> |
-| <span lang="sv">ett</span> noun | <span lang="sv">mitt rum</span> | <span lang="sv">ditt rum</span> | <span lang="sv">vårt rum</span> | <span lang="sv">ert rum</span> |
-| Plural noun | <span lang="sv">mina skor</span> | <span lang="sv">dina skor</span> | <span lang="sv">våra skor</span> | <span lang="sv">era skor</span> |
-
-## Standing alone
+## Use without a noun
 
 The possessive can replace the whole noun phrase. Its form still reflects the
 understood noun:
@@ -107,8 +100,8 @@ stay unchanged here too: <span lang="sv">Bilen är hennes</span>, <span lang="sv
 With a third-person subject, first decide whether the thing belongs to that
 same subject. If it does, Swedish normally uses <span lang="sv">sin, sitt,</span> or
 <span lang="sv">sina</span>; otherwise it uses <span lang="sv">hans, hennes, hens,</span> or <span lang="sv">deras</span>.
-The full [*sin, sitt, sina*](../sin-sitt-sina/) reference owns that meaning,
-the clause boundary, and the detailed contrast.
+[<span lang="sv">Sin, sitt, sina</span>](../sin-sitt-sina/) explains
+who owns the thing when several people appear in the sentence.
 
 ## Direct comparison
 
@@ -137,8 +130,6 @@ The German and English third-person examples can be ambiguous without context.
 Swedish uses the separate subject-reflexive system when the jacket belongs to
 Anna herself.
 
-## Common mistakes
-
 <MistakeBox title="Common mistakes">
 	- ❌ <span lang="sv">mitt bil</span>
 	  ✅ <span lang="sv">min bil</span>
@@ -151,7 +142,7 @@ Anna herself.
 	  that is owned.
 </MistakeBox>
 
-<MemoryTip title="The possessed noun decides">
+<MemoryTip title="Whose thing is it?">
 In <span lang="sv">min bil</span>, <span lang="sv">mitt hus</span>, and <span lang="sv">mina böcker</span>, the possessor
 is always “I”. The form changes because the possessed thing changes.
 </MemoryTip>

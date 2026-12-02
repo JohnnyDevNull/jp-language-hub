@@ -27,29 +27,29 @@ import LanguageComparison from '~/components/LanguageComparison.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
-import RuleBox from '~/components/RuleBox.astro';
+import SentenceSchema from '~/components/SentenceSchema.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">Som</span> is invariable and covers people and things, as subject and as
-  object.
+- <span lang="sv">Som</span> keeps the same form for people and things.
 - A preposition does not stand before <span lang="sv">som</span>; ordinary Swedish leaves it
 	  late in the relative clause, often at the end.
-- <span lang="sv">Vilket</span> refers back to a whole clause, and <span lang="sv">vars</span> is the
-  formal *whose*.
+- <span lang="sv">Vilket</span> can mean “which” when it points back to a whole statement.
+  <span lang="sv">Vars</span> means “whose”.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Swedish relative clauses are easier than German ones: the relative pronoun does
-not change with gender, number, or case. In almost every everyday sentence the
-word is <span lang="sv">som</span>.
+A [relative clause](../../../glossary/#relativsats) adds a detail about a person or thing. In
+<span lang="sv">Boken **som jag läste** var bra</span> (The book **that I
+read** was good), the detail tells you which book was good. In everyday
+Swedish, <span lang="sv">som</span> usually introduces that detail.
 
 ## som is the default
 
-<span lang="sv">Som</span> is invariable. It works for people and things, and
-as both subject and object of the relative clause:
+<span lang="sv">Som</span> keeps the same form for people and things. It can stand for the
+subject, as in the first example, or the object, as in the other two:
 
 - <span lang="sv">Mannen som bor här heter Erik.</span> — *The man who lives
   here is called Erik.*
@@ -63,11 +63,90 @@ Compare the German equivalents, which change form:
 <span lang="de">das Buch, **das** ich gelesen habe</span>. Swedish keeps
 <span lang="sv">som</span> in both.
 
-## The preposition normally stays late
+## Where the preposition goes
 
-This is the rule that German speakers need most. <span lang="sv">Som</span> does not follow a
+<span lang="sv">Som</span> does not follow a
 preposition. In ordinary Swedish, the preposition stays late in the relative
 clause, often at the end:
+
+## When you can leave som out
+
+If the detail tells you which person or thing you mean, you can usually
+leave out <span lang="sv">som</span> when something else is the subject
+of the relative clause:
+
+- <span lang="sv">Boken (som) jag läste var bra.</span>
+
+Here <span lang="sv">jag</span> is the subject of the relative clause.
+When <span lang="sv">som</span> stands for the subject itself, keep it:
+
+- <span lang="sv">Mannen som bor här</span> — not
+  <span lang="sv">❌ Mannen bor här</span>, which is a different sentence
+  entirely.
+
+## Vilket can refer to a whole statement
+
+Use <span lang="sv">vilket</span> for “which” when “which” means the
+whole thing that just happened:
+
+- <span lang="sv">Han kom för sent, vilket irriterade alla.</span> — *He
+  arrived late, which annoyed everyone.*
+- <span lang="sv">Det regnade hela veckan, vilket vi inte hade väntat oss.</span>
+
+Note that German normally uses <span lang="de">was</span> here, not a form of
+<span lang="de">welcher</span>.
+
+In more formal writing, you can also put a preposition before
+<span lang="sv">vilken</span> (en-word), <span lang="sv">vilket</span>
+(ett-word) or <span lang="sv">vilka</span> (plural). For example,
+<span lang="sv">ett problem för vilket det inte finns någon lösning</span>
+means “a problem for which there is no solution”.
+
+## vars for "whose"
+
+<span lang="sv">Vars</span> tells you whose something is:
+
+- <span lang="sv">en författare vars böcker jag älskar</span> — *an author
+  whose books I love*
+
+Use <span lang="sv">vars</span> for one person or several:
+<span lang="sv">de författare vars böcker jag älskar</span> means
+“the authors whose books I love”. <span lang="sv">Vilkas</span> is a more
+formal alternative in the plural.
+
+## där and dit for places
+
+For a place, <span lang="sv">där</span> often replaces
+<span lang="sv">som … i</span>, and <span lang="sv">dit</span> covers
+direction:
+
+- <span lang="sv">staden där jag bor</span> = <span lang="sv">staden som jag
+  bor i</span>
+- <span lang="sv">staden dit jag flyttade</span> — *the city I moved to*
+
+## Word order inside the relative clause
+
+In this part of the sentence, put <span lang="sv">inte</span> (not) or
+<span lang="sv">aldrig</span> (never) before the conjugated verb.
+
+<SentenceSchema
+	caption="Negation in a relative clause"
+	rowHeader="What the clause describes"
+	columns={['bisatsinledare', 'subjekt', 'satsadverbial', 'finit verb', 'adverbial']}
+	rows={[
+		{ label: 'Mannen', cells: ['som', '', 'inte', 'bor', 'här'] },
+		{ label: 'Boken', cells: ['som', 'jag', 'aldrig', 'läste', ''] },
+	]}
+/>
+
+In the first row, <span lang="sv">som</span> stands for the man and does
+the job of the subject.
+
+See [Subordinate clauses](../../sentence-structure/subordinate-clauses/) for the
+general clause frame and [Negation in subordinate clauses (BIFF)](../../sentence-structure/biff/)
+for the position of <span lang="sv">inte</span>.
+
+## Direct comparison
 
 <LanguageComparison title="In the house">
 	<p slot="de">das Haus, in dem ich wohne</p>
@@ -89,83 +168,6 @@ clause, often at the end:
 
 English often puts the preposition at the end in the same way; German moves it
 to the front with the relative pronoun.
-
-<RuleBox title="Rule">
-	Do not write a preposition directly before <span lang="sv">som</span>. In the ordinary
-	pattern, put it late in the relative clause, often at the end:
-	<span lang="sv">❌ huset i som jag bor</span>,
-	<span lang="sv">✅ huset som jag bor i</span>.
-</RuleBox>
-
-## som can be dropped as an object
-
-When <span lang="sv">som</span> is the **object** of the relative clause, it
-may be left out, just as English can drop *that*:
-
-- <span lang="sv">Boken (som) jag läste var bra.</span>
-
-When it is the **subject**, it must stay:
-
-- <span lang="sv">Mannen som bor här</span> — not
-  <span lang="sv">❌ Mannen bor här</span>, which is a different sentence
-  entirely.
-
-## vilket refers to a whole clause
-
-<span lang="sv">Vilken / vilket / vilka</span> is the inflected relative
-pronoun. In modern everyday Swedish you mainly need one of its uses:
-<span lang="sv">vilket</span> referring back to an entire preceding clause,
-where English uses *which*:
-
-- <span lang="sv">Han kom för sent, vilket irriterade alla.</span> — *He
-  arrived late, which annoyed everyone.*
-- <span lang="sv">Det regnade hela veckan, vilket vi inte hade väntat oss.</span>
-
-Note that German normally uses <span lang="de">was</span> here, not a form of
-<span lang="de">welcher</span>.
-
-After a preposition, <span lang="sv">vilken</span> is the form that is
-grammatically possible, but the result is formal and written:
-<span lang="sv">ett problem för vilket det inte finns någon lösning</span>. In
-speech, restructure the sentence instead.
-
-## vars for "whose"
-
-<span lang="sv">Vars</span> is the genitive relative pronoun. It is
-invariable, takes no article after it, and belongs to a somewhat formal
-register:
-
-- <span lang="sv">en författare vars böcker jag älskar</span> — *an author
-  whose books I love*
-
-With a plural antecedent, formal Swedish uses <span lang="sv">vilkas</span>.
-In everyday speech, people usually avoid both and rebuild the sentence with
-<span lang="sv">som</span> and a possessive.
-
-## där and dit for places
-
-For a place, <span lang="sv">där</span> often replaces
-<span lang="sv">som … i</span>, and <span lang="sv">dit</span> covers
-direction:
-
-- <span lang="sv">staden där jag bor</span> = <span lang="sv">staden som jag
-  bor i</span>
-- <span lang="sv">staden dit jag flyttade</span> — *the city I moved to*
-
-## Word order inside the relative clause
-
-A relative clause is a subordinate clause, so it follows the subordinate-clause
-pattern: <span lang="sv">inte</span> and similar adverbs come **before** the
-verb.
-
-- <span lang="sv">Mannen som inte bor här</span>
-- <span lang="sv">Boken som jag aldrig läste</span>
-
-See [Subordinate clauses](../../sentence-structure/subordinate-clauses/) for the
-general clause frame and [BIFF](../../sentence-structure/biff/) for the narrower
-sentence-adverb position.
-
-## Common mistakes
 
 <MistakeBox title="Common mistakes">
 	- ❌ <span lang="sv">huset i som jag bor</span>
@@ -195,7 +197,7 @@ clause.
 			answer: 'huset som jag bor i',
 		},
 		{
-			prompt: 'Join: Han kom för sent. Det irriterade alla.',
+			prompt: 'Join with vilket: Han kom för sent. Det irriterade alla.',
 			answer: 'Han kom för sent, vilket irriterade alla.',
 		},
 		{

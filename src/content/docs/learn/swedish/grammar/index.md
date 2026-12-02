@@ -1,58 +1,53 @@
 ---
 title: Grammar
-description: Canonical grammar explanations for Swedish.
+description: Find examples and rules for building Swedish sentences and choosing the right word forms.
 metaLanguage: en
 grammarLanguage: sv
 tags:
   - grammar
 ---
 
-Grammar topics are organized by grammatical function. Each reference explains
-the Swedish rule and contrasts it with German and English wherever the
-comparison helps explain why the rule looks the way it does.
+Start with the question you need to answer. For example, if you want to say
+“my house”, look under pronouns for <span lang="sv">mitt hus</span>. The
+examples show how Swedish, German and English express the same idea.
 
 ## Find the rule you need
 
 - Building or checking a Swedish sentence? Start with
-  [Sentence Structure](./sentence-structure/) for main-clause order, V2,
-  inversion, subordinate clauses, and the position of *inte*.
+  [Sentence structure](./sentence-structure/) for putting the verb and <span lang="sv">inte</span> (not) in the right place.
 - Asking a question or making a sentence negative? Use
-  [Questions & Negation](./questions-negation/) before choosing a question
+  [Questions and negation](./questions-negation/) before choosing a question
   word, yes/no question shape, or negation pattern.
-- Choosing noun forms? Go to [Nouns & Articles](./nouns-articles/) for
-  *en*/*ett*, definite forms, plurals, and possession.
+- Choosing noun forms? Go to [Nouns and articles](./nouns-articles/) for choosing <span lang="sv">en</span> or <span lang="sv">ett</span> and saying “the book”, “books” or “Anna’s book”.
 - Choosing who does what to whom? Use
-  [Pronouns & Roles](./pronouns-roles/) for personal, possessive, reflexive,
+  [Pronouns and roles](./pronouns-roles/) for personal, possessive, reflexive,
   relative, and indefinite pronouns.
 - Placing an event in time? Start with
-  [Verbs & Time Forms](./verbs-time-forms/) for verb forms, tense
-  perspectives, present, preterite, perfect, and future forms.
+  [Verbs and time forms](./verbs-time-forms/) for saying what happens now, what happened before and what will happen next.
 - Describing people, things, or actions? Use
-  [Adjectives & Adverbs](./adjectives-adverbs/) for agreement, comparison, and
-  adverb choices.
-- Connecting ideas, places, time, and fixed phrases? Go to
-  [Prepositions & Function Words](./prepositions-function-words/) for
-  prepositions, *där-*/*här-* adverbs, and connectors.
+  [Adjectives and adverbs](./adjectives-adverbs/) for matching forms to a noun and saying “warmer” or “more quickly”.
+- Connecting ideas, places, time, or looking up a fixed phrase? Go to
+  [Prepositions and function words](./prepositions-function-words/) for
+  words like “in”, “therefore” and “because”.
 
-## Swedish-specific deeper shelves
+## More about verbs and linking ideas
 
 - Need verb groups, particles, modal verbs, passive, active/passive choices, or
-  commands? Use [Verb Patterns & Voice](./verb-patterns-voice/).
+  commands? Use [Verb patterns and voice](./verb-patterns-voice/).
 - Need conditions, polite distance, or reported information? Use
-  [Mood, Politeness & Reports](./mood-politeness-reports/). For production
+  [Mood, politeness and reports](./mood-politeness-reports/). For production
   examples, compare [polite requests](../sentence-patterns/polite-requests/)
   and
   [conditions and consequences](../sentence-patterns/conditions-and-consequences/).
 
-## Practical entry paths
+## Practice and review
 
-- Follow the [Learning Path](../learning-path/) when you want an ordered route
+- Follow the [Learning path](../learning-path/) when you want an ordered route
   through the references.
-- Use [Sentence Patterns](../sentence-patterns/) when you want something you
+- Use [Sentence patterns](../sentence-patterns/) when you want something you
   can say before reading the whole rule.
-- Use [Vocabulary](../vocabulary/) when the problem is a word domain rather
-  than a grammar rule.
-- Check [Common Mistakes](../common-mistakes/) when German or English is
+- Use [Vocabulary](../vocabulary/) to look up words by topic, such as food or family.
+- Check [Common mistakes](../common-mistakes/) when German or English is
   pulling your Swedish sentence in the wrong direction.
-- Use [Cheat Sheets](../cheat-sheets/) for compact lookup after you already
+- Use [Cheat sheets](../cheat-sheets/) for compact lookup after you already
   know which rule you need.

@@ -32,14 +32,16 @@ import TagList from '~/components/TagList.astro';
   to the subject of the same clause.
 - Third-person subjects use <span lang="sv">sig</span>: <span lang="sv">hon tvättar sig</span>,
   <span lang="sv">de skyndar sig</span>.
-- Reflexive possession belongs to <span lang="sv">sin, sitt, sina</span>; reciprocal meaning
-  belongs to <span lang="sv">varandra</span>.
+- Use <span lang="sv">sin, sitt, sina</span> to talk about someone’s own
+  things, and <span lang="sv">varandra</span> for “each other”.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-A reflexive pronoun shows that the subject and object refer to the same person
-or group. Swedish also uses reflexive forms as part of several common verbs.
+A reflexive pronoun points back to the subject. In <span lang="sv">Hon tvättar
+sig</span> (she washes herself), the person washing and the person being washed
+are the same. You also need these forms with everyday verbs such as
+<span lang="sv">skynda sig</span> (hurry).
 
 ## Use this now
 
@@ -47,7 +49,7 @@ or group. Swedish also uses reflexive forms as part of several common verbs.
 | --- | --- | --- |
 | <span lang="sv">jag</span> | <span lang="sv">mig</span> | <span lang="sv">Jag tvättar mig.</span> |
 | <span lang="sv">du</span> | <span lang="sv">dig</span> | <span lang="sv">Du skyndar dig.</span> |
-| <span lang="sv">han, hon, den, det, man</span> | <span lang="sv">sig</span> | <span lang="sv">Hon sätter sig.</span> |
+| <span lang="sv">han, hon, hen, den, det, man</span> | <span lang="sv">sig</span> | <span lang="sv">Hon sätter sig.</span> |
 | <span lang="sv">vi</span> | <span lang="sv">oss</span> | <span lang="sv">Vi lär oss svenska.</span> |
 | <span lang="sv">ni</span> | <span lang="sv">er</span> | <span lang="sv">Ni måste skynda er.</span> |
 | <span lang="sv">de</span> | <span lang="sv">sig</span> | <span lang="sv">De känner sig trötta.</span> |
@@ -63,7 +65,7 @@ Choose the reflexive form from the clause subject. Compare:
 
 The form points back within the same clause. In
 <span lang="sv">Anna säger att Erik skyndar sig</span>, <span lang="sv">sig</span> points to Erik, the
-subject of the subordinate clause.
+subject of the part starting with <span lang="sv">att</span>.
 
 ## Common reflexive verbs
 
@@ -80,7 +82,7 @@ Learn these as complete expressions:
 The reflexive pronoun still changes with the subject:
 <span lang="sv">jag skyndar mig</span>, <span lang="sv">vi skyndar oss</span>, <span lang="sv">de skyndar sig</span>.
 
-## Keep three systems apart
+## Herself, her own and each other
 
 - <span lang="sv">Hon tvättar sig.</span> — reflexive object: the action returns to her.
 - <span lang="sv">Hon tar sin jacka.</span> — reflexive possession: the jacket is hers.
@@ -113,7 +115,7 @@ Match the object back to the subject:
 	items={[
 		{ prompt: 'Complete: Vi skyndar ___.', answer: 'Vi skyndar oss.' },
 		{ prompt: 'Complete: Hon sätter ___.', answer: 'Hon sätter sig.' },
-		{ prompt: 'Correct this: De känner dem trötta.', answer: 'De känner sig trötta.' },
+		{ prompt: 'They feel tired themselves: De känner ___ trötta.', answer: 'De känner sig trötta.' },
 	]}
 />
 
