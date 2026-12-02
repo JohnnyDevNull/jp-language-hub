@@ -1,6 +1,6 @@
 ---
 title: Practice
-description: What self-checking looks like today, and what a dedicated practice area would add.
+description: Find a quick check, try an answer from memory, and practise the same form in a new sentence.
 metaLanguage: en
 tags:
   - important
@@ -10,36 +10,24 @@ related:
   - /learn/swedish/cheat-sheets/
 ---
 
-There is no separate exercise area yet, and this page no longer promises one.
-What exists instead is a self-check at the end of most productive detail pages.
-Overviews, index pages and cheat sheets follow their own page-type rules.
+Use the **Quick check** on a lesson page to try a new form before you look
+at the answer. Follow the [learning path](../learn/swedish/learning-path/)
+to find exercises in order, or choose a topic in the sidebar.
 
-## What a quick check is
+## Try the check
 
-Most productive detail pages end with a **Quick check**: two to four prompts
-with the answer hidden behind a disclosure. The prompts ask for production — a
-form, a correction, a rewritten sentence — never recognition, and never
-anything the page above did not teach.
+Read the example on the page, then say or write your own answer to a prompt.
+Open the hidden answer and compare it with yours. If you got stuck, read the
+example again and try the prompt once more with the answer closed.
 
-Work through the page, then answer its quick check before revealing anything.
-The self-checks live on the pages themselves, because a prompt is only fair
-next to the rule it tests. Start from the
-[learning path](../learn/swedish/learning-path/) if you want them in order.
+## Try a new sentence
 
-## What a practice area would add
+Change one part of the model answer. For example, after practising
+<span lang="sv">Idag kommer jag inte</span> (I’m not coming today), start
+with <span lang="sv">Imorgon</span> (tomorrow) or try a different subject.
+Say the whole sentence and check the word order against the
+[short reference on verb position and negation](../learn/swedish/cheat-sheets/v2-biff/).
 
-A quick check verifies one page. It cannot do the two things a drill area could:
-
-- **Drills across pages** — mixed prompts drawn from several topics at once, so
-  you cannot rely on knowing which rule is being tested.
-- **Generated items** — verb forms and adjective agreement produced
-  automatically from `src/data/verbs.json` and `src/data/adjectives.json`,
-  giving more items than a page can carry by hand.
-
-Neither is implemented. When one is, it will still have no accounts, no
-scoring, and no saved progress: nothing about your answers is stored anywhere.
-
-Until then the [cheat sheets](../learn/swedish/cheat-sheets/) are the fastest way
-to review a paradigm you got wrong, and the
-[common mistakes](../learn/swedish/common-mistakes/) pages explain why a wrong
-answer felt right.
+For other ways to review, look up a form in the
+[cheat sheets](../learn/swedish/cheat-sheets/) or see how to avoid a specific
+error in [common mistakes](../learn/swedish/common-mistakes/).

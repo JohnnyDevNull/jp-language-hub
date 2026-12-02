@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — X1 clarified cross-language examples and gave learners a short practice routine.
+  Quality, build and length checks passed. Next: E1.
+
 - 2026-12-02 — V9 revised the Swedish quick references and verified the Markdown table fields across all three locales.
   Quality, build and length checks passed. Next: X1.
 

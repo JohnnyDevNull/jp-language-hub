@@ -1,7 +1,7 @@
 # Audit State
 
 **Phase:** 2 — canonical audit
-**Next:** audit X1. Native German review is pending for F0, D1–D9. Native
+**Next:** audit E1. Native German review is pending for F0, D1–D9. Native
 Swedish review remains unconfirmed for F0, V1–V9.
 **Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
 `rule-proposals.md` as `proposed` and wait for Phase 5.
@@ -45,7 +45,7 @@ Sidebar labels are not in U1; they are backlog B-05 with their own task.
 | S7 | `learn/swedish/sentence-patterns/` | 14 | done@c96adbd | done |
 | S8 | `learn/swedish/vocabulary/` | 9 | done@5619417 | done |
 | S9 | `learn/swedish/cheat-sheets/` | 11 | done@6a69838 | done |
-| X1 | `{index.mdx,false-friends.mdx,direct-translation-errors.mdx,practice/}` | 4 | open | open |
+| X1 | `{index.mdx,false-friends.mdx,direct-translation-errors.mdx,practice/}` | 4 | done@1d97a5f | done |
 | E1 | `learn/english/{index.md,common-mistakes/,grammar/index.mdx,grammar/sentence-structure/}` | 10 | open | open |
 | E2 | `learn/english/grammar/verbs-time-forms/` | 15 | open | open |
 | E3 | `learn/english/grammar/{verb-patterns-voice,mood-politeness-reports}/` | 11 | open | open |

@@ -28,18 +28,18 @@ import TagList from '~/components/TagList.astro';
 <KeyTakeaway>
 - Translate the whole construction, including its verb and its preposition, not
   the individual words.
-- German *haben* phrases for physical states become <span lang="sv">vara</span> plus an
+- German <span lang="de">haben</span> phrases for physical states become <span lang="sv">vara</span> plus an
   adjective: <span lang="sv">jag är hungrig</span>, <span lang="sv">jag är törstig</span>.
 - Swedish uses <span lang="sv">jo</span> to contradict a negative question; <span lang="sv">nej</span>
-  confirms the negative proposition.
+  confirms the negative part of the question.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-These are not vocabulary gaps. Every word is known; the construction around it
-is different.
+Familiar words can fit together differently across languages. To say
+that you are hungry, learn <span lang="sv">Jag är hungrig</span> as a whole sentence.
 
-## Existence: *es gibt*
+## Saying something exists
 
 <LanguageComparison title="There is / there are">
 	<p slot="de">Es gibt ein Problem.</p>
@@ -47,11 +47,12 @@ is different.
 	<p slot="sv">Det finns ett problem.</p>
 </LanguageComparison>
 
-<span lang="sv">finns</span> states that something exists. Use <span lang="sv">det är</span> only for a
-description of a situation: <span lang="sv">Det är kallt idag.</span> Never translate *gibt*
-with <span lang="sv">ger</span>.
+<span lang="sv">finns</span> states that something exists. Compare <span lang="sv">Det finns ett problem</span>
+(there is a problem) with <span lang="sv">Det är ett problem</span> (that is a
+problem). <span lang="sv">Ger</span> means “gives” in a sentence such as
+<span lang="sv">Hon ger mig en bok</span> (she gives me a book).
 
-## States: *ich habe Hunger*
+## Saying how you feel
 
 <LanguageComparison title="Hunger and thirst">
 	<p slot="de">Ich habe Hunger.</p>
@@ -60,9 +61,9 @@ with <span lang="sv">ger</span>.
 </LanguageComparison>
 
 The same pattern holds for <span lang="sv">Jag är törstig</span> (thirsty) and
-<span lang="sv">Jag är trött</span> (tired). Swedish takes the English side here.
+<span lang="sv">Jag är trött</span> (tired). Swedish and English use an adjective in these examples.
 
-## Well-being: *wie geht es dir*
+## Asking how someone is
 
 <LanguageComparison title="How are you?">
 	<p slot="de">Wie geht es dir?</p>
@@ -71,7 +72,8 @@ The same pattern holds for <span lang="sv">Jag är törstig</span> (thirsty) and
 </LanguageComparison>
 
 <span lang="sv">Hur är det?</span> works as a casual variant. <span lang="sv">Hur går det?</span> exists,
-but asks how something is *going* — a task, a project — not how you feel.
+and asks how things are going. It can be about a task, a project, or how
+someone is doing more generally.
 
 ## Anticipation and absence
 
@@ -87,24 +89,25 @@ but asks how something is *going* — a task, a project — not how you feel.
 	<p slot="sv">Jag saknar dig.</p>
 </LanguageComparison>
 
-## The rest in one table
+## Other phrases to learn as a whole
 
 | German | Idiomatic Swedish | Not |
 | --- | --- | --- |
-| Spaß haben | <span lang="sv">ha roligt</span> | *ha spass* |
-| spazieren gehen | <span lang="sv">ta en promenad</span>, <span lang="sv">gå en promenad</span> | *gå spatsera* |
-| Ich bin einverstanden. | <span lang="sv">Jag håller med.</span> | <span lang="sv">jag är överens</span> without <span lang="sv">med</span> or group context |
-| Wie heißt du? | <span lang="sv">Vad heter du?</span> | *hur heter du* |
-| Ich hätte gerne einen Kaffee. | <span lang="sv">Jag skulle vilja ha en kaffe.</span> | *jag har gärna* |
-| Gern! (as a reply to thanks) | <span lang="sv">Ingen orsak!</span>, <span lang="sv">Varsågod!</span> | *gärna* alone |
-| Ich warte auf den Bus. | <span lang="sv">Jag väntar på bussen.</span> | *väntar för* |
-| Ich muss nach Hause. | <span lang="sv">Jag måste hem.</span> | *måste gå hem till* |
+| <span lang="de">Spaß haben</span> | <span lang="sv">ha roligt</span> | <span lang="sv">ha spass</span> |
+| <span lang="de">spazieren gehen</span> | <span lang="sv">ta en promenad</span>, <span lang="sv">gå en promenad</span> | <span lang="sv">gå spatsera</span> |
+| <span lang="de">Ich bin einverstanden.</span> | <span lang="sv">Jag håller med.</span> | <span lang="sv">jag är överens</span> without <span lang="sv">med</span> or group context |
+| <span lang="de">Wie heißt du?</span> | <span lang="sv">Vad heter du?</span> | <span lang="sv">hur heter du</span> |
+| <span lang="de">Ich hätte gerne einen Kaffee.</span> | <span lang="sv">Jag skulle vilja ha en kaffe.</span> | <span lang="sv">jag har gärna</span> |
+| <span lang="de">Gern! (after thanks)</span> | <span lang="sv">Varsågod!</span>, <span lang="sv">Det var så lite!</span> | <span lang="sv">Gärna!</span> (accepting an offer) |
+| <span lang="de">Ich warte auf den Bus.</span> | <span lang="sv">Jag väntar på bussen.</span> | <span lang="sv">väntar för</span> |
+| <span lang="de">Ich muss nach Hause.</span> | <span lang="sv">Jag måste hem.</span> | <span lang="sv">måste gå hem till</span> |
 
-<span lang="sv">gärna</span> does exist, but it modifies a verb rather than standing alone:
-<span lang="sv">Jag kommer gärna.</span>
+<span lang="sv">Gärna!</span> is a natural way to accept an offer:
+<span lang="sv">Vill du ta en kaffe? – Gärna!</span> (Would you like to
+get a coffee? – I’d love to!). After <span lang="sv">Tack!</span>, use
+<span lang="sv">Varsågod!</span> or <span lang="sv">Det var så lite!</span>
 
-<span lang="sv">Överens</span> is not a blanket mistake. It works when people are in agreement
-with each other: <span lang="sv">Vi är överens</span>, <span lang="sv">Jag är överens med dig</span>. For the
+Use <span lang="sv">överens</span> to describe people who agree with each other: <span lang="sv">Vi är överens</span>, <span lang="sv">Jag är överens med dig</span>. For the
 solo response "I agree", <span lang="sv">Jag håller med</span> is the default.
 
 <MistakeBox
@@ -113,7 +116,7 @@ solo response "I agree", <span lang="sv">Jag håller med</span> is the default.
 	lang="sv"
 >
 	A negative question gets <span lang="sv">jo</span> when you contradict it, exactly like
-	German *doch*. Use <span lang="sv">nej</span> when you confirm the negative proposition:
+	German <span lang="de">doch</span>. Use <span lang="sv">nej</span> when you confirm the negative proposition:
 	<span lang="sv">Nej, jag kommer inte.</span> English has no single-word match for this
 	contrast.
 </MistakeBox>
@@ -129,7 +132,7 @@ solo response "I agree", <span lang="sv">Jag håller med</span> is the default.
 			answer: 'Jag är hungrig.',
 		},
 		{
-			prompt: 'Answer contradicting: Tycker du inte om kaffe?',
+			prompt: 'Reply that you do like coffee: Tycker du inte om kaffe?',
 			answer: 'Jo, jag tycker om kaffe.',
 		},
 		{
