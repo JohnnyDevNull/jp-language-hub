@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — D2 brought the German explanations of Swedish grammar and
+  pronouns in line with S2. Quality, build and length checks passed, and the
+  comparison examples and self-check answers match the English source.
+  Three sample tasks await native German review. Next: V2.
+
 - 2026-12-02 — S2 audited and fixed the Swedish grammar index and nine
   pages on pronouns. Corrected the examples of omitted nouns, plural
   `vars`, and subject forms after the verb, and added the glossary entry

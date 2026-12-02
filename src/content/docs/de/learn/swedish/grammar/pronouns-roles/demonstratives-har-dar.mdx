@@ -1,6 +1,6 @@
 ---
-title: Demonstrativa mit här und där
-description: Wähle den här, det här, den där und det där und verwende danach die richtige Nomenform.
+title: Zeigewörter mit här und där
+description: So sagst du „diese Jacke hier“, „das Fahrrad dort“ oder „die Jacken hier“ auf Schwedisch.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,26 +31,28 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Wähle <span lang="sv">den</span> für ein en-Wort und <span lang="sv">det</span> für ein ett-Wort; ergänze
-  dann <span lang="sv">här</span> für Nähe und <span lang="sv">där</span> für Entfernung.
-- Das Nomen nach <span lang="sv">den här</span> und <span lang="sv">den där</span> steht bestimmt:
-  <span lang="sv">den här nyckeln</span>.
-- Das formelle <span lang="sv">denna</span>, <span lang="sv">detta</span> und <span lang="sv">dessa</span> lässt das Nomen
-  unbestimmt: <span lang="sv">denna bok</span>.
+- Bei en-Wörtern steht <span lang="sv">den</span>, bei ett-Wörtern
+  <span lang="sv">det</span> und in der Mehrzahl <span lang="sv">de</span>.
+  <span lang="sv">Här</span> heißt „hier“, <span lang="sv">där</span> „dort“.
+- Nach <span lang="sv">den här</span> oder <span lang="sv">den där</span>
+  steht das Nomen in der bestimmten Form: <span lang="sv">den här nyckeln</span>.
+- Nach <span lang="sv">denna</span>, <span lang="sv">detta</span> und
+  <span lang="sv">dessa</span> steht in geschriebenem Standardschwedisch
+  die unbestimmte Form: <span lang="sv">denna bok</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedisch verwendet <span lang="sv">här</span> und <span lang="sv">där</span> oft mit Demonstrativa, um
-„dies hier“ von „das dort“ zu unterscheiden. Die Form vor dem Nomen richtet sich
-nach dessen Geschlecht.
+Mit diesen Wörtern zeigst du auf eine bestimmte Person oder Sache.
+<span lang="sv">Den här jackan</span> heißt „diese Jacke hier“.
+<span lang="sv">Den där jackan</span> heißt „die Jacke dort“.
 
 ## Grundformen
 
-| Entfernung | en-Wort | ett-Wort |
-| --- | --- | --- |
-| nah beim Sprecher | <span lang="sv">den här jackan</span> | <span lang="sv">det här paraplyet</span> |
-| weiter entfernt | <span lang="sv">den där cykeln</span> | <span lang="sv">det där biblioteket</span> |
+| Entfernung | en-Wort | ett-Wort | Mehrzahl |
+| --- | --- | --- | --- |
+| nah beim Sprecher | <span lang="sv">den här jackan</span> | <span lang="sv">det här paraplyet</span> | <span lang="sv">de här jackorna</span> |
+| weiter entfernt | <span lang="sv">den där cykeln</span> | <span lang="sv">det där biblioteket</span> | <span lang="sv">de där cyklarna</span> |
 
 Verwende <span lang="sv">den</span> mit en-Wörtern und <span lang="sv">det</span> mit ett-Wörtern:
 
@@ -59,12 +61,14 @@ Verwende <span lang="sv">den</span> mit en-Wörtern und <span lang="sv">det</spa
 - <span lang="sv">den där cykeln</span> — dieses Fahrrad dort
 - <span lang="sv">det där biblioteket</span> — diese Bibliothek dort
 
-## Das Nomen steht bestimmt
+## Die bestimmte Form des Nomens
 
 Nach <span lang="sv">den här</span>, <span lang="sv">det här</span>, <span lang="sv">den där</span> und <span lang="sv">det där</span>
-steht das Nomen normalerweise in der bestimmten Form:
+steht das Nomen in der Form, die „der“, „die“ oder „das“ entspricht.
+<span lang="sv">En nyckel</span> heißt „ein Schlüssel“,
+<span lang="sv">nyckeln</span> heißt „der Schlüssel“:
 
-| Unbestimmt | Demonstrativphrase |
+| Unbestimmt | Mit Zeigewort |
 | --- | --- |
 | <span lang="sv">en nyckel</span> | <span lang="sv">den här nyckeln</span> |
 | <span lang="sv">ett paraply</span> | <span lang="sv">det här paraplyet</span> |
@@ -73,31 +77,10 @@ steht das Nomen normalerweise in der bestimmten Form:
 
 Das ist ein Grund, die vier Nomenformen früh zu lernen.
 
-## Allein stehend
-
-Wenn das Nomen nicht direkt nach dem Demonstrativum steht, verwendet Schwedisch
-normalerweise <span lang="sv">det här</span> oder <span lang="sv">det där</span> als allgemeines „dies“ oder
-„das“:
-
-<LanguageComparison title="Das hier">
-	<p slot="de">Das hier ist mein Platz.</p>
-	<p slot="en">This is my seat.</p>
-	<p slot="sv">Det här är min plats.</p>
-</LanguageComparison>
-
-<LanguageComparison title="Das dort">
-	<p slot="de">Das dort ist unser Bus.</p>
-	<p slot="en">That is our bus.</p>
-	<p slot="sv">Det där är vår buss.</p>
-</LanguageComparison>
-
-In <span lang="sv">Det här är min plats</span> ist das Demonstrativum nicht an die Nominalphrase
-<span lang="sv">min plats</span> gebunden. Es verweist auf die Situation als „dies“.
-
 ## Mit Adjektiven
 
-Steht ein Adjektiv in der demonstrativen Nominalphrase, verwendet Schwedisch die
-bestimmte Adjektivform; das Nomen bleibt ebenfalls bestimmt:
+Wenn du ein Adjektiv hinzufügst, stehen sowohl das Adjektiv als auch
+das Nomen in der bestimmten Form:
 
 | Phrase | Muster |
 | --- | --- |
@@ -106,12 +89,11 @@ bestimmte Adjektivform; das Nomen bleibt ebenfalls bestimmt:
 
 Das hängt eng mit der [doppelten Bestimmtheit](../../adjectives-adverbs/agreement/#bestimmte-nominalphrasen-und-doppelte-bestimmtheit) zusammen.
 
-## Die formelle Alternative: denna, detta, dessa
+## Die Formen denna, detta und dessa
 
 <span lang="sv">Denna</span>, <span lang="sv">detta</span> und <span lang="sv">dessa</span> bedeuten dasselbe wie
-<span lang="sv">den här</span>, <span lang="sv">det här</span> und <span lang="sv">de här</span>, gehören aber zum
-geschriebenen und formellen Schwedisch: Berichte, Bekanntmachungen, Verträge,
-wissenschaftliche Texte.
+<span lang="sv">den här</span>, <span lang="sv">det här</span> und <span lang="sv">de här</span>, sind aber besonders in geschriebenen Texten wie Berichten und
+Bekanntmachungen üblich.
 
 Sie verhalten sich in einem wichtigen Punkt anders: Das Nomen danach bleibt
 **unbestimmt**:
@@ -125,7 +107,7 @@ Sie verhalten sich in einem wichtigen Punkt anders: Das Nomen danach bleibt
 - <span lang="sv">Denna fråga är viktig.</span> — *Diese Frage ist wichtig.*
 - <span lang="sv">Detta beslut gäller från januari.</span>
 
-Ein dazwischenstehendes Adjektiv erhält wie immer die bestimmte Form auf
+Ein Adjektiv dazwischen steht in der bestimmten Form, meist auf
 <span lang="sv">-a</span>: <span lang="sv">denna viktiga fråga</span>.
 
 Bei einem männlichen Bezug hat das formelle Schwedisch auch <span lang="sv">denne</span>:
@@ -134,17 +116,52 @@ man diese Form erkennen, aber nicht aktiv verwenden müssen.
 
 <RuleBox title="Welche Form?">
 	Verwende beim Sprechen und im Alltagstext <span lang="sv">den här</span> mit einem
-	bestimmten Nomen. Greife nur im formellen Schreiben zu <span lang="sv">denna</span>
-	— und lass das Nomen dann unbestimmt.
+	bestimmten Nomen. Wenn du <span lang="sv">denna</span> in geschriebenem
+	Standardschwedisch verwendest, bleibt das Nomen unbestimmt.
 </RuleBox>
 
-## Zeigen, fragen und zusammengesetzte Adverbien trennen
+## Andere Wörter mit här und där
 
-Diese Seite behandelt demonstrative Nominalphrasen wie <span lang="sv">den här boken</span> und
-<span lang="sv">det där huset</span>. Verwende [Fragewörter](../../questions-negation/question-words/)
-für <span lang="sv">vilken, vilket, vilka</span> bei der Frage „welcher?“, und
-[*där-* und *här*-Adverbien](../../prepositions-function-words/dar-har-adverbs/)
-für Zusammensetzungen wie <span lang="sv">därför</span> und <span lang="sv">härmed</span>.
+Unter [Fragewörter](../../questions-negation/question-words/)
+findest du die Formen <span lang="sv">vilken, vilket, vilka</span> für
+„welcher?“. Unter [Adverbien mit där und här](../../prepositions-function-words/dar-har-adverbs/)
+findest du zusammengesetzte Wörter wie <span lang="sv">därför</span> und <span lang="sv">härmed</span>.
+
+## Direkter Vergleich
+
+<LanguageComparison title="Dieser Schlüssel">
+	<p slot="de">dieser Schlüssel</p>
+	<p slot="en">this key</p>
+	<p slot="sv">den här nyckeln</p>
+</LanguageComparison>
+
+<LanguageComparison title="Die Fahrräder da">
+	<p slot="de">die Fahrräder da</p>
+	<p slot="en">those bikes</p>
+	<p slot="sv">de där cyklarna</p>
+</LanguageComparison>
+
+### Zeigen ohne Nomen
+
+Wenn du die Sache beim Zeigen nicht benennst, kannst du meist
+<span lang="sv">det här</span> (das hier) oder <span lang="sv">det där</span>
+(das dort) sagen.
+
+<LanguageComparison title="Das hier">
+	<p slot="de">Das hier ist mein Platz.</p>
+	<p slot="en">This is my seat.</p>
+	<p slot="sv">Det här är min plats.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Das dort">
+	<p slot="de">Das dort ist unser Bus.</p>
+	<p slot="en">That is our bus.</p>
+	<p slot="sv">Det där är vår buss.</p>
+</LanguageComparison>
+
+Wenn schon klar ist, welche Dinge gemeint sind, kannst du auch bei
+mehreren das Nomen weglassen:
+<span lang="sv">Vilka jackor? De här.</span> (Welche Jacken? Diese hier.)
 
 <MistakeBox title="Typische Fehler">
 	- ❌ <span lang="sv">den här nyckel</span>
@@ -169,11 +186,11 @@ Verwende dann dessen bestimmte Form:
 <QuickCheck
 	items={[
 		{
-			prompt: 'Zeige auf einen Schlüssel nahe bei dir: en nyckel → ?',
+			prompt: 'Wie sagst du „dieser Schlüssel hier“? en nyckel → ?',
 			answer: 'den här nyckeln',
 		},
 		{
-			prompt: 'Zeige auf eine Bibliothek auf der anderen Straßenseite: ett bibliotek → ?',
+			prompt: 'Wie sagst du „die Bibliothek dort“? ett bibliotek → ?',
 			answer: 'det där biblioteket',
 		},
 		{
@@ -181,8 +198,8 @@ Verwende dann dessen bestimmte Form:
 			answer: 'denna bok',
 		},
 		{
-			prompt: 'Ergänze varm zu den här jackan.',
-			answer: 'den här varma jackan',
+			prompt: 'Wie sagst du „die Fahrräder dort“? cyklar → ?',
+			answer: 'de där cyklarna',
 		},
 	]}
 />

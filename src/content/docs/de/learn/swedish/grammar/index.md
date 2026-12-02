@@ -1,56 +1,53 @@
 ---
 title: Grammatik
-description: Kanonische Grammatikerklärungen für Schwedisch.
+description: Finde Regeln und Beispiele für schwedische Sätze und Wortformen.
 metaLanguage: de
 grammarLanguage: sv
 tags:
   - grammar
 ---
 
-Die Grammatikthemen sind nach ihrer Funktion geordnet. Jede Referenz erklärt
-die schwedische Regel und vergleicht sie mit Deutsch und Englisch, wenn der
-Vergleich verständlich macht, warum die Regel so aussieht.
+Welche Form brauchst du gerade? Wenn du zum Beispiel „mein Haus“ sagen
+möchtest, findest du unter Pronomen die Form <span lang="sv">mitt hus</span>.
+Die Beispiele zeigen, wie man denselben Gedanken auf Schwedisch, Deutsch und
+Englisch ausdrückt.
 
-## Finde die Regel, die du brauchst
+## Regeln für Sätze und Wörter
 
-- Einen schwedischen Satz bauen oder prüfen? Beginne bei
-  [Satzstruktur](./sentence-structure/) für Hauptsatzstellung, V2, Inversion,
-  Nebensätze und die Stellung von *inte*.
-- Eine Frage stellen oder einen Satz verneinen? Nutze
-  [Fragen & Verneinung](./questions-negation/), bevor du Fragewort,
-  Entscheidungsfrage oder Verneinungsmuster wählst.
-- Substantivformen wählen? Gehe zu [Substantive & Artikel](./nouns-articles/)
-  für *en*/*ett*, bestimmte Formen, Plural und Besitz.
-- Wer tut was wem? Nutze [Pronomen & Rollen](./pronouns-roles/) für Personal-,
-  Possessiv-, Reflexiv-, Relativ- und Indefinitpronomen.
-- Ein Ereignis zeitlich einordnen? Beginne bei
-  [Verben & Zeitformen](./verbs-time-forms/) für Verbformen, Zeitperspektiven,
-  Präsens, Präteritum, Perfekt und Zukunftsformen.
-- Menschen, Dinge oder Handlungen beschreiben? Nutze
-  [Adjektive & Adverbien](./adjectives-adverbs/) für Kongruenz, Steigerung und
-  Adverbwahl.
-- Ideen, Orte, Zeit und feste Wendungen verbinden? Gehe zu
-  [Präpositionen & Funktionswörter](./prepositions-function-words/) für
-  Präpositionen, *där-*/*här*-Adverbien und Konnektoren.
+- Unter [Satzstruktur](./sentence-structure/) siehst du, wo das Verb und
+  <span lang="sv">inte</span> (nicht) stehen.
+- Unter [Fragen und Verneinung](./questions-negation/) findest du Beispiele
+  für Fragen mit und ohne Fragewort und für Sätze mit „nicht“.
+- Unter [Substantive und Artikel](./nouns-articles/) erfährst du, wann du
+  <span lang="sv">en</span> oder <span lang="sv">ett</span> brauchst und
+  wie du „das Buch“, „Bücher“ oder „Annas Buch“ sagst.
+- Unter [Pronomen](./pronouns-roles/) findest du Wörter für „sie“, „ihr“,
+  „sich“, „jemand“ und „einander“.
+- Unter [Verben und Zeitformen](./verbs-time-forms/) findest du Formen für
+  das, was gerade geschieht, früher geschah oder noch geschehen wird.
+- Unter [Adjektive und Adverbien](./adjectives-adverbs/) siehst du zum
+  Beispiel, wie du „wärmer“ oder „schneller“ sagst.
+- Unter [Präpositionen und Funktionswörter](./prepositions-function-words/)
+  findest du Wörter wie „in“, „darum“ und „weil“.
 
-## Schwedisch-spezifische Vertiefungen
+## Mehr über Verben und Satzverbindungen
 
-- Verbgruppen, Partikeln, Modalverben, Passiv, Aktiv/Passiv-Wahl oder Befehle?
-  Nutze [Verbmuster & Aktiv/Passiv](./verb-patterns-voice/).
-- Bedingungen, höfliche Distanz oder berichtete Information? Nutze
-  [Modus, Höflichkeit & Redewiedergabe](./mood-politeness-reports/). Für
-  Produktionsbeispiele vergleiche [höfliche Bitten](../sentence-patterns/polite-requests/)
-  und [Bedingungen und Folgen](../sentence-patterns/conditions-and-consequences/).
+- [Verbmuster, Aktiv und Passiv](./verb-patterns-voice/) erklärt unter
+  anderem Befehlsformen und Verben mit kleinen Zusätzen wie
+  <span lang="sv">gå upp</span> (aufstehen).
+- Unter [Modus, Höflichkeit und Redewiedergabe](./mood-politeness-reports/)
+  erfährst du, wie du Bedingungen ausdrückst, höflich fragst oder
+  wiedergibst, was jemand gesagt hat. Beispiele zeigen die Seiten
+  [Höfliche Bitten](../sentence-patterns/polite-requests/) und
+  [Bedingungen und Folgen](../sentence-patterns/conditions-and-consequences/).
 
-## Praktische Einstiege
+## Üben und nachschlagen
 
-- Folge dem [Lernpfad](../learning-path/), wenn du eine geordnete Route durch
-  die Referenz möchtest.
-- Nutze [Satzmuster](../sentence-patterns/), wenn du etwas sagen möchtest,
-  bevor du die ganze Regel liest.
-- Nutze [Wortschatz](../vocabulary/), wenn das Problem eine Wortdomäne und
-  keine Grammatikregel ist.
-- Prüfe [Typische Fehler](../common-mistakes/), wenn Deutsch oder Englisch
-  deinen schwedischen Satz in die falsche Richtung zieht.
-- Nutze [Spickzettel](../cheat-sheets/) zum kompakten Nachschlagen, sobald du
-  weißt, welche Regel du brauchst.
+- Der [Lernpfad](../learning-path/) bringt die Themen in eine sinnvolle
+  Reihenfolge.
+- Die [Satzmuster](../sentence-patterns/) geben dir Beispiele zum Nachsprechen.
+- Im [Wortschatz](../vocabulary/) kannst du Wörter nach Themen wie Essen oder
+  Familie nachschlagen.
+- Unter [Typische Fehler](../common-mistakes/) findest du Stellen, an denen
+  Schwedisch anders funktioniert als Deutsch oder Englisch.
+- Die [Spickzettel](../cheat-sheets/) fassen Regeln zum Nachschlagen zusammen.

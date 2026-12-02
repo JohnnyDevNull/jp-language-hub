@@ -1,6 +1,6 @@
 ---
 title: Relativpronomen
-description: Verwende som, vilket und vars, um Sätze zu verbinden, und setze die Präposition dorthin, wo Schwedisch sie erwartet.
+description: So ergänzt du mit som oder vars eine Beschreibung und stellst die Präposition an die richtige Stelle.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -27,21 +27,27 @@ import LanguageComparison from '~/components/LanguageComparison.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
-import RuleBox from '~/components/RuleBox.astro';
+import SentenceSchema from '~/components/SentenceSchema.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">Som</span> ist unveränderlich und gilt für Menschen und Dinge, als Subjekt und als Objekt.
-- Eine Präposition steht nicht vor <span lang="sv">som</span>; im gewöhnlichen Schwedisch bleibt sie im Relativsatz weit hinten, oft am Ende.
-- <span lang="sv">Vilket</span> verweist auf einen ganzen Satz zurück, und <span lang="sv">vars</span> ist das formelle „wessen“.
+- <span lang="sv">Som</span> ändert seine Form weder bei Menschen noch bei Dingen.
+- Steht im Relativsatz eine Präposition, kommt sie bei <span lang="sv">som</span>
+  meist nach hinten.
+- Mit <span lang="sv">vilket</span> kannst du dich auf eine ganze Aussage
+  beziehen. <span lang="sv">Vars</span> entspricht „dessen“ oder „deren“.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Schwedische Relativsätze sind einfacher als deutsche: Das Relativpronomen verändert sich nicht nach Genus, Zahl oder Kasus. In fast jedem Alltagssatz lautet es <span lang="sv">som</span>.
+Ein [Relativsatz](../../../glossary/#relativsats) beschreibt eine Person
+oder Sache genauer. In <span lang="sv">Boken **som jag läste** var bra</span>
+(Das Buch, **das ich gelesen habe**, war gut) erfährst du, welches Buch gut
+war. Im Alltag beginnt der Relativsatz im Schwedischen meist mit
+<span lang="sv">som</span>.
 
-## som ist die Standardform
+## Som als häufigste Form
 
 <span lang="sv">Som</span> ist unveränderlich. Es funktioniert für Menschen und Dinge, als Subjekt und als Objekt des Relativsatzes:
 
@@ -51,62 +57,54 @@ Schwedische Relativsätze sind einfacher als deutsche: Das Relativpronomen verä
 
 Vergleiche die deutschen Entsprechungen, deren Form sich ändert: <span lang="de">der Mann, **der** hier wohnt</span> gegenüber <span lang="de">das Buch, **das** ich gelesen habe</span>. Schwedisch behält <span lang="sv">som</span> in beiden Fällen.
 
-## Die Präposition bleibt normalerweise hinten
+## Die Stellung der Präposition
 
-Das ist die wichtigste Regel für Deutschsprachige. <span lang="sv">Som</span> folgt nicht auf eine Präposition. Im gewöhnlichen Schwedisch bleibt die Präposition im Relativsatz weit hinten, oft am Ende:
+Bei <span lang="sv">som</span> steht eine Präposition gewöhnlich weiter
+hinten, oft am Ende: <span lang="sv">huset som jag bor i</span>
+(das Haus, in dem ich wohne).
 
-<LanguageComparison title="Im Haus">
-	<p slot="de">das Haus, in dem ich wohne</p>
-	<p slot="en">the house I live in</p>
-	<p slot="sv">huset som jag bor i</p>
-</LanguageComparison>
+## Wann som wegfallen kann
 
-<LanguageComparison title="Für den Bus">
-	<p slot="de">der Bus, auf den wir warten</p>
-	<p slot="en">the bus we are waiting for</p>
-	<p slot="sv">bussen som vi väntar på</p>
-</LanguageComparison>
-
-<LanguageComparison title="Mit der Person">
-	<p slot="de">die Person, mit der ich gesprochen habe</p>
-	<p slot="en">the person I talked to</p>
-	<p slot="sv">personen som jag talade med</p>
-</LanguageComparison>
-
-Englisch stellt die Präposition oft auf dieselbe Weise ans Ende; Deutsch zieht sie mit dem Relativpronomen nach vorn.
-
-<RuleBox title="Regel">
-	Schreibe keine Präposition direkt vor <span lang="sv">som</span>. Im gewöhnlichen Muster steht sie im Relativsatz weit hinten, oft am Ende: <span lang="sv">❌ huset i som jag bor</span>, <span lang="sv">✅ huset som jag bor i</span>.
-</RuleBox>
-
-## som kann als Objekt wegfallen
-
-Wenn <span lang="sv">som</span> das **Objekt** des Relativsatzes ist, kann es wegfallen, so wie im Englischen *that* entfallen kann:
+Wenn der Relativsatz sagt, welche Person oder Sache gemeint ist, kannst du
+<span lang="sv">som</span> meist weglassen, sofern der Relativsatz ein
+anderes Subjekt hat:
 
 - <span lang="sv">Boken (som) jag läste var bra.</span>
 
-Ist es das **Subjekt**, muss es stehen bleiben:
+Hier ist <span lang="sv">jag</span> das Subjekt. Wenn <span lang="sv">som</span>
+für das Subjekt selbst steht, bleibt es stehen:
 
-- <span lang="sv">Mannen som bor här</span> — nicht <span lang="sv">❌ Mannen bor här</span>; das ist ein ganz anderer Satz.
+- <span lang="sv">Mannen som bor här</span> heißt „der Mann, der hier wohnt“.
+- <span lang="sv">Mannen bor här</span> ist ein vollständiger Satz, „Der
+  Mann wohnt hier“.
 
 ## vilket verweist auf einen ganzen Satz
 
-<span lang="sv">Vilken / vilket / vilka</span> ist das flektierte Relativpronomen. Im modernen Alltagsschwedisch brauchst du vor allem eine Verwendung: <span lang="sv">vilket</span> verweist auf einen ganzen vorhergehenden Satz zurück, wo im Englischen *which* steht:
+Mit <span lang="sv">vilket</span> kannst du dich auf die ganze vorige
+Aussage beziehen:
 
 - <span lang="sv">Han kom för sent, vilket irriterade alla.</span> — *Er kam zu spät, was alle ärgerte.*
 - <span lang="sv">Det regnade hela veckan, vilket vi inte hade väntat oss.</span>
 
 Beachte: Deutsch verwendet hier normalerweise <span lang="de">was</span>, nicht eine Form von <span lang="de">welcher</span>.
 
-Nach einer Präposition ist <span lang="sv">vilken</span> zwar grammatisch möglich, das Ergebnis wirkt aber formell und schriftsprachlich: <span lang="sv">ett problem för vilket det inte finns någon lösning</span>. Beim Sprechen formulierst du den Satz besser um.
+In formelleren Texten kann eine Präposition auch direkt vor
+<span lang="sv">vilken</span> (en-Wort), <span lang="sv">vilket</span>
+(ett-Wort) oder <span lang="sv">vilka</span> (Mehrzahl) stehen.
+<span lang="sv">Ett problem för vilket det inte finns någon lösning</span>
+heißt „ein Problem, für das es keine Lösung gibt“.
 
-## vars für „wessen“
+## Vars für „dessen“ und „deren“
 
-<span lang="sv">Vars</span> ist das genitivische Relativpronomen. Es ist unveränderlich, steht ohne folgenden Artikel und gehört zu einem eher formellen Register:
+<span lang="sv">Vars</span> zeigt, zu wem etwas gehört:
 
-- <span lang="sv">en författare vars böcker jag älskar</span> — *ein Autor, dessen Bücher ich liebe*
+- <span lang="sv">en författare vars böcker jag älskar</span> — ein Autor,
+  dessen Bücher ich liebe
+- <span lang="sv">de författare vars böcker jag älskar</span> — die
+  Autoren, deren Bücher ich liebe
 
-Bei einem Plural-Bezugswort verwendet formelles Schwedisch <span lang="sv">vilkas</span>. Im Alltag vermeiden viele beide Formen und formulieren mit <span lang="sv">som</span> und einem Possessivpronomen um.
+In der Mehrzahl ist <span lang="sv">vilkas</span> eine formellere
+Alternative.
 
 ## där und dit für Orte
 
@@ -117,14 +115,45 @@ Für einen Ort ersetzt <span lang="sv">där</span> oft <span lang="sv">som … i
 
 ## Wortstellung im Relativsatz
 
-Ein Relativsatz ist ein Nebensatz und folgt deshalb dem Nebensatzmuster: <span lang="sv">inte</span> und ähnliche Adverbien stehen **vor** dem Verb.
+Im Relativsatz stehen <span lang="sv">inte</span> (nicht) und
+<span lang="sv">aldrig</span> (nie) vor dem konjugierten Verb.
 
-- <span lang="sv">Mannen som inte bor här</span>
-- <span lang="sv">Boken som jag aldrig läste</span>
+<SentenceSchema
+	caption="Verneinung im Relativsatz"
+	rowHeader="Worauf sich der Relativsatz bezieht"
+	columns={['bisatsinledare', 'subjekt', 'satsadverbial', 'finit verb', 'adverbial']}
+	rows={[
+		{ label: 'Mannen', cells: ['som', '', 'inte', 'bor', 'här'] },
+		{ label: 'Boken', cells: ['som', 'jag', 'aldrig', 'läste', ''] },
+	]}
+/>
 
-Siehe [Nebensätze](../../sentence-structure/subordinate-clauses/) für den allgemeinen Satzrahmen und [BIFF](../../sentence-structure/biff/) für die engere Stellung von Satzadverbialen.
+In der ersten Zeile steht <span lang="sv">som</span> für den Mann und übernimmt
+die Rolle des Subjekts. Mehr dazu unter
+[Verneinung im Nebensatz (BIFF)](../../sentence-structure/biff/).
 
-## Typische Fehler
+## Direkter Vergleich
+
+<LanguageComparison title="Im Haus">
+	<p slot="de">das Haus, in dem ich wohne</p>
+	<p slot="en">the house I live in</p>
+	<p slot="sv">huset som jag bor i</p>
+</LanguageComparison>
+
+<LanguageComparison title="Auf den Bus warten">
+	<p slot="de">der Bus, auf den wir warten</p>
+	<p slot="en">the bus we are waiting for</p>
+	<p slot="sv">bussen som vi väntar på</p>
+</LanguageComparison>
+
+<LanguageComparison title="Mit jemandem sprechen">
+	<p slot="de">die Person, mit der ich gesprochen habe</p>
+	<p slot="en">the person I talked to</p>
+	<p slot="sv">personen som jag talade med</p>
+</LanguageComparison>
+
+Im Englischen steht die Präposition oft ebenfalls am Ende. Im Deutschen
+steht sie vor dem Relativpronomen, etwa „in dem“ oder „mit der“.
 
 <MistakeBox title="Typische Fehler">
 	- ❌ <span lang="sv">huset i som jag bor</span>
@@ -149,7 +178,7 @@ Zwei Sätze tragen fast alles, was du brauchst: <span lang="sv"><strong>Bussen s
 			answer: 'huset som jag bor i',
 		},
 		{
-			prompt: 'Verbinde: Han kom för sent. Det irriterade alla.',
+			prompt: 'Verbinde die Sätze mit vilket: Han kom för sent. Det irriterade alla.',
 			answer: 'Han kom för sent, vilket irriterade alla.',
 		},
 		{
@@ -168,7 +197,7 @@ Zwei Sätze tragen fast alles, was du brauchst: <span lang="sv"><strong>Bussen s
 		{ href: '../../prepositions-function-words/prepositions/', label: 'Präpositionen' },
 		{
 			href: '../demonstratives-har-dar/',
-			label: 'Demonstrativa mit här und där',
+			label: 'Zeigewörter mit här und där',
 		},
 		{
 			href: '../../../common-mistakes/from-german/',
