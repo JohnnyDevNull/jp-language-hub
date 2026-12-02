@@ -1,6 +1,6 @@
 ---
-title: Präteritum
-description: Wie das Schwedische das Präteritum bildet und verwendet.
+title: Einfache Vergangenheit (Präteritum)
+description: So erzählst du mit Formen wie köpte und bodde, was früher geschah.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -42,21 +42,23 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- Das Präteritum ist die normale Zeitform für ein abgeschlossenes
-  Ereignis, eine Abfolge oder einen Zustand in der Vergangenheit.
-- Es ist für jedes Subjekt identisch: <span lang="sv">jag arbetade</span>,
-  <span lang="sv">de arbetade</span>.
-- Verwende es, sobald das Ereignis in einem abgeschlossenen Zeitrahmen der
-  Vergangenheit liegt; verwende das Perfekt, wenn das gegenwärtige Ergebnis
-  zählt.
+- Für etwas, das gestern passiert ist, nimm die einfache
+  Vergangenheitsform: <span lang="sv">Jag köpte boken igår</span>
+  (Ich habe das Buch gestern gekauft).
+- Die Form bleibt gleich, egal wer etwas tat:
+  <span lang="sv">jag arbetade</span>, <span lang="sv">de arbetade</span>.
+- Wenn vor allem das Ergebnis jetzt wichtig ist, verwende
+  <span lang="sv">har</span> und eine zweite Verbform:
+  <span lang="sv">Jag har köpt boken</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Das schwedische Präteritum verortet ein Ereignis oder einen Zustand in einem
-Zeitrahmen der Vergangenheit. Es ist die normale Zeitform für abgeschlossene
-vergangene Ereignisse, Erzählungen und Beschreibungen dessen, was damals
-geschah.
+In der [einfachen Vergangenheit](../../../glossary/#preteritum)
+(Präteritum) erzählst du, was einmal passiert ist. In
+<span lang="sv">Jag köpte boken igår</span> steht
+<span lang="sv">köpte</span> für „kaufte“. Du brauchst diese Form auch,
+wenn du in einer Geschichte beschreibst, wie es damals war.
 
 ## Kernregel
 
@@ -88,7 +90,7 @@ Grenzen.
 
 ### Ein abgeschlossenes Ereignis in der Vergangenheit
 
-<span lang="sv">Jag köpte boken i går.</span> — Ich kaufte gestern das Buch.
+<span lang="sv">Jag köpte boken igår.</span> — Ich kaufte gestern das Buch.
 
 ### Eine Abfolge in der Vergangenheit
 
@@ -112,7 +114,7 @@ Zeitrahmen der Vergangenheit gehört:
 <span lang="sv">Jag såg filmen förra veckan.</span>
 
 Verwende das Perfekt, wenn das gegenwärtige Ergebnis oder die Erfahrung im
-Mittelpunkt steht und das Ereignis nicht in einem abgeschlossenen Zeitrahmen
+Mittelpunkt steht und das Ereignis nicht in einem abgeschlossenen Zeitraum
 der Vergangenheit verortet wird:
 
 <span lang="sv">Jag har sett filmen.</span>
@@ -126,9 +128,9 @@ zulassen:
 ## Direkter Vergleich
 
 <LanguageComparison title="Abgeschlossenes Ereignis in der Vergangenheit">
-	<p slot="de">Ich kaufte gestern das Buch.</p>
+	<p slot="de">Ich habe das Buch gestern gekauft.</p>
 	<p slot="en">I bought the book yesterday.</p>
-	<p slot="sv">Jag köpte boken i går.</p>
+	<p slot="sv">Jag köpte boken igår.</p>
 </LanguageComparison>
 
 <LanguageComparison title="Zustand in der Vergangenheit">
@@ -142,11 +144,9 @@ Kontexten, in denen das Schwedische natürlicherweise das Präteritum
 verwendet. Wähle die schwedische Zeitform nach ihrer Funktion, nicht nach der
 deutschen Oberflächenform.
 
-## Häufige Fehler
-
 <MistakeBox title="Häufige Fehler">
-	- ❌ <span lang="sv">Jag har köpt boken i går.</span>
-	  ✅ <span lang="sv">Jag köpte boken i går.</span>
+	- ❌ <span lang="sv">Jag har köpt boken igår.</span>
+	  ✅ <span lang="sv">Jag köpte boken igår.</span>
 	- ❌ <span lang="sv">Hon köpade en bil.</span>
 	  ✅ <span lang="sv">Hon köpte en bil.</span>
 	- Bilde unregelmäßige Verben nicht durch Anhängen einer regelmäßigen
@@ -160,12 +160,12 @@ deutschen Oberflächenform.
 			answer: 'talade, köpte, bodde',
 		},
 		{
-			prompt: 'Korrigiere diesen Satz: Hon köpade en bil.',
+			prompt: 'Korrigiere: Hon köpade en bil.',
 			answer: 'Hon köpte en bil.',
 		},
 		{
-			prompt: 'Präteritum oder Perfekt? Jag … filmen i lördags.',
-			answer: 'Präteritum: Jag såg filmen i lördags.',
+			prompt: 'Ergänze die Form von se, die zu letztem Samstag passt: Jag … filmen i lördags.',
+			answer: 'Jag såg filmen i lördags.',
 		},
 	]}
 />

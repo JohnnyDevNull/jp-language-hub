@@ -1,6 +1,6 @@
 ---
 title: Perfekt
-description: Wie das Schwedische das Perfekt mit har und dem Supinum bildet und verwendet.
+description: So sagst du mit har und einer Form wie köpt, was passiert ist oder was du bisher getan hast.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -43,19 +43,22 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- Das Perfekt ist <span lang="sv">har</span> + Supinum, und <span lang="sv">har</span> ist für jedes
-  Subjekt gleich.
-- Verwende es, wenn das gegenwärtige Ergebnis, die Erfahrung oder ein noch
-  nicht abgeschlossener Zeitraum wichtig ist.
-- Das Supinum ist eine eigene Form: <span lang="sv">har köpt</span>, niemals
-  <span lang="sv">har köpa</span> oder <span lang="sv">har köpte</span>.
+- „Ich habe gekauft“ heißt <span lang="sv">Jag har köpt</span>.
+  <span lang="sv">Har</span> hat bei jedem Subjekt dieselbe Form.
+- Verwende das Perfekt, wenn ein früheres Ereignis jetzt noch wichtig ist:
+  <span lang="sv">Jag har tappat nyckeln</span> (Ich habe den Schlüssel verloren).
+- Wenn du einen abgeschlossenen Zeitpunkt wie letzten Samstag nennst, steht die
+  einfache Vergangenheitsform: <span lang="sv">Jag såg filmen i lördags</span>
+  (Ich habe den Film am Samstag gesehen).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Das schwedische Perfekt verbindet ein vergangenes Ereignis oder einen
-vergangenen Zustand mit der Gegenwart. Es wird mit dem Präsens von
-<span lang="sv">har</span> plus dem Supinum des Verbs gebildet.
+Das Perfekt verbindet etwas Vergangenes mit der Gegenwart.
+In <span lang="sv">Jag har köpt en bok</span> (Ich habe ein Buch gekauft)
+ist <span lang="sv">har</span> das Hilfsverb.
+[Supinum](../../../glossary/#supinum) heißt die Form nach
+<span lang="sv">har</span>. Hier ist das <span lang="sv">köpt</span>.
 
 ## Kernregel
 
@@ -75,11 +78,6 @@ eine eigene Verbform:
 		value: `har ${verb.morphology.supine}`,
 	}))}
 />
-
-<MistakeBox title="Supinum, nicht Infinitiv">
-Nach <span lang="sv">har</span> wird <span lang="sv">köpt</span> verwendet, nicht
-<span lang="sv">köpa</span> oder <span lang="sv">köpte</span>.
-</MistakeBox>
 
 ## Hauptverwendungen
 
@@ -109,7 +107,7 @@ wohnen.
 
 Heute gilt als noch nicht abgeschlossen. Erzählt die sprechende Person
 dagegen von einem abgeschlossenen vergangenen Anlass, ist das Präteritum die
-passende Perspektive.
+passende Form.
 
 ## Perfekt oder Präteritum?
 
@@ -150,10 +148,8 @@ Im Nebensatz steht es normalerweise vor dem finiten Hilfsverb:
 
 <span lang="sv">… eftersom jag inte har läst boken.</span>
 
-Nur <span lang="sv">har</span> ist finit; <span lang="sv">läst</span> ist das Supinum. Diese
+<span lang="sv">Har</span> ist das konjugierte Verb. <span lang="sv">läst</span> ist das Supinum. Diese
 Unterscheidung hilft bei der Anwendung von V2 und BIFF.
-
-## Häufige Fehler
 
 <MistakeBox title="Häufige Fehler">
 	- ❌ <span lang="sv">Jag har köpa boken.</span>
@@ -171,11 +167,11 @@ Unterscheidung hilft bei der Anwendung von V2 und BIFF.
 			answer: 'Jag har skrivit ett mejl.',
 		},
 		{
-			prompt: 'Korrigiere diesen Satz: Jag har köpte boken.',
+			prompt: 'Korrigiere: Jag har köpte boken.',
 			answer: 'Jag har köpt boken.',
 		},
 		{
-			prompt: 'Wo steht inte in „Jag har läst boken“?',
+			prompt: 'Füge inte ein: Jag har läst boken.',
 			answer: 'Jag har inte läst boken.',
 		},
 	]}

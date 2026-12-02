@@ -42,20 +42,22 @@ export const groupExamples = ['sv-tala', 'sv-stanga', 'sv-kopa', 'sv-bo', 'sv-sk
 );
 
 <KeyTakeaway>
-- Die Präsensform ist für jedes Subjekt gleich: <span lang="sv">jag arbetar</span>,
-  <span lang="sv">hon arbetar</span>, <span lang="sv">de arbetar</span>.
-- Die Endung richtet sich nach der Verbgruppe: <span lang="sv">-ar</span>, <span lang="sv">-er</span> oder
-  einfaches <span lang="sv">-r</span>.
-- Das Schwedische kennt keine Verlaufsform; das normale Präsens deckt auch
-  <span lang="en">I am working</span> ab und, in eindeutigem Kontext, eine
-  geplante Zukunft.
+- Die Präsensform bleibt bei jedem Subjekt gleich:
+  <span lang="sv">jag arbetar</span>, <span lang="sv">hon arbetar</span>,
+  <span lang="sv">de arbetar</span>.
+- Häufige Endungen sind <span lang="sv">-ar</span>,
+  <span lang="sv">-er</span> und <span lang="sv">-r</span>.
+  Manche Verben haben eine eigene Form, etwa <span lang="sv">är</span> (ist).
+- Mit dem Präsens beschreibst du auch, was gerade passiert.
+  Eine Zeitangabe kann einem Satz im Präsens einen Zukunftssinn geben.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Das schwedische Präsens beschreibt, was gerade geschieht, was regelmäßig
-geschieht und – in eindeutigem Kontext – was für später geplant oder erwartet
-wird.
+<span lang="sv">Jag arbetar</span> kann „ich arbeite“ oder „ich arbeite
+gerade“ heißen. Wann du arbeitest, lässt sich mit einem Zusatz zeigen:
+<span lang="sv">Jag arbetar just nu</span> (Ich arbeite gerade) oder
+<span lang="sv">Jag arbetar imorgon</span> (Ich arbeite morgen).
 
 ## Kernregel
 
@@ -81,15 +83,15 @@ Die Endung hängt von der Verbgruppe ab. Ein repräsentatives Verb pro Gruppe:
 Manche häufige Verben sind unregelmäßig, zum Beispiel <span lang="sv">vara → är</span> und
 <span lang="sv">göra → gör</span>. Siehe [Verbgruppen](../../verb-patterns-voice/verb-groups/) für die vollständigen Muster.
 
-## Hauptverwendungen
+## Verwendungen
 
-### Aktuelles Geschehen
+### Was gerade passiert
 
-<span lang="sv">Jag läser just nu.</span> — Ich lese gerade.
+<span lang="sv">Jag läser just nu.</span> (Ich lese gerade.)
 
-Das Schwedische verwendet hier normalerweise das einfache Präsens. Es
-benötigt keine Form nach englischem Muster mit
-<span lang="en">am/is/are + -ing</span>.
+Das Präsens reicht hier aus. Wenn du betonen willst, dass du gerade
+mitten dabei bist, kannst du sagen: <span lang="sv">Jag håller på att läsa</span>
+(Ich bin gerade am Lesen).
 
 ### Gewohnheiten und wiederkehrende Ereignisse
 
@@ -101,7 +103,7 @@ benötigt keine Form nach englischem Muster mit
 
 ### Zukunftsbedeutung aus dem Kontext
 
-<span lang="sv">Jag åker till Malmö i morgon.</span> — Ich fahre morgen nach Malmö.
+<span lang="sv">Jag åker till Malmö imorgon.</span> — Ich fahre morgen nach Malmö.
 
 Die Zeitangabe macht die Zukunftsbedeutung eindeutig. Andere
 Zukunftskonstruktionen werden verwendet, wenn der Kontext es erfordert.
@@ -123,7 +125,7 @@ Zukunftskonstruktionen werden verwendet, wenn der Kontext es erfordert.
 <LanguageComparison title="Geplante Zukunft">
 	<p slot="de">Ich fahre morgen.</p>
 	<p slot="en">I am leaving tomorrow.</p>
-	<p slot="sv">Jag åker i morgon.</p>
+	<p slot="sv">Jag åker imorgon.</p>
 </LanguageComparison>
 
 ## Verneinung und Wortstellung
@@ -140,8 +142,6 @@ Das ist eine Wortstellungsregel, keine andere Präsensform. Siehe die Seiten zu
 [V2](../../sentence-structure/v2/) und
 [BIFF](../../sentence-structure/biff/).
 
-## Häufige Fehler
-
 <MistakeBox title="Häufige Fehler">
 	- Füge keine Personenendung nach englischem oder deutschem Muster hinzu:
 	  Das Schwedische verwendet <span lang="sv">jag kommer</span> und <span lang="sv">hon kommer</span>.
@@ -153,19 +153,19 @@ Das ist eine Wortstellungsregel, keine andere Präsensform. Siehe die Seiten zu
 <QuickCheck
 	items={[
 		{
-			prompt: 'Bilde die Präsensform von köpa, bo und tala.',
+			prompt: 'Bilde das Präsens von köpa, bo und tala.',
 			answer: 'köper, bor, talar',
 		},
 		{
-			prompt: 'Korrigiere diesen Satz: Hon arbetars på måndagar.',
+			prompt: 'Korrigiere: Hon arbetars på måndagar.',
 			answer: 'Hon arbetar på måndagar.',
 		},
 		{
-			prompt: 'Übersetze: Ich fahre morgen nach Malmö.',
-			answer: 'Jag åker till Malmö i morgon.',
+			prompt: 'Verwende åka im Präsens: Ich fahre morgen nach Malmö.',
+			answer: 'Jag åker till Malmö imorgon.',
 		},
 		{
-			prompt: 'Wo steht inte in „Jag arbetar idag“?',
+			prompt: 'Füge inte ein: Jag arbetar idag.',
 			answer: 'Jag arbetar inte idag.',
 		},
 	]}

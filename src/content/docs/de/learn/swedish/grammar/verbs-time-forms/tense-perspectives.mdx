@@ -1,6 +1,6 @@
 ---
-title: Zeitperspektiven
-description: Schwedisches presens, preteritum, perfekt, pluskvamperfekt, futurum und futurum preteriti als einfache Zeitkarte im Überblick.
+title: Zeitformen für jetzt und damals
+description: Hier siehst du, wie du ausdrückst, was vorher, zu einem bestimmten Zeitpunkt oder danach passiert.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -29,46 +29,49 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Wähle die Zeitform, indem du fragst, wo die Handlung relativ zu **jetzt**
-  oder zu einem **Bezugspunkt in der Vergangenheit** liegt, statt den
-  deutschen Tempusnamen zu übersetzen.
-- Die Jetzt-Perspektive ist Perfekt — Präsens — Zukunft, mit mehreren
-  möglichen Zukunftskonstruktionen.
-- Die Vergangenheits-Perspektive ist Plusquamperfekt — Präteritum —
-  <span lang="sv">skulle</span> + Infinitiv.
+- Mit <span lang="sv">har</span> blickst du von jetzt aus zurück:
+  <span lang="sv">Jag har skrivit mejlet</span> (Ich habe die E-Mail geschrieben).
+- Mit <span lang="sv">hade</span> sagst du, was vorher passiert war:
+  <span lang="sv">Jag hade packat väskan</span> (Ich hatte die Tasche gepackt).
+- Mit <span lang="sv">skulle</span> sagst du, was danach passieren sollte:
+  <span lang="sv">Tåget skulle gå tio minuter senare</span> (Der Zug
+  sollte zehn Minuten später abfahren).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Die Wahl der schwedischen Zeitform wird einfacher, wenn man sie aus zwei
-Perspektiven betrachtet: was um **jetzt** herum verankert ist und was um
-einen Punkt in der **Vergangenheit** herum verankert ist.
+Überlege, von welchem Zeitpunkt du erzählst. Ein Beispiel ist deine
+Ankunft am Bahnhof. Die Tasche hattest du schon vorher gepackt. Der Zug
+sollte erst danach abfahren. Die Zeitformen zeigen diese Reihenfolge.
 
-## Die Jetzt-Perspektive
+## Von jetzt aus
 
-| Position | Schwedische Zeitform | Beispiel | Bedeutung |
+| Wann? | Zeitform | Beispiel | Bedeutung |
 | --- | --- | --- | --- |
-| vor jetzt | Perfekt | <span lang="sv">Jag har skrivit mejlet.</span> | Ich habe die E-Mail geschrieben. |
-| jetzt | Präsens | <span lang="sv">Jag läser svaret.</span> | Ich lese die Antwort. |
-| nach jetzt | Zukunft | <span lang="sv">Jag ringer / ska ringa Anna.</span> | Ich rufe Anna an / werde Anna anrufen. |
+| vorher | Perfekt | <span lang="sv">Jag har skrivit mejlet.</span> | Ich habe die E-Mail geschrieben. |
+| jetzt | Präsens | <span lang="sv">Jag läser svaret.</span> | Ich lese gerade die Antwort. |
+| später | hier Präsens mit Zeitangabe | <span lang="sv">Jag ringer Anna imorgon.</span> | Ich rufe Anna morgen an. |
 
-Das Präsens ist die grundlegende finite Form für Aussagen in der Gegenwart.
-Das Perfekt verwendet <span lang="sv">har</span> + Supinum, um eine frühere Handlung mit der
-Gegenwart zu verbinden. Die Zukunft kann das kontextuelle Präsens,
-<span lang="sv">ska</span>, <span lang="sv">tänker</span> oder <span lang="sv">kommer att</span> verwenden; die Seite
-[Futurformen](../future-forms/) behandelt diese Wahl.
+Das Perfekt verbindet frühere Ereignisse mit jetzt. Das
+[Supinum](../../../glossary/#supinum) ist die Verbform nach
+<span lang="sv">har</span>, hier <span lang="sv">skrivit</span>.
+Unter [Futurformen](../future-forms/) findest du weitere Möglichkeiten,
+über die Zukunft zu sprechen.
 
-## Die Vergangenheits-Perspektive
+## Von damals aus
 
-| Position | Schwedische Zeitform | Beispiel | Bedeutung |
+| Wann? | Zeitform | Beispiel | Bedeutung |
 | --- | --- | --- | --- |
-| vor dann | Plusquamperfekt | <span lang="sv">Jag hade packat väskan.</span> | Ich hatte die Tasche gepackt. |
-| dann | Präteritum | <span lang="sv">Resan började.</span> | Die Reise begann. |
-| nach dann | Zukunft in der Vergangenheit | <span lang="sv">Jag skulle köpa biljetten.</span> | Ich wollte das Ticket kaufen. |
+| vorher | Form mit hade | <span lang="sv">Jag hade packat väskan.</span> | Ich hatte die Tasche gepackt. |
+| dann | einfache Vergangenheit | <span lang="sv">Jag kom till stationen.</span> | Ich kam am Bahnhof an. |
+| danach | Zukunft aus damaliger Sicht | <span lang="sv">Tåget skulle gå tio minuter senare.</span> | Der Zug sollte zehn Minuten später abfahren. |
 
-Die Vergangenheits-Perspektive ist nützlich, wenn man eine Geschichte erzählt.
-Lege zuerst einen Bezugspunkt in der Vergangenheit fest und entscheide dann,
-ob eine weitere Handlung vor, zu oder nach diesem Punkt stattfand.
+Die drei Sätze erzählen eine kurze Geschichte. Die Tasche war schon
+gepackt, als du ankamst. Dafür steht das
+[Plusquamperfekt](../../../glossary/#pluskvamperfekt):
+<span lang="sv">hade</span> und dieselbe Form wie nach
+<span lang="sv">har</span>. Der Zug sollte später abfahren. Dafür steht
+<span lang="sv">skulle</span> mit der Grundform.
 
 ## Direkter Vergleich
 
@@ -97,32 +100,26 @@ ob eine weitere Handlung vor, zu oder nach diesem Punkt stattfand.
 </LanguageComparison>
 
 <LanguageComparison title="Dann">
-	<p slot="de">Die Reise begann.</p>
-	<p slot="en">The trip began.</p>
-	<p slot="sv">Resan började.</p>
+	<p slot="de">Ich kam am Bahnhof an.</p>
+	<p slot="en">I got to the station.</p>
+	<p slot="sv">Jag kom till stationen.</p>
 </LanguageComparison>
 
 <LanguageComparison title="Nach dann">
-	<p slot="de">Ich wollte kaufen.</p>
-	<p slot="en">I was going to buy.</p>
-	<p slot="sv">Jag skulle köpa.</p>
+	<p slot="de">Der Zug sollte zehn Minuten später abfahren.</p>
+	<p slot="en">The train was due to leave ten minutes later.</p>
+	<p slot="sv">Tåget skulle gå tio minuter senare.</p>
 </LanguageComparison>
 
-Die Formen wirken vertraut, wenn man Deutsch oder Englisch kennt, aber die
-Gebrauchsgrenzen stimmen nicht genau überein. Behandle diese Seite als
-Landkarte; die Details findest du auf den einzelnen Zeitform-Seiten.
+## Das Verb, das die Zeitform zeigt
 
-## Was ist <span lang="sv">finit</span>?
-
-Für die Wortstellung identifiziere das <span lang="sv">finit verb</span>:
-
-- <span lang="sv">Jag skriver mejlet.</span> — <span lang="sv">skriver</span> ist <span lang="sv">finit</span>.
-- <span lang="sv">Jag har skrivit mejlet.</span> — <span lang="sv">har</span> ist <span lang="sv">finit</span>.
-- <span lang="sv">Jag hade skrivit mejlet.</span> — <span lang="sv">hade</span> ist <span lang="sv">finit</span>.
-- <span lang="sv">Jag ska skriva mejlet.</span> — <span lang="sv">ska</span> ist <span lang="sv">finit</span>.
-
-Das ist wichtig für [V2](../../sentence-structure/v2/) und für die Stellung
-von <span lang="sv">inte</span>.
+Das [konjugierte Verb](../../../glossary/#finit-verb) zeigt die Zeitform.
+Vergleiche <span lang="sv">Jag **skriver** mejlet</span>,
+<span lang="sv">Jag **har** skrivit mejlet</span> und
+<span lang="sv">Jag **hade** skrivit mejlet</span>. Steht eine Zeitangabe
+wie <span lang="sv">igår</span> am Anfang, folgt dieses Verb direkt danach:
+<span lang="sv">Igår **hade** jag redan skrivit mejlet</span>.
+Lies mehr unter [Das Verb an zweiter Stelle (V2)](../../sentence-structure/v2/).
 
 <MistakeBox title="Häufige Fehler">
 	- Verwende nach <span lang="sv">har</span> oder <span lang="sv">hade</span> nicht den Infinitiv;
@@ -143,16 +140,16 @@ dann. Das trennt die Zeitform von Übersetzungsnamen.
 	items={[
 			{
 				prompt:
-					'Setze skriva vor einen Bezugspunkt in der Vergangenheit: Jag ... mejlet.',
+					'Die E-Mail war schon geschrieben, als du ankamst. Verwende skriva: Jag … mejlet.',
 				answer: 'Jag hade skrivit mejlet.',
 			},
 		{
-			prompt: 'Füge eine klare Zukunftsangabe hinzu und behalte das Präsens bei: Jag ringer Anna.',
-			answer: 'Jag ringer Anna i morgon.',
+			prompt: 'Ergänze das schwedische Wort für „morgen“ am Ende: Jag ringer Anna.',
+			answer: 'Jag ringer Anna imorgon.',
 		},
 		{
-			prompt: 'Welches Verb ist finit in „Jag hade skrivit mejlet“?',
-			answer: 'hade',
+			prompt: 'Schreibe den Satz mit igår am Anfang: Jag hade redan skrivit mejlet.',
+			answer: 'Igår hade jag redan skrivit mejlet.',
 		},
 	]}
 />

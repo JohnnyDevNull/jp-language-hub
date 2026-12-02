@@ -1,6 +1,6 @@
 ---
-title: Konditionalsätze
-description: Baue reale, hypothetische und irreale schwedische Bedingungssätze bis B2 auf.
+title: Bedingungssätze mit om
+description: So sagst du, was passieren kann, was du tun würdest oder was anders hätte kommen können.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -31,28 +31,29 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Verwende <span lang="sv">om</span> + Präsens für eine reale oder offene Bedingung; die
-  Folge kann das Präsens, einen Imperativ oder einen passenden Futurausdruck
-  nutzen.
-- Verwende Präteritum mit <span lang="sv">skulle</span> für eine hypothetische Gegenwart
-  oder Zukunft.
-- Verwende Plusquamperfekt mit <span lang="sv">skulle ha</span> + Supinum für eine
-  vergangene Situation, die nicht eingetreten ist.
+- Verwende das Präsens für eine echte Möglichkeit:
+  <span lang="sv">Om det regnar, stannar vi hemma</span> (Wenn es
+  regnet, bleiben wir zu Hause).
+- Stellst du dir eine Situation vor, verwende nach <span lang="sv">om</span>
+  die Vergangenheitsform und für die Folge <span lang="sv">skulle</span>.
+- Sprichst du darüber, wie es anders hätte kommen können, verwende
+  <span lang="sv">om … hade</span> und <span lang="sv">skulle ha</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Ein Konditionalsatz verbindet eine Bedingung mit ihrer Folge. Die Verbformen
-zeigen, ob der Sprecher die Bedingung als offen, hypothetisch oder als
-Gegensatz zu einer bekannten Vergangenheit behandelt.
+Eine Bedingung sagt, was passieren muss, damit etwas anderes folgt.
+In <span lang="sv">Om det regnar, stannar vi hemma</span> kann es
+tatsächlich regnen. Du kannst mit <span lang="sv">om</span> auch ausdrücken,
+was du tun würdest oder getan hättest.
 
-## Jetzt anwenden
+## Drei Arten von Bedingungen
 
 | Bedeutung | Bedingung | Folge |
 | --- | --- | --- |
 | real oder offen | <span lang="sv">om</span> + Präsens | Präsens, Imperativ oder Futurausdruck |
 | hypothetische Gegenwart/Zukunft | <span lang="sv">om</span> + Präteritum | <span lang="sv">skulle</span> + Infinitiv |
-| irreale Vergangenheit | <span lang="sv">om</span> + Plusquamperfekt | <span lang="sv">skulle ha</span> + Supinum |
+| irreale Vergangenheit | <span lang="sv">om</span> + <span lang="sv">hade vetat</span> | <span lang="sv">skulle ha</span> <span lang="sv">ringt</span> |
 
 ## Reale und offene Bedingungssätze
 
@@ -63,6 +64,9 @@ Verwende Präsens nach <span lang="sv">om</span>, wenn die Bedingung wirklich m�
 - <span lang="sv">Om tåget är sent, kommer jag att skriva.</span>
 
 Füge im <span lang="sv">om</span>-Satz nicht automatisch ein Futur-Hilfsverb ein.
+
+Steht der ganze Wenn-Satz am Anfang einer Aussage, folgt direkt
+danach das konjugierte Verb des Hauptsatzes.
 
 <SentenceSchema
 	caption="Offene Bedingungen und ihre Folgen"
@@ -84,16 +88,17 @@ Verwende im Bedingungssatz eine Präteritumform und im Folgesatz <span lang="sv"
 Das Präteritum signalisiert hier Distanz zur Realität, nicht einfach
 Vergangenheit.
 
-## Irreale Vergangenheit
+## Eine andere Vergangenheit
 
-Für eine vergangene Bedingung, die nicht eingetreten ist, verwende
-Plusquamperfekt im Bedingungssatz und <span lang="sv">skulle ha</span> + Supinum im
-Folgesatz:
+Was wäre passiert, wenn etwas anders gelaufen wäre?
+Verwende im Wenn-Satz <span lang="sv">hade</span> und für die Folge
+<span lang="sv">skulle ha</span>. Auf beide folgt das
+[Supinum](../../../glossary/#supinum), dieselbe Form wie nach
+<span lang="sv">har</span>.
 
 <span lang="sv">Om jag hade vetat det, skulle jag ha ringt.</span>
-
-Dieses praktische B2-Muster reicht für die meisten alltäglichen irrealen
-Sätze der Vergangenheit.
+(Wenn ich es gewusst hätte, hätte ich angerufen.)
+Der Sprecher wusste es damals nicht und hat deshalb nicht angerufen.
 
 ## Alternativen zu <span lang="sv">om</span>
 
@@ -131,9 +136,9 @@ Irreale Vergangenheit: Plusquamperfekt + <span lang="sv">skulle ha</span>.
 
 <QuickCheck
 	items={[
-		{ prompt: 'Vervollständige eine offene Bedingung: Om det regnar, …', answer: 'Om det regnar, stannar vi hemma.' },
-		{ prompt: 'Formuliere hypothetisch: Ich würde reisen, wenn ich Zeit hätte.', answer: 'Jag skulle resa om jag hade tid.' },
-		{ prompt: 'Formuliere den irrealen Satz der Vergangenheit: Wenn ich es gewusst hätte, hätte ich angerufen.', answer: 'Om jag hade vetat, skulle jag ha ringt.' },
+		{ prompt: 'Vervollständige den Satz mit der Bedeutung „Wenn es regnet, bleiben wir zu Hause“: Om det regnar, …', answer: 'Om det regnar, stannar vi hemma.' },
+		{ prompt: 'Sage: Ich würde verreisen, wenn ich Zeit hätte.', answer: 'Jag skulle resa om jag hade tid.' },
+		{ prompt: 'Sage, was dann passiert wäre: Wenn ich es gewusst hätte, hätte ich angerufen.', answer: 'Om jag hade vetat, skulle jag ha ringt.' },
 	]}
 />
 

@@ -98,6 +98,11 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — D4 brought the German explanations of verb forms,
+  conditions and reported speech in line with S4 and added five
+  glossary entries. Quality, build and length checks passed. Three
+  sample tasks await native German review. Next: V4.
+
 - 2026-12-02 — S4 audited and fixed ten Swedish verb and reported-speech
   pages. It clarified future forms with optional `att`, added a
   connected past-tense example and fixed the conditional table. The

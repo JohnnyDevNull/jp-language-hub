@@ -1,6 +1,6 @@
 ---
 title: Indirekte Rede
-description: Gib schwedische Aussagen und Fragen wieder und passe dabei Perspektive, Verweiswörter und Tempus sorgfältig an.
+description: So gibst du schwedische Aussagen und Fragen wieder und wählst das passende Pronomen und die richtige Zeitform.
 metaLanguage: de
 grammarLanguage: sv
 comparisonLanguages:
@@ -30,19 +30,21 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Gib eine Aussage mit <span lang="sv">att</span> wieder, eine Ja/Nein-Frage mit <span lang="sv">om</span>
-  und eine W-Frage mit ihrem Fragewort.
-- Indirekte Fragen verwenden die Wortstellung des Nebensatzes, nicht die
-  Inversion der direkten Frage.
-- Ändere Pronomen sowie Zeit- oder Ortsangaben, wenn sich die Perspektive der
-  Wiedergabe ändert; das schwedische Tempus verlangt keine automatische
-  Rückverschiebung nach englischem Muster.
+- Gib eine Aussage mit <span lang="sv">att</span> wieder:
+  <span lang="sv">Hon säger att hon kommer</span> (Sie sagt, dass sie kommt).
+- Eine Ja-/Nein-Frage leitest du mit <span lang="sv">om</span> ein.
+  Ein vorhandenes Fragewort wie <span lang="sv">när</span> bleibt stehen.
+- In der indirekten Frage steht das Subjekt vor dem Verb:
+  <span lang="sv">Hon frågar när tåget går</span> (Sie fragt, wann der Zug fährt).
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Die indirekte Rede gibt den Inhalt der Worte einer Person wieder, ohne den
-ursprünglichen Satz als Zitat zu wiederholen.
+Mit der indirekten Rede gibst du wieder, was jemand gesagt oder gefragt
+hat. Wenn Lisa <span lang="sv">Jag är trött</span> (Ich bin müde) sagt,
+kannst du berichten: <span lang="sv">Lisa säger att hon är trött</span>
+(Lisa sagt, dass sie müde ist). Mit <span lang="sv">hon</span> ist Lisa
+gemeint.
 
 ## Jetzt anwenden
 
@@ -80,30 +82,26 @@ Fragewort. Beide verwenden die Wortstellung des Nebensatzes:
 Behalte die Inversion der direkten Frage nicht bei: <span lang="sv">varför hon gick</span>,
 nicht <span lang="sv">varför gick hon</span> innerhalb der Wiedergabe.
 
-## Perspektivwechsel
+Wenn das Fragewort für das Subjekt steht, folgt
+<span lang="sv">som</span>: <span lang="sv">Hon frågar vem som ringde</span>
+(Sie fragt, wer angerufen hat).
 
-Passe Formen nur an, wenn die Wiedergabesituation es erfordert:
+## Wörter, die sich je nach Situation ändern
 
-- Person: <span lang="sv">jag</span> kann zu <span lang="sv">hon</span> oder <span lang="sv">han</span> werden
-- Besitz: <span lang="sv">min</span> kann zu <span lang="sv">hennes</span>, <span lang="sv">hans</span> oder einem
-  reflexiven Possessivpronomen im betreffenden Satz werden
-- Zeit: <span lang="sv">i dag</span> kann zu <span lang="sv">den dagen</span> werden
-- Ort: <span lang="sv">här</span> kann zu <span lang="sv">där</span> werden
+Wenn Nora <span lang="sv">Jag läser min bok</span> (Ich lese mein Buch) sagt,
+kannst du sagen: <span lang="sv">Nora säger att hon läser sin bok</span>.
+Das Buch gehört weiterhin Nora. Berichtest du an einem anderen Tag oder
+von einem anderen Ort, kann aus <span lang="sv">idag</span> (heute)
+<span lang="sv">den dagen</span> (an dem Tag) werden und aus
+<span lang="sv">här</span> (hier) <span lang="sv">där</span> (dort).
 
-Wird die ursprüngliche Perspektive weiterhin geteilt, ist eine Änderung
-möglicherweise unnötig.
+## Präsens oder Vergangenheit in der indirekten Rede?
 
-## Tempusverhalten
-
-Das Schwedische behält oft ein Tempus bei, das weiterhin wahr oder relevant
-ist: <span lang="sv">Hon sa att hon bor i Malmö.</span> kann eine aktuell gültige Tatsache
-wiedergeben. Eine Vergangenheitsform ist ebenso natürlich, wenn die Wiedergabe
-in einen vergangenen Rahmen gehört oder die Situation nicht mehr zutrifft:
-<span lang="sv">Hon sa att hon bodde i Malmö.</span>
-
-Wende keine mechanische Rückverschiebungsregel nach englischem Vorbild an.
-Wähle das Tempus anhand der aktuellen Zeitperspektive des Sprechers und der
-beabsichtigten Bedeutung.
+<span lang="sv">Hon sa att hon bor i Malmö</span> (Sie sagte, dass sie in
+Malmö wohnt) stellt es als weiterhin gültig dar. Mit
+<span lang="sv">Hon sa att hon bodde i Malmö</span> gibst du wieder,
+was sie damals sagte. Aus der Vergangenheitsform allein geht nicht hervor,
+ob sie noch dort wohnt.
 
 ## Direkter Vergleich
 
@@ -130,8 +128,8 @@ Nebensatzes.
 
 <QuickCheck
 	items={[
-		{ prompt: 'Gib wieder: Hon säger: “Jag är trött.”', answer: 'Hon säger att hon är trött.' },
-		{ prompt: 'Gib wieder: Han fragt mich: “Kommer du?”', answer: 'Han frågar om jag kommer.' },
+		{ prompt: 'Gib wieder: Hon säger: „Jag är trött.“', answer: 'Hon säger att hon är trött.' },
+		{ prompt: 'Er fragt dich Kommer du? Gib seine Frage wieder: Han frågar …', answer: 'Han frågar om jag kommer.' },
 		{ prompt: 'Korrigiere: Hon frågar var bor du.', answer: 'Hon frågar var du bor.' },
 	]}
 />
