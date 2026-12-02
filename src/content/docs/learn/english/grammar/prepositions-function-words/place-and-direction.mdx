@@ -3,11 +3,13 @@ title: Place and direction
 description: Choose practical English prepositions for location, destination, movement, and origin.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2, B1]
 tags: [grammar]
 related:
   - /learn/english/grammar/prepositions-function-words/time-prepositions/
 ---
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -15,24 +17,44 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use *in* for an area or enclosed space, *at* for a point/activity place, and *on* for a surface or line.
+- Use “in the kitchen” for inside a space. Use “at the station” when you
+  mean the station as a meeting point.
 - Use *to* for a destination, *into/onto* for movement inside or onto something, and *from* for an origin.
 - Meaning matters more than a German one-word translation: ask location, destination, movement through a boundary, or source.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
+“She’s in the kitchen” tells you where she is. “She went into the
+kitchen” says she moved from outside to inside. Choose the word that
+matches the place or movement you mean.
+
 ## Use this now
 | Meaning | Choice | Example |
 | --- | --- | --- |
 | inside / area | *in* | *in the room, in Berlin* |
 | point or activity place | *at* | *at the station, at school* |
-| surface / route | *on* | *on the table, on the bus* |
+| surface or aboard public transport | *on* | *on the table, on the bus* |
 | destination | *to* | *go to London* |
-| crossing a boundary | *into / onto* | *walk into the room; jump onto the table* |
+| moving inside or onto a surface | *into / onto* | *walk into the room; jump onto the table* |
 | source | *from* | *come from Sweden* |
 ## Core rule
-Location answers “where?”; direction answers “where to?” *She is in the kitchen* but *She walks into the kitchen.* Use *to* with ordinary destinations, but no *to* after *home, here,* or *there*: *go home*, *come here*. Transport is often *by bus/train* for the method but *on the bus/train* for location.
+Location answers “where?”; direction answers “where to?” *She is in the kitchen* but *She walks into the kitchen.* Use *to* with ordinary destinations, but no *to* after *home, here,* or *there*: *go home*, *come here*. Say “at the station” for the place as a whole and “in the station” if you
+want to say someone is inside. “By bus” tells how you travelled.
+“On the bus” says where you were. “In the car” is the usual wording for
+a passenger in a car.
+## Direct comparison
+
+<LanguageComparison title="Going home">
+	<p slot="de">Wir gingen nach Hause.</p>
+	<p slot="en">We went home.</p>
+	<p slot="sv">Vi gick hem.</p>
+</LanguageComparison>
+
+German uses <span lang="de">nach Hause</span>. Swedish uses
+<span lang="sv">hem</span> for the direction. English simply uses “home”
+after “went” in this example.
+
 <MistakeBox incorrect="I go to home." correct="I go home." lang="en">*Home* normally takes no *to* after a movement verb.</MistakeBox>
-<QuickCheck items={[{prompt:'Complete: The keys are ___ the table.',answer:'The keys are on the table.'},{prompt:'Choose movement inside: She walked ___ the room.',answer:'She walked into the room.'},{prompt:'Correct: We went to home.',answer:'We went home.'}]} answerLang="en" />
+<QuickCheck items={[{prompt:'Complete: The keys are ___ the table.',answer:'The keys are on the table.'},{prompt:'Show that she crossed from outside to inside: She walked ___ the room.',answer:'She walked into the room.'},{prompt:'Correct: We went to home.',answer:'We went home.'}]} answerLang="en" />
 <RelatedTopics topics={[{href:'../time-prepositions/',label:'Time prepositions'},{href:'../',label:'Prepositions & function words'}]} />

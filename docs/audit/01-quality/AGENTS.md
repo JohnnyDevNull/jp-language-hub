@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — E6 improved English prepositions, connectors and word formation. Verification across E1–E6 closes the English comparison gap (SYS-06).
+  Quality, build and length checks passed. Next: G1.
+
 - 2026-12-02 — E5 improved the English noun, article, adjective and adverb explanations, added trilingual examples and expanded the glossary.
   Quality, build and length checks passed. Next: E6.
 

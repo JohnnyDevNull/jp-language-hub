@@ -58,6 +58,10 @@ belongs in; a term used in several trees is listed once per tree.
 | predicative adjective | en | adjective describing the subject after a verb such as `is` | E5 adjectives |
 | superlative | en | a form like `lightest` that shows the highest or lowest degree in a group | E5 adjective-comparison |
 | uncountable noun | en | a noun counted in units in that sense, as in `pieces of advice` | E5 countable-and-uncountable-nouns |
+| dependent preposition | en | preposition associated with a word, e.g. `on` after `depend` | E6 dependent-prepositions |
+| particle | en | short word that belongs with a verb and can change its meaning | E6 phrasal-verbs |
+| phrasal verb | en | verb that combines with a particle, as in `wake up` | E6 phrasal-verbs |
+| suffix | en | ending added to a word or stem, as in `clearly` | E6 word-families |
 | CEFR levels | all | language levels from A1 (beginner) to C1 | reader feedback, learning path |
 | case | de | form that shows a word's role | P0 dative |
 | dative | de | case for receivers and many prepositions | P0 dative |
