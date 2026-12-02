@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — G3: audited 11 German time-form pages, rebuilt ten comparisons and synchronized seven glossary terms.
+  Quality, build and length checks passed. Next: G4.
+
 - 2026-12-02 — G2 rewrote key German sentence patterns, corrected the fields and added comparisons and glossary terms.
   Quality, build and length checks passed. Next: G3.
 

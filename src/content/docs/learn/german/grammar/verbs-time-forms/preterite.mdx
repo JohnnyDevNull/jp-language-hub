@@ -3,6 +3,7 @@ title: "Preterite"
 description: "Use German preterite for written narrative and common high-frequency verbs."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,68 +18,57 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Preterite is normal in writing and with sein, haben, werden, and modal verbs.
-- In speech, many lexical verbs prefer perfect, but war, hatte, and modal preterites are common.
-- Preterite is the compact narrative past and remains common with <span lang="de">sein</span>, <span lang="de">haben</span>, and modals.
+The German preterite is a one-word past form. It is common in written stories, and forms like <em lang="de">war</em> and <em lang="de">hatte</em> are also common in speech.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German preterite for written narrative and common high-frequency verbs.
+<span lang="de">Sie öffnete die Tür und ging hinein.</span> Both verbs carry the past tense directly. The German name is [Präteritum](../../../glossary/#präteritum).
 
-## Use this now
+## Build the form
 
-In speech, many lexical verbs prefer perfect, but <span lang="de">war</span>, <span lang="de">hatte</span>, and modal preterites are common.
+The regular verb <span lang="de">machen</span> has a past stem ending in <span lang="de">-te</span>. Learn the stem of strong verbs such as <span lang="de">gehen → ging</span> with the verb.
 
-## Core rule
-
-Use preterite to narrate compactly. Regular verbs use a <span lang="de">-te</span>
-pattern, while high-frequency verbs are irregular:
-
-| Infinitive | Preterite | Example |
+| Person | <span lang="de">machen</span> | <span lang="de">gehen</span> |
 | --- | --- | --- |
-| <span lang="de">machen</span> | <span lang="de">machte</span> | <span lang="de">Er machte die Tür zu.</span> |
-| <span lang="de">gehen</span> | <span lang="de">ging</span> | <span lang="de">Er ging nach Hause.</span> |
-| <span lang="de">sein</span> | <span lang="de">war</span> | <span lang="de">Sie war müde.</span> |
+| <span lang="de">ich</span> | <span lang="de">machte</span> | <span lang="de">ging</span> |
+| <span lang="de">du</span> | <span lang="de">machtest</span> | <span lang="de">gingst</span> |
+| <span lang="de">er/sie/es</span> | <span lang="de">machte</span> | <span lang="de">ging</span> |
+| <span lang="de">wir</span> | <span lang="de">machten</span> | <span lang="de">gingen</span> |
+| <span lang="de">ihr</span> | <span lang="de">machtet</span> | <span lang="de">gingt</span> |
+| <span lang="de">sie/Sie</span> | <span lang="de">machten</span> | <span lang="de">gingen</span> |
 
-In conversation, perfect is often more natural for ordinary lexical verbs;
-<span lang="de">war</span>, <span lang="de">hatte</span>, and modal preterites
-remain common.
+## Learn common forms you will hear
 
+<span lang="de">Ich war müde, ich hatte Hunger und ich konnte nicht schlafen.</span> Forms of <span lang="de">sein</span>, <span lang="de">haben</span> and modal verbs are often used in conversation. The extent of spoken preterite varies by region and verb. A speaker may say <span lang="de">Ich bin nach Hause gegangen</span> where a written story says <span lang="de">Ich ging nach Hause</span>.
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="Gestern ich war müde."
-	correct="Gestern war ich müde."
-	lang="de"
->
-	V2 still applies in preterite.
-</MistakeBox>
-
-<MemoryTip>
-Preterite is story mode, plus a few everyday verbs.
-</MemoryTip>
+<LanguageComparison title="Looking back at childhood">
+	<p slot="de">Als Kind wohnte ich in Berlin.</p>
+	<p slot="en">As a child, I lived in Berlin.</p>
+	<p slot="sv">Som barn bodde jag i Berlin.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Narrate: I was tired.', answer: 'Ich war müde.' },
-		{ prompt: 'Narrate: We had time.', answer: 'Wir hatten Zeit.' },
-		{ prompt: 'Narrate with a modal: She could come.', answer: 'Sie konnte kommen.' },
+		{ prompt: "Change du machst to the preterite.", answer: "Du machtest." },
+		{ prompt: "Change wir gehen to the preterite.", answer: "Wir gingen." },
+		{ prompt: "Complete with the past of sein: Ich ___ müde.", answer: "Ich war müde." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../choosing-time-form/', label: 'Choosing Time Form' },
-		{ href: '../present-vs-perfect-vs-preterite/', label: 'Present vs Perfect vs Preterite' },
-		{ href: '../perfect-tense/', label: 'Perfect Tense' },
+		{ href: '../perfect-tense/', label: "Perfect tense" },
+		{ href: '../past-perfect/', label: "Past perfect" },
+		{ href: '../choosing-time-form/', label: "Choosing a time form" },
 	]}
 />

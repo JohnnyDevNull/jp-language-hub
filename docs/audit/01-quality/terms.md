@@ -79,6 +79,14 @@ belongs in; a term used in several trees is listed once per tree.
 | relative clause (`Relativsatz`) | de | dependent part adding information about a noun | G2 relative-clauses |
 | verb bracket (`Satzklammer`) | de | two positions that can hold the parts of a verb group | G2 verb-bracket |
 | first field (`Vorfeld`) | de | position before the left part of the verb bracket | G2 main-clause-verb-second |
+| Präsens | de | present tense, also for routines or future plans | G3 present-tense, all three German glossary locales |
+| Präteritum | de | one-word past tense | G3 preterite, all three German glossary locales |
+| Perfekt | de | past form with a helper verb and participle | G3 perfect-tense, all three German glossary locales |
+| Plusquamperfekt | de | past perfect for an earlier point in the past | G3 past-perfect, all three German glossary locales |
+| Futur I | de | werden plus infinitive for prediction, promise or assumption | G3 werden-future, all three German glossary locales |
+| Futur II | de | future perfect, also for a guess about a past event | G3 future-perfect, all three German glossary locales |
+| Partizip II | de | past participle | G3 perfect-tense, all three German glossary locales |
+
 
 ## School terms per meta language (R-13)
 

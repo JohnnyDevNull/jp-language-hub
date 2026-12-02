@@ -3,6 +3,7 @@ title: "Perfect tense"
 description: "Use haben or sein plus participle for the normal spoken German past."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,61 +18,63 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- The perfect is the everyday past in conversation.
-- Most verbs use haben; many movement and change-of-state verbs use sein.
-- Build the spoken past with the right auxiliary plus a past participle; the participle closes the bracket.
+The German perfect uses a form of <em lang="de">haben</em> or <em lang="de">sein</em> and a past participle.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use haben or sein plus participle for the normal spoken German past.
+Asked about yesterday, you can say <span lang="de">Ich habe Musik gehört</span> or <span lang="de">Ich bin nach Hause gegangen</span>. The [Perfekt](../../../glossary/#perfekt) is common in conversation about finished events.
 
-## Use this now
+## Choose the helper verb
 
-Most verbs use <span lang="de">haben</span>; many movement and change-of-state verbs use <span lang="de">sein</span>.
+Many verbs use <span lang="de">haben</span>, including verbs with a direct object in the examples below. Many verbs of travel or change use <span lang="de">sein</span> when used without a direct object. <span lang="de">Sein</span>, <span lang="de">bleiben</span> and <span lang="de">werden</span> also form their perfect with <span lang="de">sein</span>.
 
-## Core rule
+| Situation | Example |
+| --- | --- |
+| Read something | <span lang="de">Ich habe das Buch gelesen.</span> |
+| Drive a car into the garage | <span lang="de">Ich habe das Auto in die Garage gefahren.</span> |
+| Go home by car | <span lang="de">Ich bin nach Hause gefahren.</span> |
+| Stay at home | <span lang="de">Ich bin zu Hause geblieben.</span> |
 
-Form the perfect with present-tense <span lang="de">haben</span> or
-<span lang="de">sein</span> plus a past participle. Use
-<span lang="de">sein</span> mainly with movement/change of state and
-<span lang="de">haben</span> for most other verbs. The participle closes the
-verb bracket: <span lang="de">Ich habe das Buch gelesen</span>.
+For some verbs the helper varies by region, including <span lang="de">sitzen</span> and <span lang="de">stehen</span>.
 
+## Form the participle
 
+The [Partizip II](../../../glossary/#partizip-ii) comes at the end in these statements. Compare common patterns.
 
-<MistakeBox
-	incorrect="Ich habe nach Berlin gegangen."
-	correct="Ich bin nach Berlin gegangen."
-	lang="de"
->
-	Directional movement with <span lang="de">gehen</span> uses <span lang="de">sein</span>.
-</MistakeBox>
+| Infinitive | Participle |
+| --- | --- |
+| <span lang="de">machen</span> | <span lang="de">gemacht</span> |
+| <span lang="de">lesen</span> | <span lang="de">gelesen</span> |
+| <span lang="de">anrufen</span> | <span lang="de">angerufen</span> |
+| <span lang="de">studieren</span> | <span lang="de">studiert</span> |
 
-<MemoryTip>
-Spoken past is usually auxiliary plus participle.
-</MemoryTip>
+## Direct comparison
+
+<LanguageComparison title="A finished event with yesterday">
+	<p slot="de">Ich habe gestern Musik gehört.</p>
+	<p slot="en">I listened to music yesterday.</p>
+	<p slot="sv">Jag lyssnade på musik i går.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Choose haben: I ate.', answer: 'Ich habe gegessen.' },
-		{ prompt: 'Choose sein: I went.', answer: 'Ich bin gegangen.' },
-		{ prompt: 'Choose haben: We bought it.', answer: 'Wir haben es gekauft.' },
+		{ prompt: "Complete: Ich ___ nach Hause gefahren.", answer: "Ich bin nach Hause gefahren." },
+		{ prompt: "Use machen in the perfect: Ich mache das.", answer: "Ich habe das gemacht." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../choosing-time-form/', label: 'Choosing Time Form' },
-		{ href: '../present-vs-perfect-vs-preterite/', label: 'Present vs Perfect vs Preterite' },
-		{ href: '../past-perfect/', label: 'Past Perfect' },
+		{ href: '../preterite/', label: "Preterite" },
+		{ href: '../past-perfect/', label: "Past perfect" },
+		{ href: '../present-vs-perfect-vs-preterite/', label: "Present, perfect and preterite" },
 	]}
 />

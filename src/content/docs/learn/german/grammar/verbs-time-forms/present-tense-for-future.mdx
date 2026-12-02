@@ -3,6 +3,7 @@ title: "Present tense for future"
 description: "Use German present with a future time expression for plans and schedules."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,61 +18,51 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Present plus a time word is the default future for many concrete plans.
-- Use morgen, nächste Woche, or another future cue to make the time clear.
-- A future time phrase lets present tense express a concrete plan or schedule.
+Use the present for future plans when the situation or a time expression makes the future clear.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German present with a future time expression for plans and schedules.
+<span lang="de">Morgen fahre ich nach Hamburg</span> tells you about a trip planned for tomorrow. The verb <span lang="de">fahre</span> is in the [present](../../../glossary/#präsens).
 
-## Use this now
+## Let the context show the time
 
-Use <span lang="de">morgen</span>, <span lang="de">nächste Woche</span>, or another future cue to make the time clear.
+Use expressions such as <span lang="de">morgen</span>, <span lang="de">am Montag</span> or <span lang="de">nächste Woche</span> to place an event in the future. If the time is already known, you can leave it out. To <span lang="de">Was machst du morgen?</span> you can answer <span lang="de">Ich fahre nach Hamburg.</span>
 
-## Core rule
+If you choose <span lang="de">werden</span>, put the other verb in the infinitive. <span lang="de">Morgen werde ich nach Hamburg fahren.</span>
 
-The time phrase supplies the future reference while the verb stays in the
-present: <span lang="de">Morgen fahre ich nach Hamburg</span>. This is most
-natural for arrangements, timetables, and plans that the speaker treats as
-settled; use <span lang="de">werden</span> when prediction or stance is the
-point.
+## Direct comparison
 
+<LanguageComparison title="A plan for tomorrow">
+	<p slot="de">Morgen fahre ich nach Hamburg.</p>
+	<p slot="en">I’m going to Hamburg tomorrow.</p>
+	<p slot="sv">I morgon åker jag till Hamburg.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Morgen werde ich fahre."
-	correct="Morgen fahre ich."
-	lang="de"
->
-	For a simple plan, present tense with a future time word is enough.
-</MistakeBox>
-
-<MemoryTip>
-German often lets the time word do the future work.
-</MemoryTip>
+<LanguageComparison title="A timetable">
+	<p slot="de">Der Zug fährt um acht ab.</p>
+	<p slot="en">The train leaves at eight.</p>
+	<p slot="sv">Tåget går klockan åtta.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Express a settled plan: I fly tomorrow.', answer: 'Ich fliege morgen.' },
-		{ prompt: 'Express a schedule: The course starts next week.', answer: 'Der Kurs beginnt nächste Woche.' },
-		{ prompt: 'Express an arrangement: We meet tonight.', answer: 'Wir treffen uns heute Abend.' },
+		{ prompt: "Say I’m working at home tomorrow using the present.", answer: "Morgen arbeite ich zu Hause." },
+		{ prompt: "Complete with the proper form of fahren: Morgen werde ich nach Hamburg ___.", answer: "Morgen werde ich nach Hamburg fahren." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../present-tense/', label: 'Present Tense' },
-		{ href: '../choosing-future-forms/', label: 'Choosing Future Forms' },
-		{ href: '../werden-future/', label: 'Werden Future' },
+		{ href: '../present-tense/', label: "Present tense" },
+		{ href: '../werden-future/', label: "Future with werden" },
+		{ href: '../choosing-future-forms/', label: "Choosing a future form" },
 	]}
 />

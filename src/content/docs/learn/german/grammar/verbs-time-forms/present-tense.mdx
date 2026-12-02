@@ -3,6 +3,7 @@ title: "Present tense"
 description: "Use German present for current actions, habits, facts, and many future plans."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,68 +18,65 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- German present covers both simple and progressive English present.
-- Use present for ich arbeite meaning both “I work” and “I am working”. Add context when ongoing meaning matters.
-- German present covers current actions, habits, facts, and many future plans without an English-style progressive.
+Use the German present to talk about what happens now, what happens regularly and what is planned.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German present for current actions, habits, facts, and many future plans.
+<span lang="de">Ich arbeite gerade</span> means that you are working right now. <span lang="de">Ich arbeite montags</span> uses the same verb form for a regular routine.
 
-## Use this now
+## Conjugate the verb
 
-Use present for <span lang="de">ich arbeite</span> meaning both “I work” and “I am working”. Add context when ongoing meaning matters.
+These are the forms of <span lang="de">arbeiten</span> in the [Präsens](../../../glossary/#präsens).
 
-## Core rule
-
-The present stem takes person endings; unlike English, the same form covers
-simple and progressive meanings:
-
-| Person | <span lang="de">arbeiten</span> |
+| Person | Form |
 | --- | --- |
 | <span lang="de">ich</span> | <span lang="de">arbeite</span> |
 | <span lang="de">du</span> | <span lang="de">arbeitest</span> |
 | <span lang="de">er/sie/es</span> | <span lang="de">arbeitet</span> |
-| <span lang="de">wir/sie/Sie</span> | <span lang="de">arbeiten</span> |
+| <span lang="de">wir</span> | <span lang="de">arbeiten</span> |
+| <span lang="de">ihr</span> | <span lang="de">arbeitet</span> |
+| <span lang="de">sie/Sie</span> | <span lang="de">arbeiten</span> |
 
-A future time expression can make present-tense German future:
-<span lang="de">Morgen fahre ich nach Berlin</span>.
+Some common verbs change their stem vowel in the second and third person singular. Compare <span lang="de">ich fahre</span>, <span lang="de">du fährst</span> and <span lang="de">er fährt</span>.
 
+## Read the time expression
 
+<span lang="de">Gerade</span> means “right now”, <span lang="de">montags</span> means “on Mondays” and <span lang="de">morgen</span> can turn the same present form into a plan for tomorrow.
 
-<MistakeBox
-	incorrect="Ich bin arbeitend."
-	correct="Ich arbeite."
-	lang="de"
->
-	German normally does not build an English-style progressive with <span lang="de">sein</span> plus participle.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Present plus context is often enough.
-</MemoryTip>
+<LanguageComparison title="Happening now">
+	<p slot="de">Ich arbeite gerade.</p>
+	<p slot="en">I’m working right now.</p>
+	<p slot="sv">Jag jobbar just nu.</p>
+</LanguageComparison>
+
+<LanguageComparison title="A regular routine">
+	<p slot="de">Ich arbeite montags.</p>
+	<p slot="en">I work on Mondays.</p>
+	<p slot="sv">Jag jobbar på måndagar.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Use present: I am learning German.', answer: 'Ich lerne Deutsch.' },
-		{ prompt: 'Use present for a planned future: Tomorrow I travel.', answer: 'Morgen reise ich.' },
-		{ prompt: 'Use present for a fact: She lives here.', answer: 'Sie wohnt hier.' },
+		{ prompt: "Complete with arbeiten: Ihr ___ montags.", answer: "Ihr arbeitet montags." },
+		{ prompt: "Change ich fahre to du.", answer: "Du fährst." },
+		{ prompt: "Say I’m travelling tomorrow using the present form of fahren.", answer: "Morgen fahre ich." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../choosing-time-form/', label: 'Choosing Time Form' },
-		{ href: '../present-tense-for-future/', label: 'Present Tense For Future' },
-		{ href: '../present-vs-perfect-vs-preterite/', label: 'Present vs Perfect vs Preterite' },
+		{ href: '../present-tense-for-future/', label: "Present tense for the future" },
+		{ href: '../choosing-time-form/', label: "Choosing a time form" },
+		{ href: '../perfect-tense/', label: "Perfect tense" },
 	]}
 />

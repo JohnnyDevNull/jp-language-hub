@@ -3,6 +3,7 @@ title: "Choosing future forms"
 description: "Choose between present-for-future, werden-future, and future perfect."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,67 +18,60 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- German future choice is about certainty, stance, and sequence.
-- Use present for concrete plans, werden-future for prediction or emphasis, and future perfect for completion before another future point.
-- Future choices balance schedule, prediction, and completion before a future point.
+Use the present for many plans and schedules. Use <em lang="de">werden</em> with an infinitive for predictions or promises, and the future perfect to look back from a future point.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose between present-for-future, werden-future, and future perfect.
+Someone asks about tomorrow. You can answer <span lang="de">Morgen fahre ich nach Hamburg</span> about your plan or <span lang="de">Es wird morgen regnen</span> with a prediction.
 
-## Use this now
+## Choose what you want to say
 
-Use present for concrete plans, werden-future for prediction or emphasis, and future perfect for completion before another future point.
+| What you want to say | Example |
+| --- | --- |
+| State a plan or timetable | <span lang="de">Der Zug fährt um acht ab.</span> |
+| Make a prediction | <span lang="de">Es wird morgen regnen.</span> |
+| Make a promise | <span lang="de">Ich werde dich morgen anrufen.</span> |
+| Say what will already be complete by a deadline | <span lang="de">Bis Freitag werde ich den Bericht geschrieben haben.</span> |
 
-## Core rule
+The [present](../../../glossary/#präsens) and [future I](../../../glossary/#futur-i) can overlap. A weather forecast can also say <span lang="de">Morgen regnet es</span>. The [future perfect](../../../glossary/#futur-ii) makes completion explicit. You can also describe the state at the deadline with <span lang="de">Bis Freitag ist der Bericht fertig.</span>
 
-If a future time word already makes the time clear, present tense is usually
-enough. Add <span lang="de">werden</span> for prediction, promise, or explicit
-future framing; use future perfect only when completion before a reference
-point matters.
+## Keep the second verb in the infinitive
 
-| Intended meaning | Form | Example |
-| --- | --- | --- |
-| fixed plan or schedule | present + time phrase | <span lang="de">Der Zug fährt morgen ab.</span> |
-| prediction or promise | <span lang="de">werden</span> + infinitive | <span lang="de">Ich werde dir helfen.</span> |
-| completed by a future point | <span lang="de">werden</span> + participle + auxiliary | <span lang="de">Bis acht Uhr werde ich angekommen sein.</span> |
+Use <span lang="de">Ich werde morgen ins Kino gehen</span>. The form <span lang="de">werde</span> already agrees with <span lang="de">ich</span>. You can express the plan in the present with <span lang="de">Morgen gehe ich ins Kino</span>.
 
+## Direct comparison
 
+<LanguageComparison title="A timetable">
+	<p slot="de">Der Zug fährt um acht ab.</p>
+	<p slot="en">The train leaves at eight.</p>
+	<p slot="sv">Tåget går klockan åtta.</p>
+</LanguageComparison>
 
-<MistakeBox
-	incorrect="Ich werde morgen ins Kino gehe."
-	correct="Ich gehe morgen ins Kino."
-	lang="de"
->
-	The simple planned future normally uses present tense, not a malformed werden form.
-</MistakeBox>
-
-<MemoryTip>
-Future form choice asks what extra meaning you need beyond the date.
-</MemoryTip>
+<LanguageComparison title="A promise">
+	<p slot="de">Ich werde dich morgen anrufen.</p>
+	<p slot="en">I’ll call you tomorrow.</p>
+	<p slot="sv">Jag ska ringa dig i morgon.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Make a concrete plan: I am coming tomorrow.', answer: 'Ich komme morgen.' },
-		{ prompt: 'Make a prediction: It will rain.', answer: 'Es wird regnen.' },
-		{ prompt: 'Show completion by Monday: I will have finished the task.', answer: 'Bis Montag werde ich die Aufgabe erledigt haben.' },
+		{ prompt: "Give the scheduled departure in the German present.", answer: "Der Zug fährt um acht ab." },
+		{ prompt: "Complete the promise: Ich werde dich morgen ___. (anrufen)", answer: "Ich werde dich morgen anrufen." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../choosing-time-form/', label: 'Choosing Time Form' },
-		{ href: '../present-tense-for-future/', label: 'Present Tense For Future' },
-		{ href: '../werden-future/', label: 'Werden Future' },
-		{ href: '../future-perfect/', label: 'Future Perfect' },
+		{ href: '../present-tense-for-future/', label: "Present tense for the future" },
+		{ href: '../werden-future/', label: "Future with werden" },
+		{ href: '../future-perfect/', label: "Future perfect" },
 	]}
 />

@@ -3,6 +3,7 @@ title: "Past perfect"
 description: "Use German past perfect for an event completed before another past reference point."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - B1
 tags:
@@ -16,73 +17,52 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use past perfect when one past event happened before another past reference point.
-- Form it with <span lang="de">hatte</span> or <span lang="de">war</span> plus the past participle.
-- The earlier event is past perfect; the later narrative event is usually perfect or preterite.
+Use the past perfect to show that something had already happened at a point in the past.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-German past perfect adds a clear “already happened” layer inside a past story.
+When we arrived at the cinema, the film was already playing. <span lang="de">Als wir ankamen, hatte der Film schon begonnen.</span> The arrival is the past point you are looking back from.
 
-## Use this now
+## Build the form
 
-Choose past perfect when two past events need an order:
-<span lang="de">Nachdem ich gegessen hatte, ging ich spazieren.</span>
-Eating happened first; going for a walk is the later reference event.
+The [Plusquamperfekt](../../../glossary/#plusquamperfekt) uses <span lang="de">hatte</span> or <span lang="de">war</span> in the matching person, with a [past participle](../../../glossary/#partizip-ii). The choice follows the perfect.
 
-## Core rule
+| Perfect | Past perfect |
+| --- | --- |
+| <span lang="de">Der Film hat begonnen.</span> | <span lang="de">Der Film hatte begonnen.</span> |
+| <span lang="de">Sie ist schon gegangen.</span> | <span lang="de">Sie war schon gegangen.</span> |
 
-Form past perfect with the past tense of the auxiliary plus the past
-participle:
+## Show the order of two past events
 
-| Verb type | Form | Example |
-| --- | --- | --- |
-| most verbs | <span lang="de">hatte</span> + participle | <span lang="de">Ich hatte gearbeitet.</span> |
-| movement or change-of-state verbs | <span lang="de">war</span> + participle | <span lang="de">Sie war gegangen.</span> |
+<span lang="de">Nachdem der Film begonnen hatte, kam ich an.</span> In this simple subordinate clause, <span lang="de">begonnen</span> comes before <span lang="de">hatte</span>. If you are simply telling a story in order, you can often use the same past tense for both events. <span lang="de">Der Film begann, und wenig später kam ich an.</span>
 
-In a main clause, the finite auxiliary stays in position two and the
-participial bracket closes at the end:
-<span lang="de">Ich hatte den Bericht schon gelesen.</span> In a subordinate
-clause, the auxiliary moves to the end:
-<span lang="de">..., weil ich den Bericht schon gelesen hatte.</span>
+## Direct comparison
 
-<MistakeBox
-	incorrect="Nachdem ich gegessen habe, ging ich spazieren."
-	correct="Nachdem ich gegessen hatte, ging ich spazieren."
-	lang="de"
->
-	When the sentence explicitly orders two past events, use past perfect for
-	the earlier one. Simple past or perfect can still be enough when the order is
-	already clear from the context.
-</MistakeBox>
-
-<MemoryTip>
-Past perfect is the past before the past: <span lang="de">hatte/war</span> plus
-the participle.
-</MemoryTip>
+<LanguageComparison title="An earlier past event">
+	<p slot="de">Als wir ankamen, hatte der Film schon begonnen.</p>
+	<p slot="en">When we arrived, the film had already started.</p>
+	<p slot="sv">När vi kom fram hade filmen redan börjat.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Complete: Nachdem ich ___ (kommen) war, begann der Film.', answer: 'gekommen' },
-		{ prompt: 'Complete: Sie ___ den Brief geschrieben.', answer: 'hatte' },
-		{ prompt: 'Where does the auxiliary go in a subordinate clause?', answer: 'ans Ende des Nebensatzes' },
+		{ prompt: "Change Sie ist schon gegangen to the past perfect.", answer: "Sie war schon gegangen." },
+		{ prompt: "Order the two verb forms: Nachdem der Film ___ ___, kam ich an. (hatte, begonnen)", answer: "Nachdem der Film begonnen hatte, kam ich an." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../perfect-tense/', label: 'Perfect Tense' },
-		{ href: '../preterite/', label: 'Preterite' },
-		{ href: '../choosing-time-form/', label: 'Choosing Time Form' },
-		{ href: '../../sentence-structure/verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../perfect-tense/', label: "Perfect tense" },
+		{ href: '../preterite/', label: "Preterite" },
+		{ href: '../../sentence-structure/subordinate-clauses/', label: "Subordinate clauses" },
 	]}
 />

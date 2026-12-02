@@ -3,6 +3,7 @@ title: "Present vs perfect vs preterite"
 description: "Choose among German present, perfect, and preterite for real communication."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -17,66 +18,59 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Time form depends on time, register, and text type.
-- Use present for now/future plans, perfect for everyday spoken past, and preterite for narratives or common verbs.
-- Choose among the three forms by current relevance, spoken past, or narrative/register.
+Use the present for a situation that continues now. The perfect and preterite both describe the past.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose among German present, perfect, and preterite for real communication.
+<span lang="de">Ich wohne seit 2020 hier</span> means that I still live here. <span lang="de">2020 habe ich in Berlin gewohnt</span> describes where I lived in a past year.
 
-## Use this now
+## Is the situation still going on?
 
-Use present for now/future plans, perfect for everyday spoken past, and preterite for narratives or common verbs.
+If you still live there, use the [present](../../../glossary/#präsens) with <span lang="de">seit</span>. For a closed period, specify the whole period and use a past tense. <span lang="de">Von 2020 bis 2024 habe ich in Berlin gewohnt.</span>
 
-## Core rule
+## Choose the form for a past event
 
-Do not copy English present-perfect choices into German automatically. Ask
-whether the situation is still true, whether the past is conversational, or
-whether the text is a narrative:
-
-| Context | German default | Example |
+| Context | Common choice | Example |
 | --- | --- | --- |
-| began before now and continues | present | <span lang="de">Ich wohne seit 2020 hier.</span> |
-| completed event in conversation | perfect | <span lang="de">Ich habe ihn gestern gesehen.</span> |
-| written/story past or common auxiliary/modal | preterite | <span lang="de">Es war einmal.</span> |
+| Tell someone what happened | [Perfekt](../../../glossary/#perfekt) | <span lang="de">Ich habe gestern den Schlüssel verloren.</span> |
+| Describe it in a written story | [Präteritum](../../../glossary/#präteritum) | <span lang="de">Sie verlor ihren Schlüssel.</span> |
+| Describe a past situation in conversation | Common preterite forms such as <span lang="de">war</span>, <span lang="de">hatte</span>, <span lang="de">konnte</span> | <span lang="de">Ich konnte die Tür nicht öffnen.</span> |
 
+These are tendencies. The choice also depends on the verb, the region and the kind of conversation or text.
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="Ich habe hier seit 2020 gewohnt."
-	correct="Ich wohne hier seit 2020."
-	lang="de"
->
-	German uses present for situations that began in the past and continue now.
-</MistakeBox>
+<LanguageComparison title="Still living here">
+	<p slot="de">Ich wohne seit 2020 hier.</p>
+	<p slot="en">I’ve lived here since 2020.</p>
+	<p slot="sv">Jag har bott här sedan 2020.</p>
+</LanguageComparison>
 
-<MemoryTip>
-Ask: still true, spoken past, or narrative past?
-</MemoryTip>
+<LanguageComparison title="A finished action yesterday">
+	<p slot="de">Ich habe gestern den Schlüssel verloren.</p>
+	<p slot="en">I lost the key yesterday.</p>
+	<p slot="sv">Jag tappade nyckeln i går.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Still true since 2020: I live here.', answer: 'Ich wohne seit 2020 hier.' },
-		{ prompt: 'Spoken past: I saw him yesterday.', answer: 'Ich habe ihn gestern gesehen.' },
-		{ prompt: 'Narrative opening: Once upon a time.', answer: 'Es war einmal.' },
+		{ prompt: "You still live there. Complete: Ich ___ seit 2020 hier. (wohnen)", answer: "Ich wohne seit 2020 hier." },
+		{ prompt: "Talk about a finished action using the perfect: gestern, den Schlüssel verlieren.", answer: "Ich habe gestern den Schlüssel verloren." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../choosing-time-form/', label: 'Choosing Time Form' },
-		{ href: '../present-tense/', label: 'Present Tense' },
-		{ href: '../perfect-tense/', label: 'Perfect Tense' },
-		{ href: '../preterite/', label: 'Preterite' },
+		{ href: '../present-tense/', label: "Present tense" },
+		{ href: '../perfect-tense/', label: "Perfect tense" },
+		{ href: '../preterite/', label: "Preterite" },
 	]}
 />

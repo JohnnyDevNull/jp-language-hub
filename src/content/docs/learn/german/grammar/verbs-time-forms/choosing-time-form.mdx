@@ -3,6 +3,7 @@ title: "Choosing time form"
 description: "Choose German present, perfect, preterite, future, or future perfect from meaning and register."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A2
   - B1
@@ -18,66 +19,54 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- German has fewer everyday tense contrasts than English.
-- Use present for now, habits, and scheduled future; perfect for most spoken past; preterite for narratives and common verbs; werden-future for prediction or emphasis; future perfect for completion before a future point.
-- Choose time form from time perspective first, then speech or writing register.
+Choose the time form by asking when the event happens and what point in time you are speaking from.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose German present, perfect, preterite, future, or future perfect from meaning and register.
+<span lang="de">Ich arbeite heute</span> covers today. <span lang="de">Gestern habe ich gearbeitet</span> looks back. <span lang="de">Als du anriefst, hatte ich schon aufgehört</span> looks back from your call to an earlier event.
 
-## Use this now
+## Pick a starting point
 
-Use present for now, habits, and scheduled future; perfect for most spoken past; preterite for narratives and common verbs; werden-future for prediction or emphasis; future perfect for completion before a future point.
-
-## Core rule
-
-Choose the speaker task first, then use the smallest form that answers it:
-
-| Task | Default form | Example |
+| What you mean | Usual starting point | Example |
 | --- | --- | --- |
-| now, habit, or scheduled future | present | <span lang="de">Ich arbeite heute. Morgen fahre ich.</span> |
-| completed event in conversation | perfect | <span lang="de">Ich habe den Film gesehen.</span> |
-| written narrative or <span lang="de">sein</span>/<span lang="de">haben</span>/modal | preterite | <span lang="de">Er war müde und ging nach Hause.</span> |
-| prediction or explicit future stance | <span lang="de">werden</span> + infinitive | <span lang="de">Es wird regnen.</span> |
-| completed before a future point | future perfect | <span lang="de">Bis Freitag werde ich es erledigt haben.</span> |
+| Now, a routine or a plan | [Present](../../../glossary/#präsens) | <span lang="de">Morgen arbeite ich zu Hause.</span> |
+| A finished past event in conversation | [Perfekt](../../../glossary/#perfekt) | <span lang="de">Gestern habe ich zu Hause gearbeitet.</span> |
+| A past event in a written story | [Präteritum](../../../glossary/#präteritum) | <span lang="de">Sie öffnete die Tür.</span> |
+| Something already finished at a past point | [Plusquamperfekt](../../../glossary/#plusquamperfekt) | <span lang="de">Als ich ankam, hatte sie die Tür schon geöffnet.</span> |
+| A prediction or promise | [Futur I](../../../glossary/#futur-i) | <span lang="de">Ich werde dir morgen schreiben.</span> |
+| An event completed by a future point | [Futur II](../../../glossary/#futur-ii) | <span lang="de">Bis Freitag werde ich den Brief geschrieben haben.</span> |
 
+## How people talk about the past
 
+Both past forms can describe a finished event. Conversation commonly uses the <span lang="de">Perfekt</span>. Among the past forms you often hear in conversation are <span lang="de">war</span>, <span lang="de">hatte</span> and <span lang="de">konnte</span>. How much speakers use the <span lang="de">Präteritum</span> in speech varies by region and verb.
 
-<MistakeBox
-	incorrect="Ich werde morgen gehe."
-	correct="Ich gehe morgen."
-	lang="de"
->
-	A time word plus present tense is the normal way to express many future plans.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-German present covers a lot; add future forms only when they add meaning.
-</MemoryTip>
+<LanguageComparison title="A finished event yesterday">
+	<p slot="de">Ich habe gestern zu Hause gearbeitet.</p>
+	<p slot="en">I worked from home yesterday.</p>
+	<p slot="sv">Jag jobbade hemma i går.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Choose a form for a concrete plan: I am going tomorrow.', answer: 'Ich gehe morgen.' },
-		{ prompt: 'Choose the usual spoken past: I bought it.', answer: 'Ich habe es gekauft.' },
-		{ prompt: 'Choose future perfect: By Friday I will have finished it.', answer: 'Bis Freitag werde ich es erledigt haben.' },
+		{ prompt: "Give the everyday German past of Ich arbeite heute zu Hause, with gestern.", answer: "Ich habe gestern zu Hause gearbeitet." },
+		{ prompt: "What happened first in Als ich ankam, hatte sie die Tür schon geöffnet?", answer: "Sie hatte die Tür schon geöffnet. Dann kam ich an." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../choosing-future-forms/', label: 'Choosing Future Forms' },
-		{ href: '../present-vs-perfect-vs-preterite/', label: 'Present vs Perfect vs Preterite' },
-		{ href: '../present-tense/', label: 'Present Tense' },
-		{ href: '../perfect-tense/', label: 'Perfect Tense' },
+		{ href: '../perfect-tense/', label: "Perfect tense" },
+		{ href: '../preterite/', label: "Preterite" },
+		{ href: '../past-perfect/', label: "Past perfect" },
 	]}
 />
