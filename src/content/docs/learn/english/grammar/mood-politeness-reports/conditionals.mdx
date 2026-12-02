@@ -3,6 +3,7 @@ title: Conditionals
 description: Choose a condition-and-result pattern for facts, realistic possibilities, and unreal situations.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A2, B1, B2]
 tags: [grammar, verbs]
 related:
@@ -11,6 +12,7 @@ related:
   - /learn/english/grammar/mood-politeness-reports/reported-speech/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -18,14 +20,16 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Use zero conditional for general facts, first for a realistic future possibility, second for an unreal present or future, and third for an unreal past.
-- In an *if* clause for the first conditional, use present simple, not *will*.
+- Choose the form by meaning: a regular result, a possible future, or an imagined situation.
+- Use the present form in an ordinary prediction: “If it rains tomorrow, we’ll stay in”.
 - Mixed conditionals are useful when a past cause has a present result; learn the main four patterns first.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Conditionals connect a condition with its result. The form signals whether you treat that condition as general, possible, imagined now, or impossible to change.
+“If it rains, we’ll stay in” gives a possible situation and its result.
+“If I had more time, I would travel” imagines a different situation.
+Both are conditional sentences.
 
 ## Use this now
 
@@ -38,11 +42,28 @@ Conditionals connect a condition with its result. The form signals whether you t
 
 ## Core rule
 
-The labels help, but the meaning comes first. The second conditional's past form marks distance from reality, not past time. The third conditional looks back at a past condition that cannot now be changed.
+The “second conditional” uses a past form for something imagined now or
+in the future. The “third conditional” imagines a different past. These are
+common patterns. In the result you can also use “might” or “could”:
+“If it rains, we might stay in”.
 
-### One valuable mixed pattern
+“Will” can occur after “if” when it means willingness. “If you’ll wait
+here, I’ll get someone” is a polite way to ask someone to wait.
 
-Use *if + past perfect* with *would + base* when an unreal past cause explains a present result: *If I had taken the job, I would live in Berlin now.* Do not add mixed patterns until the four main frames are comfortable.
+### When a past choice has a result now
+
+Use *if + past perfect* with *would + base* when an unreal past cause explains a present result: *If I had taken the job, I would live in Berlin now.* The sentence imagines a job you didn’t take and where you would live now.
+
+## Direct comparison
+
+<LanguageComparison title="A possible future condition">
+	<p slot="de">Wenn es regnet, bleiben wir drinnen.</p>
+	<p slot="en">If it rains, we’ll stay in.</p>
+	<p slot="sv">Om det regnar stannar vi inne.</p>
+</LanguageComparison>
+
+English keeps “we’ll stay” in the result. German and Swedish put the
+main verb before the subject after the opening condition.
 
 <MistakeBox incorrect="If it will rain, we will stay in." correct="If it rains, we will stay in." lang="en">
 Use present simple in the ordinary first-conditional *if* clause.

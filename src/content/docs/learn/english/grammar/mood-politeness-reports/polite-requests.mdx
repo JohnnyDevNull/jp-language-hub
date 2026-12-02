@@ -3,6 +3,7 @@ title: Polite requests
 description: Make practical English requests with the right degree of directness.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2, B1]
 tags: [grammar, verbs, important]
 related:
@@ -10,6 +11,7 @@ related:
   - /learn/english/grammar/questions-negation/questions-and-do-support/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -18,13 +20,15 @@ import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
 - Use *Can you…?* for everyday requests and *Could you…?* when you want a softer request.
-- Use *Would you mind + -ing?* for a more careful request; the answer is about willingness, not ability.
+- For a more careful request, try “Would you mind waiting?”
 - Add *please*, a reason, or thanks to make the request cooperative rather than demanding.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose a pattern by relationship and situation. A direct imperative can be efficient among close colleagues, but it is not the default for a new contact or customer.
+“Can you send the file?” is a common everyday request. “Could you send
+the file, please?” often sounds a little less direct. Tone and situation
+matter as much as the choice of verb.
 
 ## Use this now
 
@@ -37,11 +41,24 @@ Choose a pattern by relationship and situation. A direct imperative can be effic
 
 ## Core rule
 
-After *can/could*, use the base verb: *Could you help me?* After *Would you mind*, use **-ing**: *Would you mind waiting?* The grammar behind modals belongs to [Modal verbs](../../verb-patterns-voice/modal-verbs/); question formation belongs to [Questions and do-support](../../questions-negation/questions-and-do-support/).
+After *can/could*, use the base verb: *Could you help me?* After *Would you mind*, use **-ing**: *Would you mind waiting?* For permission, you can ask “Would you mind if I sat here?” An answer
+like “No, not at all” means that it’s fine. A polite refusal could start
+with “I’m afraid”, as in “I’m afraid this seat is taken”.
+
+[Modal verbs](../../verb-patterns-voice/modal-verbs/) explains the forms
+with “can” and “could”.
+
+## Direct comparison
+
+<LanguageComparison title="A less direct request">
+	<p slot="de">Könntest du mir die Datei bitte schicken?</p>
+	<p slot="en">Could you send me the file, please?</p>
+	<p slot="sv">Skulle du kunna skicka filen till mig?</p>
+</LanguageComparison>
 
 <MistakeBox incorrect="Could you to help me?" correct="Could you help me?" lang="en">
 Modal verbs take the base verb without *to*.
 </MistakeBox>
 
-<QuickCheck items={[{prompt:'Make a polite everyday request: send / the file',answer:'Can you send the file?'},{prompt:'Make a careful request: wait / a moment',answer:'Would you mind waiting a moment?'},{prompt:'Correct: Could I to use your phone?',answer:'Could I use your phone?'}]} answerLang="en" />
+<QuickCheck items={[{prompt:'Use “Can you” to ask someone to send the file.',answer:'Can you send the file?'},{prompt:'Ask someone to wait a moment with “Would you mind”.',answer:'Would you mind waiting a moment?'},{prompt:'Correct: Could I to use your phone?',answer:'Could I use your phone?'}]} answerLang="en" />
 <RelatedTopics topics={[{href:'../../verb-patterns-voice/modal-verbs/',label:'Modal verbs'},{href:'../../questions-negation/questions-and-do-support/',label:'Questions and do-support'}]} />

@@ -3,12 +3,14 @@ title: Modal verbs
 description: Express ability, possibility, permission, advice, and obligation with English modals.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A2, B1]
 tags: [grammar, verbs]
 related:
   - /learn/english/grammar/verb-patterns-voice/auxiliary-verbs/
   - /learn/english/grammar/mood-politeness-reports/polite-requests/
 ---
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -21,28 +23,50 @@ import TagList from '~/components/TagList.astro';
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
+A [modal verb](../../../glossary/#modal-verb) is a helping verb such as
+“can”, “might” or “must”. These verbs can add meanings such as ability,
+possibility or obligation. Choose the form by what you want to say.
+
 ## Use this now
 | Meaning | Common choice | Example |
 | --- | --- | --- |
-| ability / possibility | <span lang="en">can</span> | <span lang="en">I can help.</span> |
+| ability | <span lang="en">can</span> | <span lang="en">I can help.</span> |
+| permission | <span lang="en">can</span> | <span lang="en">Can I sit here?</span> |
+| possibility | <span lang="en">might</span> | <span lang="en">It might rain later.</span> |
 | advice | <span lang="en">should</span> | <span lang="en">You should rest.</span> |
 | strong rule | <span lang="en">must</span> | <span lang="en">You must wear a badge.</span> |
-| external requirement | <span lang="en">have to</span> | <span lang="en">We have to leave.</span> |
+| obligation or necessity | <span lang="en">have to</span> | <span lang="en">We have to leave.</span> |
 
 ## Core rule
 Modal + base verb: <span lang="en">She can drive.</span> Negate the modal directly: <span lang="en">She cannot drive.</span> For polite requests, use the dedicated [polite requests](../../mood-politeness-reports/polite-requests/) page.
 
 ## Negatives and questions
-Most true modals invert directly in a question: <span lang="en">Can you
+With modals like “can”, “should” and “must”, move the modal before the subject to ask a question: <span lang="en">Can you
 help?</span>, <span lang="en">Should we leave?</span> Their negatives express
 the corresponding meaning: <span lang="en">cannot</span>, <span lang="en">should
 not</span>, <span lang="en">must not</span>.
 
 <span lang="en">Mustn't</span> means prohibition: <span lang="en">You mustn't
 park here.</span> <span lang="en">Don't have to</span> means no necessity:
-<span lang="en">You don't have to come early.</span> Because <span lang="en">have
-to</span> is not a true modal, ask <span lang="en">Do I have to pay?</span>,
-not *Have I to pay?*.
+<span lang="en">You don't have to come early.</span> “Must” and “have to” can both state an obligation. To ask an ordinary
+question with “have to”, say <span lang="en">Do I have to pay?</span>.
+
+## Direct comparison
+
+<LanguageComparison title="No necessity">
+	<p slot="de">Du musst nicht warten.</p>
+	<p slot="en">You don’t have to wait.</p>
+	<p slot="sv">Du behöver inte vänta.</p>
+</LanguageComparison>
+
+The three sentences mean that waiting is optional. Here is how to say
+that an action is forbidden:
+
+<LanguageComparison title="No permission">
+	<p slot="de">Du darfst hier nicht parken.</p>
+	<p slot="en">You mustn’t park here.</p>
+	<p slot="sv">Du får inte parkera här.</p>
+</LanguageComparison>
 
 <MistakeBox incorrect="He can drives." correct="He can drive." lang="en">The modal already carries the grammar; the following verb stays in the base form.</MistakeBox>
 <QuickCheck items={[{ prompt: 'Give advice: You need more sleep.', answer: 'You should get more sleep.' }, { prompt: 'Correct: She must to leave.', answer: 'She must leave.' }, { prompt: 'Express prohibition: parking here is forbidden.', answer: "You mustn't park here." }, { prompt: 'Ask about necessity: I / have to / pay?', answer: 'Do I have to pay?' }]} answerLang="en" />

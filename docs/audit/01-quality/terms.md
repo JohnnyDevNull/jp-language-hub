@@ -17,7 +17,12 @@ belongs in; a term used in several trees is listed once per tree.
 | relative clause | en | part of a sentence that identifies or adds information about someone or something | E1 relative-clauses |
 | subordinate clause | en | part of a sentence that depends on another part | E1 subordinate-clauses |
 | subordinator | en | word that starts a dependent part of a sentence | E1 subordinate-clauses |
-| past participle | en | form after `have`: `seen`, `worked` | P0 present-perfect, E2 present-perfect and past/future perfect |
+| past participle | en | form after `have` in a perfect form or after `be` in a passive | P0 present-perfect, E2 perfect forms, E3 passive |
+| agent | en | person or thing doing the action, introduced by `by` in a passive sentence | E3 active-vs-passive |
+| backshift | en | change to an earlier verb form when reporting speech | E3 reported-speech |
+| gerund | en | an `-ing` form doing a noun's job | E3 gerunds-and-infinitives |
+| infinitive | en | the verb's basic form, with or without `to` | E3 gerunds-and-infinitives |
+| modal verb | en | a helping verb for meanings such as ability or obligation | E3 modal-verbs |
 | progressive | en | `be` and an -ing verb for an ongoing action or a temporary situation | E2 present-progressive |
 | stative verb | en | a verb for a state, such as knowing or owning | E2 simple-present |
 | past participle (`perfekt particip`) | sv | verb form used like an adjective, changing to match the thing described | P0 verb-forms, S5 passive |

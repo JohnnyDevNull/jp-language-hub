@@ -3,7 +3,7 @@ title: Passive
 description: Form and recognize English passive verb phrases with be and a past participle.
 metaLanguage: en
 grammarLanguage: en
-comparisonLanguages: [de, en]
+comparisonLanguages: [de, en, sv]
 levels: [B1]
 tags: [grammar, verbs]
 related:
@@ -20,24 +20,37 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Form the passive with <span lang="en">be + past participle</span>.
-- Change tense through <span lang="en">be</span>: <span lang="en">is made</span>, <span lang="en">was made</span>, <span lang="en">will be made</span>.
-- Add <span lang="en">by + agent</span> only when the doer matters.
+- Use “be” with a [past participle](../../../glossary/#past-participle), such
+  as “sent” in “was sent”.
+- Choose a present, past or future helping verb group: <span lang="en">is made</span>, <span lang="en">was made</span>, <span lang="en">will be made</span>.
+- Add “by Maya” or another by-phrase if the person who did it matters.
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
-The passive makes the receiver of an action the subject. This page owns the form; [active vs passive](../active-vs-passive/) owns the choice between forms.
+
+“They sent the report” names the senders first. “The report was sent”
+starts with what was sent. See [active vs passive](../active-vs-passive/)
+for when that change makes the message clearer.
 
 ## Use this now
-First check whether the active verb has an object that can become the passive
+First check whether the active verb has something that can become the passive
 subject. <span lang="en">They delivered the report</span> becomes
 <span lang="en">The report was delivered.</span> <span lang="en">He arrived</span>
-has no ordinary object, so it has no ordinary passive. Then choose the correct
+has no object that could become the subject, so this sentence has no passive. Then choose the correct
 form of <span lang="en">be</span> for the time: <span lang="en">The report was sent yesterday.</span>
 
 ## Core rule
 <SentenceSchema caption="Passive forms" rowHeader="Time" lang="en" columns={['subject', 'auxiliary', 'past participle', 'agent']} rows={[{ label: 'Present', cells: ['The report', 'is', 'sent', 'by Maya.'] }, { label: 'Past', cells: ['The report', 'was', 'sent', 'by Maya.'] }, { label: 'Future', cells: ['The report', 'will be', 'sent', ''] }]} />
 
-<LanguageComparison title="A completed action" languages={['de', 'en']}><p slot="de">Der Bericht wurde gestern verschickt.</p><p slot="en">The report was sent yesterday.</p></LanguageComparison>
+## Direct comparison
+
+<LanguageComparison title="A completed action">
+	<p slot="de">Der Bericht wurde gestern verschickt.</p>
+	<p slot="en">The report was sent yesterday.</p>
+	<p slot="sv">Rapporten skickades igår.</p>
+</LanguageComparison>
+
+German uses <span lang="de">wurde</span> with a participle here. Swedish can
+express the same passive meaning by adding <span lang="sv">-s</span> to the verb.
 
 <MistakeBox incorrect="The report was send yesterday." correct="The report was sent yesterday." lang="en">After <span lang="en">be</span>, use the past participle, not the base form.</MistakeBox>
 <QuickCheck items={[{ prompt: 'Make passive: Maya sends the report.', answer: 'The report is sent by Maya.' }, { prompt: 'Make past passive: They repaired the door.', answer: 'The door was repaired.' }, { prompt: 'Complete: The results will ___ published.', answer: 'The results will be published.' }]} answerLang="en" />

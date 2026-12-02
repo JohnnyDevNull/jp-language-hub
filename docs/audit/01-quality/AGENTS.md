@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — E3 corrected English verb patterns, conditionals and reports and added comparisons and glossary entries.
+  Quality, build and length checks passed. Next: E4.
+
 - 2026-12-02 — E2 aligned the English time-form lessons with their stated contexts, added trilingual examples and expanded the glossary.
   Quality, build and length checks passed. Next: E3.
 

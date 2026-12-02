@@ -3,12 +3,14 @@ title: Gerunds and infinitives
 description: Choose practical English verb patterns with -ing forms and to-infinitives.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [B1, B2]
 tags: [grammar, verbs]
 related:
   - /learn/english/grammar/verb-patterns-voice/modal-verbs/
   - /learn/english/grammar/verb-patterns-voice/imperative/
 ---
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -21,16 +23,37 @@ import TagList from '~/components/TagList.astro';
 - Some choices change meaning; learn those as individual contrasts, not as one universal rule.
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
-This page gives high-value pattern families, not a complete verb dictionary.
+
+Compare “I enjoy cooking” and “I want to cook”. The verb you start with
+helps decide the form that follows. An -ing form doing the kind of job a
+noun does, as in “I enjoy cooking”, is a [gerund](../../../glossary/#gerund).
+In “to cook”, the [infinitive](../../../glossary/#infinitive) is the verb
+in its base form with “to”.
 
 ## Use this now
 Use <span lang="en">-ing</span> after <span lang="en">enjoy, avoid, finish</span> and a preposition: <span lang="en">She enjoys cooking.</span>, <span lang="en">before leaving</span>. Use <span lang="en">to</span> after <span lang="en">want, need, plan, decide</span>: <span lang="en">They decided to leave.</span>
 
 ## Core rule
-After a modal, use the base verb without <span lang="en">to</span>: <span lang="en">can help</span>. After an imperative, use the base verb: <span lang="en">Please wait.</span> These are separate patterns, covered by [modal verbs](../modal-verbs/) and [imperative](../imperative/).
+Some verbs take more than one form. “It started raining” and “It started to
+rain” are both natural. In “I look forward to seeing you”, “to” is a
+preposition, so it is followed by the -ing form. After a
+[modal verb](../modal-verbs/) such as “can”, the base form usually appears
+without “to”: “can help”.
 
-## Meaning contrasts
-<span lang="en">Stop smoking</span> means end the habit; <span lang="en">stop to smoke</span> means pause another activity in order to smoke. <span lang="en">Remember to call</span> means do not forget a future action; <span lang="en">remember calling</span> means recall a past action.
+## When the meaning changes
+“I stopped drinking coffee” can mean I gave up a habit. “I stopped to get
+coffee” means I paused another activity to get coffee.
+
+“Remember to call” means you should remember to make a call. “Remember
+calling” means you recall making the call.
+
+## Direct comparison
+
+<LanguageComparison title="An activity you enjoy">
+	<p slot="de">Ich koche gern.</p>
+	<p slot="en">I enjoy cooking.</p>
+	<p slot="sv">Jag tycker om att laga mat.</p>
+</LanguageComparison>
 
 <MistakeBox incorrect="She enjoys to cook." correct="She enjoys cooking." lang="en"><span lang="en">Enjoy</span> is one of the common verbs followed by an <span lang="en">-ing</span> form.</MistakeBox>
 <QuickCheck items={[{ prompt: 'Complete: We decided ___ early. (leave)', answer: 'We decided to leave early.' }, { prompt: 'Complete: He avoids ___ late. (arrive)', answer: 'He avoids arriving late.' }, { prompt: 'Choose the meaning “pause to get coffee”: I stopped ___ coffee.', answer: 'I stopped to get coffee.' }]} answerLang="en" />

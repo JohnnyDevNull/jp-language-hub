@@ -3,12 +3,14 @@ title: Imperative
 description: Give English commands, instructions, warnings, and negative directions.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2]
 tags: [grammar, verbs]
 related:
   - /learn/english/grammar/mood-politeness-reports/polite-requests/
   - /learn/english/grammar/verb-patterns-voice/modal-verbs/
 ---
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -22,14 +24,37 @@ import TagList from '~/components/TagList.astro';
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
+“Turn left” tells someone what to do. A form used to give a command or
+instruction is called an imperative. You can use the same form to give
+directions, instructions or warnings.
+
 ## Use this now
 Use an imperative for clear instructions: <span lang="en">Turn left.</span>
-Use <span lang="en">Don't touch that.</span> for a warning. For a request between adults, see [polite requests](../../mood-politeness-reports/polite-requests/).
+Use <span lang="en">Don't touch that.</span> for a warning. For softer ways to ask, see [polite requests](../../mood-politeness-reports/polite-requests/).
 
 ## Core rule
 The subject <span lang="en">you</span> is normally omitted. Use the base verb:
 <span lang="en">Read the instructions.</span> Add <span lang="en">let's</span>
-for a shared suggestion: <span lang="en">Let's start now.</span>
+for a shared suggestion: <span lang="en">Let's start now.</span> A negative
+suggestion is <span lang="en">Let's not wait.</span> A negative instruction
+uses “don't” even before “be”: <span lang="en">Don't be late.</span>
+
+## Direct comparison
+
+<LanguageComparison title="Giving a direction">
+	<p slot="de">Bieg an der Kreuzung links ab.</p>
+	<p slot="en">Turn left at the junction.</p>
+	<p slot="sv">Sväng vänster i korsningen.</p>
+</LanguageComparison>
+
+<LanguageComparison title="A negative instruction">
+	<p slot="de">Komm nicht zu spät.</p>
+	<p slot="en">Don’t be late.</p>
+	<p slot="sv">Kom inte för sent.</p>
+</LanguageComparison>
+
+English adds “don’t”. German and Swedish place their negative words
+after the verb in these examples.
 
 <MistakeBox incorrect="Don't to touch that." correct="Don't touch that." lang="en">After <span lang="en">don't</span>, use the base verb without <span lang="en">to</span>.</MistakeBox>
 <QuickCheck items={[{ prompt: 'Make an instruction: you / close / the door', answer: 'Close the door.' }, { prompt: 'Make negative: touch the wire', answer: "Don't touch the wire." }, { prompt: 'Make a shared suggestion: start now', answer: "Let's start now." }]} answerLang="en" />

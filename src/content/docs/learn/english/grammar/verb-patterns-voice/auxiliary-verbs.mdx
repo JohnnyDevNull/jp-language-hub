@@ -3,6 +3,7 @@ title: Auxiliary verbs
 description: Use be, have, do, and modal auxiliaries to build English verb phrases.
 metaLanguage: en
 grammarLanguage: en
+comparisonLanguages: [de, en, sv]
 levels: [A1, A2, B1]
 tags: [grammar, verbs, important]
 related:
@@ -10,6 +11,7 @@ related:
   - /learn/english/grammar/questions-negation/negation/
   - /learn/english/grammar/verbs-time-forms/
 ---
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
@@ -19,21 +21,54 @@ import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
 - <span lang="en">be</span>, <span lang="en">have</span>, and <span lang="en">do</span> help another verb carry grammar.
-- The first auxiliary carries negation and inversion; the main verb supplies the central meaning.
+- The first helping verb comes before the subject in a yes-or-no question
+  and before “not” in a negative statement.
 - Modals such as <span lang="en">can</span> and <span lang="en">must</span> are auxiliaries with their own meanings.
 </KeyTakeaway>
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Auxiliaries are the system behind English tense, aspect, voice, negation, and
-inversion. This page explains their jobs; [questions and do-support](../../questions-negation/questions-and-do-support/) owns question formation.
+An [auxiliary](../../../glossary/#auxiliary) is a helping verb, such as
+“has” in “She has arrived”. To ask a question, move it in front of the
+subject: “Has she arrived?”
 
 ## Use this now
-Use <span lang="en">be + -ing</span> for progressive forms, <span lang="en">have + participle</span> for perfect forms, and <span lang="en">do + base verb</span> when simple present or past needs a question or negative.
+| Helping verb | What it does | Example |
+| --- | --- | --- |
+| “be” with an -ing form | shows an activity in progress | “She is working.” |
+| “have” with a past participle | forms a perfect construction | “They have finished.” |
+| “do” with a verb's base form | forms many simple present and past questions and negatives | “Do you work here?” |
 
 ## Core rule
-<SentenceSchema caption="Auxiliaries in an English verb phrase" rowHeader="Function" lang="en" columns={['subject', 'auxiliary', 'main verb', 'adverbial']} rows={[{ label: 'Progressive', cells: ['She', 'is', 'working', 'today.'] }, { label: 'Perfect', cells: ['They', 'have', 'finished', 'already.'] }, { label: 'Do-support', cells: ['I', 'do not', 'know', 'yet.'] }]} />
+<SentenceSchema
+	caption="The first helping verb in statements"
+	rowHeader="Function"
+	lang="en"
+	columns={['subject', 'auxiliary', 'not', 'main verb', 'adverbial']}
+	rows={[
+		{ label: 'Activity in progress', cells: ['She', 'is', '', 'working', 'today.'] },
+		{ label: 'Perfect', cells: ['They', 'have', '', 'finished', 'already.'] },
+		{ label: 'Negative with do', cells: ['I', 'do', 'not', 'know', 'yet.'] },
+	]}
+/>
 
-The first auxiliary is the one that moves or takes <span lang="en">not</span>: <span lang="en">Has she arrived?</span>, <span lang="en">She has not arrived.</span>
+With more than one helping verb, move only the first one in a question:
+“She will be working” becomes “Will she be working?” In a negative statement
+put “not” after it: “She will not be working”.
+
+When “be” is the main verb, it can also move on its own: “Are you ready?”
+See [questions and do-support](../../questions-negation/questions-and-do-support/)
+for the pattern with “do”.
+
+## Direct comparison
+
+<LanguageComparison title="A question with an ordinary verb">
+	<p slot="de">Arbeitest du hier?</p>
+	<p slot="en">Do you work here?</p>
+	<p slot="sv">Jobbar du här?</p>
+</LanguageComparison>
+
+English adds “do” in this question. German and Swedish start with
+the verb that means “work”.
 
 <MistakeBox incorrect="She not works today." correct="She does not work today." lang="en">With a simple present main verb, use <span lang="en">do/does</span> for ordinary negation.</MistakeBox>
 
