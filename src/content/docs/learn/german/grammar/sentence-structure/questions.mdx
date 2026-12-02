@@ -3,6 +3,7 @@ title: "Questions"
 description: "Build German yes/no questions and question-word questions with verb position."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -17,71 +18,71 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Yes/no questions begin with the finite verb.
-- Question-word questions put the question word first and the finite verb second.
-- Keep the subject after the finite verb unless the question word is the subject.
+- A neutral yes-or-no question starts with the conjugated verb:
+  <span lang="de">Kommst du heute?</span>
+- An open question starts with a question word or phrase:
+  <span lang="de">Wann kommst du?</span>
+- The question word can itself be the subject:
+  <span lang="de">Wer kommt heute?</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Build German yes/no questions and question-word questions with verb position.
+Compare <span lang="de">Kommst du heute?</span> (Are you coming today?)
+and <span lang="de">Wann kommst du?</span> (When are you coming?).
+The first asks for yes or no. The second asks for the time.
 
-## Use this now
-
-First decide whether the expected answer is yes/no or information. Then place
-the finite verb first (yes/no) or after the question word (information).
-
-## Core rule
-
-German yes/no questions use verb-first order. Question-word questions keep the
-question word in the <span lang="de">Vorfeld</span> and use V2 order for the rest of the clause.
+## Where the verb goes
 
 <SentenceSchema
-	caption="Questions"
+	caption="German questions"
 	rowHeader="Pattern"
 	lang="de"
-	columns={["Vorfeld","linke Satzklammer","Mittelfeld"]}
-	rows={[{"label":"Yes/no","cells":["","Kommst","du heute?"]},{"label":"Question word","cells":["Wann","kommst","du?"]},{"label":"Object question","cells":["Wen","siehst","du?"]}]}
+	columns={["Vorfeld", "linke Satzklammer", "Mittelfeld"]}
+	rows={[
+		{ label: "Yes or no", cells: ["", "Kommst", "du heute?"] },
+		{ label: "Question word", cells: ["Wann", "kommst", "du?"] },
+		{ label: "Question about the subject", cells: ["Wer", "kommt", "heute?"] },
+		{ label: "Longer question phrase", cells: ["Mit wem", "kommst", "du?"] },
+	]}
 />
 
+In <span lang="de">Wer kommt?</span>, <span lang="de">wer</span> is the
+subject, so there is no second subject. In
+<span lang="de">Wen siehst du?</span> (Who do you see?),
+<span lang="de">du</span> is the subject.
 
+In conversation you can hear <span lang="de">Du kommst heute?</span> with
+question intonation when checking an assumption. If you have no
+assumption, start with <span lang="de">Kommst du heute?</span>.
 
-<MistakeBox
-	incorrect="Du kommst heute? (als neutrale Standard-Ja-/Nein-Frage)"
-	correct="Kommst du heute?"
-	lang="de"
->
-	In neutral standard German, a yes/no question begins with the finite verb.
-	<span lang="de">Du kommst heute?</span> is possible as a colloquial
-	confirmation question with rising intonation, but it is not the neutral
-	standard pattern.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Track the finite verb before you move anything else.
-</MemoryTip>
+<LanguageComparison title="A question with an ordinary verb">
+	<p slot="de">Wohnst du hier?</p>
+	<p slot="en">Do you live here?</p>
+	<p slot="sv">Bor du här?</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct the model mistake.', answer: 'Kommst du heute?' },
-		{ prompt: 'Turn into a yes/no question: Du kommst heute.', answer: 'Kommst du heute?' },
-		{ prompt: 'Complete the question: Wann ___ du? (kommen)', answer: 'Wann kommst du?' },
+		{ prompt: "Turn this statement into a neutral yes-or-no question: Du kommst heute.", answer: "Kommst du heute?" },
+		{ prompt: "Ask when they are coming, addressing one person with du.", answer: "Wann kommst du?" },
+		{ prompt: "Ask who is coming today.", answer: "Wer kommt heute?" },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../subordinate-clauses/', label: 'Subordinate Clauses' },
-		{ href: '../verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../main-clause-verb-second/', label: "Main clause verb second" },
+		{ href: '../verb-bracket/', label: "Verb bracket" },
 	]}
 />

@@ -3,6 +3,7 @@ title: "Subordinate clauses"
 description: "Move the finite verb to the end in German subordinate clauses."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -16,69 +17,69 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- A subordinating conjunction sends the finite verb to the end of its clause.
-- The subject and other clause material stay before that final verb.
-- In a sentence with a main clause, the subordinate clause can come first or second.
+- A dependent part after <span lang="de">weil</span> or <span lang="de">dass</span>
+  usually puts its conjugated verb in the right bracket.
+- If there are several verb parts, the bracket can contain a group:
+  <span lang="de">weil ich arbeiten muss.</span>
+- An opening dependent clause counts as the first part of the main clause.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Move the finite verb to the end in German subordinate clauses.
+<span lang="de">Ich bin müde</span> can stand on its own.
+<span lang="de">Weil ich müde bin</span> (because I am tired) gives a
+reason and depends on another part. It is a
+[subordinate clause](../../../glossary/#nebensatz).
 
-## Use this now
-
-Find the subordinating conjunction, then move the finite verb to the end of
-that clause. If the subordinate clause comes first, the main clause still
-starts with its finite verb after the comma.
-
-## Core rule
-
-In a subordinate clause introduced by words such as <span lang="de">weil</span>, <span lang="de">dass</span>, or <span lang="de">wenn</span>,
-the finite verb occupies the final position. A following main clause keeps its
-own V2 order.
+## Where the verb goes
 
 <SentenceSchema
-	caption="Subordinate clauses"
+	caption="Verb groups after a linking word"
 	rowHeader="Pattern"
 	lang="de"
-	columns={["linke Satzklammer","Mittelfeld","rechte Satzklammer"]}
-	rows={[{"label":"weil","cells":["weil","ich heute keine Zeit","habe"]},{"label":"dass","cells":["dass","sie morgen","kommt"]},{"label":"wenn","cells":["wenn","du fertig","bist"]}]}
+	columns={["linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
+	rows={[
+		{ label: "One verb", cells: ["weil", "ich müde", "bin"] },
+		{ label: "Modal", cells: ["weil", "ich morgen", "arbeiten muss"] },
+		{ label: "Perfect", cells: ["dass", "sie den Zug", "genommen hat"] },
+	]}
 />
 
+Use a comma between the two parts. When the dependent clause comes first,
+the next part is the conjugated verb of the main clause:
+<span lang="de">Wenn ich Zeit habe, komme ich mit.</span>
 
+This is the neutral written pattern. In conversation you may hear
+<span lang="de">weil</span> followed by a statement after a pause.
+For a neutral written reason, use <span lang="de">weil ich müde bin</span>.
 
-<MistakeBox
-	incorrect="weil ich habe keine Zeit"
-	correct="weil ich keine Zeit habe"
-	lang="de"
->
-	The conjunction opens a subordinate clause; the finite verb closes it.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Track the finite verb before you move anything else.
-</MemoryTip>
+<LanguageComparison title="A reason with a verb group">
+	<p slot="de">Ich gehe, weil ich morgen arbeiten muss.</p>
+	<p slot="en">I’m leaving because I have to work tomorrow.</p>
+	<p slot="sv">Jag går eftersom jag måste jobba imorgon.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct the model mistake.', answer: 'weil ich keine Zeit habe' },
-		{ prompt: 'Combine with weil: Ich bleibe zu Hause. Ich bin krank.', answer: 'Ich bleibe zu Hause, weil ich krank bin.' },
-		{ prompt: 'Correct: Wenn ich Zeit habe, ich komme.', answer: 'Wenn ich Zeit habe, komme ich.' },
+		{ prompt: "Join with weil: Ich bleibe zu Hause. Ich bin krank.", answer: "Ich bleibe zu Hause, weil ich krank bin." },
+		{ prompt: "Join with dass: Ich glaube. Sie hat den Zug genommen.", answer: "Ich glaube, dass sie den Zug genommen hat." },
+		{ prompt: "Start with the condition: Ich komme mit, wenn ich Zeit habe.", answer: "Wenn ich Zeit habe, komme ich mit." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../subordinating-conjunctions/', label: "Subordinating conjunctions" },
+		{ href: '../verb-bracket/', label: "Verb bracket" },
 	]}
 />

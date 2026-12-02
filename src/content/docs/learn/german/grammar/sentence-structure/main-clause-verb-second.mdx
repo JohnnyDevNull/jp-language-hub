@@ -3,6 +3,7 @@ title: "Main clause verb second"
 description: "Put the finite verb in second position in German declarative main clauses."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -16,68 +17,70 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- In a German declarative main clause, the finite verb is in position two.
-- The first position can be one element or phrase; the subject does not have to come first.
-- Move the finite verb with the <span lang="de">Vorfeld</span>, not after the subject.
+- In a German statement, the conjugated verb usually comes second.
+- A whole phrase can come first: <span lang="de">Am Montagmorgen kaufe ich Brot.</span>
+- The subject can follow the verb when another part comes first.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Put the finite verb in second position in German declarative main clauses.
+<span lang="de">Ich kaufe heute Brot</span> and
+<span lang="de">Heute kaufe ich Brot</span> put different words first.
+In both, <span lang="de">kaufe</span> is the
+[conjugated verb](../../../glossary/#finites-verb) and comes after one
+sentence part.
 
-## Use this now
+## What can come first?
 
-Find the finite verb and count fields, not individual words. Put exactly one
-constituent before it in a declarative main clause.
-
-## Core rule
-
-German main clauses use verb-second (V2) order. The <span lang="de">Vorfeld</span> may be the
-subject, a time phrase, or an object; the finite verb follows it, and the
-remaining material comes after the verb.
+The first position is the [Vorfeld](../../../glossary/#vorfeld). One word
+such as <span lang="de">heute</span> or a whole phrase such as
+<span lang="de">am Montagmorgen</span> can fill it. The conjugated verb
+then goes in the left part of the verb bracket.
 
 <SentenceSchema
-	caption="Main clause verb second"
+	caption="Statements with different first parts"
 	rowHeader="Pattern"
 	lang="de"
-	columns={["1 Vorfeld","2 linke Satzklammer","Mittelfeld"]}
-	rows={[{"label":"Neutral","cells":["Ich","kaufe","heute Brot."]},{"label":"Time first","cells":["Heute","kaufe","ich Brot."]},{"label":"Object first","cells":["Brot","kaufe","ich heute."]}]}
+	columns={["Vorfeld", "linke Satzklammer", "Mittelfeld"]}
+	rows={[
+		{ label: "Subject first", cells: ["Ich", "kaufe", "heute Brot."] },
+		{ label: "Time first", cells: ["Am Montagmorgen", "kaufe", "ich Brot."] },
+		{ label: "Object first", cells: ["Den Kaffee", "kaufe", "ich heute."] },
+	]}
 />
 
+Starting with the object can contrast it with something else:
+<span lang="de">Den Kaffee kaufe ich heute, den Tee erst morgen.</span>
+The verb still comes second.
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="Heute ich kaufe Brot."
-	correct="Heute kaufe ich Brot."
-	lang="de"
->
-	The <span lang="de">Vorfeld</span> changes, but the finite verb stays second.
-</MistakeBox>
-
-<MemoryTip>
-Track the finite verb before you move anything else.
-</MemoryTip>
+<LanguageComparison title="A time phrase at the start">
+	<p slot="de">Am Montagmorgen kaufe ich Brot.</p>
+	<p slot="en">On Monday morning, I’m buying bread.</p>
+	<p slot="sv">På måndag morgon köper jag bröd.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct the model mistake.', answer: 'Heute kaufe ich Brot.' },
-		{ prompt: 'Rewrite with the time phrase first: Ich kaufe heute Brot.', answer: 'Heute kaufe ich Brot.' },
-		{ prompt: 'What occupies position two in a German declarative main clause?', answer: 'the finite verb' },
+		{ prompt: "Start with Heute: Ich kaufe heute Brot.", answer: "Heute kaufe ich Brot." },
+		{ prompt: "Start with Am Montagmorgen: Ich kaufe am Montagmorgen Brot.", answer: "Am Montagmorgen kaufe ich Brot." },
+		{ prompt: "Move Den Kaffee to the front: Ich kaufe heute den Kaffee.", answer: "Den Kaffee kaufe ich heute." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../subordinate-clauses/', label: 'Subordinate Clauses' },
-		{ href: '../verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../questions/', label: "Questions" },
+		{ href: '../verb-bracket/', label: "Verb bracket" },
+		{ href: '../subordinate-clauses/', label: "Subordinate clauses" },
 	]}
 />

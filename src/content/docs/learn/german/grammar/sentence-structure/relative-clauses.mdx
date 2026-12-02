@@ -3,6 +3,7 @@ title: "Relative clauses"
 description: "Use German relative pronouns with case and verb-final order."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -17,69 +18,80 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- A relative clause describes a noun and is separated by commas.
-- Choose the relative pronoun's gender and number from the noun, but its case from its role inside the relative clause.
-- The finite verb goes to the end of the relative clause.
+- A clause such as <span lang="de">der hier wohnt</span> adds a detail about a noun.
+- Match the relative word to the noun’s gender or number. Choose its case
+  by its job inside the clause.
+- Use commas around a relative clause and put the verb group in the right bracket.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German relative pronouns with case and verb-final order.
+<span lang="de">Der Mann, den ich kenne, wohnt hier</span> means “The
+man I know lives here”. The part between the commas describes the man.
+It is a [relative clause](../../../glossary/#relativsatz).
 
-## Use this now
+## Choose the form
 
-Start with the noun's gender and number. Then ask what role the relative
-pronoun has in its own clause to choose nominative, accusative, or dative.
+| Case | Masculine | Feminine | Neuter | Plural |
+| --- | --- | --- | --- | --- |
+| nominative | <span lang="de">der</span> | <span lang="de">die</span> | <span lang="de">das</span> | <span lang="de">die</span> |
+| accusative | <span lang="de">den</span> | <span lang="de">die</span> | <span lang="de">das</span> | <span lang="de">die</span> |
+| dative | <span lang="de">dem</span> | <span lang="de">der</span> | <span lang="de">dem</span> | <span lang="de">denen</span> |
+| genitive | <span lang="de">dessen</span> | <span lang="de">deren</span> | <span lang="de">dessen</span> | <span lang="de">deren</span> |
 
-## Core rule
+In <span lang="de">der Mann, den ich kenne</span>, the man is the object
+of <span lang="de">kenne</span>. That calls for <span lang="de">den</span>.
+With a preposition, keep it together with the relative word:
+<span lang="de">der Mann, mit dem ich spreche</span>.
 
-Relative clauses are subordinate clauses: the relative pronoun starts the
-clause and the finite verb comes last. The pronoun's case is independent of
-the noun's role in the main clause.
+## Read the relative clause fields
+
+This table follows Duden's field model. The relative word or phrase
+occupies the <span lang="de">Vorfeld</span>. The left bracket is empty in
+these examples.
 
 <SentenceSchema
-	caption="Relative clauses"
+	caption="Order inside the relative clause"
 	rowHeader="Pattern"
 	lang="de"
-	columns={["Bezugswort","linke Satzklammer","Mittelfeld","rechte Satzklammer"]}
-	rows={[{"label":"Subject","cells":["der Mann,","der","hier","wohnt"]},{"label":"Object","cells":["der Mann,","den","ich","kenne"]},{"label":"Dative","cells":["die Frau,","der","ich","helfe"]}]}
+	columns={["Vorfeld", "linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
+	rows={[
+		{ label: "Subject", cells: ["der", "", "hier", "wohnt"] },
+		{ label: "Object", cells: ["den", "", "ich", "kenne"] },
+		{ label: "With a preposition", cells: ["mit dem", "", "ich", "spreche"] },
+	]}
 />
 
+Use a second comma if the main clause continues after the relative clause:
+<span lang="de">Der Mann, den ich kenne, wohnt hier.</span>
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="der Mann, ich kenne"
-	correct="der Mann, den ich kenne"
-	lang="de"
->
-	Gender and number look back to the noun; case comes from the relative clause.
-</MistakeBox>
-
-<MemoryTip>
-Track the finite verb before you move anything else.
-</MemoryTip>
+<LanguageComparison title="A relative object after a noun">
+	<p slot="de">Der Mann, den ich kenne, wohnt hier.</p>
+	<p slot="en">The man I know lives here.</p>
+	<p slot="sv">Mannen jag känner bor här.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct the model mistake.', answer: 'der Mann, den ich kenne' },
-		{ prompt: 'Choose the pronoun: der Mann, ___ ich kenne.', answer: 'der Mann, den ich kenne' },
-		{ prompt: 'Choose the pronoun: die Frau, ___ ich helfe.', answer: 'die Frau, der ich helfe' },
+		{ prompt: "Fill in the relative object: der Mann, ___ ich kenne.", answer: "der Mann, den ich kenne" },
+		{ prompt: "Use the dative after helfen: die Frau, ___ ich helfe.", answer: "die Frau, der ich helfe" },
+		{ prompt: "Add commas: Der Mann den ich kenne wohnt hier.", answer: "Der Mann, den ich kenne, wohnt hier." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../subordinate-clauses/', label: 'Subordinate Clauses' },
-		{ href: '../verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../subordinate-clauses/', label: "Subordinate clauses" },
+		{ href: '../../cases/cases-as-roles/', label: "Cases as roles" },
 	]}
 />

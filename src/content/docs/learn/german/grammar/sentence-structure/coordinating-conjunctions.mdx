@@ -3,6 +3,7 @@ title: "Coordinating conjunctions"
 description: "Connect main clauses with German coordinating conjunctions without changing verb position."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -17,68 +18,69 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="de">und</span>, <span lang="de">aber</span>, <span lang="de">denn</span>, and <span lang="de">oder</span> join equal clauses.
-- A coordinating conjunction does not move the finite verb in the following main clause.
-- The second clause therefore keeps its own V2 order.
+- <span lang="de">Und</span>, <span lang="de">aber</span>, <span lang="de">denn</span>
+  and <span lang="de">oder</span> can connect two statements.
+- Each statement keeps its own verb-second order.
+- Use a comma before <span lang="de">aber</span> and <span lang="de">denn</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Connect main clauses with German coordinating conjunctions without changing verb position.
+<span lang="de">Ich bin müde, aber ich komme mit</span> joins two
+statements. After <span lang="de">aber</span>, the second statement starts
+with <span lang="de">ich komme</span> just as it could on its own.
 
-## Use this now
-
-Choose a coordinating conjunction for the relationship between the clauses.
-Then build each main clause independently, with its finite verb in position two.
-
-## Core rule
-
-Coordinating conjunctions join clauses of equal status. Unlike subordinating
-conjunctions, they do not make the following main clause verb-final.
+## Join two main clauses
 
 <SentenceSchema
-	caption="Coordinating conjunctions"
+	caption="Whole statements joined together"
 	rowHeader="Pattern"
 	lang="de"
-	columns={["Hauptsatz","Konjunktion","Hauptsatz"]}
-rows={[{"label":"und","cells":["Ich koche.","und","sie liest."]},{"label":"aber","cells":["Ich komme.","aber","ich bleibe nicht lange."]},{"label":"denn","cells":["Ich bleibe zu Hause.","denn","ich bin krank."]}]}
+	columns={["Hauptsatz", "Konjunktion", "Hauptsatz"]}
+	rows={[
+		{ label: "Addition", cells: ["Ich koche", "und", "sie liest."] },
+		{ label: "Contrast", cells: ["Ich komme,", "aber", "ich bleibe nicht lange."] },
+		{ label: "Reason", cells: ["Ich bleibe zu Hause,", "denn", "ich bin krank."] },
+		{ label: "Choice", cells: ["Wir gehen", "oder", "wir warten noch."] },
+	]}
 />
 
+The linking word stands before the first field of the second statement.
+In <span lang="de">aber morgen arbeite ich</span>, the word
+<span lang="de">morgen</span> fills the first field. The verb
+<span lang="de">arbeite</span> comes next.
 
+A comma is usually unnecessary before <span lang="de">und</span> and
+<span lang="de">oder</span>. Between two complete statements, you can
+add one to make the structure clearer.
 
-<MistakeBox
-	incorrect="Ich komme, und bleibe ich."
-	correct="Ich komme, und ich bleibe."
-	lang="de"
->
-	Build the second main clause as its own V2 clause.
-</MistakeBox>
+## Direct comparison
 
-<MemoryTip>
-Track the finite verb before you move anything else.
-</MemoryTip>
+<LanguageComparison title="Joining two statements">
+	<p slot="de">Ich bin müde, aber ich komme mit.</p>
+	<p slot="en">I’m tired, but I’m coming along.</p>
+	<p slot="sv">Jag är trött, men jag följer med.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct the model mistake.', answer: 'Ich komme, und ich bleibe.' },
-		{ prompt: 'Correct: Ich komme, und bleibe ich nicht lange.', answer: 'Ich komme, und ich bleibe nicht lange.' },
-		{ prompt: 'Join with denn: Ich bleibe zu Hause. Ich bin krank.', answer: 'Ich bleibe zu Hause, denn ich bin krank.' },
+		{ prompt: "Join with aber: Ich komme. Ich bleibe nicht lange.", answer: "Ich komme, aber ich bleibe nicht lange." },
+		{ prompt: "Join with denn: Ich bleibe zu Hause. Ich bin krank.", answer: "Ich bleibe zu Hause, denn ich bin krank." },
+		{ prompt: "Start the second clause with morgen: Ich habe frei. Aber ich arbeite morgen.", answer: "Ich habe frei, aber morgen arbeite ich." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../subordinate-clauses/', label: 'Subordinate Clauses' },
-		{ href: '../verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../subordinating-conjunctions/', label: "Subordinating conjunctions" },
+		{ href: '../main-clause-verb-second/', label: "Main clause verb second" },
 	]}
 />

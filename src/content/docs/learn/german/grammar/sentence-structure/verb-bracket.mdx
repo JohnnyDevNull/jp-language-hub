@@ -3,6 +3,7 @@ title: "Verb bracket"
 description: "Use the German verb bracket to place infinitives, participles, particles, and negation."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -16,69 +17,74 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- In a main clause, the finite verb opens the bracket and a non-finite verb part closes it.
-- Participles, infinitives, and separable particles can form the <span lang="de">rechte Satzklammer</span>.
-- The <span lang="de">Mittelfeld</span> holds objects, time, and other information between the verb parts.
+- In <span lang="de">Ich habe das Buch gelesen</span>, the two parts of the
+  verb surround <span lang="de">das Buch</span>.
+- The conjugated verb opens the bracket in a statement. An infinitive,
+  participle or separable part can close it.
+- A dependent clause can come after the bracket.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use the German verb bracket to place infinitives, participles, particles, and negation.
+<span lang="de">Ich muss heute arbeiten</span> means “I have to work
+today”. The parts <span lang="de">muss</span> and
+<span lang="de">arbeiten</span> form a [Satzklammer](../../../glossary/#satzklammer),
+or verb bracket.
 
-## Use this now
+## Read the fields
 
-Identify the finite verb, then look for its participle, infinitive, or separable
-particle. Put that second verb part at the end of the main clause.
-
-## Core rule
-
-German main clauses often split a multi-part verb: the finite verb comes in
-second position and the non-finite part forms the <span lang="de">rechte Satzklammer</span>.
+The first position is the <span lang="de">Vorfeld</span>. The
+[left bracket](../../../glossary/#linke-satzklammer) contains the
+conjugated verb in a statement. The
+[right bracket](../../../glossary/#rechte-satzklammer) holds the second
+verb part. Between them is the
+[middle field](../../../glossary/#mittelfeld). A clause can follow in
+the [Nachfeld](../../../glossary/#nachfeld).
 
 <SentenceSchema
-	caption="Verb bracket"
+	caption="Verb groups in statements"
 	rowHeader="Pattern"
 	lang="de"
-	columns={["linke Satzklammer","Mittelfeld","rechte Satzklammer"]}
-	rows={[{"label":"Modal","cells":["Ich muss","heute","arbeiten."]},{"label":"Perfect","cells":["Ich habe","das Buch","gelesen."]},{"label":"Separable","cells":["Ich rufe","dich später","an."]}]}
+	columns={["Vorfeld", "linke Satzklammer", "Mittelfeld", "rechte Satzklammer", "Nachfeld"]}
+	rows={[
+		{ label: "Modal", cells: ["Ich", "muss", "heute", "arbeiten.", ""] },
+		{ label: "Perfect", cells: ["Ich", "habe", "das Buch", "gelesen.", ""] },
+		{ label: "Separable", cells: ["Ich", "rufe", "dich später", "an.", ""] },
+		{ label: "Reason after the bracket", cells: ["Ich", "habe", "früh", "aufgehört,", "weil ich müde war."] },
+	]}
 />
 
+In <span lang="de">Ich lese das Buch</span> there is only one verb part,
+so the right bracket is empty.
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="Ich muss arbeiten heute. (in neutraler Wortstellung)"
-	correct="Ich muss heute arbeiten."
-	lang="de"
->
-	The neutral main-clause order places the <span lang="de">Mittelfeld</span> before the
-	<span lang="de">rechte Satzklammer</span>. The marked order can occur for contrast or afterthought, but it is
-	not the default lookup pattern.
-</MistakeBox>
-
-<MemoryTip>
-Track the finite verb before you move anything else.
-</MemoryTip>
+<LanguageComparison title="A perfect verb group">
+	<p slot="de">Ich habe das Buch gelesen.</p>
+	<p slot="en">I have read the book.</p>
+	<p slot="sv">Jag har läst boken.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct the model mistake.', answer: 'Ich muss heute arbeiten.' },
-		{ prompt: 'Correct: Ich habe gelesen das Buch.', answer: 'Ich habe das Buch gelesen.' },
-		{ prompt: 'Complete the separable verb: Ich rufe dich später ___.', answer: 'Ich rufe dich später an.' },
+		{ prompt: "Put the parts in order: ich / muss / arbeiten / heute", answer: "Ich muss heute arbeiten." },
+		{ prompt: "Use the verb bracket: Ich habe gelesen das Buch.", answer: "Ich habe das Buch gelesen." },
+		{ prompt: "Finish the separable verb anrufen: Ich rufe dich später ___.", answer: "Ich rufe dich später an." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../subordinate-clauses/', label: 'Subordinate Clauses' },
+		{ href: '../main-clause-verb-second/', label: "Main clause verb second" },
+		{ href: '../subordinate-clauses/', label: "Subordinate clauses" },
+		{ href: '../../word-formation-particles/particle-verbs/', label: "Particle verbs" },
 	]}
 />

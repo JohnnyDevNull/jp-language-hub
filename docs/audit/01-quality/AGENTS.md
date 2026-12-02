@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — G2 rewrote key German sentence patterns, corrected the fields and added comparisons and glossary terms.
+  Quality, build and length checks passed. Next: G3.
+
 - 2026-12-02 — G1 rewrote the five German case lessons, added direct comparisons and opened the German glossary in en, de and sv.
   Quality, build and length checks passed. Next: G2.
 

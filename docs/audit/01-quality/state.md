@@ -1,7 +1,7 @@
 # Audit State
 
 **Phase:** 2 — canonical audit
-**Next:** audit G2. Native German review is pending for F0, D1–D9. Native
+**Next:** audit G3. Native German review is pending for F0, D1–D9. Native
 Swedish review remains unconfirmed for F0, V1–V9. Both glossary mirror
 reader checks from E1 and G1 are also pending.
 **Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
@@ -54,7 +54,7 @@ Sidebar labels are not in U1; they are backlog B-05 with their own task.
 | E5 | `learn/english/grammar/{nouns-articles,adjectives-adverbs}/` | 11 | done@5e23468 | done |
 | E6 | `learn/english/grammar/{prepositions-function-words,word-formation-particles}/` | 8 | done@a40c8f9 | done |
 | G1 | `learn/german/{index.md,common-mistakes/,grammar/index.md,grammar/cases/}`, three German glossary locales | 11 + 3 | done@def5e24 | done |
-| G2 | `learn/german/grammar/sentence-structure/` | 9 | open | open |
+| G2 | `learn/german/grammar/sentence-structure/` | 9 | done@783f1df | done |
 | G3 | `learn/german/grammar/verbs-time-forms/` | 11 | open | open |
 | G4 | `learn/german/grammar/verb-patterns-voice/` | 8 | open | open |
 | G5 | `learn/german/grammar/{mood-politeness-reports,function-words-negation}/` | 12 | open | open |

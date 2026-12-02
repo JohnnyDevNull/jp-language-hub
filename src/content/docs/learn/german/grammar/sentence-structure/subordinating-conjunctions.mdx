@@ -3,6 +3,7 @@ title: "Subordinating conjunctions"
 description: "Use weil, dass, wenn, obwohl, and similar words to send the finite verb to the end."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -17,69 +18,73 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="de">weil</span>, <span lang="de">dass</span>, <span lang="de">wenn</span>, and <span lang="de">obwohl</span> introduce subordinate clauses.
-- Their finite verb goes to the end of the subordinate clause.
-- Choose the conjunction for meaning; the clause-order effect is shared.
+- Use <span lang="de">weil</span> for a reason and
+  <span lang="de">obwohl</span> for a contrast.
+- <span lang="de">Wenn</span> can introduce a condition.
+  Use <span lang="de">ob</span> to report a yes-or-no question.
+- These linking words usually put the conjugated verb in the right bracket.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use weil, dass, wenn, obwohl, and similar words to send the finite verb to the end.
+<span lang="de">Ich bleibe zu Hause, weil ich krank bin</span> gives the
+reason. <span lang="de">Ich frage, ob du kommst</span> asks indirectly
+whether someone is coming. Choose the linking word by that job.
 
-## Use this now
+## Common linking words
 
-Choose the conjunction by meaning first. Then put the finite verb at the end of
-the clause it introduces.
-
-## Core rule
-
-Subordinating conjunctions connect a dependent clause to another clause and
-make that dependent clause verb-final. The conjunction itself remains at the
-start of its clause.
+| Job | Word | Example |
+| --- | --- | --- |
+| reason | <span lang="de">weil</span> | <span lang="de">weil ich müde bin</span> |
+| content of a thought | <span lang="de">dass</span> | <span lang="de">dass du recht hast</span> |
+| condition | <span lang="de">wenn</span> | <span lang="de">wenn es regnet</span> |
+| one time in the past | <span lang="de">als</span> | <span lang="de">als ich ankam</span> |
+| repeated occasion | <span lang="de">wenn</span> | <span lang="de">immer wenn ich ankam</span> |
+| whether | <span lang="de">ob</span> | <span lang="de">ob du kommst</span> |
+| contrast | <span lang="de">obwohl</span> | <span lang="de">obwohl es regnet</span> |
 
 <SentenceSchema
-	caption="Subordinating conjunctions"
+	caption="Order after the linking word"
 	rowHeader="Pattern"
 	lang="de"
-	columns={["linke Satzklammer","Mittelfeld","rechte Satzklammer"]}
-rows={[{"label":"weil","cells":["weil","wir müde","sind"]},{"label":"obwohl","cells":["obwohl","es","regnet"]},{"label":"dass","cells":["dass","du recht","hast"]}]}
+	columns={["linke Satzklammer", "Mittelfeld", "rechte Satzklammer"]}
+	rows={[
+		{ label: "Reason", cells: ["weil", "wir müde", "sind"] },
+		{ label: "Indirect question", cells: ["ob", "du morgen", "kommst"] },
+	]}
 />
 
+The order is the same when the dependent clause comes first. The main
+clause then starts with its conjugated verb after the comma:
+<span lang="de">Obwohl es regnet, gehen wir raus.</span>
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="weil wir sind müde"
-	correct="weil wir müde sind"
-	lang="de"
->
-	The conjunction signals that its clause ends with the finite verb.
-</MistakeBox>
-
-<MemoryTip>
-Track the finite verb before you move anything else.
-</MemoryTip>
+<LanguageComparison title="Contrast with an opening subordinate clause">
+	<p slot="de">Obwohl es regnet, gehen wir raus.</p>
+	<p slot="en">Although it is raining, we’re going outside.</p>
+	<p slot="sv">Trots att det regnar går vi ut.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct the model mistake.', answer: 'weil wir müde sind' },
-		{ prompt: 'Choose a conjunction: Ich bleibe, ___ ich müde bin. (because)', answer: 'weil' },
-		{ prompt: 'Correct: Obwohl es regnet, wir gehen.', answer: 'Obwohl es regnet, gehen wir.' },
+		{ prompt: "Link with a reason: Ich bleibe zu Hause, ___ ich krank bin.", answer: "Ich bleibe zu Hause, weil ich krank bin." },
+		{ prompt: "Ask whether they are coming: Ich frage, ___ du kommst.", answer: "Ich frage, ob du kommst." },
+		{ prompt: "Start with obwohl: Wir gehen raus, obwohl es regnet.", answer: "Obwohl es regnet, gehen wir raus." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../subordinate-clauses/', label: 'Subordinate Clauses' },
-		{ href: '../verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../subordinate-clauses/', label: "Subordinate clauses" },
+		{ href: '../coordinating-conjunctions/', label: "Coordinating conjunctions" },
 	]}
 />

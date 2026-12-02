@@ -14,17 +14,18 @@ related:
   - /learn/german/grammar/word-formation-particles/particle-verbs/
 ---
 
-German word order is easiest when you track the finite verb and the clause
-type. Main clauses use verb second; yes/no questions often start with the
-finite verb; subordinate clauses send the finite verb late.
+Compare <span lang="de">Heute komme ich</span> (I’m coming today) with
+<span lang="de">weil ich heute komme</span> (because I’m coming today).
+German puts the conjugated verb in different places in those two patterns.
+Use the links to find the one you need.
 
-## Choose by clause problem
+## Find the word order
 
 | If you need to know... | Start with |
 | --- | --- |
-| why the finite verb is second in a statement | [Main clause verb second](./main-clause-verb-second/) |
+| why the conjugated verb is second in a statement | [Main clause verb second](./main-clause-verb-second/) |
 | how to ask yes/no and question-word questions | [Questions](./questions/) |
-| why *weil ich müde bin* ends with the verb | [Subordinate clauses](./subordinate-clauses/) |
+| why <span lang="de">weil ich müde bin</span> ends in <span lang="de">bin</span> | [Subordinate clauses](./subordinate-clauses/) |
 | why participles, infinitives, and separable particles land late | [Verb bracket](./verb-bracket/) |
 | how *und*, *aber*, *denn*, and *oder* connect clauses | [Coordinating conjunctions](./coordinating-conjunctions/) |
 | how *weil*, *dass*, *wenn*, and *ob* change word order | [Subordinating conjunctions](./subordinating-conjunctions/) |
@@ -46,6 +47,6 @@ finite verb; subordinate clauses send the finite verb late.
 
 ## Transfer traps
 
-Swedish V2 helps with German main clauses, but not with every subordinate
-pattern. English subject-verb-object order is often too stable for German, so
-fronted time phrases and objects need special attention.
+German and Swedish put the conjugated verb second after an opening time
+phrase. English still puts the subject before the verb. The topic pages
+compare what happens when you move or connect parts of a sentence.

@@ -3,6 +3,7 @@ title: "Infinitive clauses"
 description: "Use zu-infinitive clauses after many German verbs, nouns, and adjectives."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -17,70 +18,79 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Many German infinitive clauses use <span lang="de">zu</span> before the infinitive.
-- The infinitive stays at the end of its clause.
-- Separable verbs place <span lang="de">zu</span> between the prefix and the verb stem: <span lang="de">aufzustehen</span>.
+- After <span lang="de">versuchen</span> you can use
+  <span lang="de">zu</span> with the base verb: <span lang="de">zu kommen</span>.
+- With a separable verb, write <span lang="de">zu</span> inside the word:
+  <span lang="de">aufzustehen</span>.
+- Separate an infinitive clause such as <span lang="de">pünktlich zu
+  kommen</span> with a comma.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use zu-infinitive clauses after many German verbs, nouns, and adjectives.
+<span lang="de">Ich versuche, pünktlich zu kommen</span> means “I’m
+trying to arrive on time”. The second part uses an
+[infinitive](../../../glossary/#infinitiv), the basic form of the verb with
+<span lang="de">zu</span> here.
 
-## Use this now
-
-Check whether the governing expression licenses a <span lang="de">zu</span>-infinitive. Put <span lang="de">zu</span>
-before the infinitive, or inside a separable verb, and place the infinitive
-clause at the end.
-
-## Core rule
-
-The governing clause contains the finite verb; the dependent infinitive clause
-contains <span lang="de">zu</span> plus an infinitive. The infinitive is final, while a separable
-prefix surrounds <span lang="de">zu</span>.
+## Keep the two parts separate
 
 <SentenceSchema
-	caption="Infinitive clauses"
+	caption="Main clause and infinitive clause"
 	rowHeader="Pattern"
 	lang="de"
-	columns={["Hauptsatz","Mittelfeld","rechte Satzklammer"]}
-	rows={[{"label":"Plan","cells":["Ich versuche,","pünktlich","zu kommen."]},{"label":"Time","cells":["Ich habe keine Zeit,","lange","zu warten."]},{"label":"Separable","cells":["Ich plane,","früh","aufzustehen."]}]}
+	columns={["Hauptsatz", "Nebensatz"]}
+	rows={[
+		{ label: "Trying", cells: ["Ich versuche,", "pünktlich zu kommen."] },
+		{ label: "Planning", cells: ["Ich plane,", "früh aufzustehen."] },
+		{ label: "Purpose", cells: ["Ich gehe früher los,", "um pünktlich anzukommen."] },
+	]}
 />
 
+The basic verb goes at the end of the dependent part. Write
+<span lang="de">zu kommen</span> as two words but
+<span lang="de">aufzustehen</span> as one. A modal has a different pattern:
+<span lang="de">Ich muss früh aufstehen.</span>
 
+## When to write a comma
 
-<MistakeBox
-	incorrect="Ich versuche kommen."
-	correct="Ich versuche zu kommen."
-	lang="de"
->
-	<span lang="de">zu</span> belongs to the infinitive, not to the finite verb.
-</MistakeBox>
+Set off an infinitive clause containing extra words, such as
+<span lang="de">pünktlich zu kommen</span>. A bare
+<span lang="de">zu kommen</span> may be treated as an infinitive clause
+or as a phrase. Hence both
+<span lang="de">Ich versuche, zu kommen</span> and
+<span lang="de">Ich versuche zu kommen</span> are possible. Where the
+infinitive is part of a verb group, it stays with the group:
+<span lang="de">Sie scheint zu schlafen.</span>
 
-<MemoryTip>
-Track the finite verb before you move anything else.
-</MemoryTip>
+## Direct comparison
+
+<LanguageComparison title="A plan with a separable verb">
+	<p slot="de">Ich plane, früh aufzustehen.</p>
+	<p slot="en">I’m planning to get up early.</p>
+	<p slot="sv">Jag planerar att gå upp tidigt.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'Correct the model mistake.', answer: 'Ich versuche zu kommen.' },
-		{ prompt: 'Complete: Ich hoffe, bald ___ . (kommen)', answer: 'Ich hoffe, bald zu kommen.' },
-		{ prompt: 'Complete the separable infinitive: früh ___ . (aufstehen)', answer: 'früh aufzustehen' },
+		{ prompt: "Finish with kommen and add the comma: Ich hoffe bald ___.", answer: "Ich hoffe, bald zu kommen." },
+		{ prompt: "Use the infinitive with zu: Ich plane, früh ___. (aufstehen)", answer: "Ich plane, früh aufzustehen." },
+		{ prompt: "Give the purpose with um … zu: Ich gehe früher los. Ich möchte pünktlich ankommen.", answer: "Ich gehe früher los, um pünktlich anzukommen." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../main-clause-verb-second/', label: 'Main Clause Verb Second' },
-		{ href: '../subordinate-clauses/', label: 'Subordinate Clauses' },
-		{ href: '../verb-bracket/', label: 'Verb Bracket' },
+		{ href: '../subordinate-clauses/', label: "Subordinate clauses" },
+		{ href: '../verb-bracket/', label: "Verb bracket" },
+		{ href: '../../word-formation-particles/particle-verbs/', label: "Particle verbs" },
 	]}
 />

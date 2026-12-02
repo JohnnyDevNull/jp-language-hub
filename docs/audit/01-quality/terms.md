@@ -69,6 +69,16 @@ belongs in; a term used in several trees is listed once per tree.
 | genitive (`Genitiv`) | de | case showing whose something is or following a preposition like `wegen` | G1 genitive |
 | nominative (`Nominativ`) | de | case of the subject or the phrase identifying the subject after `sein` | G1 nominative |
 | two-way preposition (`Wechselpräposition`) | de | preposition taking dative for a place or accusative for a destination | P0 dative, G1 accusative |
+| conjugated verb (`finites Verb`) | de | verb carrying tense or matching the subject | G2 main-clause-verb-second |
+| infinitive (`Infinitiv`) | de | basic verb form, with or without zu | G2 infinitive-clauses |
+| left bracket (`linke Satzklammer`) | de | conjugated verb position in a statement | G2 verb-bracket |
+| middle field (`Mittelfeld`) | de | position between the verb brackets | G2 verb-bracket |
+| final field (`Nachfeld`) | de | position after the right bracket | G2 verb-bracket |
+| subordinate clause (`Nebensatz`) | de | dependent part of a sentence | G2 subordinate-clauses |
+| right bracket (`rechte Satzklammer`) | de | position for a later verb part or group | G2 verb-bracket |
+| relative clause (`Relativsatz`) | de | dependent part adding information about a noun | G2 relative-clauses |
+| verb bracket (`Satzklammer`) | de | two positions that can hold the parts of a verb group | G2 verb-bracket |
+| first field (`Vorfeld`) | de | position before the left part of the verb bracket | G2 main-clause-verb-second |
 
 ## School terms per meta language (R-13)
 
