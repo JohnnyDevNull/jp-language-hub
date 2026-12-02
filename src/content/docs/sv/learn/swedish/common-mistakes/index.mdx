@@ -1,6 +1,6 @@
 ---
-title: Vanliga fel
-description: Typiska transferfel som dyker upp när man lär sig svenska.
+title: Vanliga misstag
+description: Se vilka misstag på svenska som kan bero på mönster eller ord du känner igen från tyskan eller engelskan.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -21,38 +21,37 @@ import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 
 <KeyTakeaway>
-- De flesta fel i svenskan är inte kunskapsluckor utan mönster som förs över
-  från ett språk du redan talar.
-- Diagnostisera först efter källspråk: överföring från tyska och överföring
-  från engelska ger olika fel.
-- Fällor på ordnivå (<span lang="sv">rolig</span>, <span lang="sv">full</span>) och fällor på
-  konstruktionsnivå (*es gibt*, *ich habe Hunger*) har egna sidor.
+- Tyska och engelska kan leda till olika misstag på svenska. Tänk på vilket
+  språk du översatte från.
+- Ett ord kan se bekant ut och ändå betyda något annat. En hel fras kan också
+  behöva översättas på ett annat sätt än orden var för sig.
 </KeyTakeaway>
 
-Fyra sidor, indelade efter varifrån felet kommer.
+När du översätter är det lätt att behålla den ordföljd du är van vid.
+Frågan <span lang="en">Do you speak Swedish?</span> börjar till exempel med
+<span lang="en">do</span>. På svenska kommer verbet för ”tala” först:
+<span lang="sv">Talar du svenska?</span>. På sidorna nedan ser du vad du
+kan ändra och varför.
 
-## Efter källspråk
-
-| Sida | Använd den när |
-| --- | --- |
-| [Överfört från tyska](./from-german/) | Du gissade <span lang="sv">en</span>/<span lang="sv">ett</span> utifrån tyskans genus, satte <span lang="sv">inte</span> sist i satsen, eller använde <span lang="sv">hans</span> där <span lang="sv">sin</span> ska stå. |
-| [Överfört från engelska](./from-english/) | Du byggde en progressiv form ("I am working"), använde do-stöd i en fråga, eller skrev ett eget ord för *the*. |
-
-## Över språkpar
+## Fel från tyska eller engelska
 
 | Sida | Använd den när |
 | --- | --- |
-| [Falska vänner](../../../false-friends/) | Ett enda ord känns bekant, och meningen ändå blev fel. |
-| [Direkta översättningsfel](../../../direct-translation-errors/) | Varje ord stämmer, men konstruktionen inte är svensk. |
+| [Fel från tyska](./from-german/) | Du valde <span lang="sv">en</span> eller <span lang="sv">ett</span> utifrån den tyska artikeln, eller satte <span lang="sv">inte</span> där <span lang="de">nicht</span> står på tyska. |
+| [Fel från engelska](./from-english/) | Du översatte <span lang="en">do</span> i <span lang="en">Do you …?</span> eller skrev <span lang="en">the</span> som ett eget ord i en fras som <span lang="en">the house</span>. |
 
-Båda de språkparsövergripande sidorna ligger utanför inlärningsträden, eftersom
-en falsk vän hör till ett språkpar snarare än till ett enskilt inlärningsspråk.
+## Ord och uttryck som liknar varandra
+
+| Sida | Använd den när |
+| --- | --- |
+| [Falska vänner](../../../false-friends/) | Ett ord ser bekant ut men betyder något annat. Svenska <span lang="sv">rolig</span> kan till exempel betyda ”som får en att skratta”. |
+| [Fel vid översättning ord för ord](../../../direct-translation-errors/) | Varje ord verkar stämma, men hela uttrycket låter konstigt. Tyskans <span lang="de">es gibt</span> blir till exempel ofta <span lang="sv">det finns</span>. |
 
 <RelatedTopics
 	topics={[
-		{ href: './from-german/', label: 'Överfört från tyska' },
-		{ href: './from-english/', label: 'Överfört från engelska' },
+		{ href: './from-german/', label: 'Fel från tyska' },
+		{ href: './from-english/', label: 'Fel från engelska' },
 		{ href: '../../../false-friends/', label: 'Falska vänner' },
-		{ href: '../../../direct-translation-errors/', label: 'Direkta översättningsfel' },
+		{ href: '../../../direct-translation-errors/', label: 'Fel vid översättning ord för ord' },
 	]}
 />

@@ -1,6 +1,6 @@
 ---
 title: Fel från engelska
-description: Vanliga fel i svenskan som orsakas av att engelsk ordföljd, artikelbruk och kongruensmönster förs över.
+description: Så undviker du vanliga misstag med frågor, artiklar och ordföljd när du översätter från engelska.
 metaLanguage: sv
 grammarLanguage: sv
 comparisonLanguages:
@@ -33,29 +33,35 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Svenskan har ett presens; det finns ingen progressiv form och inget
-  hjälpverb *do*.
-- Den bestämda artikeln är en ändelse på substantivet, inte ett eget ord:
-  <span lang="sv">huset</span>.
-- Svenskan böjer adjektiv och inverterar verbet efter en framförställd
-  satsdel, vilket engelskan inte gör i något av fallen.
+- <span lang="sv">Jag arbetar</span> kan betyda både
+  <span lang="en">I work</span> och <span lang="en">I am working</span>.
+  I frågor som <span lang="en">Do you work?</span> börjar svenskan med
+  verbet för ”arbeta”.
+- Den bestämda artikeln blir oftast en ändelse. Av
+  <span lang="sv">hus</span> får du <span lang="sv">huset</span>.
+- Adjektiv kan byta ändelse. När ett påstående börjar med en tid som
+  ”idag” ändras också verbets plats.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Engelskan ger dig många igenkännliga ord, men mycket lite hjälp med svensk
-morfologi. Det här är mönstren den exporterar av misstag.
+Många ord känns bekanta om du redan kan engelska. Hela meningar fungerar
+ofta på ett annat sätt. I stället för att börja med
+<span lang="en">do</span> i <span lang="en">Do you speak Swedish?</span>
+börjar svenskan med verbet för ”tala”:
+<span lang="sv">Talar du svenska?</span>.
 
-## Att bygga en progressiv form
+## Det som händer just nu
 
 <MistakeBox incorrect="Jag är arbetande nu." correct="Jag arbetar nu." lang="sv">
-	Ett enda presens täcker både "I work" och "I am working". När den pågående
-	handlingen verkligen spelar roll använder svenskan en konstruktion, inte
-	ett particip: <span lang="sv">Jag håller på att arbeta.</span> eller <span lang="sv">Jag sitter och
-	arbetar.</span> Se [Presens](../../grammar/verbs-time-forms/present/).
+	Samma form kan betyda både <span lang="en">I work</span> och
+	<span lang="en">I am working</span>. Om du vill betona att arbetet
+	pågår kan du säga <span lang="sv">Jag håller på att arbeta.</span>
+	eller <span lang="sv">Jag sitter och arbetar.</span> Läs mer om
+	[presens](../../grammar/verbs-time-forms/present/).
 </MistakeBox>
 
-## Att ta till do-stöd
+## Frågor och nekande meningar utan do
 
 <LanguageComparison title="Fråga utan do" languages={['en', 'sv']}>
 	<p slot="en">Do you speak Swedish?</p>
@@ -67,7 +73,7 @@ morfologi. Det här är mönstren den exporterar av misstag.
 	<p slot="sv">Jag vet inte.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Frågeord plus inversion" languages={['en', 'sv']}>
+<LanguageComparison title="Ordföljd efter frågeord" languages={['en', 'sv']}>
 	<p slot="en">Where does she live?</p>
 	<p slot="sv">Var bor hon?</p>
 </LanguageComparison>
@@ -77,26 +83,32 @@ morfologi. Det här är mönstren den exporterar av misstag.
 	<p slot="sv">Såg du det inte?</p>
 </LanguageComparison>
 
-Direkta frågor använder det redan befintliga finita verbet istället för
-engelskans *do*. Se [Frågor](../../grammar/questions-negation/questions/) för
-den återanvändbara mallen. Svensk satsnegation lägger till <span lang="sv">inte</span>;
-välj negationsform på [Negation](../../grammar/questions-negation/negation/)
-och placera <span lang="sv">inte</span> enligt
-[Placering av inte](../../grammar/sentence-structure/inte-placement/).
+I en vanlig ja- eller nejfråga står verbet som visar tid (finit verb)
+före subjektet. För att göra ett påstående nekande lägger du till
+<span lang="sv">inte</span>. Engelskan använder <span lang="en">do</span>
+som hjälpverb i vissa frågor och nekande meningar. På svenska använder
+du ändå ordet <span lang="sv">gör</span> när du frågar
+<span lang="sv">Vad gör du?</span>.
 
-## Att skriva en separat bestämd artikel
+## Ändelsen i bestämd form
 
 <MistakeBox incorrect="den hus, det stora hus" correct="huset, det stora huset" lang="sv">
-	Bestämdhet är en ändelse: <span lang="sv">hus</span> → <span lang="sv">huset</span>, <span lang="sv">bil</span> →
-	<span lang="sv">bilen</span>, plural <span lang="sv">husen</span>, <span lang="sv">bilarna</span>. Med ett adjektiv
-	förekommer både artikeln *och* ändelsen — dubbel bestämdhet. Se
-	[Substantivformer](../../grammar/nouns-articles/noun-forms/).
+	Lägg till en ändelse för att bilda bestämd form: av
+	<span lang="sv">hus</span> får du <span lang="sv">huset</span>, av
+	<span lang="sv">bil</span> får du <span lang="sv">bilen</span>. I plural
+	blir det <span lang="sv">husen</span> och <span lang="sv">bilarna</span>.
+	Med ett adjektiv framför använder man oftast också ett eget ord före
+	adjektivet. Det kallas [dubbel bestämdhet](../../glossary/#dubbel-bestämdhet)
+	eftersom bestämd form markeras två gånger. Läs mer om
+	[substantivformer](../../grammar/nouns-articles/noun-forms/).
 </MistakeBox>
 
-## Att utelämna adjektivkongruensen
+## Adjektivets ändelse
 
-Engelskan lämnar oftast adjektiv oböjda i de mönster nybörjare förlitar sig
-på. Svenska adjektiv ändras efter genus, numerus och bestämdhet:
+På engelska heter det <span lang="en">big</span> både i
+<span lang="en">a big house</span> och <span lang="en">big houses</span>.
+På svenska beror ändelsen på om substantivet är ett en-ord eller ett
+ett-ord, om det gäller en eller flera och om formen är bestämd.
 
 | Form | Exempel |
 | --- | --- |
@@ -104,75 +116,72 @@ på. Svenska adjektiv ändras efter genus, numerus och bestämdhet:
 | <span lang="sv">ett</span>-ord | <span lang="sv">ett stort hus</span> |
 | plural / bestämd form | <span lang="sv">stora hus</span>, <span lang="sv">det stora huset</span> |
 
-Se [Adjektivkongruens](../../grammar/adjectives-adverbs/agreement/).
+Läs mer om [hur adjektiv böjs](../../grammar/adjectives-adverbs/agreement/).
 
-## for och since
+## Tidsuttryck med for och since
 
-<LanguageComparison title="Varaktighet" languages={['en', 'sv']}>
+<LanguageComparison title="Hur länge har det pågått?" languages={['en', 'sv']}>
 	<p slot="en">I have lived here for three years.</p>
 	<p slot="sv">Jag har bott här i tre år.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Starttidpunkt" languages={['en', 'sv']}>
+<LanguageComparison title="När började det?" languages={['en', 'sv']}>
 	<p slot="en">I have lived here since 2020.</p>
 	<p slot="sv">Jag har bott här sedan 2020.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Nekad tidsperiod" languages={['en', 'sv']}>
+<LanguageComparison title="Hur länge sedan var det?" languages={['en', 'sv']}>
 	<p slot="en">I haven't seen him for three years.</p>
 	<p slot="sv">Jag har inte sett honom på tre år.</p>
 </LanguageComparison>
 
-En tidsperiod är <span lang="sv">i</span>, en starttidpunkt är <span lang="sv">sedan</span>, och en nekad
-period tar <span lang="sv">på</span>.
+Använd <span lang="sv">i</span> för att säga hur länge något har pågått
+och <span lang="sv">sedan</span> för att säga när det började. Med
+<span lang="sv">inte</span> och <span lang="sv">på</span> kan du säga
+hur länge något inte har hänt.
 
-## Att översätta prepositioner ord för ord
+## Prepositioner i vanliga uttryck
 
-Det här är diagnostiska fällor, inte en andra prepositionsreferens. När en
-fras inte finns med här, använd den fokuserade sidan om
-[Prepositioner](../../grammar/prepositions-function-words/prepositions/).
-
-| Engelskt mönster | Svensk rättning | Förväxla inte med |
+| Engelskt uttryck | Svenskt uttryck | Vanligt misstag |
 | --- | --- | --- |
-| wait for | <span lang="sv">vänta på</span> | *vänta för* |
-| listen to | <span lang="sv">lyssna på</span> | <span lang="sv">lyssna</span> utan preposition |
-| think about | <span lang="sv">tänka på</span> | *tänka om* (dvs. ändra sig) |
-| ask for | <span lang="sv">be om</span> | *be för* |
-| interested in | <span lang="sv">intresserad av</span> | *intresserad i* |
-| on Monday | <span lang="sv">på måndag</span> | *i måndag* |
-| in the morning | <span lang="sv">på morgonen</span> | *i morgonen* |
+| <span lang="en">wait for</span> | <span lang="sv">vänta på</span> | <span lang="sv">vänta för</span> |
+| <span lang="en">listen to</span> | <span lang="sv">lyssna på</span> | att utelämna <span lang="sv">på</span> före det du lyssnar på |
+| <span lang="en">think about</span> | <span lang="sv">tänka på</span> | <span lang="sv">tänka om</span> betyder att tänka på ett nytt sätt |
+| <span lang="en">ask for</span> | <span lang="sv">be om</span> | <span lang="sv">be för</span> används om att be en bön för någon eller något |
+| <span lang="en">interested in</span> | <span lang="sv">intresserad av</span> | <span lang="sv">intresserad i</span> |
+| <span lang="en">on Monday</span> | <span lang="sv">på måndag</span> | <span lang="sv">i måndag</span> |
+| <span lang="en">in the morning</span> | <span lang="sv">på morgonen</span> | <span lang="sv">i morgonen</span> |
 
-Prepositionen hör till konstruktionen. Använd den här tabellen för att
-upptäcka ett engelskt transferfel, och kolla sedan
-[Prepositioner](../../grammar/prepositions-function-words/prepositions/) för
-det bredare valet.
+Lär dig hela det svenska uttrycket. Fler exempel finns på sidan om
+[prepositioner](../../grammar/prepositions-function-words/prepositions/).
 
-## Att behålla engelsk ordföljd efter en framförställd satsdel
+## Ordföljd efter en tidsangivelse
 
 <MistakeBox incorrect="Idag jag köper en bil." correct="Idag köper jag en bil." lang="sv">
-	Ett framförställt tidsuttryck fyller den första positionen, så det finita
-	verbet kommer härnäst och subjektet flyttas bakom det. Engelskan behåller
-	subjekt före verb; kopiera inte det. Se
-	[V2-regeln](../../grammar/sentence-structure/v2/).
+	När en jakande huvudsats börjar med en tidsangivelse som
+	<span lang="sv">idag</span>, kommer verbet på andra plats och subjektet
+	därefter. På engelska står <span lang="en">I</span> kvar före verbet:
+	<span lang="en">Today I’m buying a car</span>. Läs mer om
+	[verbet på andra plats (V2)](../../grammar/sentence-structure/v2/).
 </MistakeBox>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Fyll i presens: Jag ___ en bok just nu. (läsa)',
-			answer: 'Jag läser en bok just nu.',
+			prompt: 'Skriv om meningen så att den låter naturlig: Hon är arbetande just nu.',
+			answer: 'Hon arbetar just nu.',
 		},
 		{
-			prompt: 'Gör om till fråga utan do-stöd: Du bor i Stockholm.',
+			prompt: 'Översätt till svenska: Do you live in Stockholm?',
 			answer: 'Bor du i Stockholm?',
 		},
 		{
-			prompt: 'Böj i bestämd form: det stora hus___.',
+			prompt: 'Översätt till svenska: the big house',
 			answer: 'det stora huset',
 		},
 		{
-			prompt: 'Fyll i tidsuttrycket: Jag har jobbat här ___ två år.',
-			answer: 'Jag har jobbat här i två år.',
+			prompt: 'Du flyttade hit för exakt två år sedan. Fyll i prepositionen: Jag har bott här ___ två år.',
+			answer: 'i',
 		},
 	]}
 />
@@ -181,8 +190,8 @@ det bredare valet.
 	topics={[
 		{ href: '../../grammar/verbs-time-forms/present/', label: 'Presens' },
 		{ href: '../../grammar/nouns-articles/noun-forms/', label: 'Substantivformer' },
-		{ href: '../../grammar/adjectives-adverbs/agreement/', label: 'Adjektivkongruens' },
-		{ href: '../../grammar/sentence-structure/v2/', label: 'V2-regeln' },
+		{ href: '../../grammar/adjectives-adverbs/agreement/', label: 'Adjektivets ändelse' },
+		{ href: '../../grammar/sentence-structure/v2/', label: 'Verbet på andra plats (V2)' },
 		{ href: '../../grammar/questions-negation/questions/', label: 'Frågor' },
 		{ href: '../../grammar/questions-negation/negation/', label: 'Negation' },
 		{ href: '../../grammar/sentence-structure/inte-placement/', label: 'Placering av inte' },

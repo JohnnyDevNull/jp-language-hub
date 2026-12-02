@@ -98,6 +98,18 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — Independent review of S1, D1 and V1 corrected the German
+  noun examples and clarified the pronunciation and duration checks and
+  the V2 rule.
+  The rule indexes preserve canonical coverage and use localized text when
+  available. The fallback fixture, quality, build and length checks passed.
+  Next: S2. Native-reader review remains pending.
+- 2026-12-02 — S1, D1 and V1 audited and fixed in sequence. The six Swedish
+  starting and common-mistake pages now give plainer examples and more
+  accurate pronunciation and word-order rules. Their German and Swedish
+  important-rule indexes use the localized entries, and all three
+  glossaries explain verb particles. Quality, build and length checks passed
+  per batch. Next: S2. D1 and V1 await native-reader review.
 - 2026-12-02 — U1 audited and fixed: checked all 31 Swedish data entries
   and clarified the learning-language and language-level labels. Quality,
   build and length report passed with four documented length exceptions.

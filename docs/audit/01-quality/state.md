@@ -1,8 +1,8 @@
 # Audit State
 
 **Phase:** 2 — canonical audit (find only)
-**Next:** audit S1, then fix S1 and audit D1 and V1. Native `de` review of F0 remains
-open (see `ledgers/F0.md`, "Native review").
+**Next:** audit S2. Native German review is pending for F0 and D1. Native
+Swedish review remains unconfirmed for F0 and V1.
 **Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
 `rule-proposals.md` as `proposed` and wait for Phase 5.
 
@@ -36,7 +36,7 @@ Sidebar labels are not in U1; they are backlog B-05 with their own task.
 
 | Batch | Scope | Pages | Audit | Fix |
 | --- | --- | --- | --- | --- |
-| S1 | `learn/swedish/{index.md,learning-path.mdx,important.mdx,pronunciation-basics.mdx,common-mistakes/}` | 7 | open | open |
+| S1 | `learn/swedish/{index.md,learning-path.mdx,important.mdx,pronunciation-basics.mdx,common-mistakes/}` | 7 | done@91f8ef1 | done |
 | S2 | `learn/swedish/grammar/{index.md,pronouns-roles/}` | 10 | open | open |
 | S3 | `learn/swedish/grammar/{sentence-structure,questions-negation}/` | 12 | open | open |
 | S4 | `learn/swedish/grammar/{verbs-time-forms,mood-politeness-reports}/` | 10 | open | open |
@@ -70,7 +70,7 @@ canonical scope under `de/` (ledger `D<n>`) and `sv/` (ledger `V<n>`); batch
 
 | Batch | de audit | de fix | sv audit | sv fix |
 | --- | --- | --- | --- | --- |
-| 1 | open | open | open | open |
+| 1 | done@91f8ef1 | done | done@91f8ef1 | done |
 | 2 | open | open | open | open |
 | 3 | open | open | open | open |
 | 4 | open | open | open | open |

@@ -1,6 +1,6 @@
 ---
 title: Svenska
-description: Ingången till att lära sig svenska med grammatikreferensen, studieplanen, vardagsmönster, ordförråd och överföringsmisstag.
+description: Här kan du lära dig svenska med meningar för vardagen, ordförråd, grammatik och hjälp med vanliga misstag.
 metaLanguage: sv
 grammarLanguage: sv
 related:
@@ -11,20 +11,24 @@ related:
   - /learn/swedish/common-mistakes/
 ---
 
-Svenska är referensträdets huvudspår. Följ studieplanen för en ordnad väg, eller gå direkt till den regel, det ordområde eller det meningsmönster du behöver.
+Börja med lärvägen om du är nybörjare eller vill fortsätta där du slutade.
+Om du har en särskild fråga kan du gå direkt till rätt avsnitt.
 
-## Börja här
+## Var kan du börja?
 
-| När du behöver … | Öppna |
+| Vad vill du göra? | Gå till |
 | --- | --- |
-| en ordnad väg genom trädet | [Lärvägen](./learning-path/) |
-| grammatikreferensen | [Grammatiköversikt](./grammar/) |
-| praktiska meningsramar för vardagen | [Satsmönster](./sentence-patterns/) |
-| ämnesindelat ordförråd | [Ordförråd](./vocabulary/) |
-| diagnos av överföringsmisstag | [Vanliga misstag](./common-mistakes/) |
+| Lära dig grunderna steg för steg | [Lärväg](./learning-path/) |
+| Slå upp en regel eller kontrollera ordföljden | [Grammatik](./grammar/) |
+| Bygga meningar för olika situationer i vardagen | [Meningsmönster](./sentence-patterns/) |
+| Hitta ord om till exempel mat eller resor | [Ordförråd](./vocabulary/) |
+| Förstå varför en översättning från tyska eller engelska låter konstig | [Vanliga misstag](./common-mistakes/) |
 
-## Snabba vägar
+## Snabb hjälp
 
-- [Uttalsgrunder](./pronunciation-basics/) förklarar ljudsystemet och gör svenska ord lättare att lagra.
-- [Viktigast](./important/) samlar särskilt användbara referenssidor.
-- [Fusklappar](./cheat-sheets/) ger korta uppslag för ändelser, ordföljd, verbformer och vanliga funktionsord.
+- Under [Uttalsgrunder](./pronunciation-basics/) ser du hur stavningen ger
+  ledtrådar till uttalet.
+- På sidan [Viktigaste reglerna](./important/) hittar du regler du behöver
+  ofta, till exempel för att ställa en fråga eller säga att något inte hände.
+- I [fusklapparna](./cheat-sheets/) finns tabeller för ändelser, verbformer
+  och ordföljd.
