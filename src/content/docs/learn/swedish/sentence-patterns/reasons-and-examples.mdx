@@ -28,13 +28,9 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">Eftersom</span> is the neutral way to open a full sentence with "because";
-  <span lang="sv">därför att</span> is marked there, but normal after a main clause and as a
-  short answer fragment.
-- <span lang="sv">därför</span> is the *consequence* adverb ("therefore") and takes the
-  <span lang="sv">finit verb</span> straight after it: <span lang="sv">Därför stannar jag hemma.</span>
-- Reason clauses are subordinate clauses, so <span lang="sv">inte</span> goes before the
-  <span lang="sv">finit verb</span> inside them.
+- Start with <span lang="sv">eftersom</span> to put the reason first, as in <span lang="sv">Eftersom det regnar stannar jag hemma</span>.
+- Use <span lang="sv">därför</span> for the result, as in <span lang="sv">Därför stannar jag hemma</span>.
+- Inside a reason that starts with <span lang="sv">eftersom</span>, put <span lang="sv">inte</span> before the verb that shows the tense, as in <span lang="sv">eftersom jag inte har tid</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -114,7 +110,7 @@ possible, but it sounds marked before a full main clause; use
 <QuickCheck
 	items={[
 		{
-			prompt: 'Join with a reason clause and front it: “Det regnar.” + “Jag stannar hemma.”',
+			prompt: 'Join “Det regnar” and “Jag stannar hemma”. Start with eftersom and write the full sentence.',
 			answer: 'Eftersom det regnar stannar jag hemma.',
 		},
 		{
@@ -126,8 +122,8 @@ possible, but it sounds marked before a full main clause; use
 			answer: 'Anledningen är att jag inte har tid.',
 		},
 		{
-			prompt: 'Which is the neutral connector for a fronted full reason clause: eftersom or därför att?',
-			answer: 'eftersom',
+			prompt: 'Join “Jag har inte tid” and “Jag kan inte komma”. Start with eftersom and write the full sentence.',
+			answer: 'Eftersom jag inte har tid kan jag inte komma.',
 		},
 	]}
 />

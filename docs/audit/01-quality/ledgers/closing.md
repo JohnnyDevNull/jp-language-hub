@@ -39,3 +39,13 @@ example has a particle in both languages.
 
 Native-reader checks remain pending in the batch ledgers. The closure
 here covers the content audit and automated verification.
+
+
+## Independent review follow-up
+
+The independent desk review checked semantic comparisons on every
+canonical grammar lesson, detailed samples covering every audit packet,
+and all 12 German sentence schemas. The findings and automated
+verification of their fixes are in [the follow-up ledger](post-review.md).
+The updated content is ready for independent re-review. U1's native
+Swedish label review is also pending.

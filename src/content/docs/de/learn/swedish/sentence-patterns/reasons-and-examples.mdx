@@ -28,13 +28,9 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">Eftersom</span> ist die neutrale Art, einen vollständigen Satz mit "weil"
-  zu eröffnen; <span lang="sv">därför att</span> ist dort markiert, aber normal nach einem
-  Hauptsatz und als kurzes Antwortfragment.
-- <span lang="sv">därför</span> ist das *Folge*-Adverb ("deshalb") und nimmt das
-  <span lang="sv">finit verb</span> direkt danach: <span lang="sv">Därför stannar jag hemma.</span>
-- Begründungssätze sind Nebensätze, also steht <span lang="sv">inte</span> darin vor dem
-  <span lang="sv">finit verb</span>.
+- Beginne mit <span lang="sv">eftersom</span>, wenn du den Grund zuerst nennen möchtest, wie in <span lang="sv">Eftersom det regnar stannar jag hemma</span>.
+- Mit <span lang="sv">därför</span> nennst du die Folge, wie in <span lang="sv">Därför stannar jag hemma</span>.
+- In einem Grund mit <span lang="sv">eftersom</span> steht <span lang="sv">inte</span> vor dem konjugierten Verb, wie in <span lang="sv">eftersom jag inte har tid</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -112,7 +108,7 @@ regnar.</span>
 <QuickCheck
 	items={[
 		{
-			prompt: 'Verbinde mit einem Begründungssatz und stelle ihn voran: "Det regnar." + "Jag stannar hemma."',
+			prompt: 'Verbinde „Det regnar“ und „Jag stannar hemma“. Beginne mit eftersom und schreibe den ganzen Satz.',
 			answer: 'Eftersom det regnar stannar jag hemma.',
 		},
 		{
@@ -124,8 +120,8 @@ regnar.</span>
 			answer: 'Anledningen är att jag inte har tid.',
 		},
 		{
-			prompt: 'Womit leitest du am Satzanfang am einfachsten einen Grund ein: eftersom oder därför att?',
-			answer: 'eftersom',
+			prompt: 'Verbinde „Jag har inte tid“ und „Jag kan inte komma“. Beginne mit eftersom und schreibe den ganzen Satz.',
+			answer: 'Eftersom jag inte har tid kan jag inte komma.',
 		},
 	]}
 />

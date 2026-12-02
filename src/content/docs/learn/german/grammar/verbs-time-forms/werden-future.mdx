@@ -24,7 +24,8 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-Conjugate <em lang="de">werden</em> and put the other verb in the infinitive. Use this pattern for a prediction, a promise or an assumption about the present.
+- Change <em lang="de">werden</em> to match the subject and keep the other verb in its basic form, as in <span lang="de">Morgen wird es regnen</span>.
+- The same pattern can express a guess about now, as in <span lang="de">Sie wird wohl zu Hause sein</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -65,8 +66,8 @@ A simple present can also work for plans or schedules. <span lang="de">Ich rufe 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: "Fill in the verb: Du ___ morgen arbeiten müssen.", answer: "Du wirst morgen arbeiten müssen." },
-		{ prompt: "Which word signals an assumption in Sie wird wohl zu Hause sein?", answer: "wohl" },
+		{ prompt: "Use a form of werden: Du ___ morgen arbeiten müssen.", answer: "Du wirst morgen arbeiten müssen." },
+		{ prompt: "Make a guess about where she is now. Complete with werden and sein: Sie ___ wohl zu Hause ___.", answer: "Sie wird wohl zu Hause sein." },
 	]}
 />
 

@@ -24,7 +24,8 @@ import SentenceSchema from '~/components/SentenceSchema.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-Use <em lang="de">werden</em> and a past participle for an action in the passive. Use <em lang="de">sein</em> and a participle to describe a resulting state.
+- Use <em lang="de">werden</em> and a form such as <em lang="de">geöffnet</em> to describe an action: <span lang="de">Die Tür wird geöffnet</span>.
+- Use <em lang="de">sein</em> with that same form for the result: <span lang="de">Die Tür ist geöffnet</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -73,7 +74,7 @@ The passive can also describe an activity without a subject. <span lang="de">Hie
 	items={[
 		{ prompt: "Put Die Tür wird geöffnet in the preterite.", answer: "Die Tür wurde geöffnet." },
 		{ prompt: "Put Die Tür wird geöffnet in the perfect.", answer: "Die Tür ist geöffnet worden." },
-		{ prompt: "Where are people dancing in Hier wird getanzt?", answer: "hier" },
+		{ prompt: "People are dancing here. Use the passive, start with Hier and use tanzen.", answer: "Hier wird getanzt." },
 	]}
 />
 

@@ -24,7 +24,8 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-Use the active to make clear who acts. Use the passive to give the action or what it affects more attention.
+- <span lang="de">Die Werkstatt repariert das Auto</span> names who is doing the work.
+- <span lang="de">Das Auto wird repariert</span> tells you what is happening to the car.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -59,7 +60,7 @@ Both sentences can start with a time expression. Compare <span lang="de">Heute r
 	answerLang="de"
 	items={[
 		{ prompt: "Make this passive and leave the actor out: Heute repariert die Werkstatt das Auto.", answer: "Heute wird das Auto repariert." },
-		{ prompt: "Which words name the actor in Das Auto wird von der Werkstatt repariert?", answer: "von der Werkstatt" },
+		{ prompt: "Make this passive, beginning with Das Auto. Keep the actor and use von: Die Werkstatt repariert das Auto.", answer: "Das Auto wird von der Werkstatt repariert." },
 	]}
 />
 

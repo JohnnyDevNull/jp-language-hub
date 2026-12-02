@@ -23,7 +23,8 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-An adjective in front of a noun normally takes an ending. The same adjective stays uninflected when it follows <em lang="de">sein</em> or describes how an action happens.
+- An adjective before a noun normally takes an ending, as in <span lang="de">ein schnelles Auto</span>.
+- The same word has no added ending in <span lang="de">Das Auto ist schnell</span> or <span lang="de">Sie fährt schnell</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -66,7 +67,7 @@ An adjective in front of a noun normally takes an ending. The same adjective sta
 	items={[
 		{ prompt: "Use schnell with the right form: ein ___ Auto.", answer: "ein schnelles Auto" },
 		{ prompt: "Use schnell with the right form: Die Autos sind ___.", answer: "Die Autos sind schnell." },
-		{ prompt: "Which word names the time in Sie fährt heute?", answer: "heute" },
+		{ prompt: "Say that she drives fast. Start with Sie fährt and use schnell.", answer: "Sie fährt schnell." },
 	]}
 />
 

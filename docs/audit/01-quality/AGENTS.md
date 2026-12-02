@@ -98,6 +98,12 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — Incorporated independent-review findings in the follow-up
+  ledger. Verified 382 rendered summaries, clarified exercises across
+  the reviewed lessons and mirrors, aligned three comparison captions,
+  scoped Swedish verb second, and included the open U1 label check in
+  the human review queue. Independent re-review follows.
+
 - 2026-12-02 — Completed Phase 5. All 436 baseline pages and the six new
   glossary pages are recorded in the ledgers. Production and quality checks
   passed, including nine glossaries and 159 instructional grammar pages

@@ -23,7 +23,8 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-Adverbs can tell you when, where, how often or how something happens. They have no adjective agreement ending.
+- Words like <span lang="de">heute</span>, <span lang="de">dort</span> and <span lang="de">oft</span> tell you when, where or how often something happens.
+- The describing word has no adjective ending in <span lang="de">Sie singt schön</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -65,7 +66,7 @@ Compare <span lang="de">Wir warten heute hier</span> with <span lang="de">Heute 
 	answerLang="de"
 	items={[
 		{ prompt: "Start with Heute: Wir warten heute hier.", answer: "Heute warten wir hier." },
-		{ prompt: "Which word gives the degree in Das ist sehr gut?", answer: "sehr" },
+		{ prompt: "Use sehr to say that the coffee is very good: Der Kaffee ist ___.", answer: "Der Kaffee ist sehr gut." },
 	]}
 />
 

@@ -28,13 +28,9 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- <span lang="sv">Eftersom</span> är det neutrala sättet att inleda en hel mening med en
-  orsak; <span lang="sv">därför att</span> är vanligare efter en huvudsats
-  och som ett kort svar.
-- <span lang="sv">därför</span> är *konsekvens*-adverbet och tar det finita verbet direkt
-  efter sig: <span lang="sv">Därför stannar jag hemma.</span>
-- Orsakssatser är bisatser, så <span lang="sv">inte</span> står före det finita verbet i
-  dem.
+- Börja med <span lang="sv">eftersom</span> när du vill sätta orsaken först, som i <span lang="sv">Eftersom det regnar stannar jag hemma</span>.
+- Använd <span lang="sv">därför</span> för att tala om följden, som i <span lang="sv">Därför stannar jag hemma</span>.
+- I en bisats med <span lang="sv">eftersom</span> står <span lang="sv">inte</span> före verbet som visar tid, som i <span lang="sv">eftersom jag inte har tid</span>.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
@@ -114,7 +110,7 @@ kort svar: <span lang="sv">Varför stannar du hemma? Därför att det regnar.</s
 <QuickCheck
 	items={[
 		{
-			prompt: 'Bind ihop ”Det regnar” och ”Jag stannar hemma”. Börja med eftersom.',
+			prompt: 'Bind ihop ”Det regnar” och ”Jag stannar hemma”. Börja med eftersom och skriv hela meningen.',
 			answer: 'Eftersom det regnar stannar jag hemma.',
 		},
 		{
@@ -126,8 +122,8 @@ kort svar: <span lang="sv">Varför stannar du hemma? Därför att det regnar.</s
 			answer: 'Anledningen är att jag inte har tid.',
 		},
 		{
-			prompt: 'Vilket ord eller uttryck passar bäst när en hel mening börjar med orsaken: eftersom eller därför att?',
-			answer: 'eftersom',
+			prompt: 'Bind ihop ”Jag har inte tid” och ”Jag kan inte komma”. Börja med eftersom och skriv hela meningen.',
+			answer: 'Eftersom jag inte har tid kan jag inte komma.',
 		},
 	]}
 />
