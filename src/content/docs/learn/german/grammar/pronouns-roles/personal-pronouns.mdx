@@ -3,6 +3,7 @@ title: "Personal pronouns"
 description: "Use German personal pronouns in nominative, accusative, and dative forms."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -14,6 +15,7 @@ related:
   - /learn/german/grammar/cases/cases-as-roles/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -29,13 +31,9 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German personal pronouns in nominative, accusative, and dative forms.
+<span lang="de">Der Schlüssel ist hier → Er ist hier.</span> The key is the subject of both sentences. The pronoun <span lang="de">er</span> stands for <span lang="de">der Schlüssel</span>.
 
-## Use this now
-
-Use nominative for subjects, accusative for direct objects, and dative for recipients or dative prepositions.
-
-## Core rule
+## Look up the form
 
 Personal pronouns replace noun phrases and keep the role of the phrase they replace.
 
@@ -57,6 +55,22 @@ select the form directly: <span lang="de">mit mir</span>,
 
 
 
+The dative also occurs with certain verbs, as in <span lang="de">Ich helfe ihm</span>. In formal address, use capitalized <span lang="de">Sie</span> and <span lang="de">Ihnen</span>. Compare <span lang="de">Ich helfe Ihnen</span> (I’m helping you) with <span lang="de">Ich helfe ihnen</span> (I’m helping them).
+
+## Direct comparison
+
+<LanguageComparison title="The key is here">
+	<p slot="de">Der Schlüssel? Er ist hier.</p>
+	<p slot="en">The key? It’s here.</p>
+	<p slot="sv">Nyckeln? Den är här.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Addressing someone formally">
+	<p slot="de">Ich helfe Ihnen.</p>
+	<p slot="en">I’m helping you.</p>
+	<p slot="sv">Jag hjälper dig.</p>
+</LanguageComparison>
+
 <MistakeBox
 	incorrect="Ich sehe er."
 	correct="Ich sehe ihn."
@@ -66,7 +80,7 @@ select the form directly: <span lang="de">mit mir</span>,
 </MistakeBox>
 
 <MemoryTip>
-Subject forms answer who does it; object forms answer who receives or is affected.
+Find the case before choosing the pronoun. A subject can describe what is somewhere or what happens as well as who acts.
 </MemoryTip>
 
 <QuickCheck
@@ -80,7 +94,7 @@ Subject forms answer who does it; object forms answer who receives or is affecte
 
 <RelatedTopics
 	topics={[
-		{ href: '../pronoun-case-choice/', label: 'Pronoun Case Choice' },
+		{ href: '../pronoun-case-choice/', label: 'Pronoun case choice' },
 		{ href: '../../cases/cases-as-roles/', label: 'Cases As Roles' },
 	]}
 />

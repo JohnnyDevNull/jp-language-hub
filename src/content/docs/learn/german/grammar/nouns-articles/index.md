@@ -14,17 +14,17 @@ related:
   - /learn/german/grammar/adjectives-adverbs/adjective-endings/
 ---
 
-German noun phrases carry grammar in small, visible signals. Learn the noun
-with its gender and plural, decide what the phrase means, then choose the
-article and case before adding any adjective ending.
+<span lang="de">Ich sehe einen Hund. Der Hund wartet vor der Tür.</span>
+The first sentence introduces a dog. The second refers to that dog. Both
+use the same noun, but the article changes with the meaning and the case.
 
 ## Choose by question
 
 | If you need to know... | Start with |
 | --- | --- |
 | how gender, definiteness, number, and case work together | [Articles and gender](./articles-and-gender/) |
-| whether to use *der*, *die*, or *das* | [Der, die, das](./der-die-das/) |
-| how *ein*, *kein*, and possessive-like words behave | [Ein-words](./ein-words/) |
+| whether to use <span lang="de">der</span>, <span lang="de">die</span> or <span lang="de">das</span> | [Der, die, das](./der-die-das/) |
+| how <span lang="de">ein</span>, <span lang="de">kein</span> and possessive words behave | [Ein-words](./ein-words/) |
 | how plural nouns affect articles and endings | [Plural nouns](./plural-nouns/) |
 | which gender a compound noun takes | [Compound nouns](../word-formation-particles/compound-nouns/) |
 
@@ -35,13 +35,10 @@ article and case before adding any adjective ending.
 2. Decide singular or plural.
 3. Decide definite, indefinite, negative, or possessive meaning.
 4. Decide the case from the sentence role or preposition.
-5. Choose the article signal, then make the adjective agree if needed.
+5. Choose the article form and any adjective ending.
 
 ## Where this connects
 
 - [Cases as roles](../cases/cases-as-roles/) explains why the article changes.
-- [Possessive pronouns](../pronouns-roles/possessive-pronouns/) behave like article
-  words and reuse this signal system.
-- [Adjective endings](../adjectives-adverbs/adjective-endings/) shares the same signal
-  logic: the article usually carries the strongest clue, and the adjective
-  fills what is missing.
+- [Possessive pronouns](../pronouns-roles/possessive-pronouns/) use article endings when they come before a noun.
+- [Adjective endings](../adjectives-adverbs/adjective-endings/) shows how the adjective ending changes with the article and case.

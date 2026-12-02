@@ -3,6 +3,7 @@ title: "Articles and gender"
 description: "Choose German articles from gender, number, definiteness, and case."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -18,68 +19,60 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Learn every noun with its gender: der, die, or das.
-- Article endings show gender, number, and case.
-- Choose meaning first: definite or indefinite, singular or plural, then case.
+Learn a noun with its gender and plural. The article you use in a sentence also depends on the case and whether you mean a particular person or thing.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-German articles are small, but they carry much of the grammar of the noun phrase.
+<span lang="de">Ich sehe einen Hund. Der Hund sitzt vor der Tür.</span> The first sentence introduces a dog. The second refers back to that particular dog.
 
-## Use this now
+## Learn each noun with an article
 
-Choose in this order: noun gender, singular or plural, definite or indefinite meaning, case from the sentence, then the visible article form.
+Use the subject forms when learning vocabulary: <span lang="de">der Tisch</span> is masculine, <span lang="de">die Lampe</span> is feminine and <span lang="de">das Buch</span> is neuter. Record the plural too, for example <span lang="de">der Tisch, die Tische</span>.
 
-## Core rule
+## Choose the form in a sentence
 
-The noun owns gender; the sentence assigns case; the article displays both. That is why <span lang="de">der Mann</span> can become <span lang="de">den Mann</span> or <span lang="de">dem Mann</span>.
+| What you want to say | Example |
+| --- | --- |
+| Introduce a person or thing | <span lang="de">Ich sehe einen Hund.</span> |
+| Refer to that particular person or thing | <span lang="de">Ich sehe den Hund wieder.</span> |
+| Use the same noun as the subject | <span lang="de">Der Hund wartet.</span> |
+| Use the noun after <span lang="de">mit</span> | <span lang="de">Ich gehe mit dem Hund spazieren.</span> |
 
-| | masculine | feminine | neuter | plural |
-| --- | --- | --- | --- | --- |
-| nominative | <span lang="de">der Mann</span> | <span lang="de">die Frau</span> | <span lang="de">das Kind</span> | <span lang="de">die Kinder</span> |
-| accusative | <span lang="de">den Mann</span> | <span lang="de">die Frau</span> | <span lang="de">das Kind</span> | <span lang="de">die Kinder</span> |
-| dative | <span lang="de">dem Mann</span> | <span lang="de">der Frau</span> | <span lang="de">dem Kind</span> | <span lang="de">den Kindern</span> |
+The noun <span lang="de">Hund</span> keeps its masculine [gender](../../../glossary/#genus). The [article](../../../glossary/#artikel) changes with the case and with what you mean. You cannot read the gender from the article alone. <span lang="de">Der</span> is also the dative article in <span lang="de">mit der Lampe</span>.
 
-The article is not chosen from gender alone: <span lang="de">der</span> can be
-masculine nominative or feminine dative. Ask for the sentence role before
-looking up the form.
+## Direct comparison
 
+<LanguageComparison title="Introducing a dog">
+	<p slot="de">Ich sehe einen Hund.</p>
+	<p slot="en">I see a dog.</p>
+	<p slot="sv">Jag ser en hund.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Ich sehe der Mann."
-	correct="Ich sehe den Mann."
-	lang="de"
->
-	The noun is masculine, but the sentence role is accusative, so the article changes.
-</MistakeBox>
-
-<MemoryTip>
-Gender lives in the noun; case lives in the sentence; the article shows both.
-</MemoryTip>
+<LanguageComparison title="Referring to that dog">
+	<p slot="de">Der Hund wartet.</p>
+	<p slot="en">The dog is waiting.</p>
+	<p slot="sv">Hunden väntar.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'What should you learn with a noun?', answer: 'its article/gender' },
-		{ prompt: 'Definite masculine accusative?', answer: 'den' },
-		{ prompt: 'Dative masculine/neuter definite?', answer: 'dem' },
+		{ prompt: "You introduce a new dog. Complete: Ich sehe ___ Hund. (einen or den)", answer: "Ich sehe einen Hund." },
+		{ prompt: "Refer to that dog as the subject: ___ Hund wartet.", answer: "Der Hund wartet." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../der-die-das/', label: 'Der Die Das' },
-		{ href: '../ein-words/', label: 'Ein Words' },
-		{ href: '../plural-nouns/', label: 'Plural Nouns' },
-		{ href: '../../cases/cases-as-roles/', label: 'Cases As Roles' },
+		{ href: '../der-die-das/', label: "Der, die, das" },
+		{ href: '../ein-words/', label: "Ein-words" },
+		{ href: '../plural-nouns/', label: "Plural nouns" },
 	]}
 />

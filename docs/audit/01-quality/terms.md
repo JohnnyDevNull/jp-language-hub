@@ -102,6 +102,12 @@ belongs in; a term used in several trees is listed once per tree.
 | Präposition | de | preposition | G6 prepositions-and-case, all three German glossary locales |
 | Wechselpräposition | de | two-way preposition for different senses of a place phrase | G6 two-way-prepositions, all three German glossary locales |
 | Präpositionaladverb | de | reference or question form with a preposition | G6 prepositional-adverbs, all three German glossary locales |
+| Possessivartikel | de | possessive determiner before a noun | G7 possessive-pronouns, all three German glossary locales |
+| Possessivpronomen | de | standalone possessive pronoun | G7 possessive-pronouns, all three German glossary locales |
+| Reflexivpronomen | de | pronoun that refers back to the subject | G7 reflexive-pronouns, all three German glossary locales |
+| Genus | de | grammatical gender | G7 articles-and-gender, all three German glossary locales |
+| Artikel | de | word that accompanies a noun | G7 articles-and-gender, all three German glossary locales |
+| Plural | de | grammatical form for more than one | G7 plural-nouns, all three German glossary locales |
 
 
 ## School terms per meta language (R-13)

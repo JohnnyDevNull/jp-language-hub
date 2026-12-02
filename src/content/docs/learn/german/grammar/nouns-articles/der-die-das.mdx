@@ -3,6 +3,7 @@ title: "Der, die, das"
 description: "Use definite articles as the strongest German gender and case signals."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -16,6 +17,7 @@ related:
   - /learn/german/grammar/cases/dative/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -23,21 +25,17 @@ import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
-<KeyTakeaway>
-- Der, die, das mean “the”, but they also mark gender and case.
-- Plural definite nominative and accusative use die.
-- Masculine singular changes most visibly across cases: der, den, dem, des.
-</KeyTakeaway>
+<KeyTakeaway>The definite article points to a noun you can identify. Its form depends on gender, number and case.</KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-The definite article is the clearest signal system in German noun phrases.
+<span lang="de">Mach bitte die Tür zu.</span> You use the definite article when the listener can work out which door you mean.
 
-## Use this now
+## Learn the basic forms
 
 Start with nominative: <span lang="de">der Tisch</span>, <span lang="de">die Lampe</span>, <span lang="de">das Buch</span>, <span lang="de">die Bücher</span>. Then adjust for case.
 
-## Core rule
+## Find the form for each case
 
 Definite articles identify a known noun and display its gender, number, and case. They are the model for many adjective endings.
 
@@ -53,6 +51,16 @@ dative plural, the noun often also adds <span lang="de">-n</span>:
 <span lang="de">mit den Kindern</span>.
 
 
+
+Here is one masculine noun in all four cases: <span lang="de">Der Hund schläft.</span> <span lang="de">Ich sehe den Hund.</span> <span lang="de">Ich spiele mit dem Hund.</span> <span lang="de">Das ist der Napf des Hundes.</span>
+
+## Direct comparison
+
+<LanguageComparison title="A known door">
+	<p slot="de">Mach bitte die Tür zu.</p>
+	<p slot="en">Please close the door.</p>
+	<p slot="sv">Stäng dörren, är du snäll.</p>
+</LanguageComparison>
 
 <MistakeBox
 	incorrect="Ich gebe der Mann das Buch."

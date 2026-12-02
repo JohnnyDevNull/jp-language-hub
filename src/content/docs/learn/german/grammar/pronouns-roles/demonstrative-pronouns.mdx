@@ -3,6 +3,7 @@ title: "Demonstrative pronouns"
 description: "Use dieser, jener, der, and das to point clearly at people, things, and ideas."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -14,6 +15,7 @@ related:
   - /learn/german/grammar/pronouns-roles/pronoun-case-choice/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -29,15 +31,15 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use dieser, jener, der, and das to point clearly at people, things, and ideas.
+<span lang="de">Ich nehme dieses Buch</span> points out a book. When it is clear which item you are discussing, you can also say <span lang="de">Ich nehme dieses.</span>
 
-## Use this now
+## Point out an item
 
 They carry gender, number, and case like article words. Use an attributive
 form before a noun (<span lang="de">dieses Buch</span>) or a standalone form
 when the noun is understood (<span lang="de">Ich nehme dieses</span>).
 
-## Core rule
+## Choose the ending
 
 <span lang="de">dieser</span> means this/these; forms of <span lang="de">der</span>
 can also stand alone as “that one / he / she” in speech. Choose the ending from
@@ -51,6 +53,24 @@ the noun phrase role:
 
 
 
+## Point back to an idea
+
+When pointing to a nearby choice in conversation, <span lang="de">dieser Stuhl</span> or <span lang="de">der da</span> are common. <span lang="de">Jener</span> is more formal, and <span lang="de">dieser … jener …</span> may contrast items in writing. Use <span lang="de">das</span> for a whole idea. <span lang="de">Wir könnten früher kommen. – Das wäre gut.</span>
+
+## Direct comparison
+
+<LanguageComparison title="Pointing out a chair">
+	<p slot="de">Ich nehme den da.</p>
+	<p slot="en">I’ll take that one.</p>
+	<p slot="sv">Jag tar den där.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Referring to a suggestion">
+	<p slot="de">Das wäre gut.</p>
+	<p slot="en">That would be good.</p>
+	<p slot="sv">Det vore bra.</p>
+</LanguageComparison>
+
 <MistakeBox
 	incorrect="Ich nehme diese Buch."
 	correct="Ich nehme dieses Buch."
@@ -60,7 +80,7 @@ the noun phrase role:
 </MistakeBox>
 
 <MemoryTip>
-A demonstrative is an article signal with a pointing finger attached.
+A demonstrative can point to an item you can see or one that has already been mentioned.
 </MemoryTip>
 
 <QuickCheck
@@ -68,13 +88,13 @@ A demonstrative is an article signal with a pointing finger attached.
 	items={[
 		{ prompt: 'this table', answer: 'dieser Tisch' },
 		{ prompt: 'these books', answer: 'diese Bücher' },
-		{ prompt: 'I want that one.', answer: 'Ich will den.' },
+		{ prompt: 'Point to a particular chair using den: Welchen Stuhl möchtest du?', answer: 'Ich nehme den da.' },
 	]}
 />
 
 <RelatedTopics
 	topics={[
 		{ href: '../../nouns-articles/der-die-das/', label: 'Der Die Das' },
-		{ href: '../pronoun-case-choice/', label: 'Pronoun Case Choice' },
+		{ href: '../pronoun-case-choice/', label: 'Pronoun case choice' },
 	]}
 />

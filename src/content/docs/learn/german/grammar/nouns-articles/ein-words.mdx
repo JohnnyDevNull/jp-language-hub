@@ -3,6 +3,7 @@ title: "Ein-words"
 description: "Use ein, kein, and possessive words with the German article signal system."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,6 +16,7 @@ related:
   - /learn/german/grammar/pronouns-roles/possessive-pronouns/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -30,21 +32,22 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Ein-words are not only “a/an”. They include negation and possessives too.
+<span lang="de">Ich sehe einen Hund, aber keine Katzen.</span> The words <span lang="de">ein</span> and <span lang="de">kein</span> use the same endings in the singular. Only <span lang="de">kein</span> also has a plural.
 
-## Use this now
+## Recognize the shared endings
 
 Use the same pattern for <span lang="de">ein Hund</span>, <span lang="de">kein Hund</span>, and <span lang="de">mein Hund</span>.
 
-## Core rule
+## Look up the form
 
-Ein-words carry article-like endings when the noun phrase needs a visible signal. Where <span lang="de">ein</span> has no ending, the adjective often carries more of the signal.
+Use the table to find the article form. The same ending can attach to <span lang="de">kein</span> or a possessive. For example, <span lang="de">einen Hund, keinen Hund, meinen Hund</span> all use the masculine accusative ending <span lang="de">-en</span>.
 
 | Case | Masculine | Feminine | Neuter | Plural with kein |
 | --- | --- | --- | --- | --- |
 | nominative | <span lang="de">ein</span> | <span lang="de">eine</span> | <span lang="de">ein</span> | <span lang="de">keine</span> |
 | accusative | <span lang="de">einen</span> | <span lang="de">eine</span> | <span lang="de">ein</span> | <span lang="de">keine</span> |
 | dative | <span lang="de">einem</span> | <span lang="de">einer</span> | <span lang="de">einem</span> | <span lang="de">keinen</span> |
+| genitive | <span lang="de">eines</span> | <span lang="de">einer</span> | <span lang="de">eines</span> | <span lang="de">keiner</span> |
 
 <span lang="de">Kein</span> has plural forms; <span lang="de">ein</span>
 does not. Possessive determiners such as <span lang="de">mein</span> use the
@@ -52,6 +55,14 @@ same endings, but they are not interchangeable with <span lang="de">kein</span>
 in meaning.
 
 
+
+## Direct comparison
+
+<LanguageComparison title="A dog, no cats">
+	<p slot="de">Ich sehe einen Hund, aber keine Katzen.</p>
+	<p slot="en">I see a dog but no cats.</p>
+	<p slot="sv">Jag ser en hund men inga katter.</p>
+</LanguageComparison>
 
 <MistakeBox
 	incorrect="Ich habe ein guten Freund."
@@ -78,6 +89,6 @@ If <span lang="de">ein</span> works, <span lang="de">kein</span> and <span lang=
 	topics={[
 		{ href: '../articles-and-gender/', label: 'Articles And Gender' },
 		{ href: '../../function-words-negation/nicht-vs-kein/', label: 'Nicht vs Kein' },
-		{ href: '../../pronouns-roles/possessive-pronouns/', label: 'Possessive Pronouns' },
+		{ href: '../../pronouns-roles/possessive-pronouns/', label: 'Possessive pronouns' },
 	]}
 />

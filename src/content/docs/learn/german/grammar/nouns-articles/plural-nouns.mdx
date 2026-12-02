@@ -3,6 +3,7 @@ title: "Plural nouns"
 description: "Choose German plural forms and plural article behavior."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,6 +16,7 @@ related:
   - /learn/german/grammar/adjectives-adverbs/adjective-endings/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -22,21 +24,17 @@ import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
-<KeyTakeaway>
-- German plurals must be learned with the noun; there is no single default ending.
-- Definite plural uses die in nominative and accusative.
-- Dative plural often adds -n to the noun if possible.
-</KeyTakeaway>
+<KeyTakeaway>Learn the plural when you learn the noun. The definite article is <span lang="de">die</span> for plural subjects and direct objects.</KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Plural is part of the noun entry in German, just like gender.
+Learn the [plural](../../../glossary/#plural) alongside the singular form, for example <span lang="de">das Buch, die Bücher</span>.
 
-## Use this now
+## Store the two forms
 
 Store nouns as a mini-pair: <span lang="de">der Tisch, die Tische</span>; <span lang="de">das Kind, die Kinder</span>.
 
-## Core rule
+## Common plural patterns
 
 Plural changes the article system and often the noun ending. In dative plural, the noun often gains -n: <span lang="de">mit den Kindern</span>.
 
@@ -45,16 +43,31 @@ common patterns:
 
 | Pattern | Example |
 | --- | --- |
-| <span lang="de">-e</span> (often with umlaut) | <span lang="de">der Tisch → die Tische</span> |
-| <span lang="de">-er</span> (often with umlaut) | <span lang="de">das Kind → die Kinder</span> |
+| <span lang="de">-e</span> (often with umlaut) | <span lang="de">der Tisch → die Tische</span>, <span lang="de">die Hand → die Hände</span> |
+| <span lang="de">-er</span> (often with umlaut) | <span lang="de">das Kind → die Kinder</span>, <span lang="de">das Buch → die Bücher</span> |
 | <span lang="de">-(e)n</span> | <span lang="de">die Frau → die Frauen</span> |
 | <span lang="de">-s</span> | <span lang="de">das Auto → die Autos</span> |
+| No change to the ending | <span lang="de">der Lehrer → die Lehrer</span>, <span lang="de">der Apfel → die Äpfel</span> |
 
 The dative-plural <span lang="de">-n</span> is added only when the plural does
 not already end in <span lang="de">-n</span> or <span lang="de">-s</span>:
-<span lang="de">mit den Frauen</span>, but <span lang="de">mit den Autos</span>.
+<span lang="de">die Lehrer → mit den Lehrern</span>, <span lang="de">die Frauen → mit den Frauen</span>, <span lang="de">die Autos → mit den Autos</span>.
 
 
+
+## Direct comparison
+
+<LanguageComparison title="One book and two books">
+	<p slot="de">Ein Buch liegt hier. Zwei Bücher liegen dort.</p>
+	<p slot="en">One book is here. Two books are over there.</p>
+	<p slot="sv">En bok ligger här. Två böcker ligger där.</p>
+</LanguageComparison>
+
+<LanguageComparison title="Dative plural after mit">
+	<p slot="de">Ich spiele mit den Kindern.</p>
+	<p slot="en">I’m playing with the children.</p>
+	<p slot="sv">Jag leker med barnen.</p>
+</LanguageComparison>
 
 <MistakeBox
 	incorrect="mit den Kinder"
@@ -81,6 +94,6 @@ Learn three things together: article, singular noun, plural noun.
 	topics={[
 		{ href: '../articles-and-gender/', label: 'Articles And Gender' },
 		{ href: '../der-die-das/', label: 'Der Die Das' },
-		{ href: '../../adjectives-adverbs/adjective-endings/', label: 'Adjective Endings' },
+		{ href: '../../adjectives-adverbs/adjective-endings/', label: 'Adjective endings' },
 	]}
 />

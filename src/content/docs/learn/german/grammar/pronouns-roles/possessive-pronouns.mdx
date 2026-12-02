@@ -3,6 +3,7 @@ title: "Possessive pronouns"
 description: "Use German possessives as ein-words with gender, number, and case endings."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,56 +16,63 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Possessives behave like ein-words.
-- Choose the possessor first, then match the possessed noun phrase for gender, number, and case.
-- The possessor chooses the stem; the possessed noun phrase chooses the ending.
+Choose the beginning of a possessive from who it belongs to. Choose the ending from the gender, number and case of the noun.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German possessives as ein-words with gender, number, and case endings.
+<span lang="de">Das ist mein Buch</span> names the book. Once you know you are talking about the book, you can say <span lang="de">Das ist meins.</span>
 
-## Use this now
+## Choose who it belongs to
 
-Choose the possessor first, then match the possessed noun phrase for gender, number, and case.
+| Who it belongs to | Possessive |
+| --- | --- |
+| <span lang="de">ich</span> | <span lang="de">mein</span> |
+| <span lang="de">du</span> | <span lang="de">dein</span> |
+| <span lang="de">er/es</span> | <span lang="de">sein</span> |
+| <span lang="de">sie</span> (she or they) | <span lang="de">ihr</span> |
+| <span lang="de">wir</span> | <span lang="de">unser</span> |
+| <span lang="de">ihr</span> | <span lang="de">euer</span> |
+| <span lang="de">Sie</span> | <span lang="de">Ihr</span> |
 
-## Core rule
+## Add the ending
 
-<span lang="de">mein</span>, <span lang="de">dein</span>, <span lang="de">sein</span>, <span lang="de">ihr</span>, <span lang="de">unser</span>, <span lang="de">euer</span>, and <span lang="de">Ihr</span> take endings like ein-words.
+Before the noun, a [possessive determiner](../../../glossary/#possessivartikel) uses the [ein-word endings](../../nouns-articles/ein-words/). Compare <span lang="de">mein Buch</span>, <span lang="de">meine Tasche</span> and <span lang="de">Ich suche meinen Schlüssel</span>. With <span lang="de">euer</span>, forms with an ending commonly drop the second <span lang="de">e</span>: <span lang="de">euer Buch, eure Tasche, euren Schlüssel</span>.
 
+A [possessive pronoun](../../../glossary/#possessivpronomen) stands for the noun phrase. Compare <span lang="de">Das ist mein Buch → Das ist meins</span> and <span lang="de">Das ist meine Tasche → Das ist meine</span>. In the masculine nominative, compare <span lang="de">Mein Schlüssel liegt hier → Meiner liegt hier</span>.
 
+## Direct comparison
 
-<MistakeBox
-	incorrect="Ich sehe mein Freund."
-	correct="Ich sehe meinen Freund."
-	lang="de"
->
-	The possessed noun phrase is masculine accusative, so <span lang="de">mein</span> becomes <span lang="de">meinen</span>.
-</MistakeBox>
+<LanguageComparison title="The book is named">
+	<p slot="de">Das ist mein Buch.</p>
+	<p slot="en">That’s my book.</p>
+	<p slot="sv">Det är min bok.</p>
+</LanguageComparison>
 
-<MemoryTip>
-Possessor chooses the stem; case/gender/number choose the ending.
-</MemoryTip>
+<LanguageComparison title="The book is understood">
+	<p slot="de">Das ist meins.</p>
+	<p slot="en">That’s mine.</p>
+	<p slot="sv">Den är min.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'my book', answer: 'mein Buch' },
-		{ prompt: 'our friend, accusative', answer: 'unseren Freund' },
-		{ prompt: 'with your sister', answer: 'mit deiner Schwester' },
+		{ prompt: "You own the key. Complete with a form of mein: Ich suche ___ Schlüssel.", answer: "Ich suche meinen Schlüssel." },
+		{ prompt: "Answer without repeating Buch: Ist das dein Buch?", answer: "Ja, das ist meins." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../../nouns-articles/ein-words/', label: 'Ein Words' },
-		{ href: '../personal-pronouns/', label: 'Personal Pronouns' },
+		{ href: '../../nouns-articles/ein-words/', label: "Ein-words" },
+		{ href: '../personal-pronouns/', label: "Personal pronouns" },
+		{ href: '../pronoun-case-choice/', label: "Pronoun case choice" },
 	]}
 />

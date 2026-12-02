@@ -3,6 +3,7 @@ title: "Indefinite pronouns"
 description: "Use jemand, niemand, etwas, nichts, man, and alle for unspecified people and things."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -14,6 +15,7 @@ related:
   - /learn/german/grammar/pronouns-roles/personal-pronouns/
 ---
 
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import MemoryTip from '~/components/MemoryTip.astro';
 import MistakeBox from '~/components/MistakeBox.astro';
@@ -29,24 +31,37 @@ import TagList from '~/components/TagList.astro';
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use jemand, niemand, etwas, nichts, man, and alle for unspecified people and things.
+<span lang="de">Jemand hat angerufen.</span> You know someone called and you leave their identity open.
 
-## Use this now
-
-Some refer to people, some to things, and some to groups.
-
-## Core rule
+## Choose by meaning
 
 Use <span lang="de">man</span> for general people, <span lang="de">jemand/niemand</span> for someone/no one, and <span lang="de">etwas/nichts</span> for something/nothing.
 
-<span lang="de">Man</span> is grammatically singular and takes third-person
-singular verbs. <span lang="de">Jemand</span> and <span lang="de">niemand</span>
-refer to people; <span lang="de">etwas</span> and <span lang="de">nichts</span>
-refer to things or ideas. For a general set, use forms such as
-<span lang="de">alle</span> or <span lang="de">jeder</span> with the relevant
-case ending.
+| Meaning | Example |
+| --- | --- |
+| People in general | <span lang="de">Hier kann man mit Karte bezahlen.</span> |
+| One unspecified person | <span lang="de">Jemand hat angerufen.</span> |
+| No person | <span lang="de">Niemand war zu Hause.</span> |
+| Something or nothing | <span lang="de">Ich höre etwas. / Ich höre nichts.</span> |
+| Everyone together | <span lang="de">Alle sind da.</span> |
+| Each person individually | <span lang="de">Jede Person bekommt eine Karte.</span> |
+
+The pronoun <span lang="de">man</span> uses the third-person singular form, such as <span lang="de">kann</span>. When the word is inside a sentence, write it with a lower-case letter. The noun <span lang="de">Mann</span> means “man” and takes a capital letter.
 
 
+## Direct comparison
+
+<LanguageComparison title="A general possibility">
+	<p slot="de">Hier kann man mit Karte bezahlen.</p>
+	<p slot="en">You can pay by card here.</p>
+	<p slot="sv">Här kan man betala med kort.</p>
+</LanguageComparison>
+
+<LanguageComparison title="An unspecified caller">
+	<p slot="de">Jemand hat angerufen.</p>
+	<p slot="en">Someone called.</p>
+	<p slot="sv">Någon ringde.</p>
+</LanguageComparison>
 
 <MistakeBox
 	incorrect="Man müssen seine Hausaufgaben machen."
@@ -72,6 +87,6 @@ Unspecified does not mean formless; the pronoun still has grammar.
 <RelatedTopics
 	topics={[
 		{ href: '../../function-words-negation/negative-pronouns-and-adverbs/', label: 'Negative Pronouns And Adverbs' },
-		{ href: '../personal-pronouns/', label: 'Personal Pronouns' },
+		{ href: '../personal-pronouns/', label: 'Personal pronouns' },
 	]}
 />

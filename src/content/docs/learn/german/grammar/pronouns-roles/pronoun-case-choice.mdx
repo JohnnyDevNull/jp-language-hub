@@ -3,6 +3,7 @@ title: "Pronoun case choice"
 description: "Choose German pronoun case from the same role logic as nouns."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,65 +16,57 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Pronouns reveal case very clearly.
-- Use the verb, preposition, or sentence role to choose nominative, accusative, or dative.
-- Decide the role before replacing a noun phrase with a pronoun.
+Find the case of the noun phrase before replacing it with a pronoun. The verb or a preposition often tells you which case to use.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Choose German pronoun case from the same role logic as nouns.
+<span lang="de">Ich sehe ihn</span> and <span lang="de">Ich helfe ihm</span> can refer to the same person. <span lang="de">Sehen</span> takes an accusative object and <span lang="de">helfen</span> takes a dative object.
 
-## Use this now
+## Choose by role and pattern
 
-Use the verb, preposition, or sentence role to choose nominative, accusative, or dative.
-
-## Core rule
-
-The case question is the same for nouns and pronouns: subject, direct object, recipient, fixed preposition, or location/direction.
-
-| Role | Noun phrase | Pronoun |
+| What determines the case | With a noun | With a pronoun |
 | --- | --- | --- |
-| subject | <span lang="de">Der Mann kommt.</span> | <span lang="de">Er kommt.</span> |
-| direct object | <span lang="de">Ich sehe den Mann.</span> | <span lang="de">Ich sehe ihn.</span> |
-| recipient | <span lang="de">Ich helfe dem Mann.</span> | <span lang="de">Ich helfe ihm.</span> |
+| Subject | <span lang="de">Der Mann kommt.</span> | <span lang="de">Er kommt.</span> |
+| Accusative object of <span lang="de">sehen</span> | <span lang="de">Ich sehe den Mann.</span> | <span lang="de">Ich sehe ihn.</span> |
+| Dative recipient of <span lang="de">geben</span> | <span lang="de">Ich gebe dem Mann das Buch.</span> | <span lang="de">Ich gebe ihm das Buch.</span> |
+| Dative object of <span lang="de">helfen</span> | <span lang="de">Ich helfe der Frau.</span> | <span lang="de">Ich helfe ihr.</span> |
+| Dative after <span lang="de">mit</span> | <span lang="de">Ich fahre mit dem Mann.</span> | <span lang="de">Ich fahre mit ihm.</span> |
 
-Do not choose the pronoun from the noun's gender alone. First identify the
-role, then select the matching form.
+Once you have the case, use the [personal-pronoun table](../personal-pronouns/) to match the person and number, or the noun’s gender for forms such as <span lang="de">ihn</span> and <span lang="de">ihr</span>.
 
+## Direct comparison
 
+<LanguageComparison title="Seeing him">
+	<p slot="de">Ich sehe ihn.</p>
+	<p slot="en">I see him.</p>
+	<p slot="sv">Jag ser honom.</p>
+</LanguageComparison>
 
-<MistakeBox
-	incorrect="Ich gebe er das Buch."
-	correct="Ich gebe ihm das Buch."
-	lang="de"
->
-	The receiver is dative, so <span lang="de">er</span> becomes <span lang="de">ihm</span>.
-</MistakeBox>
-
-<MemoryTip>
-Replace the noun phrase only after you know its case.
-</MemoryTip>
+<LanguageComparison title="Helping him">
+	<p slot="de">Ich helfe ihm.</p>
+	<p slot="en">I’m helping him.</p>
+	<p slot="sv">Jag hjälper honom.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'I help her.', answer: 'Ich helfe ihr.' },
-		{ prompt: 'I see them.', answer: 'Ich sehe sie.' },
-		{ prompt: 'with him', answer: 'mit ihm' },
+		{ prompt: "Replace der Frau in Ich helfe der Frau.", answer: "Ich helfe ihr." },
+		{ prompt: "Replace dem Mann in Ich fahre mit dem Mann.", answer: "Ich fahre mit ihm." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../../cases/cases-as-roles/', label: 'Cases As Roles' },
-		{ href: '../personal-pronouns/', label: 'Personal Pronouns' },
+		{ href: '../personal-pronouns/', label: "Personal pronouns" },
+		{ href: '../../cases/cases-as-roles/', label: "Cases as roles" },
+		{ href: '../../prepositions/prepositions-and-case/', label: "Prepositions and case" },
 	]}
 />

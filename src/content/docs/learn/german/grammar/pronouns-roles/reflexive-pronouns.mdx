@@ -3,6 +3,7 @@ title: "Reflexive pronouns"
 description: "Use German reflexive pronouns when the subject acts on itself."
 metaLanguage: en
 grammarLanguage: de
+comparisonLanguages: [de, en, sv]
 levels:
   - A1
   - A2
@@ -15,62 +16,60 @@ related:
 ---
 
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
-import MemoryTip from '~/components/MemoryTip.astro';
-import MistakeBox from '~/components/MistakeBox.astro';
+import LanguageComparison from '~/components/LanguageComparison.astro';
 import QuickCheck from '~/components/QuickCheck.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Reflexive pronouns point back to the subject.
-- Most forms match normal object pronouns; third person uses sich.
-- Check whether the reflexive object is accusative or dative in the full phrase.
+A reflexive pronoun refers back to the subject. Learn which verbs and phrases use it and whether its case is accusative or dative.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-Use German reflexive pronouns when the subject acts on itself.
+<span lang="de">Ich wasche mich</span> means that I wash myself. <span lang="de">Ich wasche mir die Hände</span> means that I wash my hands. The hands are the accusative object in the second sentence.
 
-## Use this now
+## Choose the form
 
-Most forms match normal object pronouns; third person uses <span lang="de">sich</span>.
+| Subject | Accusative | Dative |
+| --- | --- | --- |
+| <span lang="de">ich</span> | <span lang="de">mich</span> | <span lang="de">mir</span> |
+| <span lang="de">du</span> | <span lang="de">dich</span> | <span lang="de">dir</span> |
+| <span lang="de">er/sie/es</span> | <span lang="de">sich</span> | <span lang="de">sich</span> |
+| <span lang="de">wir</span> | <span lang="de">uns</span> | <span lang="de">uns</span> |
+| <span lang="de">ihr</span> | <span lang="de">euch</span> | <span lang="de">euch</span> |
+| <span lang="de">sie/Sie</span> | <span lang="de">sich</span> | <span lang="de">sich</span> |
 
-## Core rule
+## Learn the whole phrase
 
-German uses reflexive pronouns in true self-action and in many lexical verbs such as <span lang="de">sich erinnern</span>.
+A [reflexive pronoun](../../../glossary/#reflexivpronomen) also appears in expressions such as <span lang="de">Ich erinnere mich an den Film</span> and <span lang="de">Er interessiert sich für Musik</span>. These are common expressions for remembering and being interested.
 
-The form depends on person and case: <span lang="de">Ich wasche mich</span>
-(accusative), but <span lang="de">Ich wasche mir die Hände</span> (dative
-person plus accusative body part). Many verbs must be learned with their
-reflexive form, for example <span lang="de">sich erinnern an</span> and
-<span lang="de">sich interessieren für</span>.
+## Direct comparison
 
+<LanguageComparison title="Washing your hands">
+	<p slot="de">Ich wasche mir die Hände.</p>
+	<p slot="en">I’m washing my hands.</p>
+	<p slot="sv">Jag tvättar händerna.</p>
+</LanguageComparison>
 
-
-<MistakeBox
-	incorrect="Ich wasche mich die Hände."
-	correct="Ich wasche mir die Hände."
-	lang="de"
->
-	With body parts, German often uses dative reflexive for the person and accusative for the body part.
-</MistakeBox>
-
-<MemoryTip>
-If the action returns to the subject, check whether German wants <span lang="de">mich/mir/dich/dir/sich</span>.
-</MemoryTip>
+<LanguageComparison title="Remembering a film">
+	<p slot="de">Ich erinnere mich an den Film.</p>
+	<p slot="en">I remember the film.</p>
+	<p slot="sv">Jag minns filmen.</p>
+</LanguageComparison>
 
 <QuickCheck
 	answerLang="de"
 	items={[
-		{ prompt: 'I remember.', answer: 'Ich erinnere mich.' },
-		{ prompt: 'I wash my hands.', answer: 'Ich wasche mir die Hände.' },
-		{ prompt: 'He is interested in music.', answer: 'Er interessiert sich für Musik.' },
+		{ prompt: "Complete with a reflexive pronoun: Du wäschst ___ die Hände.", answer: "Du wäschst dir die Hände." },
+		{ prompt: "Complete: Er interessiert ___ für Musik.", answer: "Er interessiert sich für Musik." },
 	]}
 />
 
 <RelatedTopics
 	topics={[
-		{ href: '../personal-pronouns/', label: 'Personal Pronouns' },
-		{ href: '../../cases/dative/', label: 'Dative' },
+		{ href: '../personal-pronouns/', label: "Personal pronouns" },
+		{ href: '../pronoun-case-choice/', label: "Pronoun case choice" },
+		{ href: '../../prepositions/dependent-prepositions/', label: "Dependent prepositions" },
 	]}
 />

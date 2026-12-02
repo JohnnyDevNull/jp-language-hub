@@ -98,6 +98,9 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — G7: audited twelve German pronoun, noun and article pages, distinguished possessive roles and added six glossary headwords.
+  Quality, build and length checks passed. Next: G8.
+
 - 2026-12-02 — G6: audited eight German preposition pages, distinguished fixed and dependent case patterns and added three glossary headwords.
   Quality, build and length checks passed. Next: G7.
 
