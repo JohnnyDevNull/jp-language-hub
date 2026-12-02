@@ -1,6 +1,6 @@
 ---
-title: English to Swedish mistakes
-description: Common Swedish mistakes caused by transferring English word order, article, and agreement patterns.
+title: Mistakes from English
+description: Avoid copying English patterns when you write Swedish questions, use articles or choose word order.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -33,29 +33,32 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- Swedish has one present tense; there is no progressive and no auxiliary
-  *do*.
-- The definite article is a suffix on the noun, not a separate word:
-  <span lang="sv">huset</span>.
-- Swedish inflects adjectives and inverts the verb after a fronted element,
-  where English does neither.
+- The Swedish form <span lang="sv">jag arbetar</span> can mean both “I work”
+  and “I am working”. In questions like “Do you work?”, Swedish starts with the
+  verb for “work”.
+- The word for “the” usually becomes an ending: <span lang="sv">hus</span>
+  means “house” and <span lang="sv">huset</span> means “the house”.
+- Adjectives can change endings. Starting a statement with a time such as
+  “today” also changes the position of the verb.
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-English gives you many recognizable words, but very little help with Swedish
-morphology. These are the patterns it exports by mistake.
+Many Swedish words look familiar if you know English, but whole sentences
+often work differently. For “Do you speak Swedish?”, start with “speak”:
+<span lang="sv">Talar du svenska?</span>. Use the examples on this page to
+find the English pattern you carried over and see what to write instead.
 
-## Building a progressive
+## Actions happening now
 
 <MistakeBox incorrect="Jag är arbetande nu." correct="Jag arbetar nu." lang="sv">
-	One present tense covers both "I work" and "I am working". When the ongoing
-	action really matters, Swedish uses a construction, not a participle:
+	The same form covers both “I work” and “I am working”. To make it clear that
+	you are in the middle of doing something, use an expression like
 	<span lang="sv">Jag håller på att arbeta.</span> or <span lang="sv">Jag sitter och arbetar.</span> See
 	[present tense](../../grammar/verbs-time-forms/present/).
 </MistakeBox>
 
-## Reaching for do-support
+## Questions and negatives without “do”
 
 <LanguageComparison title="Question without do" languages={['en', 'sv']}>
 	<p slot="en">Do you speak Swedish?</p>
@@ -77,25 +80,31 @@ morphology. These are the patterns it exports by mistake.
 	<p slot="sv">Såg du det inte?</p>
 </LanguageComparison>
 
-Direct questions use the existing <span lang="sv">finit verb</span> instead of English *do*. See
-[Questions](../../grammar/questions-negation/questions/) for the reusable
-frame. Swedish clause negation adds <span lang="sv">inte</span>; choose the negative form on
-[Negation](../../grammar/questions-negation/negation/) and place <span lang="sv">inte</span>
-with [Placement of *inte*](../../grammar/sentence-structure/inte-placement/).
+In an ordinary yes/no question, put the conjugated verb
+(<span lang="sv">finit verb</span>) before the subject. In a negative statement,
+add <span lang="sv">inte</span> (“not”). English uses “do” to help form some
+questions and negatives. Swedish still has a verb meaning “do”, as in
+<span lang="sv">Vad gör du?</span> (“What are you doing?”).
 
-## Writing a separate definite article
+## The Swedish ending for “the”
 
 <MistakeBox incorrect="den hus, det stora hus" correct="huset, det stora huset" lang="sv">
-	Definiteness is a suffix: <span lang="sv">hus</span> → <span lang="sv">huset</span>, <span lang="sv">bil</span> →
-	<span lang="sv">bilen</span>, plural <span lang="sv">husen</span>, <span lang="sv">bilarna</span>. With an adjective
-	both the article *and* the suffix appear — double definiteness. See
+	Add an ending to say “the”: <span lang="sv">hus</span> becomes
+	<span lang="sv">huset</span> and <span lang="sv">bil</span> becomes
+	<span lang="sv">bilen</span>. The plural forms are
+	<span lang="sv">husen</span> and <span lang="sv">bilarna</span>.
+	With an adjective before the noun, usually add a separate word too:
+	[double definiteness](../../glossary/#dubbel-bestämdhet) marks “the” twice.
+	See
 	[noun forms](../../grammar/nouns-articles/noun-forms/).
 </MistakeBox>
 
-## Dropping adjective agreement
+## Matching adjectives to nouns
 
-English usually leaves adjectives uninflected in the patterns beginners rely
-on. Swedish adjectives change by gender, number, and definiteness:
+English uses “big” in “a big house” and “big houses”. In Swedish the ending
+changes depending on whether the noun goes with <span lang="sv">en</span> or
+<span lang="sv">ett</span>, whether there is more than one, and whether you
+mean “the”:
 
 | Form | Example |
 | --- | --- |
@@ -105,7 +114,7 @@ on. Swedish adjectives change by gender, number, and definiteness:
 
 See [adjective agreement](../../grammar/adjectives-adverbs/agreement/).
 
-## for and since
+## Time expressions with “for” and “since”
 
 <LanguageComparison title="Duration" languages={['en', 'sv']}>
 	<p slot="en">I have lived here for three years.</p>
@@ -122,43 +131,39 @@ See [adjective agreement](../../grammar/adjectives-adverbs/agreement/).
 	<p slot="sv">Jag har inte sett honom på tre år.</p>
 </LanguageComparison>
 
-A stretch of time is <span lang="sv">i</span>, a starting point is <span lang="sv">sedan</span>, and a
-negated stretch takes <span lang="sv">på</span>.
+Use <span lang="sv">i</span> for how long something has been going on and
+<span lang="sv">sedan</span> for when it started. Use <span lang="sv">på</span>
+with <span lang="sv">inte</span> to tell how long something has not happened.
 
-## Translating prepositions one by one
+## Prepositions after common words
 
-These are diagnostic traps, not a second preposition reference. When a phrase
-is not listed here, use the focused
-[prepositions](../../grammar/prepositions-function-words/prepositions/) page.
-
-| English pattern | Swedish repair | Do not diagnose it as |
+| English meaning | Swedish expression | Mistake to avoid |
 | --- | --- | --- |
-| wait for | <span lang="sv">vänta på</span> | *vänta för* |
-| listen to | <span lang="sv">lyssna på</span> | <span lang="sv">lyssna</span> with no preposition |
-| think about | <span lang="sv">tänka på</span> | *tänka om* (= rethink) |
-| ask for | <span lang="sv">be om</span> | *be för* |
-| interested in | <span lang="sv">intresserad av</span> | *intresserad i* |
-| on Monday | <span lang="sv">på måndag</span> | *i måndag* |
-| in the morning | <span lang="sv">på morgonen</span> | *i morgonen* |
+| wait for | <span lang="sv">vänta på</span> | <span lang="sv">vänta för</span> |
+| listen to | <span lang="sv">lyssna på</span> | leaving out <span lang="sv">på</span> before what you listen to |
+| think about | <span lang="sv">tänka på</span> | <span lang="sv">tänka om</span>, which means “rethink” |
+| ask for | <span lang="sv">be om</span> | <span lang="sv">be för</span>, which means “pray for” |
+| interested in | <span lang="sv">intresserad av</span> | <span lang="sv">intresserad i</span> |
+| on Monday | <span lang="sv">på måndag</span> | <span lang="sv">i måndag</span> |
+| in the morning | <span lang="sv">på morgonen</span> | <span lang="sv">i morgonen</span> |
 
-The preposition belongs to the construction. Use this table to spot an English
-transfer error, then check
-[prepositions](../../grammar/prepositions-function-words/prepositions/) for
-the broader choice.
+Learn the whole Swedish expression. For more examples, see
+[prepositions](../../grammar/prepositions-function-words/prepositions/).
 
-## Keeping English order after a fronted element
+## Word order after a time expression
 
 <MistakeBox incorrect="Idag jag köper en bil." correct="Idag köper jag en bil." lang="sv">
-	A fronted time expression fills the first position, so the <span lang="sv">finit verb</span> comes
-	next and the <span lang="sv">subjekt</span> moves behind it. English keeps subject before verb; do
-	not copy that. See [V2](../../grammar/sentence-structure/v2/).
+	When a Swedish statement starts with a time such as <span lang="sv">idag</span>,
+	put the conjugated verb next and the subject after it. In English, “Today
+	I’m buying a car” keeps “I” before the verb. See
+	[Verb in second position (V2)](../../grammar/sentence-structure/v2/).
 </MistakeBox>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Translate: I am reading a book right now.',
-			answer: 'Jag läser en bok just nu.',
+			prompt: 'Rewrite in plain Swedish: Hon är arbetande just nu.',
+			answer: 'Hon arbetar just nu.',
 		},
 		{
 			prompt: 'Translate: Do you live in Stockholm?',
@@ -169,8 +174,8 @@ the broader choice.
 			answer: 'det stora huset',
 		},
 		{
-			prompt: 'Translate: I have worked here for two years.',
-			answer: 'Jag har jobbat här i två år.',
+			prompt: 'Fill in the preposition: Jag har bott här ___ två år. (I have lived here for two years.)',
+			answer: 'i',
 		},
 	]}
 />
@@ -180,7 +185,7 @@ the broader choice.
 		{ href: '../../grammar/verbs-time-forms/present/', label: 'Present tense' },
 		{ href: '../../grammar/nouns-articles/noun-forms/', label: 'Noun forms' },
 		{ href: '../../grammar/adjectives-adverbs/agreement/', label: 'Adjective agreement' },
-		{ href: '../../grammar/sentence-structure/v2/', label: 'V2 rule' },
+		{ href: '../../grammar/sentence-structure/v2/', label: 'Verb in second position (V2)' },
 		{ href: '../../grammar/questions-negation/questions/', label: 'Questions' },
 		{ href: '../../grammar/questions-negation/negation/', label: 'Negation' },
 		{ href: '../../grammar/sentence-structure/inte-placement/', label: 'Placement of inte' },

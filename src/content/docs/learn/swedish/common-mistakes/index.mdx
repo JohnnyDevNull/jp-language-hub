@@ -1,6 +1,6 @@
 ---
-title: Common Mistakes
-description: Typical transfer errors that show up when learning Swedish.
+title: Common mistakes
+description: See which Swedish mistakes come from familiar words or patterns in German and English.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -21,38 +21,37 @@ import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
 
 <KeyTakeaway>
-- Most errors in Swedish are not gaps in knowledge but patterns imported from a
-  language you already speak.
-- Diagnose by source language first: German transfer and English transfer
-  produce different mistakes.
-- Word-level traps (<span lang="sv">rolig</span>, <span lang="sv">full</span>) and construction-level traps
-  (*es gibt*, *ich habe Hunger*) have their own pages.
+- German and English can lead to different mistakes in Swedish. Start with
+  the language you were thinking in.
+- A word can look familiar and have a different meaning. A whole expression
+  can also need a different translation from its individual words.
 </KeyTakeaway>
 
-Four pages, split by where the mistake comes from.
+When you translate a sentence into Swedish, it is easy to keep a familiar
+word order. For example, English starts “Do you speak Swedish?” with “do”,
+while Swedish starts with the verb for “speak”:
+<span lang="sv">Talar du svenska?</span>. The pages below help you work out
+what to change and why.
 
-## By source language
-
-| Page | Consult it when |
-| --- | --- |
-| [Carried over from German](./from-german/) | You guessed <span lang="sv">en</span>/<span lang="sv">ett</span> from German gender, put <span lang="sv">inte</span> at the end of the clause, or used <span lang="sv">hans</span> where <span lang="sv">sin</span> belongs. |
-| [Carried over from English](./from-english/) | You built a progressive ("I am working"), used do-support in a question, or wrote a separate word for *the*. |
-
-## Across language pairs
+## Mistakes from German or English
 
 | Page | Consult it when |
 | --- | --- |
-| [False friends](../../../false-friends/) | A single word looks familiar and the sentence still came out wrong. |
-| [Direct translation errors](../../../direct-translation-errors/) | Every word is right but the construction is not Swedish. |
+| [Mistakes from German](./from-german/) | You used German to guess <span lang="sv">en</span> or <span lang="sv">ett</span>, or put <span lang="sv">inte</span> (“not”) where you would put <span lang="de">nicht</span>. |
+| [Mistakes from English](./from-english/) | You translated the “do” in “Do you …?” or used a separate word for “the” in a phrase like “the house”. |
 
-Both cross-pair pages sit outside the learning trees, because a false friend
-belongs to a language pair rather than to one learning language.
+## Familiar words and expressions
+
+| Page | Consult it when |
+| --- | --- |
+| [False friends](../../../false-friends/) | A word looks familiar but means something different. For example, <span lang="sv">rolig</span> means “fun” or “funny”. |
+| [Word-for-word translation errors](../../../direct-translation-errors/) | An expression sounds wrong even though the individual words seem right. For example, <span lang="de">es gibt</span> often becomes <span lang="sv">det finns</span>. |
 
 <RelatedTopics
 	topics={[
-		{ href: './from-german/', label: 'Carried over from German' },
-		{ href: './from-english/', label: 'Carried over from English' },
+		{ href: './from-german/', label: 'Mistakes from German' },
+		{ href: './from-english/', label: 'Mistakes from English' },
 		{ href: '../../../false-friends/', label: 'False friends' },
-		{ href: '../../../direct-translation-errors/', label: 'Direct translation errors' },
+		{ href: '../../../direct-translation-errors/', label: 'Word-for-word translation errors' },
 	]}
 />

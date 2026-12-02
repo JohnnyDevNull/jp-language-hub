@@ -1,6 +1,6 @@
 ---
 title: Most important rules
-description: The Swedish rules tagged as most important, grouped by the first CEFR level each page declares.
+description: Find the Swedish rules you use most often, grouped by the level at which you can start learning them.
 metaLanguage: en
 grammarLanguage: sv
 tags:
@@ -15,51 +15,28 @@ related:
 import { getCollection } from 'astro:content';
 import KeyTakeaway from '~/components/KeyTakeaway.astro';
 import RelatedTopics from '~/components/RelatedTopics.astro';
+import { groupImportantRules } from '~/lib/important-rules';
 
-export const TREE_PREFIX = 'learn/swedish/';
-export const LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1'];
-export const UNLEVELLED = 'Any level';
-
-export const entries = await getCollection(
-	'docs',
-	({ id, data }) => id.startsWith(TREE_PREFIX) && (data.tags ?? []).includes('important'),
-);
-
-export const rules = entries
-	.map(({ id, data }) => ({
-		/* A relative href keeps the base path and the meta locale without this
-		   page having to know either. */
-		href: `../${id.slice(TREE_PREFIX.length)}/`,
-		title: data.title,
-		description: data.description,
-		level: LEVEL_ORDER.find((level) => (data.levels ?? []).includes(level)) ?? UNLEVELLED,
-	}))
-	.sort((a, b) => a.title.localeCompare(b.title, 'en'));
-
-export const groups = [...LEVEL_ORDER, UNLEVELLED]
-	.map((level) => ({ level, rules: rules.filter((rule) => rule.level === level) }))
-	.filter((group) => group.rules.length > 0);
+export const groups = groupImportantRules(await getCollection('docs'), 'en', 'Any level');
 
 <KeyTakeaway>
-- These are the rules that change the most sentences. Get them wrong and the
-  mistake shows up everywhere, not just in one construction.
-- The grouping uses the first matching CEFR level declared on each page; within
-  a level the list is alphabetical lookup, not learning order.
-- This page is generated from the `important` tag, so it stays in sync with
-  the reference instead of being a second list to maintain.
+- Use this list to review rules you meet in everyday sentences, such as word
+  order in questions.
+- Each rule appears at the earliest level where you can start learning it.
+  At each level, you can find topics by name in alphabetical order.
 </KeyTakeaway>
 
-If you are working through the reference in order, use the
-[learning path](../learning-path/) instead. This page answers a different
-question: what to revisit when something feels wrong and you do not know which
-rule you broke.
+The [language levels](../glossary/#cefr) run from A1 (beginner) to C1
+(advanced). If you are new to Swedish, start with the A1 list. If you want
+to learn the topics in a suggested order, follow the
+[learning path](../learning-path/).
 
 {groups.map((group) => (
 	<section>
 		<h2>{group.level}</h2>
 		<ul>
 			{group.rules.map((rule) => (
-				<li>
+				<li lang={rule.lang}>
 					<a href={rule.href}>{rule.title}</a> — {rule.description}
 				</li>
 			))}

@@ -25,6 +25,7 @@ belongs in; a term used in several trees is listed once per tree.
 | s-passive | sv | passive with `-s`: `städas` | P0 verb-forms |
 | agent | sv | who does the action in a passive | P0 verb-forms |
 | compound | sv | word built from two words | P0 family-and-relatives |
+| verb particle (`partikel`) | sv | short word that belongs with a verb and can change what it means | S1 from-german |
 | CEFR levels | all | language levels from A1 (beginner) to C1 | reader feedback, learning path |
 | case | de | form that shows a word's role | P0 dative |
 | dative | de | case for receivers and many prepositions | P0 dative |

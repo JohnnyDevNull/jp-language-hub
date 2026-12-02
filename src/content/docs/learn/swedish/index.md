@@ -1,6 +1,6 @@
 ---
 title: Swedish
-description: Entry point for learning Swedish through the grammar reference, learning path, everyday patterns, vocabulary, and transfer mistakes.
+description: A starting point for learning Swedish, with everyday phrases, vocabulary, grammar and help with common mistakes.
 metaLanguage: en
 grammarLanguage: sv
 related:
@@ -11,25 +11,25 @@ related:
   - /learn/swedish/common-mistakes/
 ---
 
-Swedish is the main reference tree today. Start with the learning path if you
-want order, or jump straight into grammar, vocabulary, sentence patterns, and
-common transfer mistakes when you have a specific lookup.
+Start with the learning path if you are new to Swedish or want to pick up where
+you left off. If you have a question, you can go straight to the section that
+answers it.
 
-## Start here
+## Where to start
 
-| When you need... | Open |
+| What you want to do | Where to go |
 | --- | --- |
-| an ordered route through the tree | [Learning path](./learning-path/) |
-| the grammar reference | [Grammar overview](./grammar/) |
-| practical everyday sentence frames | [Sentence patterns](./sentence-patterns/) |
-| topic-based vocabulary | [Vocabulary](./vocabulary/) |
-| transfer-error diagnosis | [Common mistakes](./common-mistakes/) |
+| Learn the basics in order | [Learning path](./learning-path/) |
+| Look up a rule or check where a word goes | [Grammar](./grammar/) |
+| Build sentences for everyday situations | [Sentence patterns](./sentence-patterns/) |
+| Find words for a topic such as food or travel | [Vocabulary](./vocabulary/) |
+| Find out why a translation from German or English sounds odd | [Common mistakes](./common-mistakes/) |
 
-## Fast routes
+## Quick lookups
 
-- [Pronunciation basics](./pronunciation-basics/) explains the sound system
-  that makes Swedish words easier to store.
-- [Important](./important/) collects high-value reference pages marked as
-  especially useful.
-- [Cheat sheets](./cheat-sheets/) gives compact lookup pages for endings,
-  word order, verb forms, and common function words.
+- [Pronunciation basics](./pronunciation-basics/) shows how spelling can help
+  you work out what a word sounds like.
+- [Most important rules](./important/) gathers rules you use in many sentences,
+  such as how to ask a question or say that something did not happen.
+- [Cheat sheets](./cheat-sheets/) give you tables to check endings, verb forms
+  and word order.

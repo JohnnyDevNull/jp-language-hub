@@ -1,6 +1,6 @@
 ---
-title: German to Swedish mistakes
-description: Common Swedish mistakes caused by transferring German grammar patterns.
+title: Mistakes from German
+description: Avoid copying German patterns when you choose en or ett, change adjective endings or place inte.
 metaLanguage: en
 grammarLanguage: sv
 comparisonLanguages:
@@ -33,84 +33,102 @@ import RelatedTopics from '~/components/RelatedTopics.astro';
 import TagList from '~/components/TagList.astro';
 
 <KeyTakeaway>
-- German gender does not predict <span lang="sv">en</span> or <span lang="sv">ett</span>; the two systems
-  are unrelated.
-- Swedish inflects the predicative adjective where German leaves it bare:
+- Learn each noun with <span lang="sv">en</span> or <span lang="sv">ett</span>.
+  The German article cannot tell you which one to use.
+- An adjective can change its ending even after the verb:
   <span lang="sv">Huset är stort.</span>
-- <span lang="sv">inte</span> follows the <span lang="sv">finit verb</span> in a main clause, where German *nicht*
-  drifts to the end.
+- In <span lang="sv">Jag kommer inte</span>,
+  <span lang="sv">inte</span> (“not”) comes after the verb. With the time
+  first, it comes after the subject: <span lang="sv">Idag kommer jag inte.</span>
 </KeyTakeaway>
 
 <TagList levels={frontmatter.levels} tags={frontmatter.tags} />
 
-German is the best available bridge to Swedish, which is exactly why its
-patterns slip through unnoticed. Each entry links to the rule that fixes it.
+German gives you a head start with many Swedish words, but familiar patterns
+can also lead you astray. For example, “a book” is <span lang="de">ein Buch</span>
+in German and <span lang="sv">en bok</span> in Swedish, even though
+<span lang="de">Buch</span> is neuter in German. The examples below show
+when to change the article, the adjective ending or the word order.
 
-## Guessing en/ett from German gender
+## En and ett with nouns
 
 <MistakeBox incorrect="ett bok, en brev, en bord" correct="en bok, ett brev, ett bord" lang="sv">
-	*das Buch* is <span lang="sv">en bok</span>, *der Brief* is <span lang="sv">ett brev</span>, *der Tisch*
-	is <span lang="sv">ett bord</span>. Learn the gender with the noun, and use the ending
-	signals instead of German. See
-	[en / ett](../../grammar/nouns-articles/en-ett/).
+	<span lang="de">Ein Buch</span> is <span lang="sv">en bok</span>,
+	<span lang="de">ein Brief</span> is <span lang="sv">ett brev</span>, and
+	<span lang="de">ein Tisch</span> is <span lang="sv">ett bord</span>.
+	All three use <span lang="de">ein</span> in German, but their Swedish
+	articles differ. Learn the article with the word. See
+	[Noun gender: en- and ett-words](../../grammar/nouns-articles/en-ett/).
 </MistakeBox>
 
-## Leaving the predicative adjective bare
+## Adjective endings after “is” and “are”
 
-German inflects an adjective before a noun but not after *sein*. Swedish
-inflects it in both positions:
+In German the adjective ends in <span lang="de">-es</span> in
+<span lang="de">ein großes Haus</span> and has no ending in
+<span lang="de">Das Haus ist groß.</span> Swedish keeps the
+<span lang="sv">-t</span> in both positions for
+<span lang="sv">ett hus</span>. In the plural the adjective ends in
+<span lang="sv">-a</span>.
 
-<LanguageComparison title="Attributive adjective" languages={['de', 'sv']}>
+<LanguageComparison title="Adjective before the noun" languages={['de', 'sv']}>
 	<p slot="de">ein großes Haus</p>
 	<p slot="sv">ett stort hus</p>
 </LanguageComparison>
 
-<LanguageComparison title="Predicative adjective" languages={['de', 'sv']}>
+<LanguageComparison title="Adjective after “is”" languages={['de', 'sv']}>
 	<p slot="de">Das Haus ist groß.</p>
 	<p slot="sv">Huset är stort.</p>
 </LanguageComparison>
 
-<LanguageComparison title="Plural predicative adjective" languages={['de', 'sv']}>
+<LanguageComparison title="Adjective after “are”" languages={['de', 'sv']}>
 	<p slot="de">Die Häuser sind groß.</p>
 	<p slot="sv">Husen är stora.</p>
 </LanguageComparison>
 
 See [adjective agreement](../../grammar/adjectives-adverbs/agreement/).
 
-## sin instead of hans/hennes
+## Sin, sitt and sina for the subject’s own things
 
 <MistakeBox
-	incorrect="Anna såg Erik och hans hund. (if the dog is Anna's)"
-	correct="Anna såg Erik och sin hund."
+	incorrect="Anna gick ut med hennes hund."
+	correct="Anna gick ut med sin hund."
 	lang="sv"
 >
-	Use <span lang="sv">sin</span>, <span lang="sv">sitt</span>, <span lang="sv">sina</span> when the owner is the <span lang="sv">subjekt</span>
-	of the same clause; <span lang="sv">hans</span> and <span lang="sv">hennes</span> point at someone else.
-	German *sein* covers both, so the distinction has to be made consciously. See
+	If you mean Anna’s own dog, choose <span lang="sv">sin</span>. Anna is the
+	subject of this sentence. The German sentence
+	<span lang="de">Anna ging mit ihrem Hund raus</span> could also mean that
+	the dog belonged to another woman. Swedish uses
+	<span lang="sv">hennes</span> for the other woman.
+	Use <span lang="sv">sitt</span> with an <span lang="sv">ett</span>-word
+	and <span lang="sv">sina</span> with a plural. See
 	[sin, sitt, sina](../../grammar/pronouns-roles/sin-sitt-sina/).
 </MistakeBox>
 
-## German subordinate word order
+## Word order after “because”
 
 <MistakeBox
 	incorrect="Jag stannar hemma eftersom jag inte tid har."
 	correct="Jag stannar hemma eftersom jag inte har tid."
 	lang="sv"
 >
-	German sends the <span lang="sv">finit verb</span> to the end of the subordinate clause. Swedish
-	keeps the <span lang="sv">finit verb</span> after sentence adverbs such as <span lang="sv">inte</span>: <span lang="sv">subjekt</span>,
-	<span lang="sv">inte</span>, <span lang="sv">finit verb</span>, then the rest. See
-	[BIFF](../../grammar/sentence-structure/biff/).
+	The part that starts with <span lang="sv">eftersom</span> (“because”)
+	is a [subordinate clause](../../glossary/#bisats), a part of the sentence
+	that depends on the rest. In German, <span lang="de">habe</span> comes
+	last in <span lang="de">weil ich keine Zeit habe</span>. In Swedish the
+	conjugated verb (<span lang="sv">finit verb</span>) comes after
+	<span lang="sv">inte</span> but before <span lang="sv">tid</span>. See
+	[Negation in subordinate clauses (BIFF)](../../grammar/sentence-structure/biff/).
 </MistakeBox>
 
-## Looking for the missing case system
+## Noun forms in different positions
 
-Swedish does not have a German-style productive nominative–accusative–dative
-system across nouns, articles, and adjectives. Nouns still have a basic form
-and an s-genitive, so do not replace German case endings mechanically with
-extra prepositions or article forms:
+German changes noun phrases depending on their job in the sentence. Compare
+<span lang="de">der Mann</span> as the subject with
+<span lang="de">dem Mann</span> as the person receiving something.
+Swedish uses <span lang="sv">mannen</span> for both. It can still add
+<span lang="sv">-s</span> to show who owns something.
 
-<LanguageComparison title="Indirect object without case marking" languages={['de', 'sv']}>
+<LanguageComparison title="Who receives the book?" languages={['de', 'sv']}>
 	<p slot="de">Ich gebe dem Mann das Buch.</p>
 	<p slot="sv">Jag ger mannen boken.</p>
 </LanguageComparison>
@@ -125,16 +143,20 @@ extra prepositions or article forms:
 	<p slot="sv">med bilen</p>
 </LanguageComparison>
 
-Personal pronouns still distinguish subject and object roles:
-<span lang="sv">med mig</span>, <span lang="sv">till honom</span>, never <span lang="sv">med jag</span>. See
-[Personal pronouns](../../grammar/pronouns-roles/personal-pronouns/) and
-[Possession](../../grammar/nouns-articles/possession/) for the two focused
-lookups.
+Pronouns can still change form. For example, say <span lang="sv">jag</span>
+for “I” and <span lang="sv">med mig</span> for “with me”. See
+[personal pronouns](../../grammar/pronouns-roles/personal-pronouns/) and
+[possession](../../grammar/nouns-articles/possession/).
 
-## Assuming German verb particles
+## Verbs with particles
 
-German separable prefixes travel to the end of the clause. A Swedish loose
-particle stays right behind the verb, and only <span lang="sv">inte</span> gets in between:
+A [verb particle](../../glossary/#partikel) is a short word that belongs
+with a verb, such as <span lang="sv">upp</span> in
+<span lang="sv">gå upp</span> (“get up”). In a German main clause,
+the separate part can go to the end. In Swedish the particle usually stays
+near the verb it belongs to. Words like <span lang="sv">inte</span> (“not”)
+or <span lang="sv">ofta</span> (“often”) can come before the particle:
+<span lang="sv">Jag går ofta upp tidigt.</span>
 
 <LanguageComparison title="Loose particle" languages={['de', 'sv']}>
 	<p slot="de">Ich stehe um sieben auf.</p>
@@ -142,35 +164,37 @@ particle stays right behind the verb, and only <span lang="sv">inte</span> gets 
 </LanguageComparison>
 
 <LanguageComparison title="Negated particle verb" languages={['de', 'sv']}>
-	<p slot="de">Ich mag Fisch nicht.</p>
+	<p slot="de">Ich mag keinen Fisch.</p>
 	<p slot="sv">Jag tycker inte om fisk.</p>
 </LanguageComparison>
 
 See [particle verbs](../../grammar/verb-patterns-voice/particle-verbs/).
 
-## Putting inte where nicht goes
+## The position of inte in a main clause
 
 <MistakeBox incorrect="Jag kommer idag inte." correct="Jag kommer inte idag." lang="sv">
-	In a main clause <span lang="sv">inte</span> comes directly after the <span lang="sv">finit verb</span>, before
-	<span lang="sv">adverbial</span> and most <span lang="sv">objekt</span>. See
-	[placement of inte](../../grammar/sentence-structure/inte-placement/).
-	For *kein* use <span lang="sv">ingen</span>, <span lang="sv">inget</span>, <span lang="sv">inga</span>:
-	<span lang="sv">Jag har ingen bil.</span>
+	In a simple statement with the subject first, put
+	<span lang="sv">inte</span> after the conjugated verb. When a time comes
+	first, the subject can come between the verb and
+	<span lang="sv">inte</span>: <span lang="sv">Idag kommer jag inte.</span>
+	For “no” before a noun, use <span lang="sv">ingen</span>,
+	<span lang="sv">inget</span> or <span lang="sv">inga</span>, as in
+	<span lang="sv">Jag har ingen bil.</span> (“I have no car.”)
 </MistakeBox>
 
 <QuickCheck
 	items={[
 		{
-			prompt: 'Translate: Der Brief ist lang.',
-			answer: 'Brevet är långt. (ett brev, so långt)',
+			prompt: 'Finish the sentence with the right form of lång: Brevet är ___.',
+			answer: 'Brevet är långt.',
 		},
 		{
 			prompt: 'Correct: Jag åker inte till Göteborg eftersom jag tid inte har.',
 			answer: 'Jag åker inte till Göteborg eftersom jag inte har tid.',
 		},
 		{
-			prompt: 'Anna met Erik and her own sister. Say it in Swedish.',
-			answer: 'Anna träffade Erik och sin syster.',
+			prompt: 'Fill in the blank: Anna gick ut med ___ hund. The dog belongs to Anna.',
+			answer: 'sin',
 		},
 		{
 			prompt: 'Negate: Jag tycker om fisk.',
@@ -181,7 +205,7 @@ See [particle verbs](../../grammar/verb-patterns-voice/particle-verbs/).
 
 <RelatedTopics
 	topics={[
-		{ href: '../../grammar/nouns-articles/en-ett/', label: 'en / ett' },
+		{ href: '../../grammar/nouns-articles/en-ett/', label: 'Noun gender: en- and ett-words' },
 		{ href: '../../grammar/nouns-articles/possession/', label: 'Possession' },
 		{ href: '../../grammar/pronouns-roles/personal-pronouns/', label: 'Personal pronouns' },
 		{ href: '../../grammar/adjectives-adverbs/agreement/', label: 'Adjective agreement' },
