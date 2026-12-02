@@ -1,11 +1,15 @@
 # Audit State
 
-**Phase:** 5 — closing
-**Next:** reconcile coverage, systemic findings and rule proposals. Native German review is pending for F0, D1–D9. Native
-Swedish review remains unconfirmed for F0, V1–V9. Both glossary mirror
-reader checks from E1 and G1 are also pending.
-**Rules frozen:** yes, since 2026-10-11 (after R-15). New rule ideas go to
-`rule-proposals.md` as `proposed` and wait for Phase 5.
+**Phase:** 5 — closing checks complete
+**Next:** independent final review. Native German review is pending for
+F0, D1–D9 and the German mirrors of the English and German glossaries.
+Native Swedish review remains unconfirmed for F0, V1–V9 and the Swedish
+mirrors of the English and German glossaries. See the batch ledgers for
+the reader prompts.
+
+**Rules frozen:** Phase 5 checked the rule register. All fifteen proposals
+were already applied. Closing removed the obsolete particle-verb length
+exception and recorded the current learning-path counts.
 
 Open decisions for the author: none.
 
@@ -31,7 +35,7 @@ relative to the repository root.
 | --- | --- | --- | --- |
 | U1 | `src/lib/ui-labels.ts` (component labels, all locales); `src/data/{verbs,adjectives,vocabulary}.json` (forms rendered into page tables) | done@469929e | done |
 
-Sidebar labels are not in U1; they are backlog B-05 with their own task.
+Prev/next pagination is outside U1 and tracked as backlog B-05.
 
 ## Canonical
 

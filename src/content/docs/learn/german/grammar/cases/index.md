@@ -44,9 +44,9 @@ use the detail pages when you need one case in isolation.
 - [Prepositions and case](../prepositions/prepositions-and-case/) shows which
   prepositions take a particular case.
 - [Articles and gender](../nouns-articles/articles-and-gender/) shows how case
-  becomes visible in *der*, *den*, *dem*, *ein*, and adjective endings.
+  becomes visible in <span lang="de">der</span>, <span lang="de">den</span>, <span lang="de">dem</span>, <span lang="de">ein</span>, and adjective endings.
 - [Pronoun case choice](../pronouns-roles/pronoun-case-choice/) shows the same roles
-  on forms like *ich*, *mich*, and *mir*.
+  on forms like <span lang="de">ich</span>, <span lang="de">mich</span>, and <span lang="de">mir</span>.
 
 The case belongs to the whole noun phrase. In <span lang="de">mit dem kleinen
 Kind</span>, the preposition selects dative and the article and adjective show

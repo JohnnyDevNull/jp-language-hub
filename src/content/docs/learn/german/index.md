@@ -23,7 +23,7 @@ or chooses a different form from English or Swedish.
 | get the whole grammar map | [Grammar overview](./grammar/) |
 | choose nominative, accusative, dative, or genitive | [Cases as sentence roles](./grammar/cases/cases-as-roles/) |
 | choose the case after a preposition | [Prepositions and case](./grammar/prepositions/prepositions-and-case/) |
-| pick *der*, *die*, *das*, *ein*, or an adjective ending | [Articles and gender](./grammar/nouns-articles/articles-and-gender/) |
+| pick <span lang="de">der</span>, <span lang="de">die</span>, <span lang="de">das</span>, <span lang="de">ein</span>, or an adjective ending | [Articles and gender](./grammar/nouns-articles/articles-and-gender/) |
 | fix German word order | [Sentence structure](./grammar/sentence-structure/) |
 | understand separable verbs and late verb pieces | [Verb bracket](./grammar/sentence-structure/verb-bracket/) |
 | choose a present, past, or future form | [Choosing time form](./grammar/verbs-time-forms/choosing-time-form/) |

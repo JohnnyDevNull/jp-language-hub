@@ -98,6 +98,13 @@ Per fixed batch: `npm run quality`, then
 
 ## History
 
+- 2026-12-02 — Completed Phase 5. All 436 baseline pages and the six new
+  glossary pages are recorded in the ledgers. Production and quality checks
+  passed, including nine glossaries and 159 instructional grammar pages
+  with three-language comparisons. The three Swedish learning paths are
+  the only length exceptions. Independent final review follows. Human
+  German and Swedish reader checks remain pending.
+
 - 2026-12-02 — G8: audited eleven German adjective, adverb and word-formation pages, corrected subordinate field models, and added five glossary headwords.
   Quality, build and length checks passed. Next: closing.
 

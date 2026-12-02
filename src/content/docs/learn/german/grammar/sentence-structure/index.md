@@ -27,10 +27,10 @@ Use the links to find the one you need.
 | how to ask yes/no and question-word questions | [Questions](./questions/) |
 | why <span lang="de">weil ich müde bin</span> ends in <span lang="de">bin</span> | [Subordinate clauses](./subordinate-clauses/) |
 | why participles, infinitives, and separable particles land late | [Verb bracket](./verb-bracket/) |
-| how *und*, *aber*, *denn*, and *oder* connect clauses | [Coordinating conjunctions](./coordinating-conjunctions/) |
-| how *weil*, *dass*, *wenn*, and *ob* change word order | [Subordinating conjunctions](./subordinating-conjunctions/) |
+| how <span lang="de">und</span>, <span lang="de">aber</span>, <span lang="de">denn</span>, and <span lang="de">oder</span> connect clauses | [Coordinating conjunctions](./coordinating-conjunctions/) |
+| how <span lang="de">weil</span>, <span lang="de">dass</span>, <span lang="de">wenn</span>, and <span lang="de">ob</span> change word order | [Subordinating conjunctions](./subordinating-conjunctions/) |
 | how to add *who/that/which* clauses | [Relative clauses](./relative-clauses/) |
-| how *zu* infinitive clauses attach to a sentence | [Infinitive clauses](./infinitive-clauses/) |
+| how <span lang="de">zu</span> infinitive clauses attach to a sentence | [Infinitive clauses](./infinitive-clauses/) |
 
 ## Learn in this order
 

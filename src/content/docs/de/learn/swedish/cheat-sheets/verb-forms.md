@@ -5,9 +5,6 @@ sidebar:
   label: Verbformen
 metaLanguage: de
 grammarLanguage: sv
-comparisonLanguages:
-  - en
-  - sv
 levels:
   - A1
   - A2
@@ -18,6 +15,8 @@ related:
   - /learn/swedish/grammar/verbs-time-forms/verb-forms/
   - /learn/swedish/grammar/verb-patterns-voice/verb-groups/
 ---
+
+Hier findest du die häufigsten Verbformen. Der [Imperativ](../../glossary/#imperativ) gibt eine Anweisung, das [Präteritum](../../glossary/#preteritum) ist die einfache Vergangenheit und das [Supinum](../../glossary/#supinum) steht nach <span lang="sv">har</span> oder <span lang="sv">hade</span>.
 
 ## Formenkette
 
@@ -58,7 +57,7 @@ Die Form ist für jede Person gleich:
 | s-Passiv, Präsens | <span lang="sv">städar → städas</span> | <span lang="sv">Rummet städas varje dag.</span> |
 | s-Passiv, Präteritum | <span lang="sv">stal → stals</span> | <span lang="sv">Cykeln stals igår.</span> |
 | s-Passiv, Supinum | <span lang="sv">öppnat → öppnats</span> | <span lang="sv">Dörren har öppnats.</span> |
-| bli-Passiv | <span lang="sv">bli</span> + kongruierendes Partizip | <span lang="sv">Huset blev sålt.</span> |
+| bli-Passiv | <span lang="sv">bli</span> + ein [Partizip](../../glossary/#perfekt-particip), das zum Subjekt passt | <span lang="sv">Huset blev sålt.</span> |
 
 Routine oder eine allgemeine Regel führt oft zum s-Passiv.
 <span lang="sv">bli</span> + Partizip hebt ein Ereignis oder eine Veränderung

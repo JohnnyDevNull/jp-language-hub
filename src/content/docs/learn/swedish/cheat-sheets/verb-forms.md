@@ -5,9 +5,6 @@ sidebar:
   label: Verb forms
 metaLanguage: en
 grammarLanguage: sv
-comparisonLanguages:
-  - en
-  - sv
 levels:
   - A1
   - A2
@@ -18,6 +15,8 @@ related:
   - /learn/swedish/grammar/verbs-time-forms/verb-forms/
   - /learn/swedish/grammar/verb-patterns-voice/verb-groups/
 ---
+
+Use this sheet to look up common verb forms. The [imperative](../../glossary/#imperativ) gives instructions, the [preterite](../../glossary/#preteritum) gives the simple past and the [supine](../../glossary/#supinum) is the form after <span lang="sv">har</span> or <span lang="sv">hade</span>.
 
 ## Form chain
 
@@ -58,11 +57,11 @@ The form is the same for every person:
 | s-passive, present | <span lang="sv">städar → städas</span> | <span lang="sv">Rummet städas varje dag.</span> |
 | s-passive, preterite | <span lang="sv">stal → stals</span> | <span lang="sv">Cykeln stals igår.</span> |
 | s-passive, supine | <span lang="sv">öppnat → öppnats</span> | <span lang="sv">Dörren har öppnats.</span> |
-| bli-passive | <span lang="sv">bli</span> + agreeing participle | <span lang="sv">Huset blev sålt.</span> |
+| bli-passive | <span lang="sv">bli</span> + a [participle](../../glossary/#perfekt-particip) that agrees with the subject | <span lang="sv">Huset blev sålt.</span> |
 
 Routine or general rule often → s-passive. <span lang="sv">bli</span> +
 participle highlights an event or change, but the s-passive can also describe a
-specific event. The agent takes <span lang="sv">av</span>:
+specific event. Name who does it with <span lang="sv">av</span>:
 <span lang="sv">skrevs av Astrid Lindgren</span>.
 
 <span lang="sv">finns, hoppas, trivs, minns, lyckas, andas</span> end in

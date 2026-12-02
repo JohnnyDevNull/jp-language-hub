@@ -4,7 +4,7 @@ Observations deferred from their original audit batch. Closures are recorded bel
 
 | ID | Observation | Source |
 | --- | --- | --- |
-| B-01 | The English and German learning trees exist in the root locale only; `de` and `sv` mirror only the Swedish tree. | inventory |
+| B-01 | English and German teaching pages remain root-only. R-04 is fulfilled by authored glossary versions in `en`, `de` and `sv` for both trees. Broad lesson mirroring remains outside this audit. | inventory |
 | B-02 | Closed by X1-02: the false-friends page is shared and now also covers direct German–English contrasts. X1 retains the shared route. | P0 |
 | B-03 | Closed by D-02: the rude-English traps stay. | P0-24 |
 | B-05 | Prev/next pagination shows English labels on `/de/` and `/sv/` ("Nächste Seite: Learning path"). The sidebar itself is localized via `localizeUiLabel` in `src/lib/ui-labels.ts`; pagination is computed before that middleware and keeps the English label. Code change, own task. | reader feedback |

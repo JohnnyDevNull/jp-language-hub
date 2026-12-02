@@ -2,7 +2,9 @@
 
 Proposed changes to `docs/rules/`. Status: `proposed` · `accepted` ·
 `rejected` · `applied`. The author decides; an accepted proposal is applied
-to `docs/rules/` before the fix pass starts.
+to `docs/rules/` when the phase permits it. The rules stayed frozen through
+the content batches. Phase 5 found all fifteen proposals applied and no
+additional proposal awaiting an author decision.
 
 R-01 – R-10 accepted and applied to `content-didactics.md` on 2026-10-11.
 R-11 records decision D-01 as a rule. R-12 – R-15 come from a native

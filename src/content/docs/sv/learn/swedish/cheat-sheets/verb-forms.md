@@ -5,9 +5,6 @@ sidebar:
   label: Verbformer
 metaLanguage: sv
 grammarLanguage: sv
-comparisonLanguages:
-  - en
-  - sv
 levels:
   - A1
   - A2
@@ -18,6 +15,8 @@ related:
   - /learn/swedish/grammar/verbs-time-forms/verb-forms/
   - /learn/swedish/grammar/verb-patterns-voice/verb-groups/
 ---
+
+Här kan du slå upp vanliga verbformer. [Imperativ](../../glossary/#imperativ) används för uppmaningar, [preteritum](../../glossary/#preteritum) är enkel dåtidsform och [supinum](../../glossary/#supinum) står efter <span lang="sv">har</span> eller <span lang="sv">hade</span>.
 
 ## Formkedja
 
@@ -58,7 +57,7 @@ Formen är densamma för alla personer:
 | s-passiv, presens | <span lang="sv">städar → städas</span> | <span lang="sv">Rummet städas varje dag.</span> |
 | s-passiv, preteritum | <span lang="sv">stal → stals</span> | <span lang="sv">Cykeln stals igår.</span> |
 | s-passiv, supinum | <span lang="sv">öppnat → öppnats</span> | <span lang="sv">Dörren har öppnats.</span> |
-| bli-passiv | <span lang="sv">bli</span> + kongruerande particip | <span lang="sv">Huset blev sålt.</span> |
+| bli-passiv | <span lang="sv">bli</span> + [particip](../../glossary/#perfekt-particip) som böjs efter subjektet | <span lang="sv">Huset blev sålt.</span> |
 
 Rutin eller en allmän regel leder ofta till s-passiv.
 <span lang="sv">bli</span> + particip lyfter fram en händelse eller
